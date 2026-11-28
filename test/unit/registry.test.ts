@@ -134,6 +134,11 @@ describe('the real registry', () => {
     expect(byId('valve-grading')?.summary).not.toMatch(/\beach valve\b/);
   });
 
+  // The quick calculator converts to the peak gradient, never the mean (audit B3-bernoulli-03).
+  test("Bernoulli's summary says peak gradient, as its quick calculator does", () => {
+    expect(byId('bernoulli')?.summary).toMatch(/\bpeak gradient\b/);
+  });
+
   test("Fleischner's summary names its exclusions", () => {
     const summary = RESOURCES.find((r) => r.id === 'fleischner')?.summary ?? '';
     for (const word of ['35+', 'screening', 'known cancer', 'immunosuppression']) expect(summary).toContain(word);

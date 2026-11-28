@@ -64,7 +64,7 @@ export const RESOURCE_DATA = [
     area: 'cardiac',
     version: 'none',
     calculator: true,
-    summary: 'Converts peak velocity to pressure gradient and back, with stenosis grading.',
+    summary: 'Converts peak velocity to peak gradient and back, with stenosis grading.',
     aliases: ['pressure gradient', 'peak velocity', 'gradient', 'stenosis', '4v2'],
     url: `${C}calculators/bernoulli/`,
   },
