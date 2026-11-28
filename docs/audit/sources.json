@@ -585,9 +585,9 @@
     "version": "2016",
     "year": 2016,
     "url": "https://doi.org/10.1016/j.jcct.2016.10.002",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Closed access per Crossref/OpenAlex; no repository copy found; the journal site answers 403 behind a Cloudflare check (not circumvented). Not cited by the pages; listed because CAR Part 1 cites it (ref 9) for contrast and heart-rate technique and it is the SCCT acquisition reference behind the page's troubleshooting tables. CAR Part 1 (pp. 489-492) covers the same ground and is readable."
+    "access": "open",
+    "reuse": "restate-and-link",
+    "note": "Read 2026-11-28 from the full text posted at cdn-corpweb.heartflow.com/assets/docs/SCCT_guidelines_for_the_perf/SCCT_guidelines_for_the_perf.html, an HTML conversion of the publisher's PDF (all 15 pages, pp. 435-449, page numbers from its running headers), saved with a text copy; no reprint permission is shown there, and the owner approved using it (in chat, 2026-11-28). '© 2016 Society of Cardiovascular Computed Tomography. Published by Elsevier Inc. All rights reserved': restate and link only. CAR Part 1 cites it (ref 9) for contrast and heart-rate technique; it is the SCCT acquisition reference behind the CCTA page's troubleshooting tables. Earlier (2026-11-27): closed access per Crossref/OpenAlex and the journal site behind a Cloudflare check (not circumvented)."
   },
   {
     "id": "scct-tavi-2019",
@@ -860,9 +860,9 @@
     "version": "2023",
     "year": 2023,
     "url": "https://doi.org/10.1016/j.jacc.2023.03.001",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Primary paper for the page's Malahfji rows (n=458 multicentre, RF >=43%, LVESVi >=43, LVEDVi >=109). Free to read on jacc.org (Elsevier open archive), but the site answered 403 behind a Cloudflare 'Just a moment...' bot check on 2026-11-27 (not circumvented); no PMC or repository copy. The PubMed abstract (PMID 36882135) gives: 458 asymptomatic patients with moderate or severe AR on CMR and preserved LVEF; optimal thresholds regurgitant volume 47 mL, regurgitant fraction 43%, iLVESV 43 mL/m2, iLVEDV 109 mL/m2, iLVESD 2 cm/m2; iLVESV >=43 HR 2.53. Owner to supply the full text if the abstract is not enough."
+    "access": "open",
+    "reuse": "restate-and-link",
+    "note": "Primary paper for the page's Malahfji rows. Full text read 2026-11-28 from the NSF Public Access Repository (par.nsf.gov/biblio/10445583, labelled 'Accepted Manuscript' but the file is the publisher's typeset article plus the supplemental appendix): 33 PDF pages, PDF pp. 1-14 = journal pp. 1885-1898 (journal page = PDF page + 1884), supplement from PDF p. 15. '© 2023 by the American College of Cardiology Foundation. Published by Elsevier': restate and link. 458 asymptomatic patients, 4 centres, moderate or severe AR by CMR (RVol >=30 mL or RF >=30%), LVEF >=50%; primary outcome a composite of AR symptoms, LVEF <50%, guideline LV-dilation referral for AVR, or death under medical management (p. 1887). Supersedes malahfji-ar-cmr-2023-abstract."
   },
   {
     "id": "kammerlander-ar-cmr-2019",
@@ -1060,7 +1060,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/36882135/",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "The authors' own abstract of malahfji-ar-cmr-2023 (full text not readable), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/malahfji-ar-cmr-2023-abstract.txt. Abstract only. 'Copyright © 2023 American College of Cardiology Foundation. Published by Elsevier Inc. All rights reserved.'"
+    "note": "The authors' own abstract of malahfji-ar-cmr-2023 (full text not readable), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/malahfji-ar-cmr-2023-abstract.txt. Abstract only. 'Copyright © 2023 American College of Cardiology Foundation. Published by Elsevier Inc. All rights reserved.' Superseded 2026-11-28 by the full text (malahfji-ar-cmr-2023); no finding cites it now."
   },
   {
     "id": "kammerlander-ar-cmr-2019-abstract",

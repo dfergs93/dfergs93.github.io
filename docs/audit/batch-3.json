@@ -483,17 +483,18 @@
         },
         {
           "source": "scct-ccta-acquisition-2016",
-          "location": "The SCCT acquisition guideline (patient preparation); not readable"
+          "location": "§4.8.1 and §4.8.3 'Breath-hold training', p. 440: 'Explicit breath-holding instructions and breath-hold training must be provided prior to scanning'; specific instructions and a test breath-hold; no supplemental oxygen, shorter breath-hold or table-speed advice (high-pitch acquisition without breath hold only 'for some indications' in children, p. 437)"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "unsourced",
       "management": false,
-      "fix": "Keep \"re-scan\" (SCCT 2026 Table 4). Supplemental oxygen, a shorter breath-hold and faster table speed are in neither CAR 2024 nor SCCT 2026: check them against SCCT's 2016 acquisition guideline if a copy can be had, otherwise label them local practice or drop them.",
+      "fix": "Keep 're-scan' (SCCT 2026 Table 4) and breath-hold coaching: explicit instructions and a practice breath-hold before the scan (SCCT 2016 p. 440). Supplemental oxygen, a shorter breath-hold and a faster table speed are in none of SCCT 2016, CAR 2024 or SCCT 2026: drop them.",
       "question": "Are supplemental oxygen and breath-hold coaching for CCTA your local practice? No readable source states them.",
       "home": "Coronary CT angiography › Technique",
       "recheck": {
-        "agrees": true,
-        "note": "'Re-scan' is supported (SCCT 2026 Table 4; CAR part 1: 'If a diagnostic quality study has not been obtained, the examination can be repeated'). Nothing readable speaks to supplemental oxygen, a shorter breath-hold protocol, coaching, or increasing table speed: CAR part 1 has no breath-hold text and SCCT 2026 covers post-acquisition fixes only. The acquisition document that would (scct-ccta-acquisition-2016) is not readable. Could equally be called unsourced; the page cites nothing. (scct-ccta-reporting-2026, section 2.3.3 p. 472 and Table 4 p. 473; car-cstr-cardiac-ct-1-2024, Acquisition Protocols p. 491)"
+        "agrees": false,
+        "note": "Reviewer: unsourced (management). Coaching is supported (SCCT 2016 §4.8.3 p. 440, which adds that coronary CTA should not be performed if a patient cannot adhere to breath-hold commands); re-scan by SCCT 2026 Table 4 p. 473; adjusting the instruction loosely (p. 440). Oxygen, a shorter breath-hold and faster table speed: no readable source (nearest, p. 437, is about children). (re-check 2026-11-28, full text.)",
+        "resolution": "Stands without management: the part that changes what happens to a patient (re-scan) is supported, and the oxygen goes by the owner's ruling."
       },
       "ruling": {
         "decision": "keep",
@@ -3676,11 +3677,7 @@
       "sources": [
         {
           "source": "malahfji-ar-cmr-2023",
-          "location": "Abstract only (PubMed 36882135): multicentre, 458 asymptomatic patients with moderate or severe AR on CMR and preserved LVEF; optimal thresholds RVol 47 mL and RF 43%"
-        },
-        {
-          "source": "malahfji-ar-cmr-2023-abstract",
-          "location": "Methods and Results, PMID 36882135"
+          "location": "Abstract and Results pp. 1885, 1890 (Table 2: optimal RF cut-off 43%), Table 4 p. 1895 (adjusted HR 2.69); Central Illustration p. 1894 ('Regurgitant Fraction ≥43%'); population and composite outcome pp. 1886-1887"
         }
       ],
       "verdict": "correct",
@@ -3689,7 +3686,7 @@
       "home": "Valvular heart disease › Background",
       "recheck": {
         "agrees": true,
-        "note": "Matches the abstract: multicentre, n=458, asymptomatic, optimal RF 43%. Worth stating the outcome (symptoms, LVEF <50%, guideline indication for surgery, or death) and that the abstract gives a threshold of 43%, not '>=43%' with a hazard ratio. The page cites it through Ranard (ref 1) rather than the paper: J Am Coll Cardiol 2023;81:1885-98. (malahfji-ar-cmr-2023-abstract (abstract only))"
+        "note": "Correct: 458 asymptomatic patients, multicentre, preserved LVEF; RF 43% is the optimal cut-off for the primary composite outcome (Table 2 p. 1890; adjusted HR 2.69, Table 4 p. 1895). Discrimination is modest (AUC 0.63). Tables write '>43%', figures '≥43%'. (re-check 2026-11-28, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -3706,6 +3703,10 @@
       "says": "RVol \">38–47 mL\": \"ROC-optimal range for predicting AVR\" (cited to Ranard 2023 and Pawar 2026).",
       "sources": [
         {
+          "source": "malahfji-ar-cmr-2023",
+          "location": "Table 2 p. 1890: optimal RVol 47 mL for the primary composite outcome (symptoms, LVEF <50%, guideline LV-dilation referral for AVR, or death; p. 1887), not AVR alone; secondary-outcome cut-off 55 mL (Supplemental Table 1); no 38 mL"
+        },
+        {
           "source": "ranard-ar-imaging-2023",
           "location": "Not read (jacc.org bot check)"
         },
@@ -3714,21 +3715,17 @@
           "location": "Not read (closed access)"
         },
         {
-          "source": "malahfji-ar-cmr-2023-abstract",
-          "location": "PMID 36882135: optimal RVol 47 mL for the composite outcome (not AVR alone)"
-        },
-        {
           "source": "myerson-mr-cmr-2016",
           "location": "Discussion, PDF p. 14: Myerson's 2012 AR study found an optimal volume of 42 mL"
         }
       ],
       "verdict": "source-not-readable",
       "management": false,
-      "fix": "Cite Malahfji for 47 mL (composite outcome); the 38 mL end and 'predicting AVR' need the review or the paper it cites.",
+      "fix": "Cite Malahfji for 47 mL and name its outcome (a composite, not AVR alone); the 38 mL end and 'predicting AVR' need the reviews or the paper they cite.",
       "home": "Valvular heart disease › Background",
       "recheck": {
         "agrees": false,
-        "note": "Reviewer: source-not-readable (management). Only the upper end (47 mL) is verified, and its outcome was a composite (symptoms, LVEF fall, guideline surgical indication, death), not AVR alone. No readable source gives 38 mL or an ROC analysis 'for predicting AVR'; that needs the paper behind the reviews' figure. ASE 2017 p. 317 has no AR RVol outcome threshold that helps. (malahfji-ar-cmr-2023-abstract (abstract only); Ranard 2023 and Pawar 2026 not readable)",
+        "note": "Reviewer: source-not-readable (management). Only 47 mL can be checked: Malahfji's optimal cut-off for the composite outcome including death, not AVR (Table 2 p. 1890; unadjusted HR 2.83, Table 3 p. 1893); the secondary-outcome cut-off is 55 mL (Supplemental Table 1). No readable source gives 38 mL; Ranard and Pawar are still unread. (re-check 2026-11-28, full text.)",
         "resolution": "Stands without management, as for B3-valve-grading-11."
       },
       "ruling": {
@@ -3817,11 +3814,7 @@
       "sources": [
         {
           "source": "malahfji-ar-cmr-2023",
-          "location": "Abstract only (PubMed 36882135): iLVES volume ≥43 mL/m² HR 2.53 (95% CI 1.75–3.66)"
-        },
-        {
-          "source": "malahfji-ar-cmr-2023-abstract",
-          "location": "Results, PMID 36882135"
+          "location": "Abstract p. 1885 and Table 4 p. 1895: iLVES volume ≥43 mL/m² adjusted HR 2.53 (1.75-3.66) for the primary composite outcome; unadjusted HR 2.73 (Table 3 p. 1893)"
         },
         {
           "source": "esc-eacts-vhd-2025",
@@ -3833,7 +3826,7 @@
       "home": "Valvular heart disease › Background",
       "recheck": {
         "agrees": true,
-        "note": "HR 2.53 (CI 1.75–3.66) fits '2–3x higher risk'. ESC/EACTS 2025 mentions the same 43 mL/m2 CMR cut-off as recently proposed (not as a recommendation). (malahfji-ar-cmr-2023-abstract (abstract only); also esc-eacts-vhd-2025 section 7.4 p. 26)"
+        "note": "Correct: HR 2.73 unadjusted (Table 3 p. 1893) and 2.53 adjusted (Table 4 p. 1895) for the primary outcome fit '2-3x'; for the secondary outcome the adjusted HR is 1.77 (Table 5 p. 1896). ESC/EACTS 2025 mentions the cut-off as recently proposed (section 7.4 p. 26). (re-check 2026-11-28, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -3883,11 +3876,7 @@
       "sources": [
         {
           "source": "malahfji-ar-cmr-2023",
-          "location": "Abstract only (PubMed 36882135): indexed LV end-diastolic volume ≥109 mL/m² independently associated with the outcomes"
-        },
-        {
-          "source": "malahfji-ar-cmr-2023-abstract",
-          "location": "Results, PMID 36882135"
+          "location": "Abstract p. 1885, Table 2 p. 1890 (optimal cut-off 109 mL/m²), Table 4 p. 1895 (adjusted HR 2.43); unadjusted HR 3.06 p. 1893"
         }
       ],
       "verdict": "correct",
@@ -3895,7 +3884,7 @@
       "home": "Valvular heart disease › Background",
       "recheck": {
         "agrees": true,
-        "note": "Matches the abstract. (malahfji-ar-cmr-2023-abstract (abstract only))"
+        "note": "Correct: optimal cut-off for the primary composite outcome (Table 2 p. 1890), independently associated (adjusted HR 2.43, Table 4 p. 1895). The secondary-outcome cut-off is 107 mL/m² (Table 5 p. 1896). (re-check 2026-11-28, full text.)"
       },
       "ruling": {
         "decision": "keep",
