@@ -139,7 +139,7 @@ Batch 3 (2026-11-27):
   practice, so those numbers go.
 - Read after sign-off (2026-11-28), each re-checked independently: SCCT's 2016 coronary CTA
   acquisition guideline (a third party's posted copy, which the owner approved using) supports
-  breath-hold coaching, so B3-cardiac-ct-ccta-14 is now unsourced only for the oxygen, the
-  shorter breath-hold and the faster table speed. The Malahfji 2023 full text confirms the
+  breath-hold coaching, which the owner then kept (2026-11-29), so B3-cardiac-ct-ccta-14 is now
+  unsourced only for the oxygen, the shorter breath-hold and the faster table speed. The Malahfji 2023 full text confirms the
   RF, LVESVi and LVEDVi rows (B3-valve-grading-13, -17, -19), until then checked against its
   abstract. Its 47 mL is for a composite outcome, not AVR alone (B3-valve-grading-14).

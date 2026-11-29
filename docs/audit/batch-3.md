@@ -159,7 +159,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_ct/
 - **Question for the owner:** Are supplemental oxygen and breath-hold coaching for CCTA your local practice? No readable source states them.
 - **Proposed home:** Coronary CT angiography › Technique
 - **Re-check:** disagreed — Reviewer: unsourced (management). Coaching is supported (SCCT 2016 §4.8.3 p. 440, which adds that coronary CTA should not be performed if a patient cannot adhere to breath-hold commands); re-scan by SCCT 2026 Table 4 p. 473; adjusting the instruction loosely (p. 440). Oxygen, a shorter breath-hold and faster table speed: no readable source (nearest, p. 437, is about children). (re-check 2026-11-28, full text.) Resolution: Stands without management: the part that changes what happens to a patient (re-scan) is supported, and the oxygen goes by the owner's ruling.
-- **Ruling:** keep (2026-11-27) — (In chat, paraphrased.) Local practice: no supplemental oxygen; it goes. As recommended for the rest: the shorter breath-hold, faster table speed and breath-hold coaching go too (no readable source; not local practice). Re-scan stays (SCCT 2026 Table 4).
+- **Ruling:** keep (2026-11-29) — (In chat, paraphrased.) Breath-hold coaching stays: SCCT 2016, read after the 27 November ruling, supports it (explicit instructions and a practice breath-hold before the scan, p. 440). The rest of that ruling stands: local practice gives no supplemental oxygen, so it goes; the shorter breath-hold and faster table speed go (no readable source); re-scan stays (SCCT 2026 Table 4).
 
 ### B3-cardiac-ct-ccta-15 · Troubleshooting, Contrast Issues: "Poor aortic enhancement (<250 HU)" row
 
