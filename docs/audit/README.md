@@ -17,6 +17,8 @@ The owner is the clinical authority on every content change.
   guidance, a proposed priority with its reason, and the owner's priority once ruled.
   `gaps.rulings.json` holds the owner's answers to the gap list's questions.
 - `car-guidance.md`: everything CAR has published, which the gap list's CAR column answers from.
+- `layout.json` (`content-plan.md`): the whole layout of the rebuilt site and stage 3's content
+  plan: every page, its sections, and the findings and gaps each section is written from (step 7).
 - `review/`: the review page's source and the data it shows the owner.
 
 `batch-N.rulings.json` holds the owner's rulings: batch 1's as saved on the review page,
@@ -265,8 +267,9 @@ Batch 6, the gap list (2026-11-30):
   IPMN, on one page.
 - Renal angiomyolipoma under 4 cm: no local rule; the page states CAR 2019's wording.
 - LI-RADS may add US surveillance (v2024). CEUS LI-RADS is out of scope.
-- Obstetric ultrasound: Perinatal Services BC leads, but its guidance hub refuses automated
-  reading, so the gap links the hub until the owner names the document.
+- Obstetric ultrasound: Perinatal Services BC leads. Its guidance hub refuses automated reading,
+  so the owner supplied the document on 2026-11-30: *Obstetrical Ultrasound Standards for
+  Radiologists and Sonographers* (November 2025, v.2), `psbc-ob-us-2025`, restated and linked.
 - Lead calls made by the auditor, each with its reason in the gap, open to the owner: congenital
   "which test" follows the CAR/CSTR 2024 cardiac CT guideline (CAR's document covers it);
   PI-QUAL stays CAR-led, with PI-QUAL v2 (2024) noted as newer; TAVR valve sizing is "no", as
@@ -276,3 +279,91 @@ Batch 6, the gap list (2026-11-30):
 - Lung-RADS v2026 (ACR, October 2026) replaces v2022 as lung screening's "differs" note
   (`lung-rads-2026`). The ACR contrast manual's 2026-11-18 re-issue changed the CI-AKI chapter
   only, so the contrast page's corrected doses stand (`acr-contrast-2026`).
+
+## Step 7, the content plan and layout
+
+`layout.json` is the layout the rebuilt site takes. `content-plan.md` is rendered from it, and it
+is stage 3's input list: page by page, section by section, the findings and gaps each section is
+written from. Edit the JSON, then run `npm run audit:render`. The unit tests fail while:
+- a kept finding or a gap to be written (now, soon or later) has no place, or has two;
+- a section is empty, or its link points at a section that doesn't exist;
+- an old page has no new home;
+- a current front-page id is missing or on two pages;
+- a page is in the wrong round.
+
+**Topic pages, one template.** Every page uses the same sections in this order, and shows only
+the ones it has:
+
+1. Applies to
+2. Calculator
+3. Categories
+4. Management
+5. Measurement
+6. Reporting
+7. Technique
+8. Other guidelines differ
+9. Background
+10. Sources
+
+They are the names batches 1–6 used for every finding's home, plus Sources. The order puts the
+answer first, then how to measure and report, then acquisition, then differences and teaching.
+Sources is on every page, with the page's sign-off date. Stage 3's page design may show the
+calculator inside its categories table ("the algorithm is the interface", spec), but the order
+of the record stays.
+
+**Shared material is kept once and linked.** A section links to other pages' sections (any
+number) instead of repeating them, and a page that others link to is marked "Linked from". The
+main shared pages:
+- the cardiac MRI technique and normal values;
+- the cardiomyopathy and congenital CMR protocols, and the congenital "which test" section;
+- flow quantification, with the 4D flow calculator and its Fontan tab;
+- shunt closure and pulmonary hypertension: the PVR tiers and the Eisenmenger rule. ASD, VSD
+  and AVSD keep only their own closure trigger;
+- CT after transcatheter valve replacement (HALT and leaflet motion, for TAVR, TMVR and TTVR);
+- the TOF, switch and Fontan criteria, which DORV links to for each repair type.
+
+Contrast is one page, "Contrast safety" (the owner's ruling, below). Its Management section comes
+in parts, one per topic, each under its own lead: acute reactions; prior reaction, premedication
+and fasting; CA-AKI and metformin; gadolinium in kidney disease; extravasation; pregnancy and
+breast-feeding; the thyroid.
+
+A link to a page in a later round is marked with that round, and is written when that page
+exists. A gap sits at its main section. Its `home` in `gaps.json` says what else it adds and
+where (a report line, a calculator exit, a "differs" note).
+
+**Addresses and front-page ids.** As the site design has it:
+- cardiac and congenital pages are at `/cardiac/<slug>/`, and the rest at `/guidelines/<slug>/`;
+- a page's slug is its first front-page id, so existing pages keep their ids and addresses
+  (`/guidelines/lung-rads/` is now "Lung cancer screening");
+- a calculator's id points at its page's Calculator section (`bernoulli` →
+  `/cardiac/valve-grading/#calculator`);
+- the placeholder ids with a version in them (never on the front page, so no favorites or
+  counts) give way to topic slugs: `renal-mass`, `liver-lesions`, `gallbladder`,
+  `pancreatic-cysts`, `spleen`, `msk-incidental`;
+- every old page redirects to its new page, and the old home pages and the cardiac calculators
+  index to the front page. The Bernoulli page's redirect should land on the valve page's
+  Calculator section.
+- stage 3 adds the two new areas (Obstetrics, Vascular) to `shared/areas.ts`, and the owner
+  signs off each retitled row ("Front-page rows" in `content-plan.md`).
+
+**Rounds.** Round 1 rebuilds every existing page with its kept fixes, and writes the "now"
+gaps, each on its page. Round 2 writes the "soon" gaps and round 3 the "later" ones, adding
+sections to earlier pages where that is their home. Batches within a round are sized for one
+sitting.
+
+**The owner's answers (in chat, 2026-11-30):** "Good template . Single page each CMO but only one
+contrast page." So:
+- the template and its order stand;
+- each cardiomyopathy is its own topic page, linking to the shared protocol: myocarditis, HCM,
+  amyloidosis and iron overload (round 1), ARVC and sarcoidosis (round 2);
+- contrast stays one page.
+
+Everything else in the layout is kept as proposed.
+
+**My calls in the layout** (ledgered, kept with the questions answered):
+- Two new areas: Obstetrics, and Vascular (DVT/SVT, thoracic aorta).
+- Post-procedure CT has its own pages.
+- The cardiac MRI overview stays one page.
+- The thoracic aorta page takes over the valve page's root thresholds when it is written.
+- Round 1 starts with the guideline pages.
+

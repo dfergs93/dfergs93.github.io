@@ -1,10 +1,11 @@
 // The committed audit record must follow the audit's rules, and the generated
 // Markdown must match its JSON (edit the JSON, then run `npm run audit:render`).
 
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { parseCaseFile } from '../../../scripts/audit/old-calc.ts';
-import { AUDIT_DIR, renderedFiles } from '../../../scripts/audit/render.ts';
+import { layoutProblems, parseLayout } from '../../../scripts/audit/layout.ts';
+import { AUDIT_DIR, layoutContext, renderedFiles } from '../../../scripts/audit/render.ts';
 import { applyGapRulings, applyRulings, type SavedGapRuling, type SavedRuling } from '../../../scripts/audit/rulings.ts';
 import { gapProblems, parseBatch, parseGaps, parseSources, reviewProblems } from '../../../scripts/audit/schema.ts';
 
@@ -23,6 +24,14 @@ describe('the committed audit record', () => {
       // missing file: reported by the assertion below
     }
     expect(onDisk, `${file.path} is stale or missing: run npm run audit:render`).toBe(file.content);
+  });
+});
+
+describe('the layout (step 7)', () => {
+  const path = new URL('layout.json', AUDIT_DIR);
+
+  it.skipIf(!existsSync(path))('places every kept finding, every gap to write, every old page and every front-page id', () => {
+    expect(layoutProblems(parseLayout(JSON.parse(readFileSync(path, 'utf8'))), layoutContext(AUDIT_DIR))).toEqual([]);
   });
 });
 

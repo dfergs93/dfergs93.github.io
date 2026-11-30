@@ -1,0 +1,2383 @@
+{
+  "areas": [
+    {
+      "id": "chest",
+      "label": "Chest"
+    },
+    {
+      "id": "cardiac",
+      "label": "Cardiac"
+    },
+    {
+      "id": "congenital",
+      "label": "Congenital heart"
+    },
+    {
+      "id": "abdomen",
+      "label": "Abdomen"
+    },
+    {
+      "id": "gu-pelvis",
+      "label": "GU & pelvis"
+    },
+    {
+      "id": "obstetrics",
+      "label": "Obstetrics"
+    },
+    {
+      "id": "head-neck-neuro",
+      "label": "Head & neck · Neuro"
+    },
+    {
+      "id": "msk",
+      "label": "MSK"
+    },
+    {
+      "id": "breast",
+      "label": "Breast"
+    },
+    {
+      "id": "vascular",
+      "label": "Vascular"
+    },
+    {
+      "id": "oncology",
+      "label": "Oncology"
+    },
+    {
+      "id": "contrast",
+      "label": "Contrast"
+    }
+  ],
+  "oldPages": [
+    "https://dfergs93.github.io/cardiac-imaging-resources/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/calculators/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/calculators/bernoulli/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_ct/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_ct/device_planning/laao/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_ct/device_planning/tavr/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_ct/device_planning/tmvr/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_ct/device_planning/ttvr/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardiac_masses/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardiomyopathy/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/congenital_4dflow/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stress_perfusion/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/congenital/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/congenital/tga/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/",
+    "https://dfergs93.github.io/cardiac-imaging-resources/valves/",
+    "https://dfergs93.github.io/guidelines_manager/",
+    "https://dfergs93.github.io/guidelines_manager/adrenal/adrenal_nodule_acr_2017/",
+    "https://dfergs93.github.io/guidelines_manager/breast/bi_rads/",
+    "https://dfergs93.github.io/guidelines_manager/cardiovascular/arvc_2019/",
+    "https://dfergs93.github.io/guidelines_manager/cardiovascular/thoracic_aortic_aneurysm/",
+    "https://dfergs93.github.io/guidelines_manager/contrast/contrast_safety/",
+    "https://dfergs93.github.io/guidelines_manager/genitourinary/bosniak/",
+    "https://dfergs93.github.io/guidelines_manager/genitourinary/pi_rads/",
+    "https://dfergs93.github.io/guidelines_manager/genitourinary/renal_lesion_acr_2017/",
+    "https://dfergs93.github.io/guidelines_manager/genitourinary/renal_mass_car_2019/",
+    "https://dfergs93.github.io/guidelines_manager/gynecologic/o_rads/",
+    "https://dfergs93.github.io/guidelines_manager/hepatobiliary/gallbladder_lesions_car_2025/",
+    "https://dfergs93.github.io/guidelines_manager/hepatobiliary/gallbladder_polyp_acr_2017/",
+    "https://dfergs93.github.io/guidelines_manager/hepatobiliary/hepatobiliary_lesions_car_2020/",
+    "https://dfergs93.github.io/guidelines_manager/hepatobiliary/li_rads/",
+    "https://dfergs93.github.io/guidelines_manager/musculoskeletal/msk_findings_car_2023/",
+    "https://dfergs93.github.io/guidelines_manager/neuro/pituitary/",
+    "https://dfergs93.github.io/guidelines_manager/oncology/lung_cancer_staging/",
+    "https://dfergs93.github.io/guidelines_manager/oncology/rectal_cancer_staging/",
+    "https://dfergs93.github.io/guidelines_manager/pancreatic/pancreatic_cyst_acr_2017/",
+    "https://dfergs93.github.io/guidelines_manager/pancreatic/pancreatic_cysts_car_2021/",
+    "https://dfergs93.github.io/guidelines_manager/pulmonary/fleischner/",
+    "https://dfergs93.github.io/guidelines_manager/pulmonary/lung_rads/",
+    "https://dfergs93.github.io/guidelines_manager/spleen/splenic_lesions_car_2025/",
+    "https://dfergs93.github.io/guidelines_manager/thyroid/tirads/"
+  ],
+  "frontPage": {
+    "replaces": [
+      "https://dfergs93.github.io/guidelines_manager/",
+      "https://dfergs93.github.io/cardiac-imaging-resources/",
+      "https://dfergs93.github.io/cardiac-imaging-resources/calculators/"
+    ]
+  },
+  "pages": [
+    {
+      "id": "fleischner",
+      "title": "Incidental pulmonary nodules",
+      "area": "chest",
+      "lead": "Fleischner Society 2017",
+      "registry": [
+        "fleischner"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/pulmonary/fleischner/"
+      ],
+      "homes": [
+        "Incidental pulmonary nodules"
+      ],
+      "sections": [
+        {
+          "id": "applies-to"
+        },
+        {
+          "id": "calculator"
+        },
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management"
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique"
+        },
+        {
+          "id": "differs",
+          "linksTo": [
+            "lung-rads#calculator"
+          ]
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1a · Chest, liver, adrenal and kidney"
+    },
+    {
+      "id": "lung-rads",
+      "title": "Lung cancer screening",
+      "area": "chest",
+      "lead": "BC Lung Screening Protocol v2.0 (Lung-RADS v2026 differs)",
+      "registry": [
+        "lung-rads"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/pulmonary/lung_rads/"
+      ],
+      "homes": [
+        "Lung cancer screening"
+      ],
+      "sections": [
+        {
+          "id": "applies-to"
+        },
+        {
+          "id": "calculator"
+        },
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management"
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "differs"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1a · Chest, liver, adrenal and kidney"
+    },
+    {
+      "id": "li-rads",
+      "title": "LI-RADS",
+      "area": "abdomen",
+      "lead": "LI-RADS CT/MRI v2018, treatment response v2024, US surveillance v2024",
+      "registry": [
+        "li-rads"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/hepatobiliary/li_rads/"
+      ],
+      "homes": [
+        "LI-RADS"
+      ],
+      "sections": [
+        {
+          "id": "applies-to"
+        },
+        {
+          "id": "calculator"
+        },
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management"
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "technique"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1a · Chest, liver, adrenal and kidney"
+    },
+    {
+      "id": "adrenal",
+      "title": "Incidental adrenal mass",
+      "area": "abdomen",
+      "lead": "ACR 2017 white paper (CUA 2023 differs)",
+      "registry": [
+        "adrenal"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/adrenal/adrenal_nodule_acr_2017/"
+      ],
+      "homes": [
+        "Incidental adrenal mass"
+      ],
+      "sections": [
+        {
+          "id": "applies-to"
+        },
+        {
+          "id": "calculator"
+        },
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management"
+        },
+        {
+          "id": "technique"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1a · Chest, liver, adrenal and kidney"
+    },
+    {
+      "id": "bosniak",
+      "title": "Cystic renal masses",
+      "area": "gu-pelvis",
+      "lead": "Bosniak classification v2019 (CAR 2019 differs)",
+      "registry": [
+        "bosniak"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/genitourinary/bosniak/"
+      ],
+      "homes": [
+        "Cystic renal masses"
+      ],
+      "sections": [
+        {
+          "id": "applies-to"
+        },
+        {
+          "id": "calculator"
+        },
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management"
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1a · Chest, liver, adrenal and kidney"
+    },
+    {
+      "id": "renal-mass",
+      "title": "Incidental renal mass",
+      "area": "gu-pelvis",
+      "lead": "CAR 2019 incidental renal mass recommendations",
+      "registry": [
+        "renal-mass"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/genitourinary/renal_mass_car_2019/",
+        "https://dfergs93.github.io/guidelines_manager/genitourinary/renal_lesion_acr_2017/"
+      ],
+      "homes": [],
+      "sections": [
+        {
+          "id": "categories",
+          "linksTo": [
+            "bosniak#categories"
+          ]
+        },
+        {
+          "id": "management"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1a · Chest, liver, adrenal and kidney"
+    },
+    {
+      "id": "pi-rads",
+      "title": "Prostate MRI",
+      "area": "gu-pelvis",
+      "lead": "PI-RADS v2.1, with the CAR prostate MRI white paper",
+      "registry": [
+        "pi-rads"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/genitourinary/pi_rads/"
+      ],
+      "homes": [
+        "Prostate MRI (PI-RADS)"
+      ],
+      "sections": [
+        {
+          "id": "applies-to"
+        },
+        {
+          "id": "calculator"
+        },
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management"
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1b · Prostate, thyroid and breast"
+    },
+    {
+      "id": "ti-rads",
+      "title": "Thyroid nodules",
+      "area": "head-neck-neuro",
+      "lead": "ACR TI-RADS 2017 (adults)",
+      "registry": [
+        "ti-rads"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/thyroid/tirads/"
+      ],
+      "homes": [
+        "Thyroid nodules"
+      ],
+      "sections": [
+        {
+          "id": "applies-to",
+          "linksTo": [
+            "thyroid-nodules-children#management"
+          ]
+        },
+        {
+          "id": "calculator"
+        },
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management"
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "differs"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1b · Prostate, thyroid and breast"
+    },
+    {
+      "id": "bi-rads",
+      "title": "Breast imaging (BI-RADS)",
+      "area": "breast",
+      "lead": "BI-RADS v2025, with CAR 2026 breast guidelines for practice",
+      "registry": [
+        "bi-rads"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/breast/bi_rads/"
+      ],
+      "homes": [
+        "Breast imaging (BI-RADS)"
+      ],
+      "sections": [
+        {
+          "id": "applies-to"
+        },
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique"
+        },
+        {
+          "id": "differs"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1b · Prostate, thyroid and breast"
+    },
+    {
+      "id": "breast-biopsy",
+      "title": "Breast biopsy: rad-path correlation and follow-up",
+      "area": "breast",
+      "lead": "CAR 2026 breast intervention and biopsy guideline",
+      "registry": [
+        "breast-biopsy"
+      ],
+      "replaces": [],
+      "homes": [],
+      "sections": [
+        {
+          "id": "management"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1b · Prostate, thyroid and breast"
+    },
+    {
+      "id": "o-rads",
+      "title": "Ovaries and adnexa",
+      "area": "gu-pelvis",
+      "lead": "ACR O-RADS US v2022 and O-RADS MRI",
+      "registry": [
+        "o-rads"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/gynecologic/o_rads/"
+      ],
+      "homes": [],
+      "sections": [
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1c · Pelvis, obstetrics and everyday ultrasound"
+    },
+    {
+      "id": "uterus",
+      "title": "Uterus, endometrium and cervix",
+      "area": "gu-pelvis",
+      "lead": "SOGC 2024 (European documents differ)",
+      "registry": [
+        "uterus"
+      ],
+      "replaces": [],
+      "homes": [],
+      "sections": [
+        {
+          "id": "management"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1c · Pelvis, obstetrics and everyday ultrasound"
+    },
+    {
+      "id": "obstetric-ultrasound",
+      "title": "Obstetric ultrasound findings",
+      "area": "obstetrics",
+      "lead": "PSBC Obstetrical Ultrasound Standards (November 2025, v.2)",
+      "registry": [
+        "obstetric-ultrasound"
+      ],
+      "replaces": [],
+      "homes": [],
+      "sections": [
+        {
+          "id": "management"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1c · Pelvis, obstetrics and everyday ultrasound"
+    },
+    {
+      "id": "soft-tissue-us",
+      "title": "Superficial soft-tissue lesions on ultrasound",
+      "area": "msk",
+      "lead": "SRU 2022 consensus statement",
+      "registry": [
+        "soft-tissue-us"
+      ],
+      "replaces": [],
+      "homes": [],
+      "sections": [
+        {
+          "id": "management"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1c · Pelvis, obstetrics and everyday ultrasound"
+    },
+    {
+      "id": "venous-thrombosis",
+      "title": "Venous thrombosis: DVT and superficial vein thrombosis",
+      "area": "vascular",
+      "lead": "SRU 2018 consensus on lower extremity DVT",
+      "registry": [
+        "venous-thrombosis"
+      ],
+      "replaces": [],
+      "homes": [],
+      "sections": [
+        {
+          "id": "management"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1c · Pelvis, obstetrics and everyday ultrasound"
+    },
+    {
+      "id": "contrast-safety",
+      "title": "Contrast safety",
+      "area": "contrast",
+      "lead": "Per topic: CAR/CSACI 2025 (hypersensitivity, premedication), CAR 2022 (CA-AKI, metformin), CAR 2018/2019 (gadolinium), ACR Manual 2026 (reaction treatment, extravasation, pregnancy, breast-feeding, thyroid)",
+      "registry": [
+        "contrast-safety"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/contrast/contrast_safety/"
+      ],
+      "homes": [
+        "Contrast safety",
+        "Contrast reactions",
+        "Prior contrast reaction",
+        "Contrast-associated AKI",
+        "Metformin and iodinated contrast",
+        "Gadolinium in kidney disease",
+        "Contrast extravasation",
+        "Contrast in pregnancy and breast-feeding",
+        "Iodinated contrast and the thyroid"
+      ],
+      "sections": [
+        {
+          "id": "applies-to"
+        },
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management",
+          "note": "In parts, one per topic, each under its own lead: acute reactions; prior reaction, premedication and fasting; CA-AKI and metformin; gadolinium in kidney disease; extravasation; pregnancy and breast-feeding; the thyroid."
+        },
+        {
+          "id": "differs"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1d · Contrast"
+    },
+    {
+      "id": "cardiac-ct-ccta",
+      "title": "Coronary CT angiography",
+      "area": "cardiac",
+      "lead": "CAR/CSTR 2024 part 1, with CAD-RADS 2.0",
+      "registry": [
+        "cardiac-ct-ccta"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_ct/"
+      ],
+      "homes": [
+        "Coronary CT angiography",
+        "Cardiac CT"
+      ],
+      "sections": [
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management"
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1e · Cardiac CT and valves"
+    },
+    {
+      "id": "tavr-ct",
+      "title": "TAVR planning CT",
+      "area": "cardiac",
+      "lead": "SCCT 2019, with CAR/CSTR 2024 part 2 where it gives a number",
+      "registry": [
+        "tavr-ct"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_ct/device_planning/tavr/"
+      ],
+      "homes": [
+        "TAVR planning CT",
+        "Structural heart CT planning"
+      ],
+      "sections": [
+        {
+          "id": "applies-to"
+        },
+        {
+          "id": "management",
+          "linksTo": [
+            "ct-after-transcatheter-valves#categories"
+          ]
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1e · Cardiac CT and valves"
+    },
+    {
+      "id": "tmvr-ct",
+      "title": "TMVR planning CT",
+      "area": "cardiac",
+      "lead": "ESCR/NASCI 2026",
+      "registry": [
+        "tmvr-ct"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_ct/device_planning/tmvr/"
+      ],
+      "homes": [
+        "TMVR planning CT"
+      ],
+      "sections": [
+        {
+          "id": "applies-to"
+        },
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management",
+          "linksTo": [
+            "ct-after-transcatheter-valves#categories"
+          ]
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1e · Cardiac CT and valves"
+    },
+    {
+      "id": "ttvr-ct",
+      "title": "TTVR planning CT",
+      "area": "cardiac",
+      "lead": "Hausleiter 2025 expert consensus",
+      "registry": [
+        "ttvr-ct"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_ct/device_planning/ttvr/"
+      ],
+      "homes": [
+        "TTVR planning CT"
+      ],
+      "sections": [
+        {
+          "id": "management",
+          "linksTo": [
+            "ct-after-transcatheter-valves#categories"
+          ]
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1e · Cardiac CT and valves"
+    },
+    {
+      "id": "laao-ct",
+      "title": "LAAO planning CT",
+      "area": "cardiac",
+      "lead": "Korsholm 2020 (SCAI/HRS 2023 differs)",
+      "registry": [
+        "laao-ct"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_ct/device_planning/laao/"
+      ],
+      "homes": [
+        "LAAO planning CT"
+      ],
+      "sections": [
+        {
+          "id": "applies-to"
+        },
+        {
+          "id": "management",
+          "linksTo": [
+            "laao-follow-up-ct#categories"
+          ]
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1e · Cardiac CT and valves"
+    },
+    {
+      "id": "valve-grading",
+      "title": "Valve disease",
+      "area": "cardiac",
+      "lead": "ACC/AHA 2020 stages; ASE/EACVI echo grading (ESC/EACTS 2025 differs)",
+      "registry": [
+        "valve-grading",
+        "bernoulli"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/valves/",
+        "https://dfergs93.github.io/cardiac-imaging-resources/calculators/bernoulli/"
+      ],
+      "homes": [
+        "Valvular heart disease",
+        "Aortic stenosis",
+        "Mitral stenosis",
+        "Tricuspid stenosis",
+        "Pulmonary stenosis",
+        "Simplified Bernoulli"
+      ],
+      "sections": [
+        {
+          "id": "calculator"
+        },
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management"
+        },
+        {
+          "id": "measurement",
+          "linksTo": [
+            "thoracic-aortic-aneurysm#management"
+          ],
+          "note": "The aortic root thresholds (B3-valve-grading-26, -27) move to Thoracic aorta when it is written in round 2."
+        },
+        {
+          "id": "technique"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1e · Cardiac CT and valves"
+    },
+    {
+      "id": "cardiac-mri-sequences",
+      "title": "Cardiac MRI technique and normal values",
+      "area": "cardiac",
+      "lead": "SCMR (Kawel-Boehm 2025 reference values)",
+      "registry": [
+        "cardiac-mri-sequences"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/",
+        "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/"
+      ],
+      "homes": [
+        "Cardiac MRI technique",
+        "Cardiac MRI normal values",
+        "Cardiac MRI protocols",
+        "Myocardial mapping",
+        "Myocardial strain"
+      ],
+      "sections": [
+        {
+          "id": "applies-to"
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "technique"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1f · Cardiac MRI"
+    },
+    {
+      "id": "cmr-stress-perfusion",
+      "title": "Stress perfusion CMR",
+      "area": "cardiac",
+      "lead": "SCMR 2020 protocol; prescribing information for agent safety",
+      "registry": [
+        "cmr-stress-perfusion"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stress_perfusion/"
+      ],
+      "homes": [
+        "Stress perfusion CMR"
+      ],
+      "sections": [
+        {
+          "id": "applies-to"
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1f · Cardiac MRI"
+    },
+    {
+      "id": "cmr-masses",
+      "title": "Cardiac masses",
+      "area": "cardiac",
+      "lead": "SCMR 2020 protocols and 2022 reporting guideline",
+      "registry": [
+        "cmr-masses"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardiac_masses/"
+      ],
+      "homes": [
+        "Cardiac masses CMR"
+      ],
+      "sections": [
+        {
+          "id": "applies-to"
+        },
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management"
+        },
+        {
+          "id": "technique"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1f · Cardiac MRI"
+    },
+    {
+      "id": "flow-4d",
+      "title": "Flow quantification (phase contrast and 4D flow)",
+      "area": "cardiac",
+      "lead": "4D flow CMR consensus 2023; SCMR 2024 congenital reporting",
+      "registry": [
+        "flow-4d"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/"
+      ],
+      "homes": [
+        "Flow quantification (phase contrast and 4D flow)",
+        "4D flow and phase contrast",
+        "4D flow calculator",
+        "Shunts"
+      ],
+      "sections": [
+        {
+          "id": "calculator"
+        },
+        {
+          "id": "categories"
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1f · Cardiac MRI"
+    },
+    {
+      "id": "ecv",
+      "title": "Extracellular volume (ECV)",
+      "area": "cardiac",
+      "lead": "SCMR/EACVI 2017 mapping consensus (bands: local practice)",
+      "registry": [
+        "ecv"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/"
+      ],
+      "homes": [
+        "ECV",
+        "Extracellular volume (ECV)"
+      ],
+      "sections": [
+        {
+          "id": "calculator"
+        },
+        {
+          "id": "categories"
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cardiac-mri-sequences#technique"
+          ]
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1f · Cardiac MRI"
+    },
+    {
+      "id": "cmr-cardiomyopathy",
+      "title": "Cardiomyopathy CMR protocol",
+      "area": "cardiac",
+      "lead": "SCMR 2020 protocols",
+      "registry": [
+        "cmr-cardiomyopathy"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardiomyopathy/"
+      ],
+      "homes": [
+        "Cardiomyopathy CMR protocol",
+        "LGE patterns"
+      ],
+      "sections": [
+        {
+          "id": "applies-to"
+        },
+        {
+          "id": "categories"
+        },
+        {
+          "id": "technique"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1g · Cardiomyopathies"
+    },
+    {
+      "id": "myocarditis",
+      "title": "Myocarditis",
+      "area": "cardiac",
+      "lead": "Lake Louise 2018 CMR criteria",
+      "registry": [
+        "myocarditis"
+      ],
+      "replaces": [],
+      "homes": [],
+      "sections": [
+        {
+          "id": "categories",
+          "linksTo": [
+            "cmr-cardiomyopathy#categories"
+          ]
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cmr-cardiomyopathy#technique"
+          ]
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1g · Cardiomyopathies"
+    },
+    {
+      "id": "hypertrophic-cardiomyopathy",
+      "title": "Hypertrophic cardiomyopathy",
+      "area": "cardiac",
+      "lead": "AHA/ACC 2024 HCM guideline",
+      "registry": [
+        "hypertrophic-cardiomyopathy"
+      ],
+      "replaces": [],
+      "homes": [],
+      "sections": [
+        {
+          "id": "categories",
+          "linksTo": [
+            "cmr-cardiomyopathy#categories"
+          ]
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cmr-cardiomyopathy#technique"
+          ]
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1g · Cardiomyopathies"
+    },
+    {
+      "id": "cardiac-amyloidosis",
+      "title": "Cardiac amyloidosis",
+      "area": "cardiac",
+      "lead": "2021 multisociety amyloidosis imaging consensus",
+      "registry": [
+        "cardiac-amyloidosis"
+      ],
+      "replaces": [],
+      "homes": [
+        "Cardiac amyloidosis"
+      ],
+      "sections": [
+        {
+          "id": "categories",
+          "linksTo": [
+            "cmr-cardiomyopathy#categories"
+          ]
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cmr-cardiomyopathy#technique"
+          ]
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1g · Cardiomyopathies"
+    },
+    {
+      "id": "cardiac-iron-overload",
+      "title": "Cardiac iron overload",
+      "area": "cardiac",
+      "lead": "SCMR (T2* at 1.5 T)",
+      "registry": [
+        "cardiac-iron-overload"
+      ],
+      "replaces": [],
+      "homes": [
+        "Cardiac iron overload"
+      ],
+      "sections": [
+        {
+          "id": "categories"
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cmr-cardiomyopathy#technique"
+          ]
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1g · Cardiomyopathies"
+    },
+    {
+      "id": "chd-overview",
+      "title": "Adult congenital heart disease: overview",
+      "area": "congenital",
+      "lead": "ACC/AHA 2025 ACHD guideline (CCS 2022 and ESC 2020 differ)",
+      "registry": [
+        "chd-overview"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/congenital/"
+      ],
+      "homes": [
+        "Congenital heart disease"
+      ],
+      "sections": [
+        {
+          "id": "technique"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 2,
+      "batch": "2c · Cardiac"
+    },
+    {
+      "id": "cmr-congenital-4d-flow",
+      "title": "Congenital heart disease CMR",
+      "area": "congenital",
+      "lead": "SCMR (Fratz 2013 protocols, Grosse-Wortmann 2024 reporting)",
+      "registry": [
+        "cmr-congenital-4d-flow"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/congenital_4dflow/"
+      ],
+      "homes": [
+        "Congenital heart disease CMR"
+      ],
+      "sections": [
+        {
+          "id": "applies-to"
+        },
+        {
+          "id": "reporting",
+          "linksTo": [
+            "anomalous-pulmonary-veins#categories"
+          ]
+        },
+        {
+          "id": "technique"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1h · Congenital: overview, CMR and shunt closure"
+    },
+    {
+      "id": "shunt-closure",
+      "title": "Shunt closure and pulmonary hypertension",
+      "area": "congenital",
+      "lead": "ACC/AHA 2025 ACHD guideline",
+      "registry": [
+        "shunt-closure"
+      ],
+      "replaces": [],
+      "homes": [],
+      "sections": [
+        {
+          "id": "management",
+          "linksTo": [
+            "flow-4d#categories"
+          ]
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1h · Congenital: overview, CMR and shunt closure"
+    },
+    {
+      "id": "asd",
+      "title": "Atrial septal defect",
+      "area": "congenital",
+      "lead": "ACC/AHA 2025 ACHD guideline",
+      "registry": [
+        "asd"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/"
+      ],
+      "homes": [
+        "Atrial septal defect"
+      ],
+      "sections": [
+        {
+          "id": "categories",
+          "linksTo": [
+            "anomalous-pulmonary-veins#categories"
+          ]
+        },
+        {
+          "id": "management",
+          "linksTo": [
+            "shunt-closure#management"
+          ],
+          "note": "Keeps ASD's own closure trigger (Qp:Qs ≥ 1.5 with RV dilation); the PVR tiers and the Eisenmenger rule are written once on Shunt closure."
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1h · Congenital: overview, CMR and shunt closure"
+    },
+    {
+      "id": "vsd",
+      "title": "Ventricular septal defect",
+      "area": "congenital",
+      "lead": "ACC/AHA 2025 ACHD guideline",
+      "registry": [
+        "vsd"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/"
+      ],
+      "homes": [
+        "Ventricular septal defect"
+      ],
+      "sections": [
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management",
+          "linksTo": [
+            "shunt-closure#management"
+          ],
+          "note": "Keeps VSD's own closure trigger (Qp:Qs ≥ 1.5 with LV dilation); the PVR tiers and the Eisenmenger rule are written once on Shunt closure."
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1h · Congenital: overview, CMR and shunt closure"
+    },
+    {
+      "id": "avsd",
+      "title": "Atrioventricular septal defect",
+      "area": "congenital",
+      "lead": "ACC/AHA 2025 ACHD guideline",
+      "registry": [
+        "avsd"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/"
+      ],
+      "homes": [
+        "Atrioventricular septal defect"
+      ],
+      "sections": [
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management",
+          "linksTo": [
+            "shunt-closure#management"
+          ],
+          "note": "Keeps AVSD's own closure trigger (Qp:Qs ≥ 1.5 or chamber dilation); the PVR tiers and the Eisenmenger rule are written once on Shunt closure."
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1h · Congenital: overview, CMR and shunt closure"
+    },
+    {
+      "id": "tof",
+      "title": "Tetralogy of Fallot",
+      "area": "congenital",
+      "lead": "ACC/AHA 2025 ACHD guideline",
+      "registry": [
+        "tof"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/"
+      ],
+      "homes": [
+        "Tetralogy of Fallot"
+      ],
+      "sections": [
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management",
+          "linksTo": [
+            "tpvr-ct#measurement",
+            "cardiac-mri-sequences#measurement"
+          ]
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1i · Congenital lesions"
+    },
+    {
+      "id": "tga",
+      "title": "Transposition of the great arteries",
+      "area": "congenital",
+      "lead": "ACC/AHA 2025 ACHD guideline",
+      "registry": [
+        "tga"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/congenital/tga/"
+      ],
+      "homes": [
+        "Transposition of the great arteries"
+      ],
+      "sections": [
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1i · Congenital lesions"
+    },
+    {
+      "id": "cctga",
+      "title": "Congenitally corrected TGA",
+      "area": "congenital",
+      "lead": "ACC/AHA 2025 ACHD guideline",
+      "registry": [
+        "cctga"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/"
+      ],
+      "homes": [
+        "Congenitally corrected TGA",
+        "Congenitally corrected transposition"
+      ],
+      "sections": [
+        {
+          "id": "management"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1i · Congenital lesions"
+    },
+    {
+      "id": "dorv",
+      "title": "Double-outlet right ventricle",
+      "area": "congenital",
+      "lead": "ACC/AHA 2025 ACHD guideline",
+      "registry": [
+        "dorv"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/"
+      ],
+      "homes": [
+        "Double-outlet right ventricle",
+        "Double outlet right ventricle"
+      ],
+      "sections": [
+        {
+          "id": "categories",
+          "linksTo": [
+            "tga#categories"
+          ]
+        },
+        {
+          "id": "management",
+          "linksTo": [
+            "tof#management",
+            "tga#management",
+            "fontan#management",
+            "cardiac-mri-sequences#measurement"
+          ],
+          "note": "States which repair-type criteria apply and links to them instead of restating them (B5-dorv-15, -30, -33, -34)."
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1i · Congenital lesions"
+    },
+    {
+      "id": "fontan",
+      "title": "Fontan circulation",
+      "area": "congenital",
+      "lead": "ACC/AHA 2025 ACHD guideline",
+      "registry": [
+        "fontan"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/"
+      ],
+      "homes": [
+        "Fontan circulation"
+      ],
+      "sections": [
+        {
+          "id": "calculator",
+          "linksTo": [
+            "flow-4d#calculator"
+          ]
+        },
+        {
+          "id": "management"
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1i · Congenital lesions"
+    },
+    {
+      "id": "coarctation",
+      "title": "Coarctation of the aorta",
+      "area": "congenital",
+      "lead": "ACC/AHA 2025 ACHD guideline",
+      "registry": [
+        "coarctation"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/"
+      ],
+      "homes": [
+        "Coarctation of the aorta"
+      ],
+      "sections": [
+        {
+          "id": "categories"
+        },
+        {
+          "id": "management"
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1i · Congenital lesions"
+    },
+    {
+      "id": "ebstein",
+      "title": "Ebstein anomaly",
+      "area": "congenital",
+      "lead": "ACC/AHA 2025 ACHD guideline",
+      "registry": [
+        "ebstein"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/"
+      ],
+      "homes": [
+        "Ebstein anomaly"
+      ],
+      "sections": [
+        {
+          "id": "management"
+        },
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
+        },
+        {
+          "id": "differs"
+        },
+        {
+          "id": "background"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1i · Congenital lesions"
+    },
+    {
+      "id": "liver-lesions",
+      "title": "Incidental liver lesions",
+      "area": "abdomen",
+      "lead": "CAR 2020 incidental hepatobiliary findings",
+      "registry": [
+        "liver-lesions"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/hepatobiliary/hepatobiliary_lesions_car_2020/"
+      ],
+      "homes": [],
+      "sections": [
+        {
+          "id": "management",
+          "linksTo": [
+            "fontan#management"
+          ]
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 2,
+      "batch": "2a · Abdominal incidental findings"
+    },
+    {
+      "id": "gallbladder",
+      "title": "Gallbladder and bile ducts",
+      "area": "abdomen",
+      "lead": "CAR 2025 gallbladder polyp recommendations",
+      "registry": [
+        "gallbladder"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/hepatobiliary/gallbladder_lesions_car_2025/",
+        "https://dfergs93.github.io/guidelines_manager/hepatobiliary/gallbladder_polyp_acr_2017/"
+      ],
+      "homes": [],
+      "sections": [
+        {
+          "id": "management"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 2,
+      "batch": "2a · Abdominal incidental findings"
+    },
+    {
+      "id": "pancreatic-cysts",
+      "title": "Pancreatic cysts",
+      "area": "abdomen",
+      "lead": "Kyoto 2023 for IPMN; CAR 2021 for other cysts",
+      "registry": [
+        "pancreatic-cysts"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/pancreatic/pancreatic_cysts_car_2021/",
+        "https://dfergs93.github.io/guidelines_manager/pancreatic/pancreatic_cyst_acr_2017/"
+      ],
+      "homes": [],
+      "sections": [
+        {
+          "id": "management"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 2,
+      "batch": "2a · Abdominal incidental findings"
+    },
+    {
+      "id": "spleen",
+      "title": "Incidental splenic and nodal findings",
+      "area": "abdomen",
+      "lead": "CAR 2025 spleen and lymph node recommendations",
+      "registry": [
+        "spleen"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/spleen/splenic_lesions_car_2025/"
+      ],
+      "homes": [],
+      "sections": [
+        {
+          "id": "management"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 2,
+      "batch": "2a · Abdominal incidental findings"
+    },
+    {
+      "id": "breast-screening",
+      "title": "Breast cancer screening",
+      "area": "breast",
+      "lead": "BC Cancer Screening Guidelines (May 2026), breast",
+      "registry": [
+        "breast-screening"
+      ],
+      "replaces": [],
+      "homes": [],
+      "sections": [
+        {
+          "id": "management"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 2,
+      "batch": "2b · Screening, staging, aorta and MSK"
+    },
+    {
+      "id": "lung-cancer-staging",
+      "title": "Lung cancer staging",
+      "area": "oncology",
+      "lead": "IASLC TNM 9th edition (2024)",
+      "registry": [
+        "lung-cancer-staging"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/oncology/lung_cancer_staging/"
+      ],
+      "homes": [],
+      "sections": [
+        {
+          "id": "categories"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 2,
+      "batch": "2b · Screening, staging, aorta and MSK"
+    },
+    {
+      "id": "thoracic-aortic-aneurysm",
+      "title": "Thoracic aorta",
+      "area": "vascular",
+      "lead": "ACC/AHA 2022 aortic disease guideline",
+      "registry": [
+        "thoracic-aortic-aneurysm"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/cardiovascular/thoracic_aortic_aneurysm/"
+      ],
+      "homes": [],
+      "sections": [
+        {
+          "id": "management",
+          "note": "Takes over the valve page's aortic root thresholds (B3-valve-grading-26, -27) when written."
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 2,
+      "batch": "2b · Screening, staging, aorta and MSK"
+    },
+    {
+      "id": "msk-incidental",
+      "title": "Incidental MSK findings on CT and MRI",
+      "area": "msk",
+      "lead": "CAR 2023 incidental MSK findings",
+      "registry": [
+        "msk-incidental"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/musculoskeletal/msk_findings_car_2023/"
+      ],
+      "homes": [],
+      "sections": [
+        {
+          "id": "management"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 2,
+      "batch": "2b · Screening, staging, aorta and MSK"
+    },
+    {
+      "id": "arvc",
+      "title": "Arrhythmogenic cardiomyopathy (ARVC)",
+      "area": "cardiac",
+      "lead": "HRS 2019 expert consensus (2024 European criteria differ)",
+      "registry": [
+        "arvc"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/cardiovascular/arvc_2019/"
+      ],
+      "homes": [],
+      "sections": [
+        {
+          "id": "categories",
+          "linksTo": [
+            "cmr-cardiomyopathy#categories"
+          ]
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cmr-cardiomyopathy#technique"
+          ]
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 2,
+      "batch": "2c · Cardiac"
+    },
+    {
+      "id": "cardiac-sarcoidosis",
+      "title": "Cardiac sarcoidosis",
+      "area": "cardiac",
+      "lead": "AHA 2024 scientific statement",
+      "registry": [
+        "cardiac-sarcoidosis"
+      ],
+      "replaces": [],
+      "homes": [],
+      "sections": [
+        {
+          "id": "categories",
+          "linksTo": [
+            "cmr-cardiomyopathy#categories"
+          ]
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cmr-cardiomyopathy#technique"
+          ]
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 2,
+      "batch": "2c · Cardiac"
+    },
+    {
+      "id": "laao-follow-up-ct",
+      "title": "CT after LAAO",
+      "area": "cardiac",
+      "lead": "Korsholm 2024 position statement",
+      "registry": [
+        "laao-follow-up-ct"
+      ],
+      "replaces": [],
+      "homes": [],
+      "sections": [
+        {
+          "id": "categories"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 2,
+      "batch": "2c · Cardiac"
+    },
+    {
+      "id": "anomalous-pulmonary-veins",
+      "title": "Anomalous pulmonary venous connections",
+      "area": "congenital",
+      "lead": "ACC/AHA 2025 ACHD guideline",
+      "registry": [
+        "anomalous-pulmonary-veins"
+      ],
+      "replaces": [],
+      "homes": [],
+      "sections": [
+        {
+          "id": "categories"
+        },
+        {
+          "id": "technique",
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 2,
+      "batch": "2c · Cardiac"
+    },
+    {
+      "id": "pituitary",
+      "title": "Incidental pituitary findings",
+      "area": "head-neck-neuro",
+      "lead": "ACR 2018 white paper",
+      "registry": [
+        "pituitary"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/neuro/pituitary/"
+      ],
+      "homes": [],
+      "sections": [
+        {
+          "id": "management"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 3,
+      "batch": "3a · Later"
+    },
+    {
+      "id": "rectal-cancer-staging",
+      "title": "Rectal cancer MRI staging",
+      "area": "oncology",
+      "lead": "SAR primary-staging report guide (ESGAR 2026 differs)",
+      "registry": [
+        "rectal-cancer-staging"
+      ],
+      "replaces": [
+        "https://dfergs93.github.io/guidelines_manager/oncology/rectal_cancer_staging/"
+      ],
+      "homes": [],
+      "sections": [
+        {
+          "id": "reporting"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 3,
+      "batch": "3a · Later"
+    },
+    {
+      "id": "thyroid-nodules-children",
+      "title": "Thyroid nodules in children",
+      "area": "head-neck-neuro",
+      "lead": "ATA 2015 paediatric guidelines",
+      "registry": [
+        "thyroid-nodules-children"
+      ],
+      "replaces": [],
+      "homes": [],
+      "sections": [
+        {
+          "id": "management"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 3,
+      "batch": "3a · Later"
+    },
+    {
+      "id": "ct-after-transcatheter-valves",
+      "title": "CT after transcatheter valve replacement",
+      "area": "cardiac",
+      "lead": "SCCT 2019/2025 (TAVR), ESCR/NASCI 2026 (TMVR), Hausleiter 2025 (TTVR)",
+      "registry": [
+        "ct-after-transcatheter-valves"
+      ],
+      "replaces": [],
+      "homes": [],
+      "sections": [
+        {
+          "id": "categories"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 1,
+      "batch": "1e · Cardiac CT and valves"
+    },
+    {
+      "id": "tpvr-ct",
+      "title": "Transcatheter pulmonary valve planning CT",
+      "area": "cardiac",
+      "lead": "SCCT/CHSS/SCAI 2023 white paper",
+      "registry": [
+        "tpvr-ct"
+      ],
+      "replaces": [],
+      "homes": [],
+      "sections": [
+        {
+          "id": "measurement"
+        },
+        {
+          "id": "sources"
+        }
+      ],
+      "round": 3,
+      "batch": "3a · Later"
+    }
+  ],
+  "findingMoves": {
+    "B4-flow-4d-14": "flow-4d#calculator",
+    "B4-flow-4d-15": "flow-4d#calculator",
+    "B4-flow-4d-16": "flow-4d#calculator",
+    "B4-flow-4d-17": "flow-4d#calculator",
+    "B4-flow-4d-18": "flow-4d#calculator",
+    "B4-flow-4d-19": "flow-4d#calculator",
+    "B5-vsd-08": "shunt-closure#management",
+    "B5-vsd-16": "shunt-closure#management",
+    "B5-vsd-17": "shunt-closure#management",
+    "B3-tavr-ct-22": "ct-after-transcatheter-valves#categories",
+    "B3-cardiac-ct-ccta-16": "ttvr-ct#technique",
+    "B5-cardiac-site-01": "dorv#background"
+  },
+  "gapHomes": {
+    "ob-us-findings": "obstetric-ultrasound#management",
+    "adnexal-nonspecific": "o-rads#management",
+    "uterine-endometrial-cervical": "uterus#management",
+    "breast-rad-path": "breast-biopsy#management",
+    "renal-aml-follow-up": "renal-mass#management",
+    "superficial-soft-tissue-us": "soft-tissue-us#management",
+    "dvt-svt": "venous-thrombosis#management",
+    "arvc": "arvc#categories",
+    "thoracic-aortic-aneurysm": "thoracic-aortic-aneurysm#management",
+    "hepatobiliary-car-2020": "liver-lesions#management",
+    "gallbladder-car-2025": "gallbladder#management",
+    "pancreatic-cyst-car-2021": "pancreatic-cysts#management",
+    "splenic-car-2025": "spleen#management",
+    "renal-mass-car-2019": "renal-mass#management",
+    "o-rads": "o-rads#categories",
+    "pituitary": "pituitary#management",
+    "msk-car-2023": "msk-incidental#management",
+    "lung-cancer-staging": "lung-cancer-staging#categories",
+    "rectal-cancer-staging": "rectal-cancer-staging#reporting",
+    "bc-cancer-lung-screening-program-reporting-bc-lu": "lung-rads#categories",
+    "pancan-brock-mcwilliams-nodule-malignancy-risk-c": "lung-rads#calculator",
+    "incidental-findings-on-screening-ct": "lung-rads#management",
+    "adrenal-ct-washout-protocol": "adrenal#technique",
+    "bosniak-2019-mri-criteria-and-term-definitions-t": "bosniak#categories",
+    "reporting-phrases-for-each-bosniak-class-bosniak": "bosniak#reporting",
+    "ultrasound-for-cystic-renal-masses-car-2019-flow": "bosniak#management",
+    "lr-nc-noncategorizable": "li-rads#categories",
+    "treatment-response-lr-tr-categories": "li-rads#categories",
+    "tiebreaking-rules-and-if-unsure-characterize-a-m": "li-rads#categories",
+    "how-to-measure-size-and-when-threshold-growth-ap": "li-rads#measurement",
+    "path-proven-observations": "li-rads#applies-to",
+    "distinctive-nodules-20-mm-lr-2-vs-lr-3": "li-rads#categories",
+    "us-and-ceus-li-rads": "li-rads#categories",
+    "ct-technique-for-nodules-thin-sections-reformats": "fleischner#technique",
+    "nodules-that-need-no-follow-up-benign-calcificat": "fleischner#management",
+    "nodules-on-incomplete-thoracic-ct-neck-cardiac-a": "fleischner#management",
+    "reporting-incidental-nodules-always-give-a-recom": "fleischner#reporting",
+    "prostate-mri-after-treatment-suspected-local-rec": "pi-rads#categories",
+    "prostate-mri-in-active-surveillance": "pi-rads#management",
+    "prostate-mri-image-quality-pi-qual": "pi-rads#technique",
+    "incidental-thyroid-nodules-on-ct-mri-and-pet-ct": "ti-rads#management",
+    "thyroid-nodules-in-children-and-adolescents": "thyroid-nodules-children#management",
+    "contrast-switching-after-a-hypersensitivity-reac": "contrast-safety#management",
+    "prior-reaction-to-an-unknown-iodinated-agent": "contrast-safety#management",
+    "delayed-and-severe-reactions-premedication-aller": "contrast-safety#management",
+    "other-acute-reactions-in-acr-table-3-and-childre": "contrast-safety#management",
+    "fasting-before-intravascular-contrast": "contrast-safety#management",
+    "ca-aki-screening-repeat-contrast-and-follow-up-c": "contrast-safety#management",
+    "gadolinium-retention-and-gbca-hypersensitivity": "contrast-safety#background",
+    "contrast-enhanced-mammography-cem": "bi-rads#technique",
+    "breast-screening-risk-density": "breast-screening#management",
+    "cad-rads-2-0-for-acute-chest-pain-table": "cardiac-ct-ccta#management",
+    "ct-ffr-and-ct-perfusion-the-i-modifier": "cardiac-ct-ccta#categories",
+    "coronary-calcium-score-and-cac-drs": "cardiac-ct-ccta#measurement",
+    "ccta-patient-preparation-and-acquisition": "cardiac-ct-ccta#technique",
+    "stents-and-bypass-grafts-on-ccta": "cardiac-ct-ccta#categories",
+    "landing-zone-and-sub-annular-calcium": "tavr-ct#measurement",
+    "tavr-ct-acquisition": "tavr-ct#technique",
+    "structured-pre-tavr-report": "tavr-ct#reporting",
+    "transapical-access-planning-for-tmvr": "tmvr-ct#measurement",
+    "follow-up-after-tmvr": "ct-after-transcatheter-valves#categories",
+    "post-ttvr-ct-device-position-leaflet-thi": "ct-after-transcatheter-valves#categories",
+    "post-laao-ct-peri-device-leak-device-rel": "laao-follow-up-ct#categories",
+    "laao-ct-acquisition-and-the-sizing-phase": "laao-ct#technique",
+    "tricuspid-stenosis-grading": "valve-grading#categories",
+    "rvsp-from-the-tricuspid-regurgitant-jet": "valve-grading#calculator",
+    "paediatric-cmr-reference-values": "cardiac-mri-sequences#measurement",
+    "feature-tracking-strain-reference-values": "cardiac-mri-sequences#measurement",
+    "myocarditis-by-cmr": "myocarditis#categories",
+    "hypertrophic-cardiomyopathy-by-cmr": "hypertrophic-cardiomyopathy#categories",
+    "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet": "cardiac-sarcoidosis#categories",
+    "cardiac-amyloidosis": "cardiac-amyloidosis#categories",
+    "stress-adequacy-and-dose-escalation": "cmr-stress-perfusion#technique",
+    "quantitative-perfusion-mbf-and-mpr": "cmr-stress-perfusion#measurement",
+    "reversal-and-emergency-drugs-for-vasodilator-stress": "cmr-stress-perfusion#technique",
+    "criteria-for-malignancy": "cmr-masses#categories",
+    "histology-when-a-neoplasm-is-suspected": "cmr-masses#management",
+    "phase-contrast-and-4d-flow-quality-checks-internal-consisten": "flow-4d#technique",
+    "lesion-specific-shunt-calculator-pda-avsd-mapcas-single-vent": "flow-4d#calculator",
+    "synthetic-ecv-hematocrit-estimated-from-blood-pool-t1": "ecv#calculator",
+    "which-test-in-adult-congenital-heart-disease-echo-cmr-ct": "chd-overview#technique",
+    "which-test-after-echo": "chd-overview#technique",
+    "reporting-templates-for-pda-anomalous-pulmonary-veins-papvc": "cmr-congenital-4d-flow#reporting",
+    "pah-assessment-and-pvr-tiers-before-asd-closure": "shunt-closure#management",
+    "pah-assessment-and-specialist-care": "shunt-closure#management",
+    "pvr-tiers-and-eisenmenger": "shunt-closure#management",
+    "anomalous-pulmonary-venous-connections": "anomalous-pulmonary-veins#categories",
+    "lvot-obstruction-thresholds": "avsd#management",
+    "cmr-surveillance-intervals-after-tof-repair": "tof#management",
+    "scd-risk-factors-and-scores": "tof#management",
+    "ct-before-transcatheter-pvr-and-coronary-compression": "tpvr-ct#measurement",
+    "lge-residual-vsd-collaterals-and-the-lvot-on-cmr": "tof#reporting",
+    "cmr-intervals-after-atrial-and-arterial-switch": "tga#management",
+    "imaging-before-pacemaker-or-icd-after-atrial-switch": "tga#management",
+    "rastelli-repair": "tga#categories",
+    "branch-pa-stenosis-and-differential-flow-after-arterial-swit": "tga#management",
+    "cctga-follow-up-and-cmr-intervals": "cctga#management",
+    "complex-dorv-anatomy": "dorv#categories",
+    "fontan-ct-angiography-technique-pathway-thrombus": "fontan#technique",
+    "fontan-liver-surveillance-fald-hepatocellular-carcinoma": "fontan#management",
+    "fontan-pathway-stenosis-and-collateral-closure-criteria": "fontan#management",
+    "coarctation-intervention-criteria": "coarctation#management",
+    "intracranial-aneurysm-screening-in-coarctation": "coarctation#management",
+    "pseudocoarctation": "coarctation#background",
+    "ebstein-cmr-severity-measures": "ebstein#measurement"
+  }
+}

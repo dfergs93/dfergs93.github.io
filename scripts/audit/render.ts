@@ -2,6 +2,8 @@
 // the data the review page shows the owner. Usage: npm run audit:render
 
 import { existsSync, readdirSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { RESOURCES } from '../../shared/registry.ts';
+import { parseLayout, renderContentPlan, type LayoutContext } from './layout.ts';
 import { parseBatch, parseGaps, parseSources, VERDICTS, type Batch, type Finding, type Gap, type Source } from './schema.ts';
 
 export const AUDIT_DIR = new URL('../../docs/audit/', import.meta.url);
@@ -152,6 +154,17 @@ export function reviewData(b: Batch, sourceList: Source[]): ReviewFinding[] {
 
 const readJson = (dir: URL, name: string): unknown => JSON.parse(readFileSync(new URL(name, dir), 'utf8'));
 
+/** What the layout is checked against: every batch's findings, the gap list and the current registry. */
+export function layoutContext(dir: URL): LayoutContext {
+  const sources = parseSources(readJson(dir, 'sources.json'));
+  const batches = readdirSync(dir).filter((name) => /^batch-\d+\.json$/.test(name)).sort();
+  return {
+    findings: batches.flatMap((name) => parseBatch(readJson(dir, name), sources).findings.map((f) => ({ id: f.id, home: f.home, management: f.management }))),
+    gaps: parseGaps(readJson(dir, 'gaps.json')).map((g) => ({ id: g.id, priority: g.priority })),
+    registry: RESOURCES.map((r) => ({ id: r.id, title: r.title })),
+  };
+}
+
 /** Every generated file (path relative to `dir`) with the content it should have. */
 export function renderedFiles(dir: URL): { path: string; content: string }[] {
   const sources = parseSources(readJson(dir, 'sources.json'));
@@ -164,6 +177,9 @@ export function renderedFiles(dir: URL): { path: string; content: string }[] {
     files.push({ path: `batch-${b.batch}.md`, content: renderBatch(b, sources) });
     const data = { batch: b.batch, title: b.title, startedOn: b.startedOn, findings: reviewData(b, sources) };
     files.push({ path: `review/batch-${b.batch}.json`, content: JSON.stringify(data, null, 2) + '\n' });
+  }
+  if (existsSync(new URL('layout.json', dir))) {
+    files.push({ path: 'content-plan.md', content: renderContentPlan(parseLayout(readJson(dir, 'layout.json')), layoutContext(dir)) });
   }
   return files;
 }
