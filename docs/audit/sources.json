@@ -1443,9 +1443,9 @@
     "version": "2024 (current; the AHA marks it reviewed and current as of May 2025; correction doi:10.1161/CIR.0000000000001277)",
     "year": 2024,
     "url": "https://doi.org/10.1161/CIR.0000000000001250",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Not read: ahajournals.org and jacc.org answered Cloudflare \"Just a moment...\" checks and ScienceDirect a 403 on 2026-11-29 (not circumvented); no PMC or repository copy (OpenAlex, Europe PMC), and AHA/ACC pages offer only slide sets. North American lead for HCM wall-thickness and LGE rows on the cardiomyopathy page. The owner can open https://doi.org/10.1016/j.jacc.2024.02.014 or https://doi.org/10.1161/CIR.0000000000001250."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Lead (ACC/AHA, the owner's batch 4 ruling) for the HCM wall-thickness and LGE rows on the cardiomyopathy page. Read 2026-11-29 from the owner's copy of the publisher's PDF (73 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "aha-sarcoidosis-2024",
@@ -1454,9 +1454,9 @@
     "version": "2024 (the newest North American cardiac sarcoidosis statement; correction doi:10.1161/CIR.0000000000001275)",
     "year": 2024,
     "url": "https://doi.org/10.1161/CIR.0000000000001240",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Not read: closed access (OpenAlex, Europe PMC) and ahajournals.org answered a Cloudflare check on 2026-11-29 (not circumvented). With the 2014 HRS consensus (hrs-sarcoidosis-2014) and the JCS 2016 guideline (jcs-sarcoidosis-2016) it is one of the current sarcoidosis statements; an international Delphi survey (Kafil TS et al., JACC Cardiovasc Imaging 2025;18(6):679-692, doi:10.1016/j.jcmg.2025.02.010) is not a society statement. The owner can open https://doi.org/10.1161/CIR.0000000000001240."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "The newest sarcoidosis statement, with the 2014 HRS consensus (hrs-sarcoidosis-2014) and the JCS 2016 guideline (jcs-sarcoidosis-2016). Read 2026-11-29 from the owner's copy of the publisher's PDF (20 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "hrs-sarcoidosis-2014",
@@ -1465,9 +1465,9 @@
     "version": "2014 (not superseded by a newer HRS document; the 2024 AHA statement is newer)",
     "year": 2014,
     "url": "https://doi.org/10.1016/j.hrthm.2014.03.043",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Not read: closed access; hrsonline.org answered a Cloudflare check on 2026-11-29 (not circumvented). Defines the histological and clinical diagnostic pathways (incl. patchy LGE on CMR). The owner can open https://doi.org/10.1016/j.hrthm.2014.03.043."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Defines the histological and clinical diagnostic pathways for cardiac sarcoidosis (incl. patchy LGE on CMR). Read 2026-11-29 from the owner's copy of the publisher's PDF (20 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "pennell-thalassemia-2013",
@@ -1476,9 +1476,9 @@
     "version": "2013",
     "year": 2013,
     "url": "https://doi.org/10.1161/CIR.0b013e31829b2be6",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Not read: free on ahajournals.org, which answered a Cloudflare check on 2026-11-29 (not circumvented); the University of Turin repository copy is request-only. For the T2* bands on the overview page (normal >20 ms; severe <10 ms); meanwhile they are checkable against messroghli-mapping-2017 (p. 4), kawel-boehm-normals-2020 (Table 63) and kirk-t2star-2009. The owner can open https://doi.org/10.1161/CIR.0b013e31829b2be6."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "For the T2* bands on the overview page (normal >20 ms; severe <10 ms). Read 2026-11-29 from the owner's copy of the publisher's PDF (28 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "anderson-t2star-2001",
@@ -1487,9 +1487,9 @@
     "version": "2001",
     "year": 2001,
     "url": "https://doi.org/10.1053/euhj.2001.2822",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Not read: closed access; academic.oup.com and UCL Discovery answered Cloudflare checks on 2026-11-29 (not circumvented). The primary paper for the 20 ms lower limit of normal myocardial T2* (Kirk 2009 cites it as ref. 9). The owner can open https://doi.org/10.1053/euhj.2001.2822."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "The primary paper for the 20 ms lower limit of normal myocardial T2* (Kirk 2009 cites it as ref. 9). Read 2026-11-29 from the owner's copy of the publisher's PDF (9 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "aha-acc-chest-pain-2021",
@@ -1498,9 +1498,9 @@
     "version": "2021 (current; correction Circulation 2023;148:e281, doi:10.1161/CIR.0000000000001198)",
     "year": 2021,
     "url": "https://doi.org/10.1161/CIR.0000000000001029",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Not read: the JACC version is free on jacc.org, and jacc.org, ahajournals.org and acc.org answered Cloudflare checks on 2026-11-29 (not circumvented). A copy of the JACC PDF is posted as an attachment on a US government project-tracking site (oncprojectracking.healthit.gov); not used, being neither the publisher nor a society or author repository. North American lead for stress CMR indications on the stress perfusion page. The owner can open https://doi.org/10.1016/j.jacc.2021.07.053."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Lead (ACC/AHA) for stress-testing indications on the stress perfusion page. Read 2026-11-29 from the owner's copy of the publisher's PDF (87 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "aha-acc-ccd-2023",
@@ -1509,9 +1509,9 @@
     "version": "2023 (current)",
     "year": 2023,
     "url": "https://doi.org/10.1161/CIR.0000000000001168",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Not read: open access (CC BY-NC-ND) on ahajournals.org, which answered a Cloudflare check on 2026-11-29 (not circumvented); the Aga Khan University repository record only links to the journal; not in PMC. For stress testing and viability in known coronary disease on the stress perfusion page. The owner can open https://doi.org/10.1161/CIR.0000000000001168."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Lead (ACC/AHA) for stress testing and viability in known coronary disease on the stress perfusion page. Read 2026-11-29 from the owner's copy of the publisher's PDF (111 pages). Open access under CC BY-NC-ND, so its tables are restated and linked."
   },
   {
     "id": "esc-myocarditis-pericarditis-2025",
@@ -1520,9 +1520,9 @@
     "version": "2025 (the first ESC guideline covering myocarditis; builds on the 2018 Lake Louise criteria)",
     "year": 2025,
     "url": "https://doi.org/10.1093/eurheartj/ehaf192",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Not read: free on academic.oup.com, which answered a Cloudflare check on 2026-11-29 (not circumvented); the Maastricht University record only links to the DOI. European lead for the myocarditis rows on the cardiomyopathy page (with ferreira-lake-louise-2018). The owner can open https://doi.org/10.1093/eurheartj/ehaf192."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "For the myocarditis rows on the cardiomyopathy page, under \"Other guidelines differ\" (the owner's batch 4 ruling); the CMR criteria follow ferreira-lake-louise-2018. Read 2026-11-29 from the owner's copy of the publisher's PDF (90 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "acc-myocarditis-ecdp-2024",
@@ -1531,9 +1531,9 @@
     "version": "2024 (published 2025)",
     "year": 2025,
     "url": "https://doi.org/10.1016/j.jacc.2024.10.080",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Not read: free on the publisher site; jacc.org and ScienceDirect answered Cloudflare/403 on 2026-11-29 (not circumvented). ACC counterpart to the ESC 2025 guideline for the myocarditis lead question. The owner can open https://doi.org/10.1016/j.jacc.2024.10.080."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Lead (ACC/AHA) for myocarditis diagnosis and management on the cardiomyopathy page; the CMR criteria follow ferreira-lake-louise-2018. Read 2026-11-29 from the owner's copy of the publisher's PDF (41 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "acc-amyloid-ecdp-2023",
@@ -1542,9 +1542,9 @@
     "version": "2023",
     "year": 2023,
     "url": "https://doi.org/10.1016/j.jacc.2022.11.022",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Not read: free on the publisher site; jacc.org and ScienceDirect answered Cloudflare/403 on 2026-11-29 (not circumvented). ACC counterpart to esc-amyloid-position-2021 for the amyloid lead question. The owner can open https://doi.org/10.1016/j.jacc.2022.11.022."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Lead (ACC/AHA) for amyloidosis care; the CMR criteria follow the 2021 multisociety imaging consensus (dorbala-amyloid-imaging-1-2021). Read 2026-11-29 from the owner's copy of the publisher's PDF (51 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "garcia-4d-flow-chd-2026",
@@ -1553,9 +1553,9 @@
     "version": "2026 (online first)",
     "year": 2026,
     "url": "https://doi.org/10.1016/j.jocmr.2026.102789",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Not read: open access (CC BY per OpenAlex) but only on ScienceDirect, which answered 403, and not yet in PMC on 2026-11-29. Newest SCMR 4D flow document, for the congenital/4D flow page and the 4D flow calculator (Fontan, collaterals). The owner can open https://doi.org/10.1016/j.jocmr.2026.102789."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Newest SCMR 4D flow document, for the congenital/4D flow page and the 4D flow calculator (Fontan, collaterals). Read 2026-11-29 from the owner's copy of the publisher's PDF (28 pages). A journal pre-proof; open access (CC BY per OpenAlex), but its tables are restated and linked until the final version is out."
   },
   {
     "id": "gulsin-cmr-strain-2026",
@@ -1564,8 +1564,8 @@
     "version": "2026 (online first)",
     "year": 2026,
     "url": "https://doi.org/10.1016/j.jocmr.2026.102758",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Not read: open access (CC BY-NC-ND per OpenAlex) but only on ScienceDirect, which answered 403, and not yet in PMC on 2026-11-29. Newest SCMR strain document, for the tagging row on the overview page (normal circumferential strain); kawel-boehm-normals-2020 Tables 64-67 cover the normal values meanwhile. The owner can open https://doi.org/10.1016/j.jocmr.2026.102758."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Newest SCMR strain document, for the tagging row on the overview page (normal circumferential strain), with kawel-boehm-normals-2020 Tables 64-67. Read 2026-11-29 from the owner's copy of the publisher's PDF (17 pages). Open access under CC BY-NC-ND, so its tables are restated and linked."
   }
 ]
