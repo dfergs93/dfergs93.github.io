@@ -196,13 +196,16 @@ Batch 4 (2026-11-29 and -30):
   wall to left dominance (B4-cmr-stress-perfusion-19).
 
 Batch 5 (2026-11-30):
+- The owner answered the batch's questions with "The errors are all from LLM generation.
+  Assume they need to be fixed rather than local practice. Follow guidelines.", taken as
+  accepting the recommendations below where it did not name them.
 - Adult congenital heart disease: ACC/AHA 2025 leads, and CCS 2022 and ESC 2020 go under
   "Other guidelines differ" (B5-tof-05). SCMR's congenital documents (Fratz 2013 protocols,
   Grosse-Wortmann 2024 reporting) lead CMR technique and reporting. The textbook
   (Gatzoulis, Webb and Daubeney, 3rd ed., 2018) supports teaching only; nothing from it is
   quoted beyond a short phrase.
-- The congenital pages were written by a language model, so nothing on them is local
-  practice: the dark-blood septal-defect stacks, the coarctation 2 m/s bands, the Fontan
+- The congenital pages' errors come from language-model generation, so nothing on them is
+  local practice: the dark-blood septal-defect stacks, the coarctation 2 m/s bands, the Fontan
   "EF > 40%" and abdominal and inguinal coverage, and the DORV pre-conception CMR and
   1–2-year tunnel interval go to the guidelines (B5-vsd-11, B5-avsd-11, B5-coarctation-08,
   B5-fontan-05, -10, B5-dorv-29, -31).

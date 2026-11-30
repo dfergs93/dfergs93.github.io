@@ -1599,7 +1599,7 @@
     "url": "https://doi.org/10.1093/eurheartj/ehaa554",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Under the owner's ruling (ACC/AHA leads where both publish) this is the 'Other guidelines differ' body for ACHD; the ACC/AHA lead (acc-aha-achd-2025) could not be read. Publisher's PDF from the Amsterdam UMC repository (pure.amsterdamumc.nl, listed by OpenAlex), downloaded 2026-11-29 to audit-sources/esc-achd-2020.pdf with a .txt copy (pdftotext -layout); 85 PDF pages, a repository cover page then journal pp. 563-645 (journal page = PDF page + 561). The repository labels it CC BY, but the article itself reads 'The European Society of Cardiology 2020. All rights reserved' (p. 563), so restate and link. Used for 'significant L-R shunt (Qp:Qs >1.5)' in the ASD (p. 592), VSD (p. 595) and PDA (p. 598) recommendation tables."
+    "note": "Under the owner's ruling (ACC/AHA leads where both publish) this is the 'Other guidelines differ' body for ACHD; the ACC/AHA lead (acc-aha-achd-2025) was read on 2026-11-30 from the owner's copy. Publisher's PDF from the Amsterdam UMC repository (pure.amsterdamumc.nl, listed by OpenAlex), downloaded 2026-11-29 to audit-sources/esc-achd-2020.pdf with a .txt copy (pdftotext -layout); 85 PDF pages, a repository cover page then journal pp. 563-645 (journal page = PDF page + 561). The repository labels it CC BY, but the article itself reads 'The European Society of Cardiology 2020. All rights reserved' (p. 563), so restate and link. Used for 'significant L-R shunt (Qp:Qs >1.5)' in the ASD (p. 592), VSD (p. 595) and PDA (p. 598) recommendation tables."
   },
   {
     "id": "alsaied-fontan-maldistribution-2018",

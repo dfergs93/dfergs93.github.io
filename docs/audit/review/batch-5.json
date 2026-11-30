@@ -2737,6 +2737,7 @@
       "verdict": "not-lead",
       "management": true,
       "fix": "Lead with ACC/AHA 2025: report RVESVi (>80 mL/m²) and the RVEDV:LVEDV ratio (≥2) beside RVEDVi; put RVEDVi ≥160 (ESC 2020 with RVESVi ≥80, confirmed on repeat; CCS 2022 the same, either one) under 'Other guidelines differ'.",
+      "question": "Which guideline leads adult congenital heart disease where they differ: ACC/AHA 2025 or the Canadian CCS 2022 interventions guideline? Recommendation: ACC/AHA 2025 leads, as it does over ESC (B4-cmr-cardiomyopathy-01), with CCS 2022 and ESC 2020 under 'Other guidelines differ'; the findings where CCS differs list it, so the lead can switch without re-audit.",
       "home": "Tetralogy of Fallot › Management",
       "recheckNote": "agrees — RVEDVi 160 mL/m2 is the ESC 2020 (≥160) and CCS 2022 (≥160) criterion; ACC/AHA 2025 dropped indexed RVEDV and uses RVESVi >80 mL/m2 and RVEDV ≥2× LVEDV instead. Also a single value above 160 shows dilation, not 'progressive' dilation. (acc-aha-achd-2025 §4.3.5 rec 10 (2a, B-NR) and supportive text 10, PDF pp. 68, 72-73 (e182, e186-187); esc-achd-2020 table p. 614; ccs-achd-interventions-2022 p. 878) (re-check 2026-11-30.)",
       "sources": [
