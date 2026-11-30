@@ -1290,12 +1290,10 @@
     "lead": "Korsholm 2020 expert recommendations on cardiac CT for LAAO planning",
     "leadSource": "korsholm-laao-ct-2020",
     "alternatives": [
-      "Korsholm 2020 CT planning recommendations for LAAO",
       "EACVI 2025 LA and LAA imaging statement",
-      "CAR/CSTR 2024 cardiac CT parts 1 (gating) and 2 (delayed phase)",
+      "CAR/CSTR 2024 cardiac CT parts 1 (gating) and 2 (ECG-gated CT, delayed phase; no acquisition numbers)",
       "SCAI/HRS 2025 LAAO guideline (TEE or CT before LAAO)",
-      "SCAI/HRS 2023 LAAC expert consensus statement",
-      "CAR/CSTR 2024 cardiac CT part 2 (ECG-gated CT, delayed phase; no acquisition numbers)"
+      "SCAI/HRS 2023 LAAC expert consensus statement"
     ],
     "car": "yes",
     "today": "Not on the site: the LAAO page links the old protocols site for acquisition. Since batch 3 its notice names mid-to-late systole for the landing zone, and its thrombus box gives a 60 s delayed phase; B3-cardiac-site-01 (ruled 2026-11-27) has the rebuilt page carry the guideline acquisition points.",
@@ -1407,7 +1405,6 @@
     "lead": "SCMR reference values for CMR, 2025 update (Kawel-Boehm), strain section",
     "leadSource": "kawel-boehm-normals-2025",
     "alternatives": [
-      "SCMR 2025 reference values (Kawel-Boehm), strain tables",
       "SCMR 2026 CMR strain statement (Gulsin)"
     ],
     "car": "no",
@@ -1684,7 +1681,6 @@
     "lead": "SCMR/EACVI 2017 mapping consensus (synthetic ECV)",
     "leadSource": "messroghli-mapping-2017",
     "alternatives": [
-      "SCMR/EACVI 2017 mapping consensus (Messroghli)",
       "SCMR reference values 2025 update (scanner- and sequence-specific formula)",
       "SCMR 2020 post-processing"
     ],
@@ -2028,7 +2024,6 @@
     "lead": "SCMR 2024 congenital CMR reporting guideline (Grosse-Wortmann): post-operative tetralogy items",
     "leadSource": "grosse-wortmann-chd-reporting-2024",
     "alternatives": [
-      "SCMR 2024 congenital CMR reporting guideline (Grosse-Wortmann) (repaired TOF report)",
       "ASE 2014 repaired tetralogy multimodality imaging guideline",
       "ACC/AHA 2025 adult congenital heart disease guideline (§4.3.5 rec 2)"
     ],

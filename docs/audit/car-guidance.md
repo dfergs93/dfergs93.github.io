@@ -81,8 +81,11 @@ except OB/GYN and MSK, which are known from their abstracts and the auditors' no
 - Pituitary and juxtasellar lesions: CNS CN06.
 - Adrenal mass: Genitourinary GU10.
 - Suspected and incidental lung cancer: Cancer CA04–CA05, pointing to Thoracic.
-- Adnexal masses: OB/GYN OG07; pregnancy assessment, OB/GYN.
-- Soft-tissue masses: MSK M07.
+- Suspected endometrial or uterine cancer: Cancer CA25 (transabdominal and transvaginal US with
+  Doppler first).
+- Adnexal masses, pregnancy assessment and disorders of menstruation: OB/GYN, from its abstract
+  (scenario codes not known until it is read).
+- Soft-tissue masses: MSK, from its abstract (scenario codes not known until it is read).
 - Cardiac MRI and CT choice (myocarditis, masses, valves, cardiomyopathies, congenital heart
   disease): Cardiovascular CV01F, CV03, CV05–CV07, CV06C.
 - Intracranial aneurysm screening in high-risk adults: CNS CN19, which doesn't name coarctation.
@@ -93,6 +96,7 @@ has a congenital heart disease section and a transcatheter pulmonary valve parag
 ## No CAR guidance found
 
 Thyroid nodules (adult or paediatric); renal angiomyolipoma follow-up beyond the 2019 renal mass
-paper; endometrial thickness and polyps beyond the OB/GYN referral guideline's menstrual disorders;
+paper; endometrial thickness and polyps (the referral guidelines say whom to image, not how to
+read the findings);
 lung and rectal cancer staging; CMR technique, criteria and reference values; adult congenital
 heart disease management.

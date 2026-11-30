@@ -117,8 +117,8 @@ of where they differ. Pancreatic cysts: Kyoto (for IPMN; CAR 2021 for other cyst
 Obstetric ultrasound: Perinatal Services BC. Otherwise CAR wherever CAR has published
 guidance; where it hasn't, the established system (Fleischner; the ACR's LI-RADS, PI-RADS,
 BI-RADS, TI-RADS, Lung-RADS, O-RADS); where neither covers a topic, the North American or
-Canadian document, with the European one as the "differs" note (batch 6). Judgement calls go
-to the owner.
+Canadian document, with the European one as the "differs" note (batch 6, the owner's agreement
+with the recommendation). Judgement calls go to the owner.
 
 The owner's lead rulings so far (batch 1, 2026-11-25):
 - Lung cancer screening: the BC Lung Screening Protocol (v2.0, January 2026) leads;
