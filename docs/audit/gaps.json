@@ -724,5 +724,175 @@
     "car": "unknown",
     "today": "Not on the site. The calculators index card for this calculator promises \"TR jet → RVSP estimation\", but the Bernoulli page has none. EAE/ASE 2009 Table 8 (p. 17) gives sPAP = 4v²tricuspid + RA pressure. Whether the converter should offer it, with an RA pressure input, is a stage 3 choice; the valve-grading page's RVSP and RAP lines are audited there.",
     "home": "Valve disease"
+  },
+  {
+    "id": "local-native-t1-t2-and-ecv-reference-ranges-for-the-site-s-s",
+    "topic": "Local native T1, T2 and ECV reference ranges for the site's scanners and sequences",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "The SCMR/EACVI consensus says quantitative T1/T2 results should not be reported without a local reference range (Messroghli p. 4); the page has only fixed numbers with no scanner or sequence (B4-cardiac-mri-sequences-20 to -22).",
+    "home": "Cardiac MRI technique"
+  },
+  {
+    "id": "paediatric-cmr-reference-values",
+    "topic": "Paediatric CMR reference values",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "The LV and RV tables are adult values without saying so; SCMR 2025 has separate sections for children's ventricles, atria, mapping and strain (Kawel-Boehm 2025).",
+    "home": "Cardiac MRI technique"
+  },
+  {
+    "id": "feature-tracking-strain-reference-values",
+    "topic": "Feature-tracking strain reference values",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "SCMR 2026 calls tagging largely superseded and gives reference values only for cine feature tracking (Gulsin 2026 Table 1 p. 5, §7 p. 10); the page has only a tagging number.",
+    "home": "Cardiac MRI technique"
+  },
+  {
+    "id": "myocarditis-by-cmr",
+    "topic": "Myocarditis by CMR: the Lake Louise 2018 criteria (one T2-based and one T1-based criterion, site-specific mapping ranges, supportive criteria)",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "The cardiomyopathy page names myocarditis patterns and an optional T2 map, but no page on the old site gives the criteria themselves; lead ferreira-lake-louise-2018, with acc-myocarditis-ecdp-2024 for diagnosis and care and esc-myocarditis-pericarditis-2025 under Other guidelines differ.",
+    "home": "Cardiomyopathy CMR protocol"
+  },
+  {
+    "id": "hypertrophic-cardiomyopathy-by-cmr",
+    "topic": "Hypertrophic cardiomyopathy by CMR: wall-thickness criteria, extensive LGE ≥15% of LV mass, apical aneurysm, LVOT obstruction",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "The page says only that HCM LGE \"correlates with arrhythmia risk\"; the numbers that change ICD decisions are in aha-acc-hcm-2024 (§6.3, Table 8), with esc-cardiomyopathies-2023 differing.",
+    "home": "Cardiomyopathy CMR protocol"
+  },
+  {
+    "id": "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet",
+    "topic": "Cardiac sarcoidosis by CMR (LGE patterns, oedema, when FDG-PET follows)",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "Not on the site; the page's septal mid-wall row omits it. Lead aha-sarcoidosis-2024, with hrs-sarcoidosis-2014 and jcs-sarcoidosis-2016 where it is silent.",
+    "home": "Cardiomyopathy CMR protocol"
+  },
+  {
+    "id": "cardiac-amyloidosis",
+    "topic": "Cardiac amyloidosis: CMR criteria and the next tests (monoclonal protein screen, bone scintigraphy)",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "The page has a pattern box but not the diagnostic criteria or the pathway; CMR criteria dorbala-amyloid-imaging-1-2021/-2-2021, care acc-amyloid-ecdp-2023, esc-amyloid-position-2021 differs.",
+    "home": "Cardiomyopathy CMR protocol"
+  },
+  {
+    "id": "stress-adequacy-and-dose-escalation",
+    "topic": "Stress adequacy and dose escalation",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "The page never says how to judge an adequate vasodilator response (heart-rate rise of 10 bpm, systolic fall of more than 10 mmHg, symptoms) or what to do when it is inadequate; SCMR 2020 p. 2 and Chiribiri 2025 give both, and SCMR post-processing (pp. 6-8) makes the check part of reading.",
+    "home": "Stress perfusion CMR"
+  },
+  {
+    "id": "quantitative-perfusion-mbf-and-mpr",
+    "topic": "Quantitative perfusion (MBF and MPR)",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "Chiribiri 2025 (SCMR) covers acquisition and reading, and ACC/AHA 2021 and 2023 support adding MBFR to stress CMR; the page has none.",
+    "home": "Stress perfusion CMR"
+  },
+  {
+    "id": "reversal-and-emergency-drugs-for-vasodilator-stress",
+    "topic": "Reversal and emergency drugs for vasodilator stress",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "SCMR 2020 p. 3 lists aminophylline reversal of regadenoson (100 mg IV, with caution) and the drugs to have at hand; the regadenoson label gives aminophylline 50-250 mg (§10). The page has none.",
+    "home": "Stress perfusion CMR"
+  },
+  {
+    "id": "thrombus-nulling-inversion-time-and-post-contrast-timing",
+    "topic": "Thrombus-nulling inversion time and post-contrast timing",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "Neither protocol on the page gives the TI that nulls thrombus (about 500-550 ms at 1.5 T, 850-900 ms at 3 T; SCMR 2020 p. 17, SCMR 2026) or when to image early and late (Angeli: EGE at 1-3 min, LGE at 10-15 min), which is how thrombus and tumour are told apart.",
+    "home": "Cardiac masses CMR"
+  },
+  {
+    "id": "criteria-for-malignancy",
+    "topic": "Criteria for malignancy",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "SCMR 2022 makes \"criteria for malignancy\" a recommended report element (p. 9); Angeli gives the red flags (size >5 cm, polylobate, sessile, infiltration, effusion) and the CMR mass score; the page has none.",
+    "home": "Cardiac masses CMR"
+  },
+  {
+    "id": "histology-when-a-neoplasm-is-suspected",
+    "topic": "Histology when a neoplasm is suspected",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "SCMR 2026 (PDF p. 38): \"histology should always be obtained\" when a neoplasm is strongly suspected; the page does not say so.",
+    "home": "Cardiac masses CMR"
+  },
+  {
+    "id": "shunt-quantification-by-lesion-qp-and-qs-flows-for-asd-vsd-p",
+    "topic": "Shunt quantification by lesion (Qp and Qs flows for ASD, VSD, PDA and combined shunts)",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "Grosse-Wortmann 2024 Table 3 makes the flows lesion-specific; the page gives one PA/Ao formula and the calculator applies it to every lesion.",
+    "home": "Flow quantification (phase contrast and 4D flow)"
+  },
+  {
+    "id": "phase-contrast-and-4d-flow-quality-checks-internal-consisten",
+    "topic": "Phase-contrast and 4D flow quality checks (internal consistency)",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "Bissell 2023 pp. 9-10 (Ao = PA, RPA + LPA = MPA, branch PAs = PVs, SVC + DAo = AAo, within 5%) and Fratz 2013 p. 13 give checks that no page states.",
+    "home": "Flow quantification (phase contrast and 4D flow)"
+  },
+  {
+    "id": "lesion-specific-shunt-calculator-pda-avsd-mapcas-single-vent",
+    "topic": "Lesion-specific shunt calculator (PDA, AVSD, MAPCAs, single ventricle)",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "Grosse-Wortmann 2024 Tables 3-4 give lesion-specific Qp and Qs; the calculator applies one PA/aorta formula on its Standard tab.",
+    "home": "4D flow calculator"
+  },
+  {
+    "id": "synthetic-ecv-hematocrit-estimated-from-blood-pool-t1",
+    "topic": "Synthetic ECV (hematocrit estimated from blood-pool T1)",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "Messroghli Table 1 (p. 3) defines it and p. 9 calls the data preliminary; SCMR post-processing 2020 p. 12 (k) offers it when no same-day hematocrit is available. It needs a scanner- and sequence-specific calibration, so neither form can do it; the rebuilt page could say when it is acceptable.",
+    "home": "ECV"
   }
 ]

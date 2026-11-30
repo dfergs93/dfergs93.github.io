@@ -1,0 +1,1156 @@
+{
+  "mode": "type",
+  "calculator": "flow_old",
+  "pageUrl": "https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/",
+  "fields": {
+    "height": "patient-height",
+    "weight": "patient-weight",
+    "hr": "flow-hr",
+    "units": "std-regurg-units",
+    "ao": "std-ao-net",
+    "pa": "std-pa-net",
+    "lpa": "std-lpa-net",
+    "rpa": "std-rpa-net",
+    "lvsv": "std-lvsv",
+    "rvsv": "std-rvsv",
+    "ar": "std-ar-vol",
+    "mr": "std-mr-vol",
+    "pr": "std-pr-vol",
+    "tr": "std-tr-vol",
+    "fon_ao": "fon-ao-net",
+    "fon_svc": "fon-glenn-net",
+    "fon_ivc": "fon-fontan-net",
+    "fon_lpa": "fon-lpa-net",
+    "fon_rpa": "fon-rpa-net",
+    "fon_lpv": "fon-lpv-net",
+    "fon_rpv": "fon-rpv-net",
+    "fon_units": "fon-regurg-units",
+    "fon_mr": "fon-mr-vol",
+    "fon_pr": "fon-pr-vol"
+  },
+  "outputs": {
+    "bsa": "bsa-display",
+    "standard": "flow-std-result",
+    "fontan": "flow-fontan-result",
+    "hr_warning": "flow-hr@class",
+    "std_row1_class": "#flow-std-result .flow-results-grid > .flow-result-line:nth-child(1 of .flow-result-line)@class",
+    "std_row2_class": "#flow-std-result .flow-results-grid > .flow-result-line:nth-child(2 of .flow-result-line)@class",
+    "std_row3_class": "#flow-std-result .flow-results-grid > .flow-result-line:nth-child(3 of .flow-result-line)@class",
+    "std_row4_class": "#flow-std-result .flow-results-grid > .flow-result-line:nth-child(4 of .flow-result-line)@class",
+    "std_ar_tile_class": "#flow-std-result .regurg-results-grid > .regurg-result-item:nth-child(1)@class",
+    "std_mr_tile_class": "#flow-std-result .regurg-results-grid > .regurg-result-item:nth-child(2)@class",
+    "std_pr_tile_class": "#flow-std-result .regurg-results-grid > .regurg-result-item:nth-child(3)@class",
+    "std_tr_tile_class": "#flow-std-result .regurg-results-grid > .regurg-result-item:nth-child(4)@class",
+    "fon_row1_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(1 of .flow-result-line) .flow-result-label",
+    "fon_row1_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(1 of .flow-result-line)@class",
+    "fon_row2_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(2 of .flow-result-line) .flow-result-label",
+    "fon_row2_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(2 of .flow-result-line)@class",
+    "fon_row3_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(3 of .flow-result-line) .flow-result-label",
+    "fon_row3_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(3 of .flow-result-line)@class",
+    "fon_row4_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(4 of .flow-result-line) .flow-result-label",
+    "fon_row4_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(4 of .flow-result-line)@class",
+    "fon_row5_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(5 of .flow-result-line) .flow-result-label",
+    "fon_row5_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(5 of .flow-result-line)@class",
+    "fon_row6_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(6 of .flow-result-line) .flow-result-label",
+    "fon_row6_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(6 of .flow-result-line)@class",
+    "fon_row7_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(7 of .flow-result-line) .flow-result-label",
+    "fon_row7_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(7 of .flow-result-line)@class",
+    "fon_row8_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(8 of .flow-result-line) .flow-result-label",
+    "fon_row8_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(8 of .flow-result-line)@class",
+    "fon_row9_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(9 of .flow-result-line) .flow-result-label",
+    "fon_row9_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(9 of .flow-result-line)@class",
+    "fon_row10_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(10 of .flow-result-line) .flow-result-label",
+    "fon_row10_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(10 of .flow-result-line)@class",
+    "fon_row11_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(11 of .flow-result-line) .flow-result-label",
+    "fon_row11_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(11 of .flow-result-line)@class",
+    "fon_row12_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(12 of .flow-result-line) .flow-result-label",
+    "fon_row12_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(12 of .flow-result-line)@class",
+    "fon_row13_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(13 of .flow-result-line) .flow-result-label",
+    "fon_row13_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(13 of .flow-result-line)@class",
+    "fon_row14_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(14 of .flow-result-line) .flow-result-label",
+    "fon_row14_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(14 of .flow-result-line)@class",
+    "fon_row15_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(15 of .flow-result-line) .flow-result-label",
+    "fon_row15_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(15 of .flow-result-line)@class",
+    "fon_row16_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(16 of .flow-result-line) .flow-result-label",
+    "fon_row16_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(16 of .flow-result-line)@class",
+    "fon_row17_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(17 of .flow-result-line) .flow-result-label",
+    "fon_row17_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(17 of .flow-result-line)@class",
+    "fon_row18_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(18 of .flow-result-line) .flow-result-label",
+    "fon_row18_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(18 of .flow-result-line)@class",
+    "fon_row19_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(19 of .flow-result-line) .flow-result-label",
+    "fon_row19_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(19 of .flow-result-line)@class",
+    "fon_row20_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(20 of .flow-result-line) .flow-result-label",
+    "fon_row20_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(20 of .flow-result-line)@class",
+    "fon_row21_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(21 of .flow-result-line) .flow-result-label",
+    "fon_row21_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(21 of .flow-result-line)@class",
+    "fon_row22_label": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(22 of .flow-result-line) .flow-result-label",
+    "fon_row22_class": "#flow-fontan-result .flow-results-grid > .flow-result-line:nth-child(22 of .flow-result-line)@class",
+    "fon_ar_tile_class": "#flow-fontan-result .regurg-results-grid > .regurg-result-item:nth-child(1)@class",
+    "fon_mr_tile_class": "#flow-fontan-result .regurg-results-grid > .regurg-result-item:nth-child(2)@class",
+    "fon_pr_tile_class": "#flow-fontan-result .regurg-results-grid > .regurg-result-item:nth-child(3)@class",
+    "fon_tr_tile_class": "#flow-fontan-result .regurg-results-grid > .regurg-result-item:nth-child(4)@class",
+    "std_report": "window.standardFlowReport",
+    "fon_report": "window.fontanFlowReport"
+  },
+  "params": [
+    "height",
+    "weight",
+    "hr",
+    "units",
+    "ao",
+    "pa",
+    "lpa",
+    "rpa",
+    "lvsv",
+    "rvsv",
+    "ar",
+    "mr",
+    "pr",
+    "tr",
+    "fon_ao",
+    "fon_svc",
+    "fon_ivc",
+    "fon_lpa",
+    "fon_rpa",
+    "fon_lpv",
+    "fon_rpv",
+    "fon_units",
+    "fon_mr",
+    "fon_pr"
+  ],
+  "cases": [
+    {
+      "id": "qpqs-equal-1-00",
+      "inputs": {
+        "ao": "5",
+        "pa": "5"
+      },
+      "expected": {
+        "source": {
+          "source": "fratz-chd-protocols-2013",
+          "location": "Blood velocity and flow measurement, p. 13: net MPA and ascending aortic flow approximately equal without a shunt"
+        },
+        "text": "Ao 5.00 L/min, PA (MPA) 5.00 L/min, Qp:Qs 1.00: no shunt"
+      }
+    },
+    {
+      "id": "qpqs-1-50-edge",
+      "inputs": {
+        "ao": "4",
+        "pa": "6"
+      },
+      "expected": {
+        "source": {
+          "source": "esc-achd-2020",
+          "location": "Recommendations for intervention in ASD, p. 592 (also VSD p. 595, PDA p. 598): significant L-R shunt is Qp:Qs >1.5"
+        },
+        "text": "Qp:Qs 1.50 (6/4): exactly 1.5 is not above ESC's >1.5 significant-shunt line"
+      },
+      "note": "The band is shown only as a colour class: std_row3_class is the Qp:Qs row here (rows counted in the order the text lists them)."
+    },
+    {
+      "id": "qpqs-1-52-significant",
+      "inputs": {
+        "ao": "4",
+        "pa": "6.08"
+      },
+      "expected": {
+        "source": {
+          "source": "esc-achd-2020",
+          "location": "Recommendations for intervention in ASD, p. 592: significant L-R shunt is Qp:Qs >1.5"
+        },
+        "text": "Qp:Qs 1.52: a significant L-R shunt (>1.5)"
+      }
+    },
+    {
+      "id": "qpqs-2-00-edge",
+      "inputs": {
+        "ao": "4",
+        "pa": "8"
+      },
+      "expected": {
+        "source": {
+          "source": "esc-achd-2020",
+          "location": "Recommendations for intervention in ASD, p. 592: significant L-R shunt is Qp:Qs >1.5"
+        },
+        "text": "Qp:Qs 2.00: significant (>1.5); no read source sets a further grade at 2.0"
+      }
+    },
+    {
+      "id": "qpqs-2-02",
+      "inputs": {
+        "ao": "4",
+        "pa": "8.08"
+      },
+      "expected": {
+        "source": {
+          "source": "esc-achd-2020",
+          "location": "Recommendations for intervention in ASD, p. 592: significant L-R shunt is Qp:Qs >1.5"
+        },
+        "text": "Qp:Qs 2.02: significant (>1.5); no read source grades >2.0 as severe"
+      }
+    },
+    {
+      "id": "qpqs-1-10-edge",
+      "inputs": {
+        "ao": "5",
+        "pa": "5.5"
+      },
+      "expected": {
+        "source": {
+          "source": "bissell-4d-flow-2023",
+          "location": "Quality assurance and validation, within-dataset validation, pp. 9-10: aortic flow = pulmonary flow; differences ideally <=5%"
+        },
+        "text": "Qp:Qs 1.10: a 10% Qp-Qs difference, outside the <=5% agreement expected of equal flows; no read source calls 0.9-1.1 'no shunt'"
+      }
+    },
+    {
+      "id": "qpqs-0-90-edge",
+      "inputs": {
+        "ao": "5",
+        "pa": "4.5"
+      },
+      "expected": {
+        "source": {
+          "source": "bissell-4d-flow-2023",
+          "location": "Quality assurance and validation, within-dataset validation, pp. 9-10: aortic flow = pulmonary flow; differences ideally <=5%"
+        },
+        "text": "Qp:Qs 0.90: a 10% difference; no read source defines a 0.9 or 0.7 band for R-L shunting"
+      }
+    },
+    {
+      "id": "qpqs-0-70-edge",
+      "inputs": {
+        "ao": "5",
+        "pa": "3.5"
+      },
+      "expected": {
+        "source": {
+          "source": "grosse-wortmann-chd-reporting-2024",
+          "location": "Disease-specific reporting, Shunt lesions: report Qp, Qs and Qp:Qs (Table 3); no grades given"
+        },
+        "text": "Qp:Qs 0.70; no read source grades R-L shunting by Qp:Qs"
+      }
+    },
+    {
+      "id": "qpqs-0-69",
+      "inputs": {
+        "ao": "5",
+        "pa": "3.45"
+      },
+      "expected": {
+        "source": {
+          "source": "grosse-wortmann-chd-reporting-2024",
+          "location": "Disease-specific reporting, Shunt lesions: report Qp, Qs and Qp:Qs (Table 3); no grades given"
+        },
+        "text": "Qp:Qs 0.69; no read source grades R-L shunting by Qp:Qs"
+      }
+    },
+    {
+      "id": "qp-branches-only",
+      "inputs": {
+        "ao": "5",
+        "lpa": "3",
+        "rpa": "4"
+      },
+      "expected": {
+        "source": {
+          "source": "grosse-wortmann-chd-reporting-2024",
+          "location": "Shunt lesions, Table 3 (Shunt quantification), pre-tricuspid and VSD rows: Qp = sum of RPA and LPA flows"
+        },
+        "text": "Qp 7.00 (LPA + RPA), Qp:Qs 1.40; split RPA 57% / LPA 43% (SCMR post-processing p. 16: % right lung = RPA/(RPA + LPA) x 100)"
+      }
+    },
+    {
+      "id": "qp-mpa-and-branches-disagree",
+      "inputs": {
+        "ao": "5",
+        "pa": "6",
+        "lpa": "3",
+        "rpa": "4"
+      },
+      "expected": {
+        "source": {
+          "source": "bissell-4d-flow-2023",
+          "location": "Within-dataset validation, p. 9: right + left pulmonary artery flow = main pulmonary artery flow; differences ideally <=5%"
+        },
+        "text": "MPA 6.00 and LPA + RPA 7.00 disagree by 17%: flag the inconsistency, and say which value is Qp (Qp:Qs 1.20 by MPA, 1.40 by branches)"
+      }
+    },
+    {
+      "id": "qp-mpa-one-branch",
+      "inputs": {
+        "ao": "5",
+        "pa": "6",
+        "lpa": "3"
+      },
+      "expected": {
+        "source": {
+          "source": "grosse-wortmann-chd-reporting-2024",
+          "location": "Shunt lesions, Table 3, pre-tricuspid row: Qp = main pulmonary artery flow"
+        },
+        "text": "Qp 6.00 (MPA), Qp:Qs 1.20"
+      }
+    },
+    {
+      "id": "qp-one-branch-only",
+      "inputs": {
+        "ao": "5",
+        "lpa": "3"
+      },
+      "expected": {
+        "source": {
+          "source": "grosse-wortmann-chd-reporting-2024",
+          "location": "Shunt lesions, Table 3: Qp = sum of RPA and LPA flows, not one branch"
+        },
+        "text": "No Qp and no Qp:Qs from one branch alone"
+      }
+    },
+    {
+      "id": "pda-mpa-vs-aorta",
+      "inputs": {
+        "ao": "7.5",
+        "pa": "5"
+      },
+      "expected": {
+        "source": {
+          "source": "grosse-wortmann-chd-reporting-2024",
+          "location": "Shunt lesions, Table 3, patent ductus arteriosus row: AAo flow is a Qp measure; Qs = SVC + IVC, SVC + DA or RV SV"
+        },
+        "text": "In a PDA with L-R flow the ascending aorta carries Qp: Qp:Qs = 7.5/5 = 1.50 (L-R). A fixed PA/Ao formula gives 0.67, the inverse"
+      },
+      "note": "The calculator has no lesion choice; this case shows what its fixed formula does with a PDA."
+    },
+    {
+      "id": "pda-branches-vs-aorta",
+      "inputs": {
+        "ao": "7.5",
+        "lpa": "3.4",
+        "rpa": "4.1"
+      },
+      "expected": {
+        "source": {
+          "source": "grosse-wortmann-chd-reporting-2024",
+          "location": "Shunt lesions, Table 3, patent ductus arteriosus row: RPA + LPA distal to the duct and AAo flow are both Qp measures"
+        },
+        "text": "Both entered flows are Qp (7.5 each), so their ratio (1.00) cannot show the shunt; Qs must come from SVC + IVC or SVC + DA"
+      }
+    },
+    {
+      "id": "ao-zero",
+      "inputs": {
+        "ao": "0",
+        "pa": "5"
+      },
+      "expected": {
+        "source": {
+          "source": "scmr-postprocessing-2020",
+          "location": "Flow, quantitative analysis, derived parameters, p. 17: Qp/Qs from flow in the PA and at the aortic sinotubular junction"
+        },
+        "text": "No Qp:Qs (zero aortic flow is not a measurement); a prompt to check the entry"
+      }
+    },
+    {
+      "id": "ao-negative",
+      "inputs": {
+        "ao": "-5",
+        "pa": "5"
+      },
+      "expected": {
+        "source": {
+          "source": "scmr-postprocessing-2020",
+          "location": "Flow, quantitative analysis, derived parameters, p. 17: Qp/Qs from flow in the PA and at the aortic sinotubular junction"
+        },
+        "text": "No Qp:Qs, and a prompt: a negative net aortic flow is not plausible"
+      }
+    },
+    {
+      "id": "range-both",
+      "inputs": {
+        "ao": "4.5-4.9",
+        "pa": "6.0-6.4"
+      },
+      "expected": {
+        "source": {
+          "source": "scmr-postprocessing-2020",
+          "location": "Flow, quantitative analysis, derived parameters, p. 17: Qp/Qs from PA and aortic flow"
+        },
+        "text": "The page says it supports ranges: Qp:Qs 1.22-1.42 (6.0/4.9 to 6.4/4.5), or the midpoints' 1.32 marked as a midpoint"
+      }
+    },
+    {
+      "id": "range-straddles-1-5",
+      "inputs": {
+        "ao": "4.0-4.4",
+        "pa": "6.0-6.8"
+      },
+      "expected": {
+        "source": {
+          "source": "esc-achd-2020",
+          "location": "Recommendations for intervention in ASD, p. 592: significant L-R shunt is Qp:Qs >1.5"
+        },
+        "text": "Qp:Qs 1.36-1.70, a range that straddles 1.5; the midpoints give 1.52"
+      }
+    },
+    {
+      "id": "range-en-dash",
+      "inputs": {
+        "ao": "4.5–4.9",
+        "pa": "6.2"
+      },
+      "expected": {
+        "source": {
+          "source": "scmr-postprocessing-2020",
+          "location": "Flow, quantitative analysis, derived parameters, p. 17: Qp/Qs from PA and aortic flow"
+        },
+        "text": "Read as the range 4.5-4.9 (midpoint 4.70): Qp:Qs 1.27-1.38, midpoint ratio 1.32"
+      }
+    },
+    {
+      "id": "range-spaces",
+      "inputs": {
+        "ao": "4.5 - 4.9",
+        "pa": "6.2"
+      },
+      "expected": {
+        "source": {
+          "source": "scmr-postprocessing-2020",
+          "location": "Flow, quantitative analysis, derived parameters, p. 17: Qp/Qs from PA and aortic flow"
+        },
+        "text": "Read as the range 4.5-4.9 (midpoint 4.70): midpoint ratio 1.32"
+      }
+    },
+    {
+      "id": "range-reversed",
+      "inputs": {
+        "ao": "4.9-4.5",
+        "pa": "6.2"
+      },
+      "expected": {
+        "source": {
+          "source": "scmr-postprocessing-2020",
+          "location": "Flow, quantitative analysis, derived parameters, p. 17: Qp/Qs from PA and aortic flow"
+        },
+        "text": "Read as the range 4.5-4.9 (midpoint 4.70): midpoint ratio 1.32"
+      }
+    },
+    {
+      "id": "range-written-to",
+      "inputs": {
+        "ao": "4.5 to 4.9",
+        "pa": "6.2"
+      },
+      "expected": {
+        "source": {
+          "source": "scmr-postprocessing-2020",
+          "location": "Flow, quantitative analysis, derived parameters, p. 17: Qp/Qs from PA and aortic flow"
+        },
+        "text": "Either read as 4.5-4.9 (ratio 1.32) or refused; not silently 4.5"
+      }
+    },
+    {
+      "id": "comma-decimal",
+      "inputs": {
+        "ao": "4,7",
+        "pa": "6.2"
+      },
+      "expected": {
+        "source": {
+          "source": "esc-achd-2020",
+          "location": "Recommendations for intervention in ASD, p. 592: significant L-R shunt is Qp:Qs >1.5"
+        },
+        "text": "4,7 read as 4.7 (Qp:Qs 1.32) or refused; read as 4 it gives 1.55, across the >1.5 line"
+      }
+    },
+    {
+      "id": "trailing-dash",
+      "inputs": {
+        "ao": "4.7-",
+        "pa": "6.2"
+      },
+      "expected": {
+        "source": {
+          "source": "scmr-postprocessing-2020",
+          "location": "Flow, quantitative analysis, derived parameters, p. 17: Qp/Qs from PA and aortic flow"
+        },
+        "text": "4.7 (an unfinished range): Qp:Qs 1.32, or a prompt"
+      }
+    },
+    {
+      "id": "three-part",
+      "inputs": {
+        "ao": "4.5-4.7-4.9",
+        "pa": "6.2"
+      },
+      "expected": {
+        "source": {
+          "source": "scmr-postprocessing-2020",
+          "location": "Flow, quantitative analysis, derived parameters, p. 17: Qp/Qs from PA and aortic flow"
+        },
+        "text": "Refused or a prompt; not silently 4.5 (Qp:Qs 1.38)"
+      }
+    },
+    {
+      "id": "letters",
+      "inputs": {
+        "ao": "abc",
+        "pa": "6.2"
+      },
+      "expected": {
+        "source": {
+          "source": "scmr-postprocessing-2020",
+          "location": "Flow, quantitative analysis, derived parameters, p. 17: Qp/Qs from PA and aortic flow"
+        },
+        "text": "No aortic flow and no Qp:Qs; a prompt that the aortic entry is not a number"
+      }
+    },
+    {
+      "id": "split-55-45-normal",
+      "inputs": {
+        "ao": "5",
+        "lpa": "2.25",
+        "rpa": "2.75"
+      },
+      "expected": {
+        "source": {
+          "source": "alsaied-fontan-maldistribution-2018",
+          "location": "Discussion, p. 7: without CHD about 55% of PA flow goes to the RPA and 45% to the LPA (restating its refs 23-24)"
+        },
+        "text": "Split RPA 55% / LPA 45%: the usual split, not flagged"
+      }
+    },
+    {
+      "id": "split-60-40",
+      "inputs": {
+        "ao": "5",
+        "lpa": "2",
+        "rpa": "3"
+      },
+      "expected": {
+        "source": {
+          "source": "alsaied-fontan-maldistribution-2018",
+          "location": "Abstract, p. 1, and Background, p. 2: maldistribution defined as >20% difference between RPA and LPA flow"
+        },
+        "text": "Split RPA 60% / LPA 40%: a 20% difference, at but not above the >20% maldistribution line"
+      }
+    },
+    {
+      "id": "split-62-38",
+      "inputs": {
+        "ao": "5",
+        "lpa": "1.9",
+        "rpa": "3.1"
+      },
+      "expected": {
+        "source": {
+          "source": "alsaied-fontan-maldistribution-2018",
+          "location": "Abstract, p. 1, and Background, p. 2: maldistribution defined as >20% difference between RPA and LPA flow"
+        },
+        "text": "Split RPA 62% / LPA 38%: 24% difference, maldistribution"
+      }
+    },
+    {
+      "id": "split-lpa-64",
+      "inputs": {
+        "ao": "5",
+        "lpa": "3.2",
+        "rpa": "1.8"
+      },
+      "expected": {
+        "source": {
+          "source": "alsaied-fontan-maldistribution-2018",
+          "location": "Abstract, p. 1, and Background, p. 2: maldistribution defined as >20% difference between RPA and LPA flow"
+        },
+        "text": "Split RPA 36% / LPA 64%: 28% difference, maldistribution (left-dominant)"
+      }
+    },
+    {
+      "id": "split-50-50",
+      "inputs": {
+        "ao": "5",
+        "lpa": "2.5",
+        "rpa": "2.5"
+      },
+      "expected": {
+        "source": {
+          "source": "alsaied-fontan-maldistribution-2018",
+          "location": "Abstract, p. 1, and Background, p. 2: maldistribution defined as >20% difference between RPA and LPA flow"
+        },
+        "text": "Split RPA 50% / LPA 50%: not flagged"
+      }
+    },
+    {
+      "id": "split-lpa-66",
+      "inputs": {
+        "ao": "5",
+        "lpa": "3.3",
+        "rpa": "1.7"
+      },
+      "expected": {
+        "source": {
+          "source": "alsaied-fontan-maldistribution-2018",
+          "location": "Abstract, p. 1, and Background, p. 2: maldistribution defined as >20% difference between RPA and LPA flow"
+        },
+        "text": "Split RPA 34% / LPA 66%: 32% difference, maldistribution"
+      }
+    },
+    {
+      "id": "ar-no-heart-rate",
+      "inputs": {
+        "ao": "4.2",
+        "ar": "30"
+      },
+      "expected": {
+        "source": {
+          "source": "scmr-postprocessing-2020",
+          "location": "Flow, derived parameters, p. 16: RF = retrograde volume / antegrade volume x 100; cardiac output = net volume x HR / 1000"
+        },
+        "text": "An RF needs the heart rate to put 30 mL/beat beside 4.2 L/min: a prompt for the heart rate, not a blank tile"
+      }
+    },
+    {
+      "id": "ar-range-entry",
+      "inputs": {
+        "ao": "4.2",
+        "ar": "25-35"
+      },
+      "expected": {
+        "source": {
+          "source": "scmr-postprocessing-2020",
+          "location": "Flow, derived parameters, p. 16: RF = retrograde volume / antegrade volume x 100"
+        },
+        "text": "The page says inputs support ranges: 25-35 accepted (or the page says ranges are for flows only)"
+      }
+    },
+    {
+      "id": "tr-no-heart-rate",
+      "inputs": {
+        "ao": "4.2",
+        "pa": "4.2",
+        "tr": "45"
+      },
+      "expected": {
+        "source": {
+          "source": "ase-scmr-regurgitation-2017",
+          "location": "Table 14 'Grading the severity of chronic TR by echocardiography', p. 350 (PDF p. 48): RVol <30 mild, 30-44 moderate, >=45 mL severe"
+        },
+        "text": "TR 45 mL/beat is graded severe by volume alone; no heart rate is needed to grade a volume already in mL/beat"
+      }
+    },
+    {
+      "id": "bsa-adult",
+      "inputs": {
+        "height": "170",
+        "weight": "70",
+        "ao": "5",
+        "pa": "7.5"
+      },
+      "expected": {
+        "source": {
+          "source": "grosse-wortmann-chd-reporting-2024",
+          "location": "Normalization of measurements and reference values, Table 1: Du Bois BSA = Wt^0.425 x Ht^0.725 x 0.007184; report the formula used"
+        },
+        "text": "BSA 1.81 m2 (Du Bois 1.8097); Ao 2.76 and PA 4.14 L/min/m2; Qp:Qs 1.50"
+      }
+    },
+    {
+      "id": "bsa-infant",
+      "inputs": {
+        "height": "50.5",
+        "weight": "3.45",
+        "ao": "0.6",
+        "pa": "0.9"
+      },
+      "expected": {
+        "source": {
+          "source": "grosse-wortmann-chd-reporting-2024",
+          "location": "Normalization of measurements and reference values, Table 1 and text: formulas vary most in small patients; <10 kg enter weight and height to two decimals"
+        },
+        "text": "BSA 0.21 m2 by Du Bois (0.2088; Haycock 0.2236, Mosteller 0.2200); Ao 2.87, PA 4.31 L/min/m2; the formula should be named"
+      },
+      "note": "Height 50.5 cm and weight 3.45 kg are below the fields' HTML min (100 cm, 20 kg)."
+    },
+    {
+      "id": "hr-ar-rf-19",
+      "inputs": {
+        "hr": "60",
+        "ao": "4.86",
+        "ar": "19"
+      },
+      "expected": {
+        "source": {
+          "source": "acc-aha-vhd-2020",
+          "location": "Table 15 'Stages of Chronic AR', e105 (PDF p. 34): mild RF <30%, moderate 30-49%, severe >=50%"
+        },
+        "text": "AR RF 19% (19/(81 + 19)): mild"
+      }
+    },
+    {
+      "id": "hr-ar-rf-25",
+      "inputs": {
+        "hr": "60",
+        "ao": "4.5",
+        "ar": "25"
+      },
+      "expected": {
+        "source": {
+          "source": "acc-aha-vhd-2020",
+          "location": "Table 15 'Stages of Chronic AR', e105 (PDF p. 34): mild RF <30%, moderate 30-49%, severe >=50%"
+        },
+        "text": "AR RF 25% (25/(75 + 25)): mild (<30%)"
+      }
+    },
+    {
+      "id": "hr-ar-rf-30",
+      "inputs": {
+        "hr": "60",
+        "ao": "4.2",
+        "ar": "30"
+      },
+      "expected": {
+        "source": {
+          "source": "acc-aha-vhd-2020",
+          "location": "Table 15 'Stages of Chronic AR', e105 (PDF p. 34): mild RF <30%, moderate 30-49%, severe >=50%"
+        },
+        "text": "AR RF 30%: moderate"
+      }
+    },
+    {
+      "id": "hr-ar-rf-45",
+      "inputs": {
+        "hr": "60",
+        "ao": "3.3",
+        "ar": "45"
+      },
+      "expected": {
+        "source": {
+          "source": "acc-aha-vhd-2020",
+          "location": "Table 15 'Stages of Chronic AR', e105 (PDF p. 34): mild RF <30%, moderate 30-49%, severe >=50%"
+        },
+        "text": "AR RF 45%: moderate (ACC/AHA); moderate-to-severe 40-49% in ASE/SCMR 2017 Table 11"
+      }
+    },
+    {
+      "id": "hr-ar-rf-50",
+      "inputs": {
+        "hr": "60",
+        "ao": "3",
+        "ar": "50"
+      },
+      "expected": {
+        "source": {
+          "source": "acc-aha-vhd-2020",
+          "location": "Table 15 'Stages of Chronic AR', e105 (PDF p. 34): severe RF >=50%"
+        },
+        "text": "AR RF 50%: severe"
+      }
+    },
+    {
+      "id": "hr-mr-direct-45",
+      "inputs": {
+        "hr": "60",
+        "ao": "3.3",
+        "mr": "45"
+      },
+      "expected": {
+        "source": {
+          "source": "acc-aha-vhd-2020",
+          "location": "Table 17 'Stages of Chronic Primary MR', e121 (PDF p. 50): progressive RF <50%, severe RF >=50%"
+        },
+        "text": "MR RF 45% (45/(55 + 45)): not severe (ACC/AHA <50%); moderate-to-severe 40-49% in ASE/SCMR 2017 Table 8"
+      }
+    },
+    {
+      "id": "hr-mr-from-lvsv-50",
+      "inputs": {
+        "hr": "60",
+        "ao": "3",
+        "lvsv": "100"
+      },
+      "expected": {
+        "source": {
+          "source": "ase-scmr-regurgitation-2017",
+          "location": "Table 3 'CMR methods for valvular regurgitation', p. 315 (PDF p. 13): MR = LV SV - AO total forward SV"
+        },
+        "text": "MR 50 mL (100 - 50), RF 50%: severe (ACC/AHA Table 17 RF >=50%)"
+      }
+    },
+    {
+      "id": "hr-mr-from-lvsv-with-ar",
+      "inputs": {
+        "hr": "60",
+        "ao": "3",
+        "ar": "10",
+        "lvsv": "100"
+      },
+      "expected": {
+        "source": {
+          "source": "ase-scmr-regurgitation-2017",
+          "location": "Table 3 'CMR methods for valvular regurgitation', p. 315 (PDF p. 13): MR = LV SV - AO total forward SV (net + AR)"
+        },
+        "text": "Aortic total forward 60 mL; MR 40 mL, RF 40%: not severe (ACC/AHA <50%); AR RF 17%, mild"
+      }
+    },
+    {
+      "id": "hr-mr-lvsv-below-forward",
+      "inputs": {
+        "hr": "60",
+        "ao": "4.2",
+        "lvsv": "60"
+      },
+      "expected": {
+        "source": {
+          "source": "bissell-4d-flow-2023",
+          "location": "Indirect quantification, p. 9: a discrepancy between methods (>15 mL or >10%) calls for revisiting the analysis using conservation of mass"
+        },
+        "text": "LV SV 60 mL is below the 70 mL aortic forward flow: flag the 10 mL (14%) inconsistency rather than show nothing"
+      }
+    },
+    {
+      "id": "hr-pr-rf-19",
+      "inputs": {
+        "hr": "60",
+        "pa": "4.86",
+        "pr": "19"
+      },
+      "expected": {
+        "source": {
+          "source": "ase-scmr-regurgitation-2017",
+          "location": "CMR Methods in Evaluating PR, p. 358 (PDF p. 56): RF <20% mild, 20%-40% moderate, >40% severe"
+        },
+        "text": "PR RF 19%: mild"
+      }
+    },
+    {
+      "id": "hr-pr-rf-20",
+      "inputs": {
+        "hr": "60",
+        "pa": "4.8",
+        "pr": "20"
+      },
+      "expected": {
+        "source": {
+          "source": "ase-scmr-regurgitation-2017",
+          "location": "CMR Methods in Evaluating PR, p. 358 (PDF p. 56): RF <20% mild, 20%-40% moderate, >40% severe"
+        },
+        "text": "PR RF 20%: moderate"
+      }
+    },
+    {
+      "id": "hr-pr-rf-40",
+      "inputs": {
+        "hr": "60",
+        "pa": "3.6",
+        "pr": "40"
+      },
+      "expected": {
+        "source": {
+          "source": "ase-scmr-regurgitation-2017",
+          "location": "CMR Methods in Evaluating PR, p. 358 (PDF p. 56): RF <20% mild, 20%-40% moderate, >40% severe"
+        },
+        "text": "PR RF 40%: moderate (severe is >40%)"
+      }
+    },
+    {
+      "id": "hr-pr-rf-41",
+      "inputs": {
+        "hr": "60",
+        "pa": "3.54",
+        "pr": "41"
+      },
+      "expected": {
+        "source": {
+          "source": "ase-scmr-regurgitation-2017",
+          "location": "CMR Methods in Evaluating PR, p. 358 (PDF p. 56): RF <20% mild, 20%-40% moderate, >40% severe"
+        },
+        "text": "PR RF 41%: severe"
+      }
+    },
+    {
+      "id": "hr-tr-direct-29",
+      "inputs": {
+        "hr": "60",
+        "pa": "4.2",
+        "tr": "29"
+      },
+      "expected": {
+        "source": {
+          "source": "ase-scmr-regurgitation-2017",
+          "location": "Table 14, p. 350 (PDF p. 48): TR RVol <30 mild, 30-44 moderate, >=45 mL severe"
+        },
+        "text": "TR 29 mL: mild; RF 29/99 = 29%"
+      }
+    },
+    {
+      "id": "hr-tr-direct-44",
+      "inputs": {
+        "hr": "60",
+        "pa": "4.2",
+        "tr": "44"
+      },
+      "expected": {
+        "source": {
+          "source": "ase-scmr-regurgitation-2017",
+          "location": "Table 14, p. 350 (PDF p. 48): TR RVol <30 mild, 30-44 moderate, >=45 mL severe"
+        },
+        "text": "TR 44 mL: moderate; RF 44/114 = 39%"
+      }
+    },
+    {
+      "id": "hr-tr-direct-45",
+      "inputs": {
+        "hr": "60",
+        "pa": "4.2",
+        "tr": "45"
+      },
+      "expected": {
+        "source": {
+          "source": "acc-aha-vhd-2020",
+          "location": "Table 20 'Stages of TR', e132 (PDF p. 61): severe RVol >=45 mL"
+        },
+        "text": "TR 45 mL: severe; RF 45/115 = 39%"
+      }
+    },
+    {
+      "id": "hr-tr-from-rvsv",
+      "inputs": {
+        "hr": "60",
+        "pa": "4.2",
+        "rvsv": "115"
+      },
+      "expected": {
+        "source": {
+          "source": "ase-scmr-regurgitation-2017",
+          "location": "Table 3 'CMR methods for valvular regurgitation', p. 315 (PDF p. 13): TR = RV SV - PA total forward SV"
+        },
+        "text": "TR 45 mL (115 - 70): severe (Table 14, >=45 mL); RF 39%"
+      }
+    },
+    {
+      "id": "lmin-ar-rf-20",
+      "inputs": {
+        "units": "lmin",
+        "ao": "4",
+        "ar": "1"
+      },
+      "expected": {
+        "source": {
+          "source": "acc-aha-vhd-2020",
+          "location": "Table 15 'Stages of Chronic AR', e105 (PDF p. 34): mild RF <30%"
+        },
+        "text": "AR 1.0 L/min, RF 20% (1/(4 + 1)): mild, with no heart rate needed"
+      }
+    },
+    {
+      "id": "fontan-apc-both-methods",
+      "inputs": {
+        "fon_ao": "4.8",
+        "fon_svc": "1.5",
+        "fon_ivc": "2.5",
+        "fon_lpa": "1.7",
+        "fon_rpa": "2.3",
+        "fon_lpv": "2.1",
+        "fon_rpv": "2.7"
+      },
+      "expected": {
+        "source": {
+          "source": "grosse-wortmann-chd-reporting-2024",
+          "location": "Single ventricle, Table 4: Qp = sum of pulmonary veins; Qs = SVC + IVC; APC = PVs - (RPA + LPA), or AAo - Qs; APC as % of systemic flow and of PV return"
+        },
+        "text": "Qp 4.8, Qs 4.0 (SVC + IVC), Qp:Qs 1.20; APC 0.8 L/min by both methods = 20% of Qs and 17% of PV return"
+      },
+      "click": [
+        "button.flow-tab-btn[data-tab=\"fontan\"]"
+      ]
+    },
+    {
+      "id": "fontan-apc-indexed",
+      "inputs": {
+        "height": "170",
+        "weight": "70",
+        "fon_ao": "4.8",
+        "fon_svc": "1.5",
+        "fon_ivc": "2.5",
+        "fon_lpa": "1.7",
+        "fon_rpa": "2.3",
+        "fon_lpv": "2.1",
+        "fon_rpv": "2.7"
+      },
+      "expected": {
+        "source": {
+          "source": "grosse-wortmann-chd-reporting-2024",
+          "location": "Single ventricle, Table 4 and the reporting list: APC flow absolute, as % of systemic flow and as % of PV return; no severity bands"
+        },
+        "text": "APC 0.8 L/min, 0.44 L/min/m2 (BSA 1.81); no read source grades indexed APC flow"
+      },
+      "click": [
+        "button.flow-tab-btn[data-tab=\"fontan\"]"
+      ]
+    },
+    {
+      "id": "fontan-systemic-apc-22",
+      "inputs": {
+        "fon_ao": "5",
+        "fon_svc": "1.5",
+        "fon_ivc": "2.4"
+      },
+      "expected": {
+        "source": {
+          "source": "grosse-wortmann-chd-reporting-2024",
+          "location": "Single ventricle, Table 4: APC = AAo - Qs (Qs = SVC + IVC); report as % of systemic flow"
+        },
+        "text": "APC 1.1 L/min = 28% of systemic flow (3.9); 22% of aortic flow; no read source sets a 20% line"
+      },
+      "click": [
+        "button.flow-tab-btn[data-tab=\"fontan\"]"
+      ]
+    },
+    {
+      "id": "fontan-split-62-38",
+      "inputs": {
+        "fon_ao": "4",
+        "fon_svc": "1.5",
+        "fon_ivc": "2.5",
+        "fon_lpa": "1.52",
+        "fon_rpa": "2.48"
+      },
+      "expected": {
+        "source": {
+          "source": "alsaied-fontan-maldistribution-2018",
+          "location": "Abstract, p. 1, and Methods, p. 2: in Fontan patients, maldistribution = >20% difference in branch PA flow"
+        },
+        "text": "Split RPA 62% / LPA 38%: 24% difference, maldistribution"
+      },
+      "click": [
+        "button.flow-tab-btn[data-tab=\"fontan\"]"
+      ]
+    },
+    {
+      "id": "fontan-split-70-30",
+      "inputs": {
+        "fon_ao": "4",
+        "fon_svc": "1.5",
+        "fon_ivc": "2.5",
+        "fon_lpa": "1.2",
+        "fon_rpa": "2.8"
+      },
+      "expected": {
+        "source": {
+          "source": "alsaied-fontan-maldistribution-2018",
+          "location": "Abstract, p. 1: maldistribution = >20% difference in branch PA flow"
+        },
+        "text": "Split RPA 70% / LPA 30%: maldistribution"
+      },
+      "click": [
+        "button.flow-tab-btn[data-tab=\"fontan\"]"
+      ]
+    },
+    {
+      "id": "fontan-pv-below-pa",
+      "inputs": {
+        "fon_ao": "4.8",
+        "fon_svc": "1.5",
+        "fon_ivc": "2.5",
+        "fon_lpa": "2",
+        "fon_rpa": "2.5",
+        "fon_lpv": "2",
+        "fon_rpv": "2.2"
+      },
+      "expected": {
+        "source": {
+          "source": "bissell-4d-flow-2023",
+          "location": "Within-dataset validation, p. 10: branch pulmonary artery flow = pulmonary vein flow (if not equal check for pulmonary vein anomalies)"
+        },
+        "text": "PVs 4.2 below PAs 4.5: a -0.3 L/min inconsistency to flag, not collateral flow; APC by AAo - Qs is 0.8"
+      },
+      "click": [
+        "button.flow-tab-btn[data-tab=\"fontan\"]"
+      ]
+    },
+    {
+      "id": "fontan-range",
+      "inputs": {
+        "fon_ao": "4.6-5.0",
+        "fon_svc": "1.5",
+        "fon_ivc": "2.5"
+      },
+      "expected": {
+        "source": {
+          "source": "grosse-wortmann-chd-reporting-2024",
+          "location": "Single ventricle, Table 4: APC = AAo - Qs"
+        },
+        "text": "APC 0.6-1.0 L/min (midpoint 0.8)"
+      },
+      "click": [
+        "button.flow-tab-btn[data-tab=\"fontan\"]"
+      ]
+    },
+    {
+      "id": "hr-250-no-warning",
+      "inputs": {
+        "hr": "250",
+        "ao": "5"
+      },
+      "expected": {
+        "source": {
+          "source": "grosse-wortmann-chd-reporting-2024",
+          "location": "Report outline, patient data: heart rate is a reported item"
+        },
+        "text": "A heart rate of 250 bpm, above the field's 30-200 range, gets a warning"
+      },
+      "note": "hr_warning reads the class of #flow-hr."
+    },
+    {
+      "id": "hr-310-warning",
+      "inputs": {
+        "hr": "310",
+        "ao": "5"
+      },
+      "expected": {
+        "source": {
+          "source": "grosse-wortmann-chd-reporting-2024",
+          "location": "Report outline, patient data: heart rate is a reported item"
+        },
+        "text": "A heart rate of 310 bpm gets a warning"
+      },
+      "note": "hr_warning reads the class of #flow-hr."
+    },
+    {
+      "id": "fontan-pr-rf-20",
+      "inputs": {
+        "fon_units": "lmin",
+        "fon_lpa": "1.7",
+        "fon_rpa": "2.3",
+        "fon_pr": "1"
+      },
+      "click": [
+        "button.flow-tab-btn[data-tab=\"fontan\"]"
+      ],
+      "expected": {
+        "source": {
+          "source": "ase-scmr-regurgitation-2017",
+          "location": "CMR Methods in Evaluating PR, p. 358 (PDF p. 56): RF <20% mild, 20%-40% moderate, >40% severe"
+        },
+        "text": "PR 1.0 L/min over a branch PA net 4.0: RF 20% (1/(4 + 1)), moderate"
+      }
+    },
+    {
+      "id": "fontan-av-valve-rf-20",
+      "inputs": {
+        "fon_units": "lmin",
+        "fon_ao": "4",
+        "fon_mr": "1"
+      },
+      "click": [
+        "button.flow-tab-btn[data-tab=\"fontan\"]"
+      ],
+      "expected": {
+        "source": {
+          "source": "ase-scmr-regurgitation-2017",
+          "location": "Table 3 'CMR methods for valvular regurgitation', p. 315 (PDF p. 13): MR RF = regurgitant volume / LV stroke volume (aortic total forward + MR)"
+        },
+        "text": "AV-valve regurgitation 1.0 L/min with aortic net 4.0: RF 20% (1/(4 + 1))"
+      }
+    }
+  ]
+}
