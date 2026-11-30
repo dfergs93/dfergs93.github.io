@@ -17,7 +17,7 @@ The owner is the clinical authority on every content change.
 - `review/`: the review page's source and the data it shows the owner.
 
 `batch-N.rulings.json` holds the owner's rulings: batch 1's as saved on the review page,
-batches 2 to 4 as given in chat (marked "(In chat.)", with `savedAt` times that only order them;
+batches 2 to 5 as given in chat (marked "(In chat.)", with `savedAt` times that only order them;
 the latest ruling on a finding wins). Where a note described the owner's own department or
 career it is paraphrased (marked "Paraphrased." or "(In chat, paraphrased.)"), so the public
 record states the ruling, not whose practice it is.
@@ -39,7 +39,9 @@ proposed fix, any question for the owner, and its proposed home in the topic lay
 
 Verdicts:
 - **correct**: matches the lead source.
-- **outdated**: a newer version of the source exists; the differences are listed.
+- **outdated**: the page names or claims a version of its source and a newer one exists; the
+  differences are listed. A page that claims no version is `wrong` against the lead, even
+  where it matches an older document (batch 5).
 - **wrong**: contradicts its own source or the lead source.
 - **not-lead**: follows a guideline that isn't this topic's lead, and the advice differs.
 - **unsourced**: no published source supports it.
@@ -192,3 +194,25 @@ Batch 4 (2026-11-29 and -30):
   (B4-cmr-masses-03); ACC/AHA 2025 draws the significant-shunt line at Qp:Qs ≥ 1.5 where ESC
   2020 says > 1.5 (B4-flow-4d-05); the coronary territory table ties the LCx's inferolateral
   wall to left dominance (B4-cmr-stress-perfusion-19).
+
+Batch 5 (2026-11-30):
+- The owner answered the batch's questions with "The errors are all from LLM generation.
+  Assume they need to be fixed rather than local practice. Follow guidelines.", taken as
+  accepting the recommendations below where it did not name them; the owner confirmed the
+  lead, the tabs and the DORV passages before the push.
+- Adult congenital heart disease: ACC/AHA 2025 leads, and CCS 2022 and ESC 2020 go under
+  "Other guidelines differ" (B5-tof-05). SCMR's congenital documents (Fratz 2013 protocols,
+  Grosse-Wortmann 2024 reporting) lead CMR technique and reporting. The textbook
+  (Gatzoulis, Webb and Daubeney, 3rd ed., 2018) supports teaching only; nothing from it is
+  quoted beyond a short phrase.
+- The congenital pages' errors come from language-model generation, so nothing on them is
+  local practice: the dark-blood septal-defect stacks, the coarctation 2 m/s bands, the Fontan
+  "EF > 40%" and abdominal and inguinal coverage, and the DORV pre-conception CMR and
+  1–2-year tunnel interval go to the guidelines (B5-vsd-11, B5-avsd-11, B5-coarctation-08,
+  B5-fontan-05, -10, B5-dorv-29, -31).
+- Until the rebuild the segmental analysis template's ten lesion tabs are switched off,
+  leaving Normal and Copy, since a notice does not travel with copied report text
+  (B5-chd-overview-01). The DORV page's four passages that follow the textbook closely come
+  down now (B5-cardiac-site-01).
+- A segmental-template default that states, unbracketed, a finding the lead uses for a
+  decision is marked management: copied reports carry it unedited.
