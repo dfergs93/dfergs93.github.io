@@ -25,6 +25,8 @@ const caseSchema = z.strictObject({
   note: text.optional(),
   /** Module mode: the field just changed, for two-way converters. */
   changed: text.optional(),
+  /** Type mode: elements to click, in order, before typing (e.g. a tab that shows the inputs). */
+  click: z.array(text).optional(),
 });
 
 const common = {
@@ -79,12 +81,22 @@ export function parseCaseFile(raw: unknown): CaseFile {
   for (const c of file.cases) {
     if (seen.has(c.id)) problems.push(`${c.id}: duplicate case id`);
     seen.add(c.id);
+    if (c.click && file.mode !== 'type') problems.push(`${c.id}: click is for type-mode case files only`);
     for (const name of Object.keys(c.inputs)) {
       if (!params.has(name)) problems.push(`${c.id}: input "${name}" is not one of this calculator's params`);
     }
   }
   if (problems.length) throw new Error(`case file ${file.calculator}:\n${problems.map((p) => `  - ${p}`).join('\n')}`);
   return file;
+}
+
+/**
+ * A type-mode output: an element id, read as its value or text, or `id@attribute` to read one
+ * of its attributes instead (a page that shows severity only by a colour class).
+ */
+export function outputTarget(spec: string): { id: string; attr?: string } {
+  const at = spec.lastIndexOf('@');
+  return at > 0 ? { id: spec.slice(0, at), attr: spec.slice(at + 1) } : { id: spec };
 }
 
 /** Runs one case through a front-page module's `compute`, as the quick view would. */
@@ -225,28 +237,37 @@ async function run(path: string, force: boolean): Promise<void> {
     for (const c of file.cases) {
       if (file.mode === 'type') {
         await page.goto(file.pageUrl, { waitUntil: 'load' });
+        // Inputs inside a closed <details> can't be typed into: open them all first.
+        await page.evaluate(() => document.querySelectorAll('details').forEach((d) => (d.open = true)));
+        // A click that fails leaves the inputs it would have shown not accepted; the run goes on.
+        for (const selector of c.click ?? []) await page.click(selector, { timeout: 5000 }).catch(() => undefined);
         for (const [name, value] of Object.entries(c.inputs)) {
           const field = page.locator(`#${file.fields[name]}`);
           // A field that refuses the value (text into a number input) leaves it as it was,
           // and the read-back below reports it as not accepted; the run goes on.
-          const typed = await field.fill(value, { timeout: 5000 }).then(() => true, () => false); // fires input
-          if (typed) await field.dispatchEvent('change');
+          const isSelect = await field.evaluate((el) => el instanceof HTMLSelectElement, undefined, { timeout: 5000 }).catch(() => false);
+          const typed = isSelect
+            ? await field.selectOption(value, { timeout: 5000 }).then(() => true, () => false) // fires input and change
+            : await field.fill(value, { timeout: 5000 }).then(() => true, () => false); // fires input
+          if (typed && !isSelect) await field.dispatchEvent('change');
         }
+        const outputs = Object.entries(file.outputs).map(([name, spec]) => [name, outputTarget(spec)] as const);
         const seen: Observed = await page.evaluate(
           ({ fields, outputs, asked }) => {
-            const read = (id: string) => {
+            const read = (id: string, attr?: string) => {
               const el = document.getElementById(id);
               if (!el) return '';
+              if (attr) return el.getAttribute(attr) ?? '';
               return el instanceof HTMLInputElement || el instanceof HTMLSelectElement ? el.value : (el as HTMLElement).innerText.trim();
             };
             const values: Record<string, string> = {};
             for (const name of asked) values[name] = read(fields[name]!);
             const specifics: Record<string, string> = {};
-            for (const [name, id] of Object.entries(outputs)) specifics[name] = read(id);
+            for (const [name, target] of outputs) specifics[name] = read(target.id, target.attr);
             const shown = Object.entries(specifics).filter(([name, v]) => v && !asked.includes(name));
             return { values, recommendation: shown.map(([name, v]) => `${name}: ${v}`).join('; '), specifics };
           },
-          { fields: file.fields, outputs: file.outputs, asked: Object.keys(c.inputs) },
+          { fields: file.fields, outputs, asked: Object.keys(c.inputs) },
         );
         results.push(toCaseResult(file, c, seen));
         continue;

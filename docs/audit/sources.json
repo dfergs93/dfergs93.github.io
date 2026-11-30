@@ -1567,5 +1567,115 @@
     "access": "owner-supplied",
     "reuse": "restate-and-link",
     "note": "Newest SCMR strain document, for the tagging row on the overview page (normal circumferential strain), with kawel-boehm-normals-2020 Tables 64-67. Read 2026-11-29 from the owner's copy of the publisher's PDF (17 pages). Open access under CC BY-NC-ND, so its tables are restated and linked."
+  },
+  {
+    "id": "kawel-boehm-normals-2025",
+    "title": "Society for Cardiovascular Magnetic Resonance reference values (\"normal values\") in cardiovascular magnetic resonance: 2025 update",
+    "citation": "Kawel-Boehm N, Hetzel SJ, Ambale-Venkatesh B, Captur G, Chin CWL, François CJ, et al. Society for Cardiovascular Magnetic Resonance reference values (\"normal values\") in cardiovascular magnetic resonance: 2025 update. J Cardiovasc Magn Reson. 2025;27(1):101853. doi:10.1016/j.jocmr.2025.101853",
+    "version": "2025 update (replaces the 2020 review, kawel-boehm-normals-2020; published online 2025-02-04)",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.jocmr.2025.101853",
+    "access": "open",
+    "reuse": "reproduce",
+    "note": "Found 2026-11-29 through Gulsin 2026 (ref. 122, \"the latest 2025 SCMR publication of reference ranges\"); sources.json said no later update of the 2020 review existed. Full text (JATS XML) from Europe PMC (PMC12159681), downloaded 2026-11-29 to audit-sources/kawel-boehm-normals-2025.xml with a .txt copy made by stripping the markup (tables as rows); the XML has no page numbers, so locations are section and table numbers. The journal labels it a review article; its title calls it SCMR's reference values and its ranges are its own random-effects meta-analysis of healthy cohorts. \"© 2025 The Authors ... open access article under the CC BY license\": may be reproduced with attribution."
+  },
+  {
+    "id": "fratz-chd-protocols-2013",
+    "title": "Guidelines and protocols for cardiovascular magnetic resonance in children and adults with congenital heart disease: SCMR expert consensus group on congenital heart disease",
+    "citation": "Fratz S, Chung T, Greil GF, et al. Guidelines and protocols for cardiovascular magnetic resonance in children and adults with congenital heart disease: SCMR expert consensus group on congenital heart disease. J Cardiovasc Magn Reson. 2013;15:51. doi:10.1186/1532-429X-15-51",
+    "version": "2013 (SCMR's congenital protocols; the 2020 SCMR protocols document defers congenital protocols to it, p. 1 ref. 5)",
+    "year": 2013,
+    "url": "https://doi.org/10.1186/1532-429X-15-51",
+    "access": "open",
+    "reuse": "reproduce",
+    "note": "Already in audit-sources/ (PDF and .txt, saved 2026-11-29 19:37, presumably by the congenital/4D flow auditor; not yet in sources.json). Used on this page only for vendor sequence names (HASTE = single-shot fast spin echo, FIESTA = GE's SSFP, pp. 3-4) and Table 2 cine parameters (p. 5). \"Open Access ... Creative Commons Attribution License (CC BY 2.0)\" (p. 1): may be reproduced with attribution."
+  },
+  {
+    "id": "esc-achd-2020",
+    "title": "2020 ESC Guidelines for the management of adult congenital heart disease",
+    "citation": "Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554",
+    "version": "2020 (published 2021); no later ESC ACHD guideline found by Europe PMC title search 2026-11-29",
+    "year": 2021,
+    "url": "https://doi.org/10.1093/eurheartj/ehaa554",
+    "access": "open",
+    "reuse": "restate-and-link",
+    "note": "Under the owner's ruling (ACC/AHA leads where both publish) this is the 'Other guidelines differ' body for ACHD; the ACC/AHA lead (acc-aha-achd-2025) could not be read. Publisher's PDF from the Amsterdam UMC repository (pure.amsterdamumc.nl, listed by OpenAlex), downloaded 2026-11-29 to audit-sources/esc-achd-2020.pdf with a .txt copy (pdftotext -layout); 85 PDF pages, a repository cover page then journal pp. 563-645 (journal page = PDF page + 561). The repository labels it CC BY, but the article itself reads 'The European Society of Cardiology 2020. All rights reserved' (p. 563), so restate and link. Used for 'significant L-R shunt (Qp:Qs >1.5)' in the ASD (p. 592), VSD (p. 595) and PDA (p. 598) recommendation tables."
+  },
+  {
+    "id": "alsaied-fontan-maldistribution-2018",
+    "title": "Maldistribution of pulmonary blood flow in patients after the Fontan operation is associated with worse exercise capacity",
+    "citation": "Alsaied T, Sleeper LA, Masci M, et al. Maldistribution of pulmonary blood flow in patients after the Fontan operation is associated with worse exercise capacity. J Cardiovasc Magn Reson. 2018;20(1):85. doi:10.1186/s12968-018-0505-4",
+    "version": "2018",
+    "year": 2018,
+    "url": "https://doi.org/10.1186/s12968-018-0505-4",
+    "access": "open",
+    "reuse": "reproduce",
+    "note": "A single-centre research paper (147 Fontan patients), cited by Grosse-Wortmann 2024 for differential branch PA flow. Its own numbers: maldistribution defined as >20% difference between RPA and LPA flow (taken from Whitehead 2009, its ref. 4, not read), found in 36%, with lower % predicted VO2; mean RPA share 56% in its cohort. Its Discussion (p. 7) restates that about 55% of PA flow goes to the RPA without CHD, from its refs 23-24 (not read). Publisher's PDF from link.springer.com, downloaded 2026-11-29 with a .txt copy (pdftotext -layout); 10 pages. 'Creative Commons Attribution 4.0' (p. 1): may be reproduced with attribution."
+  },
+  {
+    "id": "tyebally-cardiac-tumors-2020",
+    "title": "Cardiac Tumors: JACC CardioOncology State-of-the-Art Review",
+    "citation": "Tyebally S, Chen D, Bhattacharyya S, et al. Cardiac tumors: JACC CardioOncology state-of-the-art review. JACC CardioOncol. 2020;2(2):293-311. doi:10.1016/j.jaccao.2020.05.009",
+    "version": "2020 (a review, for teaching)",
+    "year": 2020,
+    "url": "https://doi.org/10.1016/j.jaccao.2020.05.009",
+    "access": "open",
+    "reuse": "restate-and-link",
+    "note": "Second teaching review for the cardiac masses page, cited by angeli-cardiac-masses-2024 (its ref. 9); covers the location and features of each mass, which Angeli does not. A review: any threshold it gives is traced to the paper it cites; its Table 1 (CMR tissue characterization) is adapted from Motwani 2013. Full text from Europe PMC (PMC8352246, fullTextXML) saved 2026-11-29 as audit-sources/tyebally-cardiac-tumors-2020.xml with a text copy; no page numbers, so locations are sections and tables. CC BY-NC-ND 4.0: restate and link."
+  },
+  {
+    "id": "fussen-cmr-masses-2011",
+    "title": "Cardiovascular magnetic resonance imaging for diagnosis and clinical management of suspected cardiac masses and tumours",
+    "citation": "Fussen S, De Boeck BW, Zellweger MJ, et al. Cardiovascular magnetic resonance imaging for diagnosis and clinical management of suspected cardiac masses and tumours. Eur Heart J. 2011;32(12):1551-1560. doi:10.1093/eurheartj/ehr104",
+    "version": "2011",
+    "year": 2011,
+    "url": "https://doi.org/10.1093/eurheartj/ehr104",
+    "access": "not-readable",
+    "reuse": "unknown",
+    "note": "Research paper (41 patients) that angeli-cardiac-masses-2024 cites (ref. 21) for CMR not being indicated for lesions <1 cm. Not open access (not in PMC, checked on Europe PMC 2026-11-29); its abstract says nothing about size. The owner is asked for a copy."
+  },
+  {
+    "id": "kim-lge-viability-2000",
+    "title": "The Use of Contrast-Enhanced Magnetic Resonance Imaging to Identify Reversible Myocardial Dysfunction",
+    "citation": "Kim RJ, Wu E, Rafael A, et al. The use of contrast-enhanced magnetic resonance imaging to identify reversible myocardial dysfunction. N Engl J Med. 2000;343(20):1445-1453. doi:10.1056/NEJM200011163432003",
+    "version": "2000",
+    "year": 2000,
+    "url": "https://doi.org/10.1056/NEJM200011163432003",
+    "access": "not-readable",
+    "reuse": "unknown",
+    "note": "Research paper (50 patients); the usual primary source of the 50% LGE transmurality cut-off on the stress perfusion page (not cited by the page). nejm.org answered 403 to an automated download on 2026-11-29 and the paper is not in PMC; the owner is asked for a copy. Its abstract is kim-lge-viability-2000-abstract."
+  },
+  {
+    "id": "kim-lge-viability-2000-abstract",
+    "title": "Europe PMC abstract: The use of contrast-enhanced magnetic resonance imaging to identify reversible myocardial dysfunction",
+    "citation": "Kim RJ, Wu E, Rafael A, et al. N Engl J Med. 2000;343(20):1445-1453. doi:10.1056/NEJM200011163432003. Abstract, PMID 11078769.",
+    "version": "2000 (abstract only)",
+    "year": 2000,
+    "url": "https://europepmc.org/abstract/MED/11078769",
+    "access": "open",
+    "reuse": "unknown",
+    "note": "The authors' abstract, fetched from the Europe PMC REST API on 2026-11-29 and saved as audit-sources/kim-lge-viability-2000-abstract.txt. Verifies only what it states (progressive fall in recovery with transmurality; 78% of segments without LGE improved, 1 of 58 with >75%); it gives no 50% cut-off. No licence line."
+  },
+  {
+    "id": "cerqueira-segmentation-2002",
+    "title": "Standardized Myocardial Segmentation and Nomenclature for Tomographic Imaging of the Heart: A Statement for Healthcare Professionals From the Cardiac Imaging Committee of the Council on Clinical Cardiology of the American Heart Association",
+    "citation": "Cerqueira MD, Weissman NJ, Dilsizian V, et al. Standardized myocardial segmentation and nomenclature for tomographic imaging of the heart. Circulation. 2002;105(4):539-542. doi:10.1161/hc0402.102975",
+    "version": "2002",
+    "year": 2002,
+    "url": "https://doi.org/10.1161/hc0402.102975",
+    "access": "not-readable",
+    "reuse": "unknown",
+    "note": "AHA scientific statement: the 17-segment model and its coronary territory assignment, cited by scmr-postprocessing-2020 (ref. 7) and chiribiri-quant-perfusion-2025 (ref. 135). ahajournals.org answered 403 to an automated download on 2026-11-29; not in PMC (also published in J Nucl Cardiol 2002 and Int J Cardiovasc Imaging 2002). The owner is asked for a copy."
+  },
+  {
+    "id": "acc-aha-achd-2025",
+    "title": "2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease",
+    "citation": "2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432)",
+    "version": "2025 (published 2026; replaces the 2018 AHA/ACC ACHD guideline, doi:10.1161/CIR.0000000000000603)",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.jacc.2025.09.006",
+    "access": "not-readable",
+    "reuse": "unknown",
+    "note": "The ACC/AHA lead for adult congenital heart disease under the owner's ruling. OpenAlex lists it as open access (CC BY) at the DOI, but jacc.org and ahajournals.org answered 403 bot checks on 2026-11-29 (not circumvented); the 2018 guideline is on the same sites. The owner is asked for a copy. Needed for its shunt-closure Qp:Qs threshold (whether >=1.5 or >1.5) and for any ACHD flow criteria."
   }
 ]
