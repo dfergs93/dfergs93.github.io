@@ -21,6 +21,17 @@
     "reuse": "restate-and-link"
   },
   {
+    "id": "lung-rads-2026",
+    "title": "ACR Lung-RADS v2026: Assessment Categories",
+    "citation": "American College of Radiology Committee on Lung-RADS. Lung-RADS v2026 Assessment Categories. American College of Radiology; 2026.",
+    "version": "v2026 (PDF dated 2026-10-22; the ACR page lists it as the current release and moves v2022 to its archive)",
+    "year": 2026,
+    "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Lung-RADS",
+    "access": "open",
+    "reuse": "restate-and-link",
+    "note": "Found in batch 6 (2026-11-30). It replaces v2022 as the Lung-RADS version the lung screening page's \"differs\" note compares with (the BC Lung Screening Protocol still leads). Not yet compared with v2022 or the BC protocol: stage 3 does that. The old Lung-RADS page's notice stays accurate (it says v1.1 was replaced by v2022 in 2022, links to the ACR page, and tells readers not to use the page)."
+  },
+  {
     "id": "lung-rads-2022-summary",
     "title": "Lung-RADS v2022 Summary of Changes and Updates",
     "citation": "American College of Radiology. Lung-RADS v2022: summary of changes and updates. November 2022.",
@@ -356,7 +367,7 @@
     "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "The owner's download from acr.org (126 pages, dated April 2026), supplied 2026-11-26; it replaces all earlier editions and includes the January 2025 NSF clarification. Its version history lists two changes since 2024: the NSF chapter's GBCA groups (2025: gadopiclenol provisional, Group II*, treated as Group II or III by local practice) and the contrast media warming chapter (2026). A sentence-by-sentence comparison with the 2024 edition found no other change of content in the chapters the contrast page uses (layout and typographic differences only)."
+    "note": "The owner's download from acr.org (126 pages, dated April 2026), supplied 2026-11-26; it replaces all earlier editions and includes the January 2025 NSF clarification. Its version history lists two changes since 2024: the NSF chapter's GBCA groups (2025: gadopiclenol provisional, Group II*, treated as Group II or III by local practice) and the contrast media warming chapter (2026). A sentence-by-sentence comparison with the 2024 edition found no other change of content in the chapters the contrast page uses (layout and typographic differences only). Re-issued on acr.org on 2026-11-18 (117 pages; copy fetched 2026-11-30): its version history adds a 2026 evidence-based update of the kidney chapter, renamed Post-Contrast Acute Kidney Injury and Contrast-Induced Nephropathy in Adults, which bears only on the ACR \"differs\" note, since CAR 2022 leads contrast-associated AKI. Its adult reaction table (still \"Last updated: October 2020\") was compared word by word with the April copy: unchanged apart from layout and page numbers, so the corrected doses on the old contrast page stand."
   },
   {
     "id": "bi-rads-2013",

@@ -13,7 +13,10 @@ The owner is the clinical authority on every content change.
 - `batch-N.json`: the findings of one batch, with the owner's rulings once made.
   `batch-N.md` is generated from it for reading on GitHub.
 - `batch-N/cases/`: the test cases run through the old calculators, and their results.
-- `gaps.json` (`gaps.md`): what the site lacks, with each topic's lead source and priority.
+- `gaps.json` (`gaps.md`): what the site lacks, with each topic's lead source, whether CAR has
+  guidance, a proposed priority with its reason, and the owner's priority once ruled.
+  `gaps.rulings.json` holds the owner's answers to the gap list's questions.
+- `car-guidance.md`: everything CAR has published, which the gap list's CAR column answers from.
 - `review/`: the review page's source and the data it shows the owner.
 
 `batch-N.rulings.json` holds the owner's rulings: batch 1's as saved on the review page,
@@ -81,13 +84,44 @@ front page's Bernoulli module, run in code (`"mode": "module"`).
 Before the owner sees a batch, an independent reviewer re-checks against the sources
 every finding other than *correct*, and every threshold marked *correct*.
 
+## The gap list
+
+A gap is something the site lacks: a topic the owner raised, an empty placeholder page on the old
+guidelines site, or a candidate found while auditing a page.
+
+**The lead.** Each gap names its lead document by the rules below:
+- `leadSource`, when it is in `sources.json` and was read;
+- otherwise `leadUrl` (a DOI link where there is one), confirmed on Crossref or on the
+  publisher's page.
+
+Naming a lead does not verify content: stage 3 reads it before writing. Where a lead names two
+documents, the link (and the Crossref check) is the first one's. `car` says whether a CAR
+document covers the topic (`car-guidance.md`).
+
+**Priorities.** Each gap carries a proposed priority with its reason. The owner rules on the
+questions, and the rest are kept as proposed, as for findings:
+- **now:** stage 3's first round of new writing. A gap that is a section of an existing page is
+  written with that page's rebuild.
+- **soon:** the next round.
+- **later:** when time allows.
+- **no:** not written as a gap. Either it is already covered (a kept finding's fix writes it in,
+  named in the reason), or it is merged into another gap's page (named), a source to read, a
+  local value, or outside the site's scope.
+
+The unit tests check that a named lead has a source or a link, that a gap to be written has a
+lead, that a proposal comes with a CAR answer, and, once `gaps.rulings.json` exists, that every
+gap has a priority and every question the owner's answer. `gaps.md` marks the priorities the
+owner set with "(owner)".
+
 ## Which guideline leads
 
 The lead guideline comes first and carries the main tables; other bodies get short notes
-of where they differ. Pancreatic cysts: Kyoto. Obstetric ultrasound: Perinatal Services
-BC. Otherwise CAR wherever CAR has published guidance; where it hasn't, the established
-system (Fleischner; the ACR's LI-RADS, PI-RADS, BI-RADS, TI-RADS, Lung-RADS, O-RADS).
-Judgement calls go to the owner.
+of where they differ. Pancreatic cysts: Kyoto (for IPMN; CAR 2021 for other cysts).
+Obstetric ultrasound: Perinatal Services BC. Otherwise CAR wherever CAR has published
+guidance; where it hasn't, the established system (Fleischner; the ACR's LI-RADS, PI-RADS,
+BI-RADS, TI-RADS, Lung-RADS, O-RADS); where neither covers a topic, the North American or
+Canadian document, with the European one as the "differs" note (batch 6, the owner's agreement
+with the recommendation). Judgement calls go to the owner.
 
 The owner's lead rulings so far (batch 1, 2026-11-25):
 - Lung cancer screening: the BC Lung Screening Protocol (v2.0, January 2026) leads;
@@ -216,3 +250,29 @@ Batch 5 (2026-11-30):
   down now (B5-cardiac-site-01).
 - A segmental-template default that states, unbracketed, a finding the lead uses for a
   decision is marked management: copied reports carry it unedited.
+
+Batch 6, the gap list (2026-11-30):
+- The owner answered the gap list's questions with "Agree w recommended no aml rule and
+  LIRADS can add US surveillance but not CEUS.", taken as accepting the recommendations it did
+  not name (`gaps.rulings.json`). The other 120 gaps keep their proposed priorities: now 45,
+  soon 40, later 20, no 22 of 127. CAR guidance covers 64.
+- Where neither CAR nor an ACR system covers a topic, the North American or Canadian document
+  leads and the European one goes under "Other guidelines differ", as for ACC/AHA over ESC:
+  SOGC 2024 for the endometrium, SAR for rectal MRI staging, HRS 2019 for ARVC.
+- Breast screening: the BC Cancer screening program leads, as for lung screening, and CAR's
+  breast referral guideline differs.
+- Pancreatic cysts: Kyoto leads for IPMN, and CAR 2021 applies to cysts not presumed to be
+  IPMN, on one page.
+- Renal angiomyolipoma under 4 cm: no local rule; the page states CAR 2019's wording.
+- LI-RADS may add US surveillance (v2024). CEUS LI-RADS is out of scope.
+- Obstetric ultrasound: Perinatal Services BC leads, but its guidance hub refuses automated
+  reading, so the gap links the hub until the owner names the document.
+- Lead calls made by the auditor, each with its reason in the gap, open to the owner: congenital
+  "which test" follows the CAR/CSTR 2024 cardiac CT guideline (CAR's document covers it);
+  PI-QUAL stays CAR-led, with PI-QUAL v2 (2024) noted as newer; TAVR valve sizing is "no", as
+  device sizing was ruled for LAAO (B3-laao-ct-13); the EASL-ERN 2023 liver document leads
+  Fontan liver surveillance method and nodule reading (a dedicated document leads its criteria,
+  batch 4), under ACC/AHA 2025's yearly interval.
+- Lung-RADS v2026 (ACR, October 2026) replaces v2022 as lung screening's "differs" note
+  (`lung-rads-2026`). The ACR contrast manual's 2026-11-18 re-issue changed the CI-AKI chapter
+  only, so the contrast page's corrected doses stand (`acr-contrast-2026`).

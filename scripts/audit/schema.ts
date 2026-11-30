@@ -101,6 +101,8 @@ const batchShellSchema = z.strictObject({
   usability: z.array(usabilitySchema).default([]),
 });
 
+const PRIORITY = z.enum(['now', 'soon', 'later', 'no']);
+
 const gapSchema = z.strictObject({
   id: slug,
   topic: text,
@@ -110,7 +112,14 @@ const gapSchema = z.strictObject({
   car: z.enum(['yes', 'no', 'unknown']),
   today: text,
   home: text,
-  priority: z.enum(['now', 'soon', 'later', 'no']).optional(),
+  /** The lead's entry in sources.json, once it has been read. */
+  leadSource: slug.optional(),
+  /** Where the lead is published (a DOI link where there is one), until it is read in stage 3. */
+  leadUrl: z.url({ protocol: /^https$/ }).optional(),
+  /** My proposal; the owner rules on the questions and the rest are kept (as for findings). */
+  proposed: z.strictObject({ priority: PRIORITY, why: text }).optional(),
+  question: text.optional(),
+  priority: PRIORITY.optional(),
 });
 
 export type Source = z.infer<typeof sourceSchema>;
@@ -166,6 +175,26 @@ export function parseGaps(raw: unknown): Gap[] {
   const gaps = parseList(raw, gapSchema, 'gap', problems);
   if (problems.length) fail('gaps.json', problems);
   return gaps;
+}
+
+/**
+ * The gap list's rules beyond its shape: a named lead points at its document (read, in
+ * sources.json, or not yet read, by link), a gap to be written has a lead, and a proposal
+ * comes with a CAR answer.
+ */
+export function gapProblems(gaps: Gap[], sources: Source[]): string[] {
+  const known = new Map(sources.map((s) => [s.id, s]));
+  const problems: string[] = [];
+  for (const g of gaps) {
+    const read = g.leadSource ? known.get(g.leadSource) : undefined;
+    if (g.leadSource && !read) problems.push(`${g.id}: leadSource ${g.leadSource} is not in sources.json`);
+    if (read?.access === 'not-readable') problems.push(`${g.id}: leadSource ${g.leadSource} was not readable: give its leadUrl`);
+    if (g.leadSource && g.leadUrl) problems.push(`${g.id}: give leadSource (read) or leadUrl (not yet read), not both`);
+    if (g.lead !== 'to find' && !g.leadSource && !g.leadUrl) problems.push(`${g.id}: lead "${g.lead}" needs leadSource or leadUrl`);
+    if (g.priority && g.priority !== 'no' && g.lead === 'to find') problems.push(`${g.id}: priority ${g.priority} needs a lead`);
+    if (g.proposed && g.car === 'unknown') problems.push(`${g.id}: answer car yes or no before proposing a priority`);
+  }
+  return problems;
 }
 
 /** The audit's rules for one finding, given the batch's other ids and the sources. */
