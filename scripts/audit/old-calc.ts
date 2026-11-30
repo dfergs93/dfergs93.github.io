@@ -90,13 +90,19 @@ export function parseCaseFile(raw: unknown): CaseFile {
   return file;
 }
 
+export type OutputTarget = { id?: string; selector?: string; global?: string; attr?: string };
+
 /**
- * A type-mode output: an element id, read as its value or text, or `id@attribute` to read one
- * of its attributes instead (a page that shows severity only by a colour class).
+ * A type-mode output: an element id, or a CSS selector for an element with none, read as its
+ * value or text; `…@attribute` reads one of its attributes instead (a page that shows severity
+ * only by a colour class); `window.<name>` reads a page variable (text kept for a Copy button).
  */
-export function outputTarget(spec: string): { id: string; attr?: string } {
+export function outputTarget(spec: string): OutputTarget {
+  if (spec.startsWith('window.')) return { global: spec.slice('window.'.length) };
   const at = spec.lastIndexOf('@');
-  return at > 0 ? { id: spec.slice(0, at), attr: spec.slice(at + 1) } : { id: spec };
+  const base = at > 0 ? spec.slice(0, at) : spec;
+  const where = /^[A-Za-z][\w-]*$/.test(base) ? { id: base } : { selector: base };
+  return at > 0 ? { ...where, attr: spec.slice(at + 1) } : where;
 }
 
 /** Runs one case through a front-page module's `compute`, as the quick view would. */
@@ -254,16 +260,20 @@ async function run(path: string, force: boolean): Promise<void> {
         const outputs = Object.entries(file.outputs).map(([name, spec]) => [name, outputTarget(spec)] as const);
         const seen: Observed = await page.evaluate(
           ({ fields, outputs, asked }) => {
-            const read = (id: string, attr?: string) => {
-              const el = document.getElementById(id);
+            const read = (target: { id?: string; selector?: string; global?: string; attr?: string }) => {
+              if (target.global) {
+                const v = (window as unknown as Record<string, unknown>)[target.global];
+                return v == null ? '' : String(v).trim();
+              }
+              const el = target.id ? document.getElementById(target.id) : document.querySelector(target.selector!);
               if (!el) return '';
-              if (attr) return el.getAttribute(attr) ?? '';
+              if (target.attr) return el.getAttribute(target.attr) ?? '';
               return el instanceof HTMLInputElement || el instanceof HTMLSelectElement ? el.value : (el as HTMLElement).innerText.trim();
             };
             const values: Record<string, string> = {};
-            for (const name of asked) values[name] = read(fields[name]!);
+            for (const name of asked) values[name] = read({ id: fields[name]! });
             const specifics: Record<string, string> = {};
-            for (const [name, target] of outputs) specifics[name] = read(target.id, target.attr);
+            for (const [name, target] of outputs) specifics[name] = read(target);
             const shown = Object.entries(specifics).filter(([name, v]) => v && !asked.includes(name));
             return { values, recommendation: shown.map(([name, v]) => `${name}: ${v}`).join('; '), specifics };
           },

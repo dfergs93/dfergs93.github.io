@@ -186,6 +186,16 @@ describe('outputTarget', () => {
     expect(outputTarget('flow-qpqs')).toEqual({ id: 'flow-qpqs' });
     expect(outputTarget('ar-row@class')).toEqual({ id: 'ar-row', attr: 'class' });
   });
+
+  // Its coloured rows have no ids, and its Copy-to-Report text is a page variable (batch 4).
+  it('reads an element by CSS selector, and a page variable with window.<name>', () => {
+    expect(outputTarget('#flow-std-result .flow-result-line:nth-child(3)@class')).toEqual({
+      selector: '#flow-std-result .flow-result-line:nth-child(3)',
+      attr: 'class',
+    });
+    expect(outputTarget('.regurg-result-item')).toEqual({ selector: '.regurg-result-item' });
+    expect(outputTarget('window.standardFlowReport')).toEqual({ global: 'standardFlowReport' });
+  });
 });
 
 describe('runModuleCase', () => {
