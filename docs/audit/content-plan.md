@@ -42,7 +42,7 @@ Every page's Sources section also follows: B2-guidelines-site-01, B2-guidelines-
 | Breast | 3 |
 | Vascular | 2 |
 | Oncology | 2 |
-| Contrast | 7 |
+| Contrast | 1 |
 
 ## Round 1
 
@@ -243,74 +243,17 @@ Area: Vascular · Lead: SRU 2018 consensus on lower extremity DVT · Front-page 
 
 ### 1d · Contrast
 
-#### Contrast reactions · `/guidelines/contrast-safety/`
+#### Contrast safety · `/guidelines/contrast-safety/`
 
-Area: Contrast · Lead: ACR Manual on Contrast Media 2026 (treatment) · Front-page ids: contrast-safety · Replaces 1 old page
-
-| Section | Written from |
-|---|---|
-| Applies to | B2-contrast-safety-01; → /guidelines/prior-contrast-reaction/#management; → /guidelines/contrast-aki/#management; → /guidelines/gadolinium/#management; → /guidelines/contrast-extravasation/#management; → /guidelines/contrast-pregnancy/#management; → /guidelines/contrast-thyroid/#management; The old Contrast safety page's id and address land here, so this section points to the other six contrast pages. |
-| Categories | **M** B2-contrast-safety-02, B2-contrast-safety-04, B2-contrast-safety-05 |
-| Management | **M** B2-contrast-safety-03, **M** B2-contrast-safety-06, **M** B2-contrast-safety-07, **M** B2-contrast-safety-09, B2-contrast-safety-08, B2-contrast-safety-10, B2-contrast-safety-35, B2-contrast-safety-38, B2-contrast-safety-39; delayed-and-severe-reactions-premedication-aller (soon), other-acute-reactions-in-acr-table-3-and-childre (now), fasting-before-intravascular-contrast (soon) |
-| Sources | the page's sources, with its sign-off date |
-
-#### Prior contrast reaction · `/guidelines/prior-contrast-reaction/`
-
-Area: Contrast · Lead: CAR/CSACI 2025 hypersensitivity guidance · Front-page ids: prior-contrast-reaction · New address · Linked from contrast-safety
+Area: Contrast · Lead: Per topic: CAR/CSACI 2025 (hypersensitivity, premedication), CAR 2022 (CA-AKI, metformin), CAR 2018/2019 (gadolinium), ACR Manual 2026 (reaction treatment, extravasation, pregnancy, breast-feeding, thyroid) · Front-page ids: contrast-safety · Replaces 1 old page
 
 | Section | Written from |
 |---|---|
-| Applies to | **M** B2-contrast-safety-12 |
-| Management | **M** B3-cardiac-ct-ccta-19; contrast-switching-after-a-hypersensitivity-reac (now), prior-reaction-to-an-unknown-iodinated-agent (now) |
+| Applies to | **M** B2-contrast-safety-12, B2-contrast-safety-01 |
+| Categories | **M** B2-contrast-safety-02, **M** B2-contrast-safety-24, B2-contrast-safety-04, B2-contrast-safety-05 |
+| Management | **M** B2-contrast-safety-03, **M** B2-contrast-safety-06, **M** B2-contrast-safety-07, **M** B2-contrast-safety-09, **M** B2-contrast-safety-17, **M** B2-contrast-safety-18, **M** B2-contrast-safety-19, **M** B2-contrast-safety-20, **M** B2-contrast-safety-22, **M** B2-contrast-safety-23, **M** B2-contrast-safety-25, **M** B2-contrast-safety-28, **M** B2-contrast-safety-30, **M** B2-contrast-safety-32, **M** B2-contrast-safety-33, **M** B2-contrast-safety-36, **M** B2-contrast-safety-37, **M** B3-cardiac-ct-ccta-18, **M** B3-cardiac-ct-ccta-19, **M** B4-cmr-protocols-index-07, B2-contrast-safety-08, B2-contrast-safety-10, B2-contrast-safety-16, B2-contrast-safety-21, B2-contrast-safety-26, B2-contrast-safety-27, B2-contrast-safety-29, B2-contrast-safety-31, B2-contrast-safety-35, B2-contrast-safety-38, B2-contrast-safety-39; contrast-switching-after-a-hypersensitivity-reac (now), prior-reaction-to-an-unknown-iodinated-agent (now), delayed-and-severe-reactions-premedication-aller (soon), other-acute-reactions-in-acr-table-3-and-childre (now), fasting-before-intravascular-contrast (soon), ca-aki-screening-repeat-contrast-and-follow-up-c (now); In parts, one per topic, each under its own lead: acute reactions; prior reaction, premedication and fasting; CA-AKI and metformin; gadolinium in kidney disease; extravasation; pregnancy and breast-feeding; the thyroid. |
 | Other guidelines differ | **M** B2-contrast-safety-11, **M** B2-contrast-safety-13, **M** B2-contrast-safety-14, **M** B2-contrast-safety-15 |
-| Background | B2-contrast-safety-34 |
-| Sources | the page's sources, with its sign-off date |
-
-#### Contrast-associated AKI and metformin · `/guidelines/contrast-aki/`
-
-Area: Contrast · Lead: CAR 2022 contrast-associated AKI guidance · Front-page ids: contrast-aki · New address · Linked from contrast-safety
-
-| Section | Written from |
-|---|---|
-| Management | **M** B2-contrast-safety-17, **M** B2-contrast-safety-18, **M** B2-contrast-safety-19, **M** B2-contrast-safety-20, **M** B2-contrast-safety-22, **M** B2-contrast-safety-23, **M** B2-contrast-safety-37, B2-contrast-safety-16, B2-contrast-safety-21; ca-aki-screening-repeat-contrast-and-follow-up-c (now) |
-| Sources | the page's sources, with its sign-off date |
-
-#### Gadolinium in kidney disease · `/guidelines/gadolinium/`
-
-Area: Contrast · Lead: CAR 2018/2019 gadolinium guidance · Front-page ids: gadolinium · New address · Linked from contrast-safety
-
-| Section | Written from |
-|---|---|
-| Categories | **M** B2-contrast-safety-24 |
-| Management | **M** B2-contrast-safety-25, **M** B2-contrast-safety-36, **M** B4-cmr-protocols-index-07 |
-| Background | gadolinium-retention-and-gbca-hypersensitivity (later) |
-| Sources | the page's sources, with its sign-off date |
-
-#### Contrast extravasation · `/guidelines/contrast-extravasation/`
-
-Area: Contrast · Lead: ACR Manual on Contrast Media 2026 · Front-page ids: contrast-extravasation · New address · Linked from contrast-safety
-
-| Section | Written from |
-|---|---|
-| Management | **M** B2-contrast-safety-30, **M** B3-cardiac-ct-ccta-18, B2-contrast-safety-31 |
-| Sources | the page's sources, with its sign-off date |
-
-#### Contrast in pregnancy and breast-feeding · `/guidelines/contrast-pregnancy/`
-
-Area: Contrast · Lead: ACR Manual on Contrast Media 2026 · Front-page ids: contrast-pregnancy · New address · Linked from contrast-safety
-
-| Section | Written from |
-|---|---|
-| Management | **M** B2-contrast-safety-28, B2-contrast-safety-26, B2-contrast-safety-27, B2-contrast-safety-29 |
-| Sources | the page's sources, with its sign-off date |
-
-#### Iodinated contrast and the thyroid · `/guidelines/contrast-thyroid/`
-
-Area: Contrast · Lead: ACR Manual on Contrast Media 2026 · Front-page ids: contrast-thyroid · New address · Linked from contrast-safety
-
-| Section | Written from |
-|---|---|
-| Management | **M** B2-contrast-safety-32, **M** B2-contrast-safety-33 |
+| Background | B2-contrast-safety-34; gadolinium-retention-and-gbca-hypersensitivity (later) |
 | Sources | the page's sources, with its sign-off date |
 
 ### 1e · Cardiac CT and valves
@@ -823,7 +766,7 @@ Area: MSK · Lead: CAR 2023 incidental MSK findings · Front-page ids: msk-incid
 
 ## Round 3
 
-Also in this round, on pages written earlier: li-rads (us-and-ceus-li-rads); pi-rads (prostate-mri-after-treatment-suspected-local-rec); bi-rads (contrast-enhanced-mammography-cem); gadolinium (gadolinium-retention-and-gbca-hypersensitivity); tmvr-ct (transapical-access-planning-for-tmvr); valve-grading (rvsp-from-the-tricuspid-regurgitant-jet, tricuspid-stenosis-grading); cardiac-mri-sequences (paediatric-cmr-reference-values, feature-tracking-strain-reference-values); cmr-stress-perfusion (quantitative-perfusion-mbf-and-mpr); flow-4d (lesion-specific-shunt-calculator-pda-avsd-mapcas-single-vent); ecv (synthetic-ecv-hematocrit-estimated-from-blood-pool-t1); dorv (complex-dorv-anatomy); coarctation (pseudocoarctation); ct-after-transcatheter-valves (follow-up-after-tmvr, post-ttvr-ct-device-position-leaflet-thi).
+Also in this round, on pages written earlier: li-rads (us-and-ceus-li-rads); pi-rads (prostate-mri-after-treatment-suspected-local-rec); bi-rads (contrast-enhanced-mammography-cem); contrast-safety (gadolinium-retention-and-gbca-hypersensitivity); tmvr-ct (transapical-access-planning-for-tmvr); valve-grading (rvsp-from-the-tricuspid-regurgitant-jet, tricuspid-stenosis-grading); cardiac-mri-sequences (paediatric-cmr-reference-values, feature-tracking-strain-reference-values); cmr-stress-perfusion (quantitative-perfusion-mbf-and-mpr); flow-4d (lesion-specific-shunt-calculator-pda-avsd-mapcas-single-vent); ecv (synthetic-ecv-hematocrit-estimated-from-blood-pool-t1); dorv (complex-dorv-anatomy); coarctation (pseudocoarctation); ct-after-transcatheter-valves (follow-up-after-tmvr, post-ttvr-ct-device-position-leaflet-thi).
 
 ### 3a · Later
 
@@ -890,13 +833,7 @@ Findings recorded as not carried into any page: B1-lung-rads-39, B1-guidelines-s
 | obstetric-ultrasound | Obstetric ultrasound findings | /guidelines/obstetric-ultrasound/ | new |
 | soft-tissue-us | Superficial soft-tissue lesions on ultrasound | /guidelines/soft-tissue-us/ | new |
 | venous-thrombosis | Venous thrombosis: DVT and superficial vein thrombosis | /guidelines/venous-thrombosis/ | new |
-| contrast-safety | Contrast reactions | /guidelines/contrast-safety/ | current, retitled from "Contrast safety" |
-| prior-contrast-reaction | Prior contrast reaction | /guidelines/prior-contrast-reaction/ | new |
-| contrast-aki | Contrast-associated AKI and metformin | /guidelines/contrast-aki/ | new |
-| gadolinium | Gadolinium in kidney disease | /guidelines/gadolinium/ | new |
-| contrast-extravasation | Contrast extravasation | /guidelines/contrast-extravasation/ | new |
-| contrast-pregnancy | Contrast in pregnancy and breast-feeding | /guidelines/contrast-pregnancy/ | new |
-| contrast-thyroid | Iodinated contrast and the thyroid | /guidelines/contrast-thyroid/ | new |
+| contrast-safety | Contrast safety | /guidelines/contrast-safety/ | current |
 | cardiac-ct-ccta | Coronary CT angiography | /cardiac/cardiac-ct-ccta/ | current, retitled from "Coronary CT angiography and CAD-RADS" |
 | tavr-ct | TAVR planning CT | /cardiac/tavr-ct/ | current |
 | tmvr-ct | TMVR planning CT | /cardiac/tmvr-ct/ | current |

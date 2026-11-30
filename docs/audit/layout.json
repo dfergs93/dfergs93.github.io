@@ -637,9 +637,9 @@
     },
     {
       "id": "contrast-safety",
-      "title": "Contrast reactions",
+      "title": "Contrast safety",
       "area": "contrast",
-      "lead": "ACR Manual on Contrast Media 2026 (treatment)",
+      "lead": "Per topic: CAR/CSACI 2025 (hypersensitivity, premedication), CAR 2022 (CA-AKI, metformin), CAR 2018/2019 (gadolinium), ACR Manual 2026 (reaction treatment, extravasation, pregnancy, breast-feeding, thyroid)",
       "registry": [
         "contrast-safety"
       ],
@@ -647,181 +647,32 @@
         "https://dfergs93.github.io/guidelines_manager/contrast/contrast_safety/"
       ],
       "homes": [
+        "Contrast safety",
         "Contrast reactions",
-        "Contrast safety"
-      ],
-      "sections": [
-        {
-          "id": "applies-to",
-          "linksTo": [
-            "prior-contrast-reaction#management",
-            "contrast-aki#management",
-            "gadolinium#management",
-            "contrast-extravasation#management",
-            "contrast-pregnancy#management",
-            "contrast-thyroid#management"
-          ],
-          "note": "The old Contrast safety page's id and address land here, so this section points to the other six contrast pages."
-        },
-        {
-          "id": "categories"
-        },
-        {
-          "id": "management"
-        },
-        {
-          "id": "sources"
-        }
-      ],
-      "round": 1,
-      "batch": "1d · Contrast"
-    },
-    {
-      "id": "prior-contrast-reaction",
-      "title": "Prior contrast reaction",
-      "area": "contrast",
-      "lead": "CAR/CSACI 2025 hypersensitivity guidance",
-      "registry": [
-        "prior-contrast-reaction"
-      ],
-      "replaces": [],
-      "homes": [
-        "Prior contrast reaction"
+        "Prior contrast reaction",
+        "Contrast-associated AKI",
+        "Metformin and iodinated contrast",
+        "Gadolinium in kidney disease",
+        "Contrast extravasation",
+        "Contrast in pregnancy and breast-feeding",
+        "Iodinated contrast and the thyroid"
       ],
       "sections": [
         {
           "id": "applies-to"
         },
         {
-          "id": "management"
+          "id": "categories"
+        },
+        {
+          "id": "management",
+          "note": "In parts, one per topic, each under its own lead: acute reactions; prior reaction, premedication and fasting; CA-AKI and metformin; gadolinium in kidney disease; extravasation; pregnancy and breast-feeding; the thyroid."
         },
         {
           "id": "differs"
         },
         {
           "id": "background"
-        },
-        {
-          "id": "sources"
-        }
-      ],
-      "round": 1,
-      "batch": "1d · Contrast"
-    },
-    {
-      "id": "contrast-aki",
-      "title": "Contrast-associated AKI and metformin",
-      "area": "contrast",
-      "lead": "CAR 2022 contrast-associated AKI guidance",
-      "registry": [
-        "contrast-aki"
-      ],
-      "replaces": [],
-      "homes": [
-        "Contrast-associated AKI",
-        "Metformin and iodinated contrast"
-      ],
-      "sections": [
-        {
-          "id": "management"
-        },
-        {
-          "id": "sources"
-        }
-      ],
-      "round": 1,
-      "batch": "1d · Contrast"
-    },
-    {
-      "id": "gadolinium",
-      "title": "Gadolinium in kidney disease",
-      "area": "contrast",
-      "lead": "CAR 2018/2019 gadolinium guidance",
-      "registry": [
-        "gadolinium"
-      ],
-      "replaces": [],
-      "homes": [
-        "Gadolinium in kidney disease"
-      ],
-      "sections": [
-        {
-          "id": "categories"
-        },
-        {
-          "id": "management"
-        },
-        {
-          "id": "background"
-        },
-        {
-          "id": "sources"
-        }
-      ],
-      "round": 1,
-      "batch": "1d · Contrast"
-    },
-    {
-      "id": "contrast-extravasation",
-      "title": "Contrast extravasation",
-      "area": "contrast",
-      "lead": "ACR Manual on Contrast Media 2026",
-      "registry": [
-        "contrast-extravasation"
-      ],
-      "replaces": [],
-      "homes": [
-        "Contrast extravasation"
-      ],
-      "sections": [
-        {
-          "id": "management"
-        },
-        {
-          "id": "sources"
-        }
-      ],
-      "round": 1,
-      "batch": "1d · Contrast"
-    },
-    {
-      "id": "contrast-pregnancy",
-      "title": "Contrast in pregnancy and breast-feeding",
-      "area": "contrast",
-      "lead": "ACR Manual on Contrast Media 2026",
-      "registry": [
-        "contrast-pregnancy"
-      ],
-      "replaces": [],
-      "homes": [
-        "Contrast in pregnancy and breast-feeding"
-      ],
-      "sections": [
-        {
-          "id": "management"
-        },
-        {
-          "id": "sources"
-        }
-      ],
-      "round": 1,
-      "batch": "1d · Contrast"
-    },
-    {
-      "id": "contrast-thyroid",
-      "title": "Iodinated contrast and the thyroid",
-      "area": "contrast",
-      "lead": "ACR Manual on Contrast Media 2026",
-      "registry": [
-        "contrast-thyroid"
-      ],
-      "replaces": [],
-      "homes": [
-        "Iodinated contrast and the thyroid"
-      ],
-      "sections": [
-        {
-          "id": "management"
         },
         {
           "id": "sources"
@@ -2465,13 +2316,13 @@
     "prostate-mri-image-quality-pi-qual": "pi-rads#technique",
     "incidental-thyroid-nodules-on-ct-mri-and-pet-ct": "ti-rads#management",
     "thyroid-nodules-in-children-and-adolescents": "thyroid-nodules-children#management",
-    "contrast-switching-after-a-hypersensitivity-reac": "prior-contrast-reaction#management",
-    "prior-reaction-to-an-unknown-iodinated-agent": "prior-contrast-reaction#management",
+    "contrast-switching-after-a-hypersensitivity-reac": "contrast-safety#management",
+    "prior-reaction-to-an-unknown-iodinated-agent": "contrast-safety#management",
     "delayed-and-severe-reactions-premedication-aller": "contrast-safety#management",
     "other-acute-reactions-in-acr-table-3-and-childre": "contrast-safety#management",
     "fasting-before-intravascular-contrast": "contrast-safety#management",
-    "ca-aki-screening-repeat-contrast-and-follow-up-c": "contrast-aki#management",
-    "gadolinium-retention-and-gbca-hypersensitivity": "gadolinium#background",
+    "ca-aki-screening-repeat-contrast-and-follow-up-c": "contrast-safety#management",
+    "gadolinium-retention-and-gbca-hypersensitivity": "contrast-safety#background",
     "contrast-enhanced-mammography-cem": "bi-rads#technique",
     "breast-screening-risk-density": "breast-screening#management",
     "cad-rads-2-0-for-acute-chest-pain-table": "cardiac-ct-ccta#management",

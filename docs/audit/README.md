@@ -321,6 +321,11 @@ main shared pages:
 - CT after transcatheter valve replacement (HALT and leaflet motion, for TAVR, TMVR and TTVR);
 - the TOF, switch and Fontan criteria, which DORV links to for each repair type.
 
+Contrast is one page, "Contrast safety" (the owner's ruling, below). Its Management section comes
+in parts, one per topic, each under its own lead: acute reactions; prior reaction, premedication
+and fasting; CA-AKI and metformin; gadolinium in kidney disease; extravasation; pregnancy and
+breast-feeding; the thyroid.
+
 A link to a page in a later round is marked with that round, and is written when that page
 exists. A gap sits at its main section. Its `home` in `gaps.json` says what else it adds and
 where (a report line, a calculator exit, a "differs" note).
@@ -345,11 +350,16 @@ gaps, each on its page. Round 2 writes the "soon" gaps and round 3 the "later" o
 sections to earlier pages where that is their home. Batches within a round are sized for one
 sitting.
 
-**My calls in the layout** (ledgered, for the owner's review):
-- Each cardiomyopathy is its own topic page, linking to the shared protocol: myocarditis, HCM,
-  amyloidosis, iron overload, ARVC, sarcoidosis.
-- Contrast becomes seven topic pages. `contrast-safety` carries "Contrast reactions" and points to
-  the other six, since its old address and favorites land there.
+**The owner's answers (in chat, 2026-11-30):** "Good template . Single page each CMO but only one
+contrast page." So:
+- the template and its order stand;
+- each cardiomyopathy is its own topic page, linking to the shared protocol: myocarditis, HCM,
+  amyloidosis and iron overload (round 1), ARVC and sarcoidosis (round 2);
+- contrast stays one page.
+
+Everything else in the layout is kept as proposed.
+
+**My calls in the layout** (ledgered, kept with the questions answered):
 - Two new areas: Obstetrics, and Vascular (DVT/SVT, thoracic aorta).
 - Post-procedure CT has its own pages.
 - The cardiac MRI overview stays one page.
