@@ -1066,7 +1066,7 @@
       },
       "ruling": {
         "decision": "keep",
-        "note": "(In chat.) Once rebuilt, the version label reads \"SCMR 2025 reference values\" (and SCMR 2020 protocols).",
+        "note": "(In chat.) Yes: once rebuilt, the version label names SCMR's 2025 reference values.",
         "date": "2026-11-30"
       }
     },
@@ -2808,7 +2808,7 @@
       "sources": [
         {
           "source": "cerqueira-segmentation-2002",
-          "location": "The AHA 17-segment model and its coronary territory assignment, the standard SCMR cites; not readable"
+          "location": "Assignment of segments to coronary arterial territories and Figure 5, p. 542: segments 1, 2, 7, 8, 13, 14 and 17 to the LAD; 3, 4, 9, 10 and 15 to the RCA \"when it is dominant\"; 5, 6, 11, 12 and 16 \"generally\" to the LCX; the apex (17) varies most; segment names p. 542, \"inferior\" recommended over \"posterior\""
         },
         {
           "source": "scmr-postprocessing-2020",
@@ -2819,13 +2819,13 @@
           "location": "Interpretation: relate maps to coronary territories with the AHA 16-segment model \"as guidance\", though \"many sectors can be attributed to more than one basic coronary artery territory\""
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "wrong",
       "management": false,
-      "fix": "Replace with the AHA 17-segment coronary assignment once Cerqueira 2002 is read, with Chiribiri's caveat that territories overlap. Drop \"Septal perforators | LAD proximal\" (a branch, not a wall) and recheck the two dominance rows.",
+      "fix": "Use Cerqueira's assignment: the LAD supplies the anterior and anteroseptal walls, the apical septum and the apex; the RCA (when dominant) the inferoseptal and inferior walls and the apical inferior segment; the LCx the anterolateral and inferolateral walls and the apical lateral segment; supply varies, most at the apex, and territories overlap (Chiribiri). \"Inferior lateral | LCx (left dominant)\" ties the LCx's own inferolateral wall to left dominance; \"Septal perforators | LAD proximal\" is a branch, not a wall, and reads as giving the whole septum to the LAD, where Cerqueira gives the inferoseptum to the RCA. Write \"inferolateral\" for \"posterolateral\".",
       "home": "Stress perfusion CMR › Reporting",
       "recheck": {
         "agrees": true,
-        "note": "No readable source assigns segments to coronary arteries: SCMR only points to the AHA 17-segment model, and the guidelines searched (AHA/ACC 2021 and 2023, ESC 2024) give no territory map. The table rests on Cerqueira 2002 alone, so it cannot be checked, including the dominance rows and \"septal perforators\". (scmr-postprocessing-2020 p. 7 (item e) and scmr-reporting-2022 refer to the AHA 17-segment model (Cerqueira 2002), which is not readable) (re-check 2026-11-29.)"
+        "note": "Late read of the owner's copy. Rows 1-3 match the AHA statement (anterior and anteroseptal = LAD; lateral = LCx; inferior and inferoseptal = RCA when it is dominant), and the pageSays quotation is faithful. Row 4 does not: the statement gives the inferolateral segments (5, 11) to the LCx as a rule, not only in left dominance, and it says nothing about left dominance at all; the dominance condition belongs to the inferior and inferoseptal segments. Row 5 (septal perforators = proximal LAD) is a vessel, not a territory, and is not in the statement; \"posterolateral\" is not the statement's name (inferolateral), and the table omits the apex (LAD, with the apical cap variable) and the statement's caveat of anatomic variability. A narrow finding: one row mis-conditioned, one row unsourced. (cerqueira-segmentation-2002, section \"Assignment of Segments to Coronary Arterial Territories\" and Figure 5 (last text page of the statement)) (late re-check 2026-11-30.)"
       },
       "ruling": {
         "decision": "keep",
@@ -2883,11 +2883,11 @@
       "sources": [
         {
           "source": "kim-lge-viability-2000",
-          "location": "Not readable: the usual primary source of the 50% transmurality cut-off"
+          "location": "Figure 4, p. 1450: contractility improved after revascularization in 256 of 329 dysfunctional segments (78%) with no hyperenhancement, 109 of 183 (60%) with 1–25%, 46 of 110 (42%) with 26–50%, 13 of 124 (10%) with 51–75% and 1 of 58 (2%) with 76–100%; p. 1450: \"predominantly viable\" defined as hyperenhancement of no more than 25% of the segment; Methods p. 1446: transmurality scored in 25% bands. The end point is segmental contractility, not outcome"
         },
         {
           "source": "kim-lge-viability-2000-abstract",
-          "location": "Results: improvement in contractility after revascularization fell progressively as LGE transmurality rose; 256 of 329 segments (78%) with no LGE improved against 1 of 58 with LGE in more than 75% of the wall. No 50% cut-off in the abstract"
+          "location": "Results: improvement fell progressively as transmurality rose (superseded by the full text)"
         },
         {
           "source": "scmr-indications-2020",
@@ -2898,21 +2898,22 @@
           "location": "p. 9, (e)(ii): transmural extent of LGE graded per segment as 0%, 1–25%, 26–50%, 51–75%, 76–100%; p. 7, (e)(ii): extent of the perfusion defect relative to scar"
         },
         {
-          "source": "aha-acc-ccd-2023",
-          "location": "e62 (PDF p. 54): STICH, CABG improved 10-year survival with LVEF ≤35%; REVIVED-BCIS2, PCI did not improve outcomes"
+          "source": "esc-ccs-2024",
+          "location": "§4.4.2, pp. 3470–3471: in STICH there were no significant interactions between viability and benefit from CABG; REVIVED-BCIS2 challenged the concept of hibernation; p. 3478: viability testing did not offer any prognostic benefit (REVIVED-BCIS2)"
         },
         {
-          "source": "esc-ccs-2024",
-          "location": "§4.4.2, pp. 3470–3471: in STICH there were no significant interactions between viability and benefit from CABG; REVIVED-BCIS2 challenged the concept of hibernation; p. 3478: REVIVED-BCIS2 \"revealed that viability testing did not offer any prognostic benefit\""
+          "source": "aha-acc-ccd-2023",
+          "location": "e62 (PDF p. 54): STICH, CABG improved 10-year survival with LVEF ≤35%; REVIVED-BCIS2, PCI did not improve outcomes"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "unsourced",
       "management": true,
-      "fix": "Say what the readable sources support: the likelihood of functional recovery falls as LGE transmurality rises (SCMR indications p. 13; Kim abstract), graded in SCMR's 25% bands; keep the 50% cut-off once Kim 2000 is read. Replace \"revascularization unlikely to help\", which no source states (in STICH and REVIVED-BCIS2 viability did not predict benefit), and report a defect that extends beyond the scar (SCMR post-processing p. 7).",
+      "fix": "Keep a 50% line, but say what it predicts: whether the segment's function recovers after revascularization, which Kim 2000 found in 42% of dysfunctional segments with 26–50% LGE, 10% with 51–75% and 2% with 76–100% (Figure 4); report transmurality in SCMR's 25% bands (Kim calls ≤25% predominantly viable). Replace \"Fixed scar — revascularization unlikely to help\" with \"function unlikely to recover in this segment\": Kim measured recovery of contraction, not benefit, and in STICH and REVIVED-BCIS2 viability did not predict who benefited from revascularization (ESC 2024). Report a defect that extends beyond the scar (SCMR post-processing p. 7).",
       "home": "Stress perfusion CMR › Reporting",
       "recheck": {
-        "agrees": true,
-        "note": "The 50% cut-off is not in any readable source. The Kim abstract states only that recovery falls progressively with transmural extent, with figures for 0% and >75%; SCMR grades LGE in 25% bands and gives no viability threshold; ESC 2024 notes the binary definition of viability is questioned. The 50% figure rests on Kim 2000 full text, which is not readable. (kim-lge-viability-2000-abstract; scmr-postprocessing-2020 p. 9 (LGE item e.ii); scmr-reporting-2022 (LGE extent)) (re-check 2026-11-29.)"
+        "agrees": false,
+        "note": "Reviewer: correct (management). Late read of the owner's copy. The 50% split agrees with Kim's own numbers: above 50% transmural, 14 of 182 dysfunctional segments (8%) improved; at 1-50%, 155 of 293 (53%) improved, so \"some viable myocardium\" is fair. Two caveats for the owner: Kim measured recovery of segmental contractility, not patient benefit, so \"revascularization unlikely to help\" is the page's extension, and Kim itself argues against a single cut-off (it discusses 25% and 75%, and calls a single-cutoff approach suboptimal); no lead guideline read (aha-acc-ccd-2023, esc-ccs-2024, SCMR 2020) states a 50% rule, SCMR only asks for the extent to be reported in the five bands, and ESC 2024 says how viability should be defined remains open. The pageSays quotation is faithful. (kim-lge-viability-2000, Results and Figure 4 (p. 1450), Discussion (pp. 1451-1452); scmr-postprocessing-2020, LGE visual assessment (transmural extent categories)) (late re-check 2026-11-30.)",
+        "resolution": "Unsourced, and management: Kim's numbers support a 50% split for recovery of segmental function (8% of segments above 50% improved, 53% at 1–50%), as the reviewer found, but the row says \"revascularization unlikely to help\", which Kim did not measure and no source read states; in STICH and REVIVED-BCIS2 viability did not predict benefit (ESC 2024). The fix keeps the split and replaces that claim, so the finding takes the claim's status."
       },
       "ruling": {
         "decision": "keep",
@@ -3068,25 +3069,25 @@
       "sources": [
         {
           "source": "angeli-cardiac-masses-2024",
-          "location": "CMR, Strengths and weaknesses: CMR \"is not indicated for evaluating valvular vegetations or small lesions (<1 cm)\" (citing its refs. 8, 9 and 21); Echocardiography, Tips and tricks: TEE is the gold standard for small (<1 cm) and highly mobile lesions (ref. 21)"
+          "location": "CMR, Strengths and weaknesses: CMR \"is not indicated for evaluating valvular vegetations or small lesions (<1 cm)\", citing its refs. 8 (the same group's 2022 review), 9 (Tyebally 2020) and 21 (Fussen 2011); a review, so the figure is traced to those"
         },
         {
           "source": "tyebally-cardiac-tumors-2020",
-          "location": "Two-dimensional transthoracic echocardiography: echo \"is also the optimal imaging modality for imaging small highly mobile masses (<1 cm) or masses arising from valves\" (no citation given for the figure)"
+          "location": "Two-dimensional transthoracic echocardiography: echo \"is also the optimal imaging modality for imaging small highly mobile masses (<1 cm) or masses arising from valves\" (a review; no citation for the figure)"
         },
         {
           "source": "fussen-cmr-masses-2011",
-          "location": "Not readable: the research paper Angeli cites (ref. 21); its abstract gives no size limit"
+          "location": "Results, p. 1554: CMR missed two small valvular lesions shown by echo, one an 8 × 8 mm fibroelastoma; Discussion, pp. 1558–1559: CMR \"faced limitations in depicting small valvular lesions\" and \"may however perform suboptimally\" for them. No size threshold"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "unsourced",
       "management": false,
-      "fix": "Both reviews give <1 cm, for small, highly mobile or valvular lesions where echo or TEE does better; reword as \"small (<1 cm) or highly mobile lesions, especially on valves, are better seen on TEE\" and keep the figure once its primary source is read.",
+      "fix": "Say it without the threshold: small, highly mobile or valvular lesions are better seen on echo or TEE, and CMR missed small valvular lesions, including an 8 mm fibroelastoma, in Fussen 2011. The \"<1 cm\" is the reviews' figure and traces to no primary data (Angeli's references are its own earlier review, Tyebally, which cites nothing for it, and Fussen, which gives no size).",
       "home": "Cardiac masses CMR › Technique",
       "recheck": {
         "agrees": false,
-        "note": "Reviewer: correct. As a teaching point it agrees with the review. No society statement gives a 1 cm limit, and the review's own references for it (8, 9, 21) were not read, so the number is taught, not verified. (angeli-cardiac-masses-2024 (review, treated as teaching), CMR \"Strengths and weaknesses\" and echocardiography \"Tips and tricks\") (re-check 2026-11-29.)",
-        "resolution": "Source not readable: the < 1 cm figure appears only in the two reviews, which by the README are traced to the paper they cite (Fussen 2011), requested from the owner."
+        "note": "Reviewer: correct. Late read of the owner's copy. Supported in substance: Fussen's CMR readers missed an 8 x 8 mm fibroelastoma and a second small valvular lesion, and the paper concludes CMR is limited for small valvular lesions. But Fussen states no 1 cm cut-off: the \"<1 cm\" figure is the Angeli review's wording (treated as a review, teaching only), which cites Fussen for it, and the evidence is about small, mobile valvular lesions, not every mass under 1 cm. Fair as a rule of thumb; more exact would be \"small (<1 cm) mobile valvular lesions can be missed; echo (TEE) is better for these\". The pageSays quotation is faithful. (fussen-cmr-masses-2011, Results (CMR-based stratification; Normal variants and non-neoplastic masses) and Discussion, Eur Heart J 2011;32:1551-1560; angeli-cardiac-masses-2024 (review), echocardiography section, citing Fussen as ref. 21) (late re-check 2026-11-30.)",
+        "resolution": "Unsourced: what the page states is the number, and 1 cm traces to no primary data. Angeli's references for it are its own earlier review, Tyebally (which cites nothing for it) and Fussen, which reports CMR missing an 8 mm valvular fibroelastoma but gives no size. The fix keeps what Fussen supports (small valvular lesions are missed) and drops the number, so the finding takes the number's status."
       },
       "ruling": {
         "decision": "keep",
@@ -4331,22 +4332,22 @@
       "says": "The Qp:Qs row turns from green ('mild') to orange ('moderate') when the ratio is above 1.5; 1.50 itself stays green. Colour only, no words on screen. Runs: the runner gave 'Qp:Qs 1.50' (6/4), row class 'highlight mild' (green), and '1.52' (6.08/4), 'highlight moderate' (orange).",
       "sources": [
         {
-          "source": "esc-achd-2020",
-          "location": "Recommendations for intervention in ASD, p. 592 (PDF p. 31), VSD p. 595 (PDF p. 34) and PDA p. 598 (PDF p. 37): 'significant LR shunt is present (Qp:Qs >1.5)'"
+          "source": "acc-aha-achd-2025",
+          "location": "Table 4, definitions (PDF p. 16): a shunt is hemodynamically significant with chamber enlargement distal to it \"and/or evidence of sustained Qp:Qs ≥1.5\"; §4.1.1 ASD, recommendations 5, 8 and 9 (PDF p. 35); §4.1.2 VSD, recommendations 8 and 9 (PDF p. 40): ≥1.5, and no benefit from closure below 1.5. The lead"
         },
         {
-          "source": "acc-aha-achd-2025",
-          "location": "Not read (bot check); the ACC/AHA lead for ACHD shunt closure"
+          "source": "esc-achd-2020",
+          "location": "Recommendations for intervention in ASD, p. 592 (PDF p. 31), VSD p. 595 (PDF p. 34) and PDA p. 598 (PDF p. 37): \"significant LR shunt is present (Qp:Qs >1.5)\" (the other guideline)"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "not-lead",
       "management": false,
-      "fix": "Keep the line above 1.5 if ACC/AHA 2025 agrees once read (ESC 2020: >1.5), and say it in words: 'significant L→R shunt (Qp:Qs >1.5)'.",
+      "fix": "Mark a significant left-to-right shunt at Qp:Qs ≥ 1.5 (ACC/AHA 2025), in words, with ESC 2020's > 1.5 under \"Other guidelines differ\": the page's edge leaves exactly 1.50 below the lead's line.",
       "home": "Shunts › Categories",
       "recheck": {
         "agrees": false,
-        "note": "Reviewer: source-not-readable (management). Quotation faithful and the behaviour is as described (code: ratio > 1.5; 1.50 stays green). It matches ESC 2020 exactly, >1.5 with 1.5 itself not significant, but ACC/AHA leads here and its 2025 guideline cannot be read, so whether the lead says >1.5 or ≥1.5 is open. Neither body calls 1.1-1.5 'mild' or >1.5 'moderate'; the change is shown by colour alone with no words. (esc-achd-2020, recommendations for intervention in ASD p. 592, VSD p. 595, PDA p. 598 and the table of new recommendations p. 571 (the non-lead body); the lead, acc-aha-achd-2025, is not readable) (re-check 2026-11-29.)",
-        "resolution": "Not management while unread: the page's > 1.5 matches ESC 2020 exactly (pp. 571, 592); whether the ACC/AHA 2025 guideline, which leads, differs is open until the owner's copy is read."
+        "note": "Reviewer: not-lead (management). Late read of the owner's copy. The code (qpqsClass: ratio > 1.5 = 'moderate', else > 1.1 = 'mild') and the runs (1.50 green, 1.52 orange) are as described: the line is drawn at strictly above 1.5, which is ESC 2020's wording. The lead, ACC/AHA 2025, puts the line at 1.5 or more throughout (and COR 3 for closure when Qp:Qs is <1.5), so a ratio of exactly 1.50 is significant by the lead but shows green here. The fix is >= 1.5, with ESC's >1.5 under \"Other guidelines differ\". Neither guideline uses the calculator's 'mild' and 'moderate' names for the two sides of the line (ACC/AHA: \"small or trivial\" versus hemodynamically significant, with chamber enlargement also counted), and the band is shown by colour alone with no words. (acc-aha-achd-2025 (lead), Table 4 definitions row \"Shunt (hemodynamically significant shunt)\", Section 4.1 shunt lesions introduction, and the ASD, VSD, AVSD and anomalous pulmonary venous connection recommendations; esc-achd-2020 (other guideline), recommendations for intervention in ASD, VSD and PDA) (late re-check 2026-11-30.)",
+        "resolution": "Not-lead, as the reviewer found: the calculator follows ESC 2020's > 1.5 where the lead, ACC/AHA 2025, says ≥ 1.5. Not management: the two differ only at exactly 1.50, inside measurement error, as for the ECV band edges (B4-ecv-05), and the calculator is switched off."
       },
       "ruling": {
         "decision": "keep",
@@ -4394,6 +4395,10 @@
       "topic": "4D flow calculator",
       "says": "Intro: 'All inputs in L/min. Supports ranges (e.g. 4.5-4.9).' Vessel flows are text fields read as a two-number range (midpoint used) or by parseFloat; regurgitant volumes are number fields, mL/beat by default. Runs (runner): '4.5-4.9' and '6.0-6.4' gave 'Ao Flow 4.70', 'PA Flow 6.20', 'Qp:Qs 1.32', unmarked midpoints (the ratio range is 1.22-1.42); '4.0-4.4' and '6.0-6.8' gave 1.52 (orange) for a range of 1.36-1.70; an en dash, spaces or a reversed range read correctly; '4.5 to 4.9' and '4.5-4.7-4.9' were read as 4.50 (1.38); '4,7' was read as 4.00 and gave 1.55 (orange); 'abc' was ignored; 0 and -5 L/min were shown with no ratio and no message; an aortic regurgitant volume of '25-35' was refused (input not accepted).",
       "sources": [
+        {
+          "source": "acc-aha-achd-2025",
+          "location": "Table 4, definitions (PDF p. 16): a significant shunt is a sustained Qp:Qs ≥1.5, the lead's line these misreadings cross (ESC 2020: > 1.5)"
+        },
         {
           "source": "esc-achd-2020",
           "location": "Recommendations for intervention in ASD, p. 592: significant L-R shunt is Qp:Qs >1.5, the line these misreadings cross"

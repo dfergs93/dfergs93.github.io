@@ -157,8 +157,9 @@ Batch 3 (2026-11-27):
   2021 and Korsholm 2020 and 2024 are treated as expert statements, as Hausleiter 2025 is.
 
 Batch 4 (2026-11-29 and -30):
-- Cardiac MRI follows SCMR's documents for technique, post-processing, mapping and normal
-  values (Kawel-Boehm 2025, which supersedes 2020). Where ACC/AHA and ESC both publish
+- CAR has no cardiac MRI guidance, so by the site's rule SCMR's documents lead technique,
+  post-processing, mapping and normal values (Kawel-Boehm 2025, which supersedes 2020). The
+  owner's lead ruling (2026-11-29): where ACC/AHA and ESC both publish
   criteria, ACC/AHA leads and ESC goes under "Other guidelines differ"; a dedicated imaging
   consensus leads the CMR criteria themselves: Lake Louise 2018 for myocarditis, the 2021
   multisociety consensus for amyloidosis (B4-cmr-cardiomyopathy-01).
@@ -183,6 +184,11 @@ Batch 4 (2026-11-29 and -30):
   (B4-cmr-protocols-index-04). Once rebuilt, the overview's label names SCMR's 2025 reference
   values and the stress perfusion page's "SCMR 2020" (B4-cardiac-mri-sequences-31,
   B4-cmr-stress-perfusion-23).
-- Four papers are not yet read: Kim 2000, Cerqueira 2002, Fussen 2011 and the ACC/AHA 2025
-  adult congenital guideline (B4-cmr-stress-perfusion-19, -21, B4-cmr-masses-03,
-  B4-flow-4d-05).
+- Read after sign-off (2026-11-30), each re-checked independently: the owner's copies of Kim
+  2000, Cerqueira 2002, Fussen 2011 and the ACC/AHA 2025 adult congenital guideline, so no
+  batch 4 finding is `source-not-readable` now. Kim's data support a 50% transmurality split
+  for recovery of segmental function, not "revascularization unlikely to help"
+  (B4-cmr-stress-perfusion-21); the masses page's 1 cm traces to no primary data
+  (B4-cmr-masses-03); ACC/AHA 2025 draws the significant-shunt line at Qp:Qs ≥ 1.5 where ESC
+  2020 says > 1.5 (B4-flow-4d-05); the coronary territory table ties the LCx's inferolateral
+  wall to left dominance (B4-cmr-stress-perfusion-19).

@@ -1630,9 +1630,9 @@
     "version": "2011",
     "year": 2011,
     "url": "https://doi.org/10.1093/eurheartj/ehr104",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Research paper (41 patients) that angeli-cardiac-masses-2024 cites (ref. 21) for CMR not being indicated for lesions <1 cm. Not open access (not in PMC, checked on Europe PMC 2026-11-29); its abstract says nothing about size. The owner is asked for a copy."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Research paper (41 patients) that angeli-cardiac-masses-2024 cites (ref. 21) for CMR not being indicated for lesions <1 cm. Read 2026-11-30 from the owner's copy of the publisher's PDF (10 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "kim-lge-viability-2000",
@@ -1641,9 +1641,9 @@
     "version": "2000",
     "year": 2000,
     "url": "https://doi.org/10.1056/NEJM200011163432003",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Research paper (50 patients); the usual primary source of the 50% LGE transmurality cut-off on the stress perfusion page (not cited by the page). nejm.org answered 403 to an automated download on 2026-11-29 and the paper is not in PMC; the owner is asked for a copy. Its abstract is kim-lge-viability-2000-abstract."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Research paper (50 patients); the usual primary source of the 50% LGE transmurality cut-off on the stress perfusion page (not cited by the page). Read 2026-11-30 from the owner's copy of the publisher's PDF (9 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "kim-lge-viability-2000-abstract",
@@ -1654,7 +1654,7 @@
     "url": "https://europepmc.org/abstract/MED/11078769",
     "access": "open",
     "reuse": "unknown",
-    "note": "The authors' abstract, fetched from the Europe PMC REST API on 2026-11-29 and saved as audit-sources/kim-lge-viability-2000-abstract.txt. Verifies only what it states (progressive fall in recovery with transmurality; 78% of segments without LGE improved, 1 of 58 with >75%); it gives no 50% cut-off. No licence line."
+    "note": "The authors' abstract, fetched from the Europe PMC REST API on 2026-11-29 and saved as audit-sources/kim-lge-viability-2000-abstract.txt. Verifies only what it states (progressive fall in recovery with transmurality; 78% of segments without LGE improved, 1 of 58 with >75%); it gives no 50% cut-off. No licence line. Superseded 2026-11-30 by the full text (kim-lge-viability-2000); no finding cites it now."
   },
   {
     "id": "cerqueira-segmentation-2002",
@@ -1663,9 +1663,9 @@
     "version": "2002",
     "year": 2002,
     "url": "https://doi.org/10.1161/hc0402.102975",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "AHA scientific statement: the 17-segment model and its coronary territory assignment, cited by scmr-postprocessing-2020 (ref. 7) and chiribiri-quant-perfusion-2025 (ref. 135). ahajournals.org answered 403 to an automated download on 2026-11-29; not in PMC (also published in J Nucl Cardiol 2002 and Int J Cardiovasc Imaging 2002). The owner is asked for a copy."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "AHA scientific statement: the 17-segment model and its coronary territory assignment, cited by scmr-postprocessing-2020 (ref. 7) and chiribiri-quant-perfusion-2025 (ref. 135). Read 2026-11-30 from the owner's copy of the publisher's PDF (4 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "acc-aha-achd-2025",
@@ -1674,8 +1674,8 @@
     "version": "2025 (published 2026; replaces the 2018 AHA/ACC ACHD guideline, doi:10.1161/CIR.0000000000000603)",
     "year": 2026,
     "url": "https://doi.org/10.1016/j.jacc.2025.09.006",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "The ACC/AHA lead for adult congenital heart disease under the owner's ruling. OpenAlex lists it as open access (CC BY) at the DOI, but jacc.org and ahajournals.org answered 403 bot checks on 2026-11-29 (not circumvented); the 2018 guideline is on the same sites. The owner is asked for a copy. Needed for its shunt-closure Qp:Qs threshold (whether >=1.5 or >1.5) and for any ACHD flow criteria."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "The ACC/AHA lead for adult congenital heart disease under the owner's ruling. Read 2026-11-30 from the owner's copy of the Circulation printing (doi:10.1161/CIR.0000000000001402) (137 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   }
 ]
