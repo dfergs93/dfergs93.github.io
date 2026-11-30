@@ -326,8 +326,13 @@ export function renderContentPlan(layout: Layout, ctx: LayoutContext): string {
 
   for (const round of [1, 2, 3] as const) {
     const pages = layout.pages.filter((p) => p.round === round);
-    if (!pages.length) continue;
+    const additions = layout.pages
+      .filter((p) => p.round < round)
+      .map((p) => ({ page: p.id, gaps: p.sections.flatMap((s) => placed.bySection.get(`${p.id}#${s.id}`)?.gaps ?? []).filter((g) => g.priority !== 'no' && g.priority !== undefined && ROUND_OF[g.priority] === round) }))
+      .filter((a) => a.gaps.length);
+    if (!pages.length && !additions.length) continue;
     lines.push(`## Round ${round}`, '');
+    if (additions.length) lines.push(`Also in this round, on pages written earlier: ${additions.map((a) => `${a.page} (${a.gaps.map((g) => g.id).join(', ')})`).join('; ')}.`, '');
     const batches = [...new Set(pages.map((p) => p.batch))];
     for (const batch of batches) {
       lines.push(`### ${cell(batch)}`, '');
@@ -336,7 +341,7 @@ export function renderContentPlan(layout: Layout, ctx: LayoutContext): string {
           `Area: ${areaLabel.get(p.area) ?? p.area}`,
           `Lead: ${cell(p.lead)}`,
           `Front-page ids: ${p.registry.join(', ')}`,
-          p.replaces.length ? `Replaces ${p.replaces.length} old page${p.replaces.length > 1 ? 's' : ''}` : 'New page',
+          p.replaces.length ? `Replaces ${p.replaces.length} old page${p.replaces.length > 1 ? 's' : ''}` : 'New address',
         ];
         if (p.shared) meta.push(`Shared${linkedFrom.has(p.id) ? `, linked from ${linkedFrom.get(p.id)!.join(', ')}` : ''}`);
         lines.push(`#### ${cell(p.title)} · \`${pageUrl(p)}\``, '', meta.join(' · '), '', '| Section | Written from |', '|---|---|');

@@ -251,4 +251,17 @@ describe('renderContentPlan', () => {
     expect(md).toContain('| bernoulli | Valve disease | /cardiac/valve-grading/#calculator | current |');
     expect(md).toContain('| shunt-closure | Shunt closure and pulmonary hypertension | /cardiac/shunt-closure/ | new |');
   });
+
+  it("lists, under each later round, the sections it adds to an earlier round's pages", () => {
+    const ctx = structuredClone(CTX);
+    ctx.gaps.push({ id: 'asd-extra', priority: 'soon' });
+    const raw = structuredClone(LAYOUT);
+    raw.gapHomes['asd-extra'] = 'asd#measurement';
+    const out = renderContentPlan(parseLayout(raw), ctx);
+    expect(out).toMatch(/## Round 2\n\nAlso in this round, on pages written earlier: asd \(asd-extra\)\.\n/);
+  });
+
+  it('says a page that replaces no old page has a new address, since its content may come from one', () => {
+    expect(md).toContain('Front-page ids: shunt-closure · New address · Shared, linked from asd');
+  });
 });
