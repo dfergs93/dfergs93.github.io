@@ -17,6 +17,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Proposed fix:** Add a reference box naming SCMR 2020 protocols and post-processing, the SCMR/EACVI mapping consensus (Messroghli 2017), SCMR's 2025 reference values (Kawel-Boehm 2025), AHA 2013 (Pennell) with Anderson 2001/Kirk 2009 for T2*, and the 4D flow consensus (Dyverfeldt 2015, Bissell 2023); cite each table to its source.
 - **Proposed home:** Cardiac MRI technique › Background
 - **Re-check:** agrees — Quotation faithful: the page has no reference, citation, version or date, and none of its normal values or parameters names a source. The sequence content is sourceable to SCMR 2020 protocols, but the LV, RV and T1/T2 tables match no table in SCMR's normal values (2020 or 2025). (docs/cardiac_mri/index.md at 83d0494 (whole page); kawel-boehm-normals-2025, sections on native T1 and T2 (text before Tables 89 and 95)) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-02 · Sequences table: Cine SSFP row
 
@@ -27,6 +28,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Proposed fix:** Replace "25–35 phases" with SCMR's "temporal resolution ≤45 ms between acquired phases" (SCMR 2020 p. 5); slice 6–8 mm (± 2–4 mm gap), breath-hold and retrospective gating match SCMR.
 - **Proposed home:** Cardiac MRI technique › Technique
 - **Re-check:** disagreed — Reviewer: correct. bSSFP, 6–8 mm, breath-hold and retrospective gating match SCMR. '25–35 phases' is printed in no source: SCMR sets temporal resolution (≤45 ms) rather than a phase count and the SCMR congenital protocols give 20–30 reconstructed phases; the page's figure is compatible but should be restated as ≤45 ms. (scmr-protocols-2020, LV structure and function items 4c, 5c-d, p. 5; fratz-chd-protocols-2013, Table 2 (cine SSFP)) (re-check 2026-11-29.) Resolution: Unsourced: "25–35 phases" is in no source (SCMR 2020 sets temporal resolution ≤ 45 ms; Fratz 2013 gives 20–30 phases), and the fix replaces it.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-03 · Sequences table: Cine Free Breathing row
 
@@ -36,6 +38,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Source:** Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — p. 5 item 7: real-time cine "to assess ventricular interdependence or for patients with irregular rhythms or inability to breathhold", temporal resolution ≤60 ms preferable, volumes less accurate; p. 17 pericardial disease item 4: real-time imaging during dynamic breathing, mid-ventricular short axis, "Abnormal septal motion (early diastolic septal flattening or inversion) during onset of inspiration is consistent with a constrictive physiology"; p. 13 restrictive cardiomyopathy item 4
 - **Proposed fix:** Optional: call it real-time cine and add its other uses (arrhythmia, poor breath-holding) and the ≤60 ms temporal resolution (SCMR p. 5).
 - **Proposed home:** Cardiac MRI technique › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-04 · Sequences table: LGE row, sequence and TI scout
 
@@ -45,6 +48,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Source:** Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — p. 8 LGE item 1: "2D segmented inversion recovery GRE or bSSFP, Phase-Sensitive Inversion-Recovery (PSIR), or 3D sequences"; p. 9 item 7: "Inversion time (TI) set to null normal myocardium"; a TI scout "can be used as a rough guide", the correct TI "may be up to 50 ms different"; "a PSIR sequence ... obviates the need for a precise setting of the TI"
 - **Proposed fix:** Optional: say the TI scout is a rough guide (up to 50 ms off the segmented sequence) and that PSIR makes the exact TI less critical (SCMR p. 9).
 - **Proposed home:** Cardiac MRI technique › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-05 · Sequences table: LGE row, delay after contrast
 
@@ -55,6 +59,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Proposed fix:** Optional: restate as SCMR does: at least 10 min after a single injection (less with low doses), about 5 min after the second injection of a stress–rest study (SCMR p. 8).
 - **Proposed home:** Cardiac MRI technique › Technique
 - **Re-check:** agrees — '~10–15 min post-Gd' agrees with SCMR's at-least-10-minute wait. SCMR adds that after stress and rest perfusion the wait is only about 5 min after the second injection. (scmr-protocols-2020, LGE module item 2, p. 8) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-06 · Sequences table: T1 MOLLI row
 
@@ -64,6 +69,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Source:** Messroghli DR, Moon JC, Ferreira VM, et al. Clinical recommendations for cardiovascular magnetic resonance mapping of T1, T2, T2* and extracellular volume: a consensus statement by the Society for Cardiovascular Magnetic Resonance (SCMR) endorsed by the European Association for Cardiovascular Imaging (EACVI). J Cardiovasc Magn Reson. 2017;19(1):75. doi:10.1186/s12968-017-0389-8 — p. 9: MOLLI widely used; "The MOLLI 5(3)3 ... and the Shortened MOLLI (ShMOLLI) variants"; p. 5 T1 mapping/ECV items 1-2 and scan planning item 5: Look-Locker correction required, optimised post-contrast schemes may be used, native and post-contrast maps with the same slice prescription "(but T1 sampling scheme may be changed)"; Kawel-Boehm N, Hetzel SJ, Ambale-Venkatesh B, Captur G, Chin CWL, François CJ, et al. Society for Cardiovascular Magnetic Resonance reference values ("normal values") in cardiovascular magnetic resonance: 2025 update. J Cardiovasc Magn Reson. 2025;27(1):101853. doi:10.1016/j.jocmr.2025.101853 — Section 20, Tables 89-90: native MOLLI 5s(3s)3s or 5b(3b)3b; post-GBCA MOLLI 4s(1s)3s(1s)2s or 4b(1b)3b(1b)2b; Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — p. 11 T1 mapping items b and g: MOLLI, ShMOLLI or equivalent; for ECV, T1 maps before contrast and at least once 10-30 min after
 - **Proposed fix:** Optional: add the post-contrast scheme (e.g. 4(1)3(1)2) and ShMOLLI; write the scheme as 5s(3s)3s or 5b(3b)3b rather than "5(3b)3".
 - **Proposed home:** Myocardial mapping › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-07 · Sequences table: T2 Mapping row, normal value
 
@@ -75,6 +81,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Question for the owner:** Is about 45–55 ms at 1.5 T your scanners' local T2 reference range? If so it can be labelled local practice with the scanner and sequence; if not, the number goes.
 - **Proposed home:** Myocardial mapping › Measurement
 - **Re-check:** agrees — No source gives 45–55 ms as the normal T2 for T2-prepared bSSFP at 1.5 T. It is close to two single-site ranges in the 2020 tables (45–57 and 45–65 ms) that the 2025 update no longer lists, and both SCMR documents say the range must be the site's own. A fixed universal range is not supported. (kawel-boehm-normals-2025, section 'Normal myocardial T2-relaxation time in adults', Table 95; kawel-boehm-normals-2020, Table 62, p. 48; scmr-protocols-2020, p. 10) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) Not the owner's current local values: the number goes.
 
 ### B4-cardiac-mri-sequences-08 · Sequences table: T2 STIR / T2 BB row
 
@@ -83,6 +90,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **The page says:** "T2 STIR / T2 BB | BB-TSE | Edema, masses, pericarditis | " (no parameters)
 - **Source:** Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — p. 11 T2w imaging: black blood T2w STIR and its pitfalls (bright signal in slow flow, dropout with motion, low signal with haemorrhage); p. 17: masses T2w FSE with fat suppression; pericardial disease T1 or T2-weighted FSE; Messroghli DR, Moon JC, Ferreira VM, et al. Clinical recommendations for cardiovascular magnetic resonance mapping of T1, T2, T2* and extracellular volume: a consensus statement by the Society for Cardiovascular Magnetic Resonance (SCMR) endorsed by the European Association for Cardiovascular Imaging (EACVI). J Cardiovasc Magn Reson. 2017;19(1):75. doi:10.1186/s12968-017-0389-8 — Fig. 2 legend p. 6: STIR is a search tool for focal oedema, dispensable if high-quality T1/T2 mapping covers the whole LV
 - **Proposed home:** Cardiac MRI technique › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-09 · Sequences table: T2* row
 
@@ -93,6 +101,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Proposed fix:** Optional: add the 10–20 ms band (iron overload, intermediate risk).
 - **Proposed home:** Cardiac iron overload › Categories
 - **Re-check:** agrees — Multi-echo GRE, normal above 20 ms and severe below 10 ms at 1.5 T all match SCMR, the 2025 normal values and the AHA thalassaemia statement. The 10–20 ms middle band is not shown but nothing stated is wrong. (scmr-postprocessing-2020, T2* cut-off values at 1.5 Tesla, p. 14-15; kawel-boehm-normals-2025, Table 100; pennell-thalassemia-2013, section 6 (cardiac T2*); kirk-t2star-2009, Abstract) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-10 · Sequences table: 4D Flow row
 
@@ -103,6 +112,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Proposed fix:** Say a clinical 4D flow scan should take about 5–10 min (Bissell 2023 p. 3; the 2015 consensus gave 5–25 min) with retrospective ECG gating, and replace "all vessels" with vessels large enough for 5–6 voxels across (Dyverfeldt Table 2).
 - **Proposed home:** 4D flow and phase contrast › Technique
 - **Re-check:** agrees — Retrospective gating, Cartesian or radial (PC-VIPR) readouts and whole-vessel/shunt use agree with the consensus. '10–20 min' fits the 2015 statement's 5–25 min, but the 2023 update advises keeping a clinical acquisition to 5–10 min, so the time is out of date. (dyverfeldt-4d-flow-2015, abstract p. 1 and Table 2 p. 6; bissell-4d-flow-2023, 'Advised acquisition parameters for clinical use' p. 3 and Table 1 p. 4) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-11 · Sequences table: 2D Phase Contrast row, VENC setting
 
@@ -113,6 +123,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Proposed fix:** Optional: state SCMR's rule (lowest VENC without aliasing; raise it if aliasing appears) and note the 10% figure comes from the 4D flow consensus.
 - **Proposed home:** 4D flow and phase contrast › Technique
 - **Re-check:** agrees — The principle (VENC just above the expected peak) is right and 10–20 % sits inside what the SCMR documents print, but no source gives '10–20 %' itself: SCMR 2020 gives no percentage, the SCMR congenital protocols say about 25 %, and the 4D flow consensus says 10 %, not above 25 %. Not a contradiction; cite one of these if the number stays. (scmr-protocols-2020, Blood flow quantitation item 4, p. 10; fratz-chd-protocols-2013, phase contrast section; bissell-4d-flow-2023, Table 1, p. 4) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-12 · Sequences table: Perfusion row, contrast dose
 
@@ -123,6 +134,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Proposed fix:** Optional: give SCMR's range (0.05–0.1 mmol/kg at 3–7 mL/s) and note that quantitative perfusion uses 0.05–0.075 mmol/kg per bolus (SCMR 2025).
 - **Proposed home:** Stress perfusion CMR › Technique
 - **Re-check:** agrees — 0.075–0.1 mmol/kg lies wholly inside SCMR's 0.05–0.1 mmol/kg, so following the page stays within the lead. The lower bound 0.075 is printed in no source as a limit (SCMR goes down to 0.05; the SCMR 2025 quantitative perfusion statement uses 0.05–0.075 per bolus); the row should read 0.05–0.1. (scmr-protocols-2020, Table 1, p. 4, and First pass perfusion item f, p. 7) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-13 · Sequences table: Perfusion row, sequence, coverage and rest/stress
 
@@ -134,6 +146,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Question for the owner:** Is a long-axis perfusion slice part of your local stress protocol?
 - **Proposed home:** Stress perfusion CMR › Technique
 - **Re-check:** disagreed — Reviewer: correct. T1-weighted (saturation-recovery) bSSFP or GRE readout, three short-axis slices and stress with rest all agree with SCMR. The added long-axis slice is in neither SCMR document (both ask for at least three short-axis slices), and SCMR now says rest perfusion adds little and can be omitted. (scmr-protocols-2020, First pass perfusion items 2-3, p. 7, and Stress perfusion item 4c, p. 9; chiribiri-quant-perfusion-2025, Summary of recommendations) (re-check 2026-11-29.) Resolution: Unsourced: the long-axis perfusion slice is in neither SCMR document, which ask for at least three short-axis slices; the owner is asked whether it is local practice.
+- **Ruling:** keep (2026-11-30) — (In chat.) The long-axis perfusion slice is not required: it goes.
 
 ### B4-cardiac-mri-sequences-14 · Sequences table: Black Blood (HASTE) row
 
@@ -144,6 +157,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Proposed fix:** Type: half-Fourier single-shot turbo (fast) spin echo, not "SE EPI"; the uses and "single-shot; good for rapid survey" are right.
 - **Proposed home:** Cardiac MRI technique › Technique
 - **Re-check:** agrees — The Type column is wrong: HASTE is a half-Fourier single-shot fast (turbo) spin echo, not spin-echo EPI. 'Single-shot; good for rapid survey' and the uses agree with SCMR's single-shot black blood survey stack. (fratz-chd-protocols-2013, spin echo section (commercial names); kawel-boehm-normals-2025, List of abbreviations; scmr-protocols-2020, Thoracic aortic MRA item 2, p. 14) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-15 · Sequences table: Dark Blood TSE row
 
@@ -153,6 +167,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Source:** Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — p. 13: double inversion recovery T1-weighted FSE; p. 15: transaxial T1w FSE through the aorta (intramural haematoma, dissection); p. 17: pericardial T1/T2 FSE and masses T1w/T2w FSE; Fratz S, Chung T, Greil GF, et al. Guidelines and protocols for cardiovascular magnetic resonance in children and adults with congenital heart disease: SCMR expert consensus group on congenital heart disease. J Cardiovasc Magn Reson. 2013;15:51. doi:10.1186/1532-429X-15-51 — p. 4: fast spin echo collects one image over several heartbeats, "takes longer than the single-shot technique, but it produces higher resolution images"
 - **Proposed fix:** Optional: "higher resolution than HASTE, but longer" is what SCMR's congenital document says (Fratz p. 4); no source in this batch compares SNR.
 - **Proposed home:** Cardiac MRI technique › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-16 · Sequences table: Tagging row, normal circumferential strain
 
@@ -163,6 +178,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Proposed fix:** Give tagging normal circumferential strain as about −18% with a lower limit near −14% (Kawel-Boehm 2025 Table 102), or replace the row with feature-tracking strain per SCMR 2026; write the technique as SPAMM grid or line tags (HARP analysis) rather than "grid or spectral".
 - **Proposed home:** Myocardial strain › Measurement
 - **Re-check:** agrees — For tagging, SCMR's 2025 normal values give a mean circumferential strain of about −18 % with limits near −13/−14 to −22/−23 %; the 2020 version gave −20 % (−26 to −14). '−20 to −25 %' as the normal range would call most normal tagged values (−14 to −20 %) abnormal; it resembles feature-tracking means, not tagging. (kawel-boehm-normals-2025, section 'Normal values of cardiac strain in adults', Table 102; kawel-boehm-normals-2020, Table 65 and text, p. 50-52) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-17 · Sequences table: CE MRA row
 
@@ -173,6 +189,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Proposed fix:** Drop "coronary arteries" from the CE MRA row (SCMR: navigator-gated 3D free-breathing coronary MRA, no contrast bolus); aorta and pulmonary veins are right.
 - **Proposed home:** Cardiac MRI technique › Technique
 - **Re-check:** agrees — Contrast-enhanced MRA (T1w GRE) is SCMR's method for the thoracic aorta and the pulmonary veins, but not for the coronary arteries, which SCMR images with a navigator-gated free-breathing 3D sequence and for which it advises against a bolus injection. Listing coronary arteries under CE MRA contradicts the lead; the row also gives no dose (0.1–0.2 mmol/kg). (scmr-protocols-2020, Thoracic aortic MRA p. 14, Coronary arteries p. 15, Pulmonary vein evaluation p. 15) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-18 · Normal reference values: LV table
 
@@ -183,6 +200,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Proposed fix:** Replace with SCMR's 2025 adult values (Kawel-Boehm 2025 Tables 2–3, by sex, stating the papillary-muscle convention), headed "short-axis stack" rather than "Biplane Simpson". The page's ranges call a male EF of 53–56% reduced and an EDVi of 97–104 mL/m² dilated (both normal), and a male mass index of 85–88 g/m² normal (above the upper limit).
 - **Proposed home:** Cardiac MRI normal values › Measurement
 - **Re-check:** disagreed — Reviewer: unsourced (management). None of the page's ranges (EDVi 62–96/54–82, ESVi 21–40/17–36, EF 57–75, mass 50–88/38–70) appears in SCMR's normal values, 2025 or 2020, under either papillary-muscle convention, and they are narrower than the lead at both ends: a male EDVi of 100 or an EF of 54 % reads as abnormal on the page and normal in the source. The heading 'Biplane Simpson or 3D' is an echo method; the SCMR values are from a short-axis cine stack. (kawel-boehm-normals-2025, section 'Normal volumes, mass, dimensions, and function of the left ventricle in adults', Tables 2 and 3; kawel-boehm-normals-2020, Tables 2 and 5, p. 5-8) (re-check 2026-11-29.) Resolution: Wrong: the LV normal values contradict the lead, SCMR's 2025 reference values (Tables 2–3), in both directions; that they may come from an older paper not in the set does not make them unsourced.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-19 · Normal reference values: RV table
 
@@ -193,6 +211,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Proposed fix:** Replace with Kawel-Boehm 2025 Tables 8–9 (by sex, stating the trabeculation convention) and say they were measured on short-axis stacks. The page's ranges call a male RVEF of 44–51% reduced and an RVEDVi of 109–116 mL/m² dilated, both normal by SCMR 2025.
 - **Proposed home:** Cardiac MRI normal values › Measurement
 - **Re-check:** disagreed — Reviewer: unsourced (management). The page's RV ranges (EDVi 74–108/58–98, ESVi 25–50/18–45, EF 52–69/55–72) match no SCMR table, 2025 or 2020. The lower EF limits are the main risk: the page calls an RVEF below 52 % (men) or 55 % (women) abnormal, where the lead's lower limits are 44 % and 47–49 %. 'Axial stack or SAX' is consistent with SCMR; the tabulated values are short-axis. (kawel-boehm-normals-2025, section 'Normal volumes, mass, dimensions, and function of the right ventricle in adults', Tables 8 and 9; kawel-boehm-normals-2020, Tables 9-10, p. 10) (re-check 2026-11-29.) Resolution: Wrong: the RV normal values contradict the lead, SCMR's 2025 reference values (Tables 8–9), in both directions.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-20 · T1 / T2 normal ranges table: native T1 row
 
@@ -204,6 +223,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Question for the owner:** Are 950–1050 ms (1.5 T) and 1150–1280 ms (3 T) your scanners' local MOLLI reference ranges? If so they can be labelled local practice with the scanner and sequence; if not, the row goes.
 - **Proposed home:** Myocardial mapping › Measurement
 - **Re-check:** agrees — No source gives 950–1050 ms (1.5 T) or 1150–1280 ms (3 T) as a MOLLI normal range. Published MOLLI ranges differ by vendor and scheme by more than the page's whole width (1.5 T Siemens 5b(3b)5b(3b)5b(3b) 879–977; 3 T Philips 1011–1103), so a single range per field strength is not supportable; the lead requires each site's own range. (kawel-boehm-normals-2025, section 'Normal native myocardial T1-relaxation time and extracellular volume (ECV) in adults', Table 89; messroghli-mapping-2017, reference-range recommendations, p. 3-4) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) Not the owner's current local values: the row goes, and the page tells readers to use their scanner's local range, with SCMR 2025 as guidance.
 
 ### B4-cardiac-mri-sequences-21 · T1 / T2 normal ranges table: post-Gd T1 row
 
@@ -215,6 +235,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Question for the owner:** Is 350–550 ms a local post-contrast T1 range for a fixed dose and delay? If not, the row goes.
 - **Proposed home:** Myocardial mapping › Measurement
 - **Re-check:** agrees — No source gives a normal range for post-contrast myocardial T1, and SCMR's normal values publish none: it depends on dose, agent, clearance, delay and field strength. An identical 350–550 ms at 1.5 T and 3 T with no dose or delay has no published support; post-contrast T1 is used only to compute ECV. (kawel-boehm-normals-2025, section 'Normal native myocardial T1-relaxation time and ECV in adults', CMR acquisition paragraph; messroghli-mapping-2017, p. 5) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) Not a local range: the row goes.
 
 ### B4-cardiac-mri-sequences-22 · T1 / T2 normal ranges table: T2 mapping row
 
@@ -226,6 +247,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Question for the owner:** Is 45–55 ms a local T2 range for one of your scanners? If so, which one (it cannot hold at both 1.5 T and 3 T); if not, the row goes until local ranges exist.
 - **Proposed home:** Myocardial mapping › Measurement
 - **Re-check:** agrees — Giving the same 45–55 ms at 1.5 T and 3 T contradicts the lead, which says T2 is shorter at 3 T and lists 3 T T2-prepared values of about 36–43 ms: a normal 3 T T2 of 40 ms falls below the page's range, and 50 ms, raised at 3 T, reads as normal. The 1.5 T figure is itself unsourced (see B4-cardiac-mri-sequences-07); ranges must be site-specific. (kawel-boehm-normals-2025, section 'Normal myocardial T2-relaxation time in adults', CMR-acquisition paragraph and Table 95) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) Not the owner's current local values: the row goes until local ranges exist, with SCMR 2025 as guidance.
 
 ### B4-cardiac-mri-sequences-23 · T1 / T2 normal ranges table: T2* row
 
@@ -237,6 +259,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Question for the owner:** Do you measure cardiac T2* at 3 T? If so, should the page carry SCMR 2025's 3 T grading (Kawel-Boehm 2025 Table 100), which the AHA 2013 lead and SCMR's 2020 post-processing document do not endorse, or say 1.5 T only?
 - **Proposed home:** Cardiac iron overload › Categories
 - **Re-check:** agrees — The 1.5 T cell is right. The 3 T cell is wrong: the 20 ms threshold applies only at 1.5 T; SCMR's 2025 normal values adapt it to >12 ms at 3 T (normal 3 T T2* 25 ± 5 ms), and SCMR post-processing does not recommend 3 T for iron assessment. A normal heart at 3 T could be reported as iron-loaded. (kawel-boehm-normals-2025, section 'Normal myocardial T2*-relaxation time in adults', Tables 99-100; scmr-postprocessing-2020, T2* item e, p. 15; anderson-t2star-2001, Discussion) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) T2* is not measured at 3 T locally: the page gives > 20 ms as the 1.5 T value only and says T2* for iron is measured at 1.5 T.
 
 ### B4-cardiac-mri-sequences-24 · Troubleshooting: "Cardiac Anesthesia" tip
 
@@ -248,6 +271,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Question for the owner:** Is this list local practice you want kept (it reads as a reasonable anaesthetic-risk list), or should it go until a source is found?
 - **Proposed home:** Cardiac MRI technique › Background
 - **Re-check:** agrees — No document in the set lists these four conditions as anaesthetic risks for CMR; the only source that discusses anaesthesia (SCMR congenital protocols) speaks of weighing risk in general terms. The tip is informal teaching, sensible in spirit, with no published source here; it is also not a troubleshooting item. (fratz-chd-protocols-2013, Sedation section; scmr-protocols-2020 (no anaesthesia content)) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) Local practice: the anaesthesia list stays, labelled local practice and reworded.
 
 ### B4-cardiac-mri-sequences-25 · Troubleshooting: "Motion Artifacts (ghosting)" tip
 
@@ -258,6 +282,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Proposed fix:** Keep the first two lines; replace the third: ghosting comes from breathing and cardiac motion (coach the breath-hold, check gating), while a low VENC causes aliasing, not ghosting, and shimming treats off-resonance banding.
 - **Proposed home:** Cardiac MRI technique › Technique
 - **Re-check:** agrees — The arrhythmia line matches SCMR (which adds that volumes from real-time cine are less accurate). SCMR's answer to poor breath-holding in cine is also real-time imaging; navigators are for flow and 3D MRA. The third line is wrong: VENC is not a cause of cine ghosting. A wrong VENC gives velocity aliasing on phase-contrast images; ghosting comes from poor gating, breathing and long-T1 fluid. (scmr-protocols-2020, Real-time cine item 7, p. 5, and Blood flow quantitation items 4 and 6, p. 10; scmr-postprocessing-2020, LGE pitfalls f.i, p. 10) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-26 · Troubleshooting: "LGE — Wrong TI" tip
 
@@ -268,6 +293,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Proposed fix:** Say: if normal myocardium is not nulled on the magnitude inversion-recovery images, adjust the TI and repeat; PSIR reconstructions are relatively insensitive to the TI (SCMR p. 9), so the PSIR image is not where a wrong TI shows.
 - **Proposed home:** Cardiac MRI technique › Technique
 - **Re-check:** agrees — A TI scout before segmented LGE is SCMR's method, but 'always' overstates it (SCMR calls it a rough guide and offers PSIR as the alternative), and the parenthesis is backwards: PSIR is the reconstruction that does not depend on exact nulling. Failure to null shows on magnitude (non-PSIR) images, as grey or 'etched' normal myocardium. (scmr-protocols-2020, LGE module item 7, p. 9; scmr-postprocessing-2020, LGE criteria c.ii and pitfalls f.ii, p. 9-10) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-27 · Troubleshooting: "Banding Artifacts (bSSFP)" tip
 
@@ -278,6 +304,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Proposed fix:** Say: re-shim, shorten the TR or adjust the RF frequency (frequency scout); at 3 T switch to spoiled GRE cine if needed (SCMR pp. 2, 5). Drop "1.5T equivalent" and "FIESTA", which is GE's name for bSSFP itself.
 - **Proposed home:** Cardiac MRI technique › Technique
 - **Re-check:** agrees — Re-shimming, spoiled GRE as the fallback and 'worse at 3 T' agree with SCMR. The middle clause is garbled: spoiled GRE is not a '1.5T equivalent', and FIESTA is GE's name for bSSFP, the very sequence that bands, so it cannot be the alternative. SCMR's other remedies, shortening TR and a frequency scout to shift the RF frequency, are missing. (scmr-protocols-2020, general principles item 3, p. 2, and LV structure and function item 4a-b, p. 5; fratz-chd-protocols-2013, SSFP section (commercial names)) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-28 · Troubleshooting: "4D Flow Quality Check" tip
 
@@ -286,6 +313,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **The page says:** "Velocity aliasing: increase VENC (but SNR decreases)"; "Flow inconsistencies: SVC + IVC should ≈ PA; Ao ≈ PA in normal hearts"; "Check background phase correction in post-processing software"
 - **Source:** Dyverfeldt P, Bissell M, Barker AJ, et al. 4D flow cardiovascular magnetic resonance consensus statement. J Cardiovasc Magn Reson. 2015;17(1):72. doi:10.1186/s12968-015-0174-5 — p. 7: "Higher venc results in lower VNR"; Table 2 p. 6: eddy-current (background phase) correction recommended; Bissell MM, Raimondi F, Ait Ali L, et al. 4D flow cardiovascular magnetic resonance consensus statement: 2023 update. J Cardiovasc Magn Reson. 2023;25(1):40. doi:10.1186/s12968-023-00942-z — pp. 4-6: background phase-offset correction and anti-aliasing; Fig. 3 p. 8 and p. 10: internal consistency by conservation of mass, differences ≤5%; Schulz-Menger J, Bluemke DA, Bremerich J, et al. Standardized image interpretation and post-processing in cardiovascular magnetic resonance - 2020 update: Society for Cardiovascular Magnetic Resonance (SCMR): Board of Trustees Task Force on Standardized Post-Processing. J Cardiovasc Magn Reson. 2020;22(1):19. doi:10.1186/s12968-020-00610-6 — p. 17: aortic forward flow compared with pulmonary artery flow "or the sum of caval return" (bronchial flow ~5%); p. 18 item ix: branch pulmonary flows sum to the main pulmonary artery; Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — p. 10 item 4: if aliasing is present, increase the Venc
 - **Proposed home:** 4D flow and phase contrast › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-29 · Standard views table: 4CH and 3CH rows
 
@@ -296,6 +324,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Proposed fix:** 4CH: prescribed from the 2-chamber (vertical long-axis) view through the apex and the mitral and tricuspid centres, checked on basal short axis (SCMR p. 5). 3CH: "shows LVOT flow and SAM; the gradient needs phase contrast" rather than "rules out LVOTO" (a resting cine cannot exclude provocable obstruction).
 - **Proposed home:** Cardiac MRI technique › Technique
 - **Re-check:** agrees — The contents listed for each view are right. The 4-chamber prescription is not: SCMR plans it from the 2-chamber long axis (cross-checked on basal short axis), not from an axial image; the axial scout is used to plan the 2-chamber. For the 3-chamber the page gives a name, not a prescription, and 'rules out LVOTO' overstates it: SCMR uses the view to look for turbulence and systolic anterior motion, with velocity mapping if a gradient is sought. (scmr-protocols-2020, LV structure and function items 3b and 6a, 6c, p. 5 (Figs. 1 and 3); HCM protocol, p. 12) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-30 · Standard views table: 2CH and SAX rows
 
@@ -304,6 +333,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **The page says:** "2-chamber (2CH) | Perpendicular to 4CH through LV | LA, LV, mitral valve"; "Short axis (SAX) | Perpendicular to LV long axis | Stack base to apex for volumetry"
 - **Source:** Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — p. 5 items 3a-b: the 2- and 4-chamber scouts are orthogonal; item 6b: 2-chamber view through the anterior and inferior walls; item 5a-b: short-axis cines from the LV base through the apex, first plane perpendicular to the long axis of the LV body
 - **Proposed home:** Cardiac MRI technique › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-mri-sequences-31 · Front-page row (shared/data/resources.ts): title, version label and summary
 
@@ -315,6 +345,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/
 - **Question for the owner:** Once rebuilt, should the version label read "SCMR 2025 reference values" (and SCMR 2020 protocols), or stay "none"?
 - **Proposed home:** Front page row: Cardiac MRI sequences and normal values
 - **Re-check:** agrees — Quotation faithful and the row describes the page accurately: a sequences table, standard views, LV/RV/T1/T2 normal values and troubleshooting tips, with no version. The row is right as a description even though the normal values it advertises do not match SCMR's (B4-cardiac-mri-sequences-18 to -23). (shared/data/resources.ts, id cardiac-mri-sequences; old page at 83d0494) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — (In chat.) Once rebuilt, the version label reads "SCMR 2025 reference values" (and SCMR 2020 protocols).
 
 ## Cardiac MRI protocols index (contrast doses)
 
@@ -329,6 +360,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/
 - **Proposed fix:** Add a reference box naming SCMR 2020 protocols (doses, Table 1) and indications, Fratz 2013 for congenital protocols, Messroghli 2017 for the ECV dose, and CAR 2019 for kidney disease, and link the site's contrast safety page for NSF.
 - **Proposed home:** Cardiac MRI protocols › Background
 - **Re-check:** agrees — Quotation faithful: the page has no reference, citation, version or date, and its doses and NSF warning name no source. The doses are sourceable to SCMR 2020 Table 1 and Messroghli 2017, and the NSF box should cite CAR 2018/2019, which it does not follow. (docs/cardiac_mri/protocols/index.md at 83d0494 (whole page); scmr-protocols-2020, Table 1, p. 4; car-gbca-2019, Appendix 1) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-protocols-index-02 · Protocols table: Cardiomyopathy, Stress Perfusion and Congenital / 4D Flow rows
 
@@ -338,6 +370,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/
 - **Source:** Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — pp. 12-14 disease-specific protocols (HCM, DCM, restrictive, AVC, sarcoidosis, myocarditis): LV structure and function (short- and long-axis cine), advanced tissue characterisation (T1/T2 mapping, "optional, although frequently used"), LGE; p. 9 stress perfusion: LV structure and function, stress perfusion, rest perfusion ("can be omitted"), LGE; p. 10 flow quantitation, item 8: consider 4D flow; p. 1: congenital protocols covered by a separate document; Fratz S, Chung T, Greil GF, et al. Guidelines and protocols for cardiovascular magnetic resonance in children and adults with congenital heart disease: SCMR expert consensus group on congenital heart disease. J Cardiovasc Magn Reson. 2013;15:51. doi:10.1186/1532-429X-15-51 — SCMR congenital protocols: spin echo (dark blood) morphology p. 3, cine SSFP Table 2 p. 5, phase-contrast flow Table 4 p. 11; Leiner T, Bogaert J, Friedrich MG, et al. SCMR position paper (2020) on clinical indications for cardiovascular magnetic resonance. J Cardiovasc Magn Reson. 2020;22(1):76. doi:10.1186/s12968-020-00682-4 — Table 1 (congenital, incl. shunts) pp. 2-5; Table 3 (coronary artery disease, stress perfusion) pp. 12-15; Table 4 (cardiomyopathies) pp. 15-20
 - **Proposed fix:** Optional: stress perfusion also includes cine, and rest perfusion may be omitted (SCMR 2020 p. 9); the congenital row could add contrast MRA.
 - **Proposed home:** Cardiac MRI protocols › Applies to
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-protocols-index-03 · Protocols table: Cardiac Masses row
 
@@ -348,6 +381,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/
 - **Proposed fix:** Replace "Multi-echo T1, T2" with SCMR's list: cine, T1w and T2w (fat-suppressed) FSE, first-pass perfusion, early post-contrast T1w, and LGE including a long-TI (thrombus-nulling) set.
 - **Proposed home:** Cardiac MRI protocols › Applies to
 - **Re-check:** disagreed — Reviewer: wrong. T2, perfusion and LGE match SCMR's masses protocol and the indications are right. 'Multi-echo T1' is not a sequence in it or in any source here: SCMR specifies T1-weighted fast spin echo before and early after contrast (multi-echo GRE is the T2* sequence). The row also omits cine, the protocol's first step, and the long-TI LGE used for thrombus. (scmr-protocols-2020, Cardiac and paracardiac masses, including thrombi, p. 17; scmr-cardio-oncology-2026, cardiac masses section) (re-check 2026-11-29.) Resolution: Unsourced: "multi-echo T1" is in no SCMR masses protocol, and the fix replaces it and adds the cine SCMR lists.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-protocols-index-04 · Contrast doses table: "Standard LGE / perfusion" row
 
@@ -359,6 +393,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/
 - **Question for the owner:** Should "macrocyclic preferred" stay on the cardiac dose table? CAR 2019 prefers no group for kidney disease (you dropped the tip from the contrast page, B2-contrast-safety-24); SCMR 2020 p. 4 only asks readers to weigh each agent's retention.
 - **Proposed home:** Cardiac MRI protocols › Technique
 - **Re-check:** agrees — 0.1 mmol/kg is inside SCMR's range for both LGE (0.1–0.2) and perfusion (0.05–0.1), at the low end for LGE and the top for perfusion. 'Macrocyclic preferred' is in keeping with SCMR's note on retention and the EMA action, though SCMR itself states no preference; it is a retention point, not an NSF one (see B4-cmr-protocols-index-07). (scmr-protocols-2020, Table 1 and GBCA safety items 3-5, p. 4) (re-check 2026-11-29.)
+- **Ruling:** change (2026-11-30) — (In chat.) "Macrocyclic preferred" goes from the dose table, as on the contrast page (B2-contrast-safety-24); the SCMR dose ranges are added as proposed.
 
 ### B4-cmr-protocols-index-05 · Contrast doses table: "Perfusion + LGE same study" row
 
@@ -369,6 +404,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/
 - **Proposed fix:** State the total: 0.05–0.1 mmol/kg per perfusion injection (stress and rest each count) and 0.1–0.2 mmol/kg in all, including the LGE top-up (SCMR pp. 4, 9). As written, stress and rest at 0.1 each plus a 0.1 top-up would reach 0.3 mmol/kg.
 - **Proposed home:** Stress perfusion CMR › Technique
 - **Re-check:** agrees — SCMR allows a top-up for LGE only up to a total of 0.1–0.2 mmol/kg for the whole study. The page gives no total: 0.1 for perfusion plus 0.05–0.1 stays within 0.2 only if perfusion means a single injection or 0.1 in all. With the stress and rest injections the site's own protocol lists, 0.1 each plus the top-up is 0.25–0.3 mmol/kg, above SCMR's ceiling. The row needs the 0.2 mmol/kg total and a per-injection perfusion dose (0.05–0.1). (scmr-protocols-2020, Table 1, p. 4, and Stress perfusion items 4b, 4d, p. 9; chiribiri-quant-perfusion-2025, Contrast agent dose and delivery regime) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-protocols-index-06 · Contrast doses table: "T1 mapping (ECV)" row
 
@@ -379,6 +415,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/
 - **Proposed fix:** Optional: add that post-contrast T1 is taken 10–30 min after the (last) dose with a haematocrit within 24 h (Messroghli p. 5).
 - **Proposed home:** Myocardial mapping › Technique
 - **Re-check:** agrees — 0.1 mmol/kg is the lower end of the consensus range of 0.1–0.2 mmol/kg, and native T1 before contrast is required. The row could add the 10–30 minute post-contrast window and the haematocrit within 24 hours. (messroghli-mapping-2017, acquisition recommendations 4-6, p. 5; scmr-protocols-2020, T1 mapping items a, g, p. 10) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-protocols-index-07 · "NSF Risk" warning box
 
@@ -389,6 +426,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/
 - **Proposed fix:** Restate CAR 2019: at eGFR <30, on dialysis or in AKI, give gadolinium only when needed with no suitable alternative, using a Group II agent (macrocyclics or gadobenate) or gadoxetate at the standard dose, with no NSF consent; Group I is contraindicated; patients on haemodialysis are dialysed the same day, ideally within 2–3 h. Drop the <15 split and "avoid linear agents", and link the contrast safety page (as B2-contrast-safety-25, -36).
 - **Proposed home:** Gadolinium in kidney disease › Management
 - **Re-check:** agrees — Same errors the owner ruled on in batch 2. Under CAR 2019: Group II is not 'macrocyclic agents' alone (it includes the linear agent gadobenate), and gadoxetate, also linear, is acceptable, so 'avoid linear agents' is wrong; only the Group I linear agents are absolutely contraindicated at eGFR <30, on dialysis and in AKI. CAR makes no split at eGFR 15 and no longer recommends an NSF consent or risk discussion with these agents; it asks for case-by-case use with alternatives considered first, standard dosing, and same-day haemodialysis for patients already on it. AKI is missing from the box. (car-gbca-2019, abstract p. 226, Table 1 p. 228, Appendix 1 guideline 3 and its qualifying statements p. 230-231; docs/audit/batch-2.md, B2-contrast-safety-24, -25, -36 (ruling 2026-11-27)) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## Cardiomyopathy protocol
 
@@ -403,6 +441,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Add a reference box naming the sources section by section: SCMR 2020 protocols (sequences, dose, LGE timing), SCMR 2020 post-processing (LGE patterns), the SCMR/EACVI 2017 mapping consensus with Kawel-Boehm 2020 (ECV formula, timing, ranges), Lake Louise 2018 (myocarditis), AHA/ACC 2024 for HCM (ESC 2023 under "Other guidelines differ", and for DCM/NDLVC/ARVC), the 2021 multisociety amyloid consensus, and the ECV bands labelled local practice. The indications line itself fits SCMR's indications.
 - **Proposed home:** Cardiomyopathy CMR protocol › Applies to
 - **Re-check:** agrees — The quotation is faithful: the page names no source, version or date anywhere. The indications themselves (HCM, DCM, myocarditis, infiltrative disease, ECV) are ones SCMR 2020 covers, so the content is sourceable, but as published the page cites nothing. (scmr-indications-2020, Table 4 and cardiomyopathies section, p. 15-20; scmr-protocols-2020, disease-specific protocols, p. 12-14) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-29) — (In chat, 2026-11-29.) Where ACC/AHA and ESC both publish criteria, ACC/AHA leads and ESC goes under "Other guidelines differ", as for valve disease (B3-valve-grading-01). A dedicated imaging consensus leads the CMR criteria themselves: Lake Louise 2018 for myocarditis, the 2021 multisociety imaging consensus for amyloidosis.
 
 ### B4-cmr-cardiomyopathy-02 · Sequence Order rows 1-6: localizers, dark-blood HASTE axial stack and the cine views
 
@@ -412,6 +451,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Source:** Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — LV structure and function pp. 4-5: scouts transaxial, coronal, sagittal (item 1); a transaxial (8-10 mm) single-shot bSSFP or FSE set through the chest (item 2); bSSFP the method of choice for cine (item 4); SAX cines base through apex (item 5); 4-, 2- and 3-chamber long-axis cines (item 6). Rapid protocol p. 11: "a transverse dark blood single shot FSE stack for anatomic evaluation". AVC p. 13: transaxial or oblique transaxial bSSFP cines (slice 5-6 mm) covering the RV including the RVOT, and an RV vertical long-axis view. HCM p. 12: LVOT flow imaging with bSSFP in a 3-chamber view for turbulence and SAM, with phase-velocity measurement if LVOT obstruction is present; Ommen SR, Ho CY, Asif IM, et al. 2024 AHA/ACC/AMSSM/HRS/PACES/SCMR guideline for the management of hypertrophic cardiomyopathy: a report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines. Circulation. 2024;149(23):e1239-e1311. doi:10.1161/CIR.0000000000001250 (also J Am Coll Cardiol. 2024;83(23):2324-2405. doi:10.1016/j.jacc.2024.02.014). — §6.3 p. e1255, recommendation 4: CMR to inform septal reduction therapy when the mechanism of obstruction is inconclusive on echo; the guideline's term is "obstructive HCM"
 - **Proposed fix:** Optional: name the technique rather than the vendor (HASTE is single-shot FSE); for ARVC say 5-6 mm transaxial or oblique transaxial cines covering the RV and RVOT plus an RV vertical long axis (SCMR p. 13); for obstructive HCM ("HOCM" is the older term) add phase-contrast LVOT velocity when obstruction is present (SCMR p. 12).
 - **Proposed home:** Cardiomyopathy CMR protocol › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-03 · Row 6: SAX cine stack "in 8 mm steps"
 
@@ -422,6 +462,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Optional: give SCMR's wording (slice 6-8 mm, gap 0-4 mm, spacing at most 10 mm), 5-6 mm slices when ARVC is the question, and the ≤45 ms temporal resolution target (SCMR p. 5, p. 13).
 - **Proposed home:** Cardiomyopathy CMR protocol › Technique
 - **Re-check:** agrees — An 8 mm step is within SCMR's range if read as 8 mm contiguous slices (6-8 mm without a gap). SCMR also allows up to 10 mm centre to centre; the page does not say whether there is a gap. (scmr-protocols-2020, LV structure and function module, p. 5) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-04 · Rows 7-9: T2 DIR, T2 mapping and native T1 MOLLI (pre-contrast)
 
@@ -431,6 +472,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Source:** Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — Advanced tissue characterization p. 11: native T1 by MOLLI, ShMOLLI or equivalent, "At least one short-axis map should always be obtained"; T2 mapping "if quantitation is desired", short-axis maps; T2w imaging by black-blood T2w STIR or bright-blood T2-prepared SSFP. Myocarditis p. 13: oedema by T2w imaging or T2 mapping, interstitial space by T1 mapping and LGE; Ferreira VM, Schulz-Menger J, Holmvang G, et al. Cardiovascular magnetic resonance in nonischemic myocardial inflammation: expert recommendations. J Am Coll Cardiol. 2018;72(24):3158-3176. doi:10.1016/j.jacc.2018.09.072 — Table 3, accepted-manuscript PDF p. 51: the T2-based criterion is met by regional high T2 SI or a raised global T2 SI ratio in T2w images, or a regional or global increase of myocardial T2; the T1-based criterion by native T1, ECV, EGE or LGE in a non-ischaemic pattern; one of each is needed; Messroghli DR, Moon JC, Ferreira VM, et al. Clinical recommendations for cardiovascular magnetic resonance mapping of T1, T2, T2* and extracellular volume: a consensus statement by the Society for Cardiovascular Magnetic Resonance (SCMR) endorsed by the European Association for Cardiovascular Imaging (EACVI). J Cardiovasc Magn Reson. 2017;19(1):75. doi:10.1186/s12968-017-0389-8 — Scan planning p. 5, item 6a-c: basal and mid SAX maps for diffuse disease, at least one long-axis map for patchy disease (4-chamber for amyloid, 3-chamber for Anderson-Fabry); item 3: "Caution is required in short axis views of the apex"; Table 4 p. 6: amyloid T1 mid and basal SAX and 4Ch; myocarditis T1 and T2 SAX multi-slice
 - **Proposed fix:** Optional: add a 4-chamber T1 map when amyloid is the question and a 3-chamber map for Anderson-Fabry (Messroghli p. 5, Table 4), and say that T2w imaging or T2 mapping meets the Lake Louise T2 criterion and native T1 or ECV the T1 criterion.
 - **Proposed home:** Cardiomyopathy CMR protocol › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-05 · Contrast row: "Inject gadolinium (0.1 mmol/kg)"
 
@@ -441,6 +483,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Optional: say this is the low end of SCMR's 0.1-0.2 mmol/kg LGE range for a non-protein-bound extracellular agent (not gadobenate when ECV or amyloid matters), and record the agent with the dose.
 - **Proposed home:** Cardiomyopathy CMR protocol › Technique
 - **Re-check:** agrees — 0.1 mmol/kg is the lower end of the 0.1-0.2 mmol/kg range both documents give for LGE and for ECV. The page gives one figure where the sources give a range, and does not say the dose depends on the agent. (scmr-protocols-2020, Table 1, p. 4; messroghli-mapping-2017, T1 mapping/ECV recommendation 4, p. 5) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-06 · LGE timing after injection (rows 10-12): no wait is stated
 
@@ -451,6 +494,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Add "LGE at least 10 min after injection (a little sooner is acceptable at low doses)" (SCMR 2020 p. 8) between the injection row and the TI scout.
 - **Proposed home:** Cardiomyopathy CMR protocol › Technique
 - **Re-check:** agrees — The quotation is faithful: the table runs injection, TI scout, LGE with no delay stated anywhere. SCMR requires at least 10 min before LGE (shorter only with lower doses), so the sequence as written leads to LGE too early. This is an omission rather than a stated wrong number; if the owner prefers, it is a missing management number. (scmr-protocols-2020, LGE module item 2, p. 8) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-07 · Rows 10-12: TI scout and LGE acquisition
 
@@ -460,6 +504,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Source:** Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — LGE pp. 7-9: segmented IR GRE or bSSFP, PSIR or 3D preferred; single-shot (bSSFP readout) "performed as an optional second set or as backup" (item 1); "Same views as for cine imaging" (item 3); the TI scout is "a rough guide" and the correct TI "may be up to 50 ms different", while PSIR "obviates the need for a precise setting of the TI" (item 7); Schulz-Menger J, Bluemke DA, Bremerich J, et al. Standardized image interpretation and post-processing in cardiovascular magnetic resonance - 2020 update: Society for Cardiovascular Magnetic Resonance (SCMR): Board of Trustees Task Force on Standardized Post-Processing. J Cardiovasc Magn Reson. 2020;22(1):19. doi:10.1186/s12968-020-00610-6 — p. 9, item b ii: an "etched" myocardium on magnitude images means the TI was too short; "an inversion time that is slightly too long is preferred to one that is slightly too short"; Dorbala S, Ando Y, Bokhari S, et al. ASNC/AHA/ASE/EANM/HFSA/ISA/SCMR/SNMMI expert consensus recommendations for multimodality imaging in cardiac amyloidosis: part 1 of 2-evidence base and standardized methods of imaging. Circ Cardiovasc Imaging. 2021;14(7):e000029. doi:10.1161/HCI.0000000000000029 (first published in J Nucl Cardiol. 2019;26(6):2065-2123. doi:10.1007/s12350-019-01760-6). — Table 3 p. 701: "Standard mag-IR LGE imaging is not recommended given difficulty in selecting the optimal inversion time (TI). Phase-sensitive reconstruction is preferred"
 - **Proposed fix:** Optional: SCMR makes segmented LGE (with PSIR) the main set and single-shot the backup, the reverse of the page's order; add that the TI scout is only a rough guide (up to 50 ms off), that on magnitude images a slightly long TI beats a short one, and that PSIR is preferred when amyloid is possible.
 - **Proposed home:** Cardiomyopathy CMR protocol › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-08 · Row 13: post-contrast T1 MOLLI for ECV
 
@@ -470,6 +515,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Add "10-30 min after injection, the same slices as the native map, haematocrit within 24 h (ideally just before)" (Messroghli p. 5).
 - **Proposed home:** Cardiomyopathy CMR protocol › Technique
 - **Re-check:** agrees — A post-contrast MOLLI after the LGE images, for ECV, agrees with the sources and falls inside the 10-30 min window if LGE's wait is kept. The page leaves out three things the sources require: the 10-30 min window, the same slices as the native map (page says only "SAX" against "3 SAX" for the native map), and the haematocrit. (scmr-protocols-2020, T1 mapping items g-h, p. 11; messroghli-mapping-2017, recommendations p. 5; dorbala-amyloid-imaging-1-2021, Table 3, p. 701) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-09 · Optional Sequences table
 
@@ -479,6 +525,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Source:** Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — RV structure and function p. 7, item 2: an RV vertical long-axis view aligned with tricuspid inflow and an RVOT view; Valvular disease p. 16, items 1a-b: bSSFP cine in the valve plane, a contiguous stack through the jet for planimetry; Restrictive cardiomyopathy p. 13 item 4 and Pericardial disease p. 17 item 4: "Real-time imaging during dynamic breathing manoeuvres", mid-ventricular short axis, temporal resolution preferably below 60 ms, at least 2 complete respiratory cycles; early diastolic septal flattening or inversion at the onset of inspiration is consistent with constriction
 - **Proposed fix:** Optional: row 3 should say real-time cine (SCMR p. 17), mid-ventricular SAX, deep breathing over at least 2 cycles, looking for early-diastolic septal flattening or inversion at the onset of inspiration.
 - **Proposed home:** Cardiomyopathy CMR protocol › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-10 · Troubleshooting, Cine SSFP: gating and banding bullets
 
@@ -488,6 +535,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Source:** Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — p. 5, item 4a-b: at 3 T spoiled GRE cine "can be considered as an alternative"; banding is reduced or moved by "shimming, reducing the TR, and adjusting the RF frequency (frequency 'scout' sequence can be helpful for this)"; item 7: real-time cine for irregular rhythms or inability to breath-hold, temporal resolution ≤60 ms preferable, volumes "typically less accurate and precise"; p. 1 item 1: peripheral pulse gating when the ECG is unreliable at 3 T; devices p. 4 item 2c: GRE cine if bSSFP artefact is significant
 - **Proposed fix:** Optional: "cineDL" is a vendor product name: say the technique (real-time or accelerated cine, arrhythmia rejection) and SCMR's caveat that real-time volumes are less accurate; add shimming and a shorter TR to the banding fixes (SCMR p. 5).
 - **Proposed home:** Cardiomyopathy CMR protocol › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-11 · Troubleshooting, Cine SSFP: "GRE should be done post-contrast"
 
@@ -499,6 +547,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Question for the owner:** Is acquiring GRE cines after contrast your local practice? No read source states it.
 - **Proposed home:** Cardiomyopathy CMR protocol › Technique
 - **Re-check:** agrees — SCMR supports gradient-echo cine as the fallback for banding or device artefact, but no document here says gradient-echo cine should be run after contrast. The tip is technique lore without a published source in the set. (scmr-protocols-2020, p. 4-5 (devices; cine item 4a) and stress perfusion item 1, p. 9) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) Local practice: GRE cines after contrast stay, labelled local practice.
 
 ### B4-cmr-cardiomyopathy-12 · Troubleshooting, LGE: confirm with extra slices; single-shot for poor breath-holds
 
@@ -508,6 +557,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Source:** Schulz-Menger J, Bluemke DA, Bremerich J, et al. Standardized image interpretation and post-processing in cardiovascular magnetic resonance - 2020 update: Society for Cardiovascular Magnetic Resonance (SCMR): Board of Trustees Task Force on Standardized Post-Processing. J Cardiovasc Magn Reson. 2020;22(1):19. doi:10.1186/s12968-020-00610-6 — p. 9, item c ii: "Verify regions with LGE in at least one other orthogonal plane and/or in the same plane obtain a second image after changing the direction of readout"; Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — LGE p. 8, item 1b: single-shot imaging (bSSFP readout) "as backup for patients with irregular heart beat, and/or difficulty breath holding"
 - **Proposed fix:** Optional: say "in an orthogonal plane, or repeated with the readout (phase-encoding) direction swapped" (SCMR post-processing p. 9).
 - **Proposed home:** Cardiomyopathy CMR protocol › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-13 · Troubleshooting, LGE: cine IR in several planes; raw MOLLI images as a check
 
@@ -519,6 +569,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Question for the owner:** Are cine IR in several planes and checking the raw post-contrast MOLLI images your local fallbacks when LGE fails or is doubtful? No read source gives them.
 - **Proposed home:** Cardiomyopathy CMR protocol › Technique
 - **Re-check:** agrees — SCMR's rescue steps are single-shot LGE and PSIR, and confirming LGE in a second plane. Cine IR in several planes as a substitute for LGE, and raw MOLLI images as a check on LGE, appear in no source; the amyloid consensus uses Look-Locker/cine IR only to show the nulling order. (scmr-protocols-2020, LGE module items 1b and 7, p. 8-9; scmr-postprocessing-2020, LGE criteria c.ii, p. 9; dorbala-amyloid-imaging-1-2021, Table 3, p. 701) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) Local practice: cine IR and the raw MOLLI images when LGE fails or is doubtful stay, labelled local practice.
 
 ### B4-cmr-cardiomyopathy-14 · LGE Patterns table, row 1: subendocardial or transmural in a coronary territory
 
@@ -529,6 +580,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Optional: add SCMR's per-segment transmural-extent grading (post-processing p. 9), which viability reporting uses.
 - **Proposed home:** LGE patterns › Categories
 - **Re-check:** agrees — Matches SCMR's description of the ischaemic pattern. (scmr-postprocessing-2020, LGE section d.i, p. 9) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-15 · LGE Patterns table, row 2: septal mid-wall "stripe"
 
@@ -539,6 +591,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Drop LBBB (no read source links it to septal LGE; it is an ECG finding); keep DCM ("midwall stripe", basal anteroseptal, in about a quarter of DCM, an arrhythmia-risk marker) and myocarditis, and add cardiac sarcoidosis and LMNA cardiomyopathy (NDLVC when the LV is not dilated).
 - **Proposed home:** LGE patterns › Categories
 - **Re-check:** disagreed — Reviewer: unsourced. DCM and myocarditis are supported. LBBB as a diagnosis suggested by a septal mid-wall stripe is in none of the documents (ESC 2023, SCMR, Lake Louise, ACC pathway searched), so that entry is unsourced; ESC adds laminopathy for this pattern. Only the LBBB entry is at fault. (scmr-indications-2020, cardiomyopathies (DCM), p. 16; ferreira-lake-louise-2018, PDF p. 10; acc-myocarditis-ecdp-2024, PDF p. 9; esc-cardiomyopathies-2023, CMR tissue characterisation figure, p. 3527) (re-check 2026-11-29.) Resolution: Management: crediting septal mid-wall LGE to LBBB, and leaving out sarcoidosis (AHA 2024) and lamin A/C cardiomyopathy (ESC 2023), could stop a work-up that changes treatment (PET, genetic testing, device decisions).
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-16 · LGE Patterns table, row 3: subepicardial lateral wall
 
@@ -549,6 +602,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Optional: say basal to mid inferolateral (Lake Louise) and list ESC's look-alikes: Anderson-Fabry (with low native T1), dystrophinopathy, DSP/FLNC ring-like LGE.
 - **Proposed home:** LGE patterns › Categories
 - **Re-check:** agrees — Matches Lake Louise 2018 and the ACC pathway. The sources say inferolateral/lateral and inferior, and ESC 2023 lists subepicardial lateral LGE for dystrophinopathy too, so the pattern is typical, not specific. (ferreira-lake-louise-2018, PDF p. 10; acc-myocarditis-ecdp-2024, PDF p. 9) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-17 · LGE Patterns table, row 4: diffuse subendocardial
 
@@ -559,6 +613,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Optional: add "or transmural", the nulling sign (myocardium nulls before or with the blood pool) and ECV >40% (Dorbala Part 2 Table 1), and that endomyocardial fibrosis or hypereosinophilia also gives non-coronary subendocardial LGE, typically apical (ESC Fig. 7).
 - **Proposed home:** LGE patterns › Categories
 - **Re-check:** agrees — Matches the multisociety consensus and ESC 2023. The consensus adds transmural and patchy patterns. (dorbala-amyloid-imaging-1-2021, CMR evidence base, p. 693 and Table 3, p. 701; esc-cardiomyopathies-2023, figure p. 3527) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-18 · LGE Patterns table, row 5: RV insertion points
 
@@ -569,6 +624,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Keep pulmonary hypertension (ASE 2025; SCMR 2026), add that insertion-point LGE is non-specific (also HCM and sarcoidosis), and drop TOF, which no read source gives for this pattern.
 - **Proposed home:** LGE patterns › Categories
 - **Re-check:** disagreed — Reviewer: correct. Pulmonary hypertension is supported by the ASE 2025 right heart guideline. For tetralogy the only support is Fratz 2013 (LGE described in repaired tetralogy; "septal insertion sites" listed as a pattern), not a statement tying it to pressure overload. The pattern is not specific: ESC 2023 gives it for HCM and sarcoidosis, which the row does not mention. (ase-right-heart-2025, PDF p. 40; esc-cardiomyopathies-2023, HCM CMR section p. 3550 and figure p. 3527; fratz-chd-protocols-2013, LGE section, PDF p. 15) (re-check 2026-11-29.) Resolution: Unsourced for tetralogy: Fratz 2013 names septal insertion sites only as a pattern to report (p. 17) and says LGE is described in repaired tetralogy, without pairing the two; pulmonary hypertension is supported (ASE 2025).
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-19 · LGE Patterns table, row 6: patchy LGE in HCM
 
@@ -579,6 +635,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Add the lead's number: extensive LGE is ≥15% of LV mass (quantified or estimated) and is an SCD risk marker that can tip an ICD decision (AHA/ACC 2024 Table 8, §7.2); say "patchy mid-wall in hypertrophied segments and at the RV insertion points". ESC 2023 uses ≥15% only for shared decisions in low-risk patients (Other guidelines differ).
 - **Proposed home:** LGE patterns › Categories
 - **Re-check:** agrees — Pattern and the link to arrhythmia risk are supported. The lead (AHA/ACC 2024) ties the risk to extensive LGE, 15% or more of LV mass, not to LGE being present; the row would be more exact saying so. (aha-acc-hcm-2024, CMR section, p. e1255 and Table 8; esc-cardiomyopathies-2023, p. 3550) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-20 · LGE Patterns table, row 7: pericardium
 
@@ -589,6 +646,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Optional: add fat-saturated LGE to tell inflamed pericardium from fat (SCMR p. 17), and that pericardial LGE supports the diagnosis but does not make it alone (ESC 2025).
 - **Proposed home:** LGE patterns › Categories
 - **Re-check:** agrees — Matches ESC 2025 and SCMR indications; the ACC pathway also notes pericardial LGE. (esc-myocarditis-pericarditis-2025, PDF p. 32; scmr-indications-2020, pericardial disease, p. 21-22; acc-myocarditis-ecdp-2024) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-21 · Tip box "Ischemic vs. Non-Ischemic"
 
@@ -599,6 +657,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Replace "never endocardial-dominant" with SCMR's wording: non-ischaemic LGE usually spares the subendocardium, but global or non-coronary subendocardial LGE (amyloid, endomyocardial fibrosis or hypereosinophilia, sometimes sarcoidosis or severe myocarditis) is non-ischaemic. The first sentence can stay.
 - **Proposed home:** LGE patterns › Categories
 - **Re-check:** disagreed — Reviewer: wrong. The ischaemic half agrees with SCMR ("should involve the subendocardium"). "Never endocardial-dominant" is wrong: SCMR says "usually spares" and names global subendocardial LGE as non-ischaemic, the amyloid consensus gives global subendocardial LGE as typical, and the page's own table lists diffuse subendocardial LGE for amyloid. The ACC pathway also notes subendocardial involvement in myocarditis. (scmr-postprocessing-2020, LGE section d.i-ii, p. 9; dorbala-amyloid-imaging-1-2021, p. 693; acc-myocarditis-ecdp-2024, PDF p. 9) (re-check 2026-11-29.) Resolution: Management: "never endocardial-dominant" steers subendocardial LGE to infarction and away from amyloidosis and endomyocardial fibrosis (SCMR post-processing p. 9; Dorbala 2021), whose work-up and treatment differ.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-22 · ECV Calculation: formula, ΔR1 definition and calculator link
 
@@ -609,6 +668,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Optional: with Hct as a fraction the result is a fraction, so write (100 - Hct%) or ×100 to match the table's %; link straight to the ECV calculator page and keep one copy of the formula there (this section repeats it).
 - **Proposed home:** Extracellular volume (ECV) › Calculator
 - **Re-check:** agrees — The formula and the ΔR1 definition match the consensus (the page uses haematocrit as a fraction, the consensus as a percentage, giving ECV in %; the page does not say to multiply by 100). The link does go to the calculators index and not to the ECV calculator, as quoted. (messroghli-mapping-2017, Table 1, p. 3; scmr-postprocessing-2020, T1 mapping item l, p. 12) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-23 · ECV interpretation table, rows <25, 25-30 and 30-40
 
@@ -620,6 +680,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Question for the owner:** This page's ECV bands (<25, 25-30, 30-40, >40) are not your local 30/32/40 bands. Replace them with the local bands here, or keep a single table on the ECV calculator page and link to it?
 - **Proposed home:** Extracellular volume (ECV) › Categories
 - **Re-check:** agrees — No source gives 25 and 30 as cut-offs. Against the lead normal values the bands are wrong: the pooled healthy mean (26-27%) falls in the page's "borderline" band and upper limits of normal are 29-36%, so 30-32% is called diffuse fibrosis when it is within normal for most set-ups. They also contradict the site's own ECV calculator (below 30 normal, 30-32 borderline, 32-40 elevated), which is the owner's local practice. Stated as universal with no field strength, sequence or label. (kawel-boehm-normals-2020, Table 61, p. 47; messroghli-mapping-2017, reference ranges p. 4 and reporting p. 7-8; leads.md (local bands 30/32/40)) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — (In chat.) One ECV table, on the ECV calculator page; this page links to it.
 
 ### B4-cmr-cardiomyopathy-24 · ECV interpretation table, row >40
 
@@ -630,6 +691,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Optional: name the 40% cut-off as the multisociety consensus's (>40%, Dorbala 2021) and say a raised ECV alone does not make the diagnosis (ESC, which uses ≥40%, under "Other guidelines differ").
 - **Proposed home:** Extracellular volume (ECV) › Categories
 - **Re-check:** agrees — Matches the multisociety consensus (lead) and the mapping consensus. ESC's 2021 position gives 0.40 or more (printed "≥0.40%"), a trivial difference. Applies to global or remote ECV, not ECV measured in scar. (dorbala-amyloid-imaging-1-2021, Table 3, p. 701; dorbala-amyloid-imaging-2-2021, Table 1, p. 731; messroghli-mapping-2017, p. 13) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-25 · Warning box "Amyloid Pattern"
 
@@ -640,6 +702,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Optional: add transmural LGE (more often ATTR), biatrial enlargement and effusions, ECV >40%, and the next step: CMR cannot separate AL from ATTR, so a monoclonal protein screen (serum FLC, serum and urine immunofixation) and bone scintigraphy follow (Dorbala Table 3; ACC 2023).
 - **Proposed home:** Cardiac amyloidosis › Categories
 - **Re-check:** agrees — Each feature is in the multisociety consensus: raised native T1 and ECV, subendocardial/diffuse LGE, difficulty nulling, increased wall thickness with normal-to-small cavity, EF preserved until advanced disease, frequent RV involvement. "High native T1" needs a local reference range, as the consensus says. (dorbala-amyloid-imaging-1-2021, p. 689, 691, 693 and Table 3, p. 701; messroghli-mapping-2017, Table 5, p. 7) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-cardiomyopathy-26 · Front-page row (shared/data/resources.ts, id cmr-cardiomyopathy)
 
@@ -650,6 +713,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** The page states no version, so "none" is honest and the summary matches the page; once rebuilt, the label should name SCMR 2020 and the summary can mention amyloid (owner signs off).
 - **Proposed home:** Front page row: Cardiomyopathy protocol
 - **Re-check:** agrees — The row describes the page accurately: the page is a cardiomyopathy and myocarditis protocol with an LGE pattern table and an ECV section, and carries no version. (shared/data/resources.ts, id cmr-cardiomyopathy; old page at 83d0494) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## Stress perfusion protocol
 
@@ -664,6 +728,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Proposed fix:** Add a reference box naming, piece by piece: the SCMR 2020 protocols (Kramer) for agents, doses, preparation and sequence order; the regadenoson and adenosine prescribing information for contraindications and drug interactions; the SCMR 2020 post-processing document (Schulz-Menger) for reading; Chiribiri 2025 for quantitative perfusion; the 2021 AHA/ACC chest pain and 2023 AHA/ACC chronic coronary disease guidelines for indications, with ESC 2024 under "Other guidelines differ".
 - **Proposed home:** Stress perfusion CMR › Background
 - **Re-check:** agrees — Quotation is faithful: the page names no source for any dose, contraindication, timing or reading rule. Most of its numbers can be traced to SCMR protocols 2020 p. 2-4 and 9, but the page does not say so. (old page stress_perfusion.md at 83d0494 (whole page)) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-02 · Indications line
 
@@ -674,6 +739,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Proposed fix:** Keep, and qualify "pre/post revascularization" as the lead does: stress imaging when symptoms or functional capacity change despite GDMT, not routine surveillance (ACC/AHA 2023 §7.1). ESC 2024 (pre-test likelihood >15-85%) goes under "Other guidelines differ".
 - **Proposed home:** Stress perfusion CMR › Applies to
 - **Re-check:** agrees — Known or suspected CAD and CMR as an alternative to nuclear imaging match ACC/AHA (ESC 2024 agrees, class I). Caveat: "pre/post revascularization assessment" is unqualified; ACC/AHA CCD 2023 says routine periodic stress testing without a change in clinical status is not recommended (class 3, no benefit), so it holds only for symptomatic patients. (aha-acc-chest-pain-2021, stable chest pain recommendations (no known CAD: stress testing rec 2; obstructive CAD: stress testing rec 5); aha-acc-ccd-2023 follow-up testing recs; esc-ccs-2024 recommendation table (stress CMR perfusion, class I B)) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-03 · Stress agents: adenosine dose and duration
 
@@ -684,6 +750,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Proposed fix:** For CMR: 140 µg/kg/min for 2–4 min, with the contrast injected in the last minute (SCMR 2020 pp. 2, 9); if after 2–3 min the heart rate has not risen by 10 bpm and/or the systolic pressure has not fallen by more than 10 mmHg, consider 210 µg/kg/min. The label's 6-minute infusion is its thallium SPECT regimen.
 - **Proposed home:** Stress perfusion CMR › Technique
 - **Re-check:** agrees — The rate (140 mcg/kg/min) is right. The duration "4-6 min" matches neither source: SCMR gives 2-4 min with contrast in the last minute, the Adenoscan label a fixed six minutes (for thallium imaging). It also disagrees with the page's own row 6 (2-4 min), and the SCMR option to raise the rate to 210 for an inadequate response is missing. (scmr-protocols-2020, Stress agents, p. 2 and Stress perfusion (vasodilator) p. 9; fda-adenoscan-label-2014 section 2) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-04 · Stress agents: regadenoson dose
 
@@ -694,6 +761,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Proposed fix:** Optional: add "IV over about 10 s, then a 5 mL saline flush" (label §2), a fixed adult dose.
 - **Proposed home:** Stress perfusion CMR › Technique
 - **Re-check:** agrees — Matches SCMR and the label (0.4 mg in 5 mL, injected within 10 seconds, then a 5 mL saline flush). The label's injection time and flush are not on the page. (scmr-protocols-2020, Stress agents p. 2 and p. 9; fda-lexiscan-label-2018 section 2) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-05 · Stress agents: dobutamine dose
 
@@ -704,6 +772,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Proposed fix:** The 10–40 range is right. Either link to a dobutamine protocol or add SCMR's increments (10 µg/kg/min every 3 min), target heart rate (85% × (220 − age)), atropine, stopping rule and dobutamine contraindications (pp. 2, 9–10). SCMR presents dobutamine as an alternative test, not only for when vasodilators are contraindicated. (SCMR gives atropine as 0.25 mg fractions on p. 2 and 0.5 mg increments on p. 9.)
 - **Proposed home:** Stress perfusion CMR › Technique
 - **Re-check:** agrees — The 10-40 mcg/kg/min range matches SCMR (start 10, typical maximum 40), and using it for cine wall-motion stress is right. Quotation is faithful: the page omits the 3-minute steps, target heart rate, atropine and the dobutamine and atropine contraindications SCMR lists (p. 2-3). (scmr-protocols-2020, Stress agents p. 2; Stress function (dobutamine or exercise) p. 9) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-06 · Contraindications box: bronchospasm row
 
@@ -715,6 +784,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Question for the owner:** For regadenoson in asthma, should the page follow SCMR (active bronchospastic disease with regular inhaler use is a contraindication) or the label (a warning only)?
 - **Proposed home:** Stress perfusion CMR › Technique
 - **Re-check:** disagreed — Reviewer: correct (management). Matches SCMR, which lists it for adenosine, dipyridamole, ATP and regadenoson together. The labels differ by agent: Adenoscan contraindicates "known or suspected" bronchoconstrictive disease (e.g. asthma), broader than "severe asthma"; Lexiscan carries it as a warning, not a contraindication. (scmr-protocols-2020, Contraindications p. 2; fda-adenoscan-label-2014 section 4; fda-lexiscan-label-2018 sections 4 and 5.7) (re-check 2026-11-29.) Resolution: Wrong, and management: "active bronchospasm / severe asthma" is narrower than both the adenosine label (any known or suspected bronchospastic disease, e.g. asthma, §4) and SCMR (active bronchospastic disease with regular inhaler use, p. 2); a patient with milder asthma would be given adenosine against its label.
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) The prescribing information governs safety (contraindications, warnings and hold times) and SCMR 2020 the protocol, with the difference stated. So, as proposed: adenosine is contraindicated in any known or suspected bronchospastic disease; for regadenoson asthma is a label warning, with SCMR's contraindication (active bronchospastic disease with regular inhaler use) stated as the difference.
 
 ### B4-cmr-stress-perfusion-07 · Contraindications box: AV block row
 
@@ -725,6 +795,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Proposed fix:** Optional: use the labels' wording, "second- or third-degree AV block without a functioning pacemaker" (SCMR names only Mobitz II and complete block).
 - **Proposed home:** Stress perfusion CMR › Technique
 - **Re-check:** agrees — Matches both labels and SCMR ("2nd degree (type 2) or complete atrioventricular (AV) block"). (scmr-protocols-2020, Contraindications p. 2; fda-adenoscan-label-2014 section 4; fda-lexiscan-label-2018 section 4) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-08 · Contraindications box: hypotension row
 
@@ -734,6 +805,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Source:** Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — Contraindications, p. 2, for all vasodilators: "Systolic blood pressure < 90 mmHg"; Astellas Pharma US. ADENOSCAN (adenosine) injection, for intravenous use. Prescribing information. Revised August 2014. NDA 020059, supplements 17 and 18. US Food and Drug Administration; 2014. — §5.4, p. 3: significant hypotension; higher risk with autonomic dysfunction, hypovolaemia, stenotic valve disease, pericarditis or effusion, carotid stenosis; Astellas Pharma US. LEXISCAN (regadenoson) injection, for intravenous use. Prescribing information. Revised May 2018. NDA 022161, supplement 15. US Food and Drug Administration; 2018. — §5.5, p. 3: the same risk groups, plus left main stenosis
 - **Proposed home:** Stress perfusion CMR › Technique
 - **Re-check:** agrees — Matches SCMR exactly (also AHA/ACC 2021 Table 5, "Significant hypotension (SBP <90 mm Hg)"). (scmr-protocols-2020, Contraindications p. 2) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-09 · Contraindications box: dipyridamole row
 
@@ -745,6 +817,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Question for the owner:** For dipyridamole before regadenoson, should the page follow the label (at least 2 days) or SCMR (12–24 h)?
 - **Proposed home:** Stress perfusion CMR › Technique
 - **Re-check:** disagreed — Reviewer: correct (management). 24 h is within SCMR's 12-24 h, and the mechanism is right (Adenoscan label: effects "potentiated by nucleoside transport inhibitors such as dipyridamole"). The labels ask for longer: Lexiscan "at least two days", Adenoscan "at least five half-lives"; the page applies 24 h to regadenoson too. SCMR lists it under preparation, not as a contraindication. (scmr-protocols-2020, Patient preparation p. 3; fda-adenoscan-label-2014 section 7.1; fda-lexiscan-label-2018 section 7.1) (re-check 2026-11-29.) Resolution: Wrong against the regadenoson label (withhold dipyridamole at least two days, §7.1) though within SCMR's 12–24 h; whether the label or SCMR governs a contraindication or a hold time is the owner's question. Management: dipyridamole potentiates the stress agent.
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) The label governs hold times, with SCMR's difference stated: dipyridamole withheld at least 2 days before regadenoson and five half-lives before adenosine, beside SCMR's 12–24 h.
 
 ### B4-cmr-stress-perfusion-10 · Contraindications box: caffeine row
 
@@ -755,6 +828,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Proposed fix:** No caffeine (coffee, tea, other caffeinated drinks, chocolate, caffeine-containing medicines) and no theophylline or aminophylline for at least 12 h before (regadenoson label; SCMR 12–24 h). "Hold coffee day of scan" allows coffee the evening before a morning scan, inside 12 h: give a clock time instead.
 - **Proposed home:** Stress perfusion CMR › Technique
 - **Re-check:** disagreed — Reviewer: correct (management). 12 h matches the Lexiscan label and AHA/ACC 2021 ("Caffeine use within past 12 h") and is the lower end of SCMR's 12-24 h. Quotation is faithful: the page names only coffee, where every source also lists tea, chocolate, caffeinated medicines, theophylline and aminophylline. (scmr-protocols-2020, Patient preparation p. 3; fda-lexiscan-label-2018 sections 2 and 7.1; aha-acc-chest-pain-2021 Table 5 (stress CMR column)) (re-check 2026-11-29.) Resolution: Wrong, and management: "hold coffee day of scan" allows coffee the evening before a morning scan, inside the 12 h the row itself states (SCMR 12–24 h; regadenoson label: no methylxanthines for at least 12 h), and leaves out tea, chocolate, caffeinated medicines and theophylline; caffeine blunts the vasodilator response, so ischaemia can be missed.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-11 · Contraindications box as a whole: what it leaves out
 
@@ -765,6 +839,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Proposed fix:** Add, per agent: sinus node dysfunction or symptomatic bradycardia without a functioning pacemaker (both labels §4); sinus bradycardia <40 bpm and blood pressure >220/120 mmHg (SCMR p. 2); known hypersensitivity; avoid in acute ischaemia or unstable angina (both labels §5.1); ask about seizures (labels §5.6, §5.8).
 - **Proposed home:** Stress perfusion CMR › Technique
 - **Re-check:** agrees — The list is incomplete against the lead: SCMR also lists hypertension >220/120, sinus bradycardia <40 bpm and known hypersensitivity; both labels contraindicate sinus node dysfunction without a pacemaker and say to avoid use with signs of acute myocardial ischaemia (unstable angina). Seizures are a label warning (5.6/5.8), not a contraindication. The input's description of what is missing is accurate. (scmr-protocols-2020, Contraindications p. 2; fda-adenoscan-label-2014 sections 4, 5.1, 5.6; fda-lexiscan-label-2018 sections 4, 5.1, 5.8) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-12 · Sequence order: rest perfusion before stress
 
@@ -776,6 +851,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Question for the owner:** Is the rest-first order local practice (for example with regadenoson), to keep and label, or should the page change to SCMR's stress-first order?
 - **Proposed home:** Stress perfusion CMR › Technique
 - **Re-check:** disagreed — Reviewer: wrong (management). SCMR runs stress first, then rest after at least a 10-minute washout (or omits rest). The page runs rest first and gives no interval between the two injections; only optional cines sit between them. The order differs from the lead and the washout interval is missing. (scmr-protocols-2020, Stress perfusion (vasodilator) p. 9, items 2-4) (re-check 2026-11-29.) Resolution: Not management: the order and the missing washout affect image quality, not what happens to the patient; whether rest-first is local practice is the owner's question.
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) No local preference for rest first: the page changes to SCMR's stress-first order, with rest perfusion at least 10 min later or left out.
 
 ### B4-cmr-stress-perfusion-13 · Sequence table rows 1–5 and 9–10: localizers, HASTE, cines, perfusion slices, TI scout, LGE
 
@@ -785,6 +861,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Source:** Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — LV structure and function, pp. 4–5: transaxial, coronal and sagittal scouts, then cines; First pass perfusion, p. 7: short-axis, at least 3 slices per heart beat; LGE, pp. 8–9: same views as cine, TI scout as a rough guide (PSIR obviates a precise TI); stress perfusion module, p. 9: cines may be acquired between stress and rest perfusion
 - **Proposed fix:** Optional: the axial HASTE is not in SCMR's stress module (keep it as local morphology); SCMR allows the cines between stress and rest perfusion (p. 9).
 - **Proposed home:** Stress perfusion CMR › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-14 · Sequence row 6: time from stress agent to stress imaging
 
@@ -795,6 +872,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Proposed fix:** Split by agent. Adenosine: 2–4 min of infusion with the contrast in the last minute (right as it stands). Regadenoson is a bolus, with the contrast about 45–60 s after it (SCMR p. 9), not 2–4 min.
 - **Proposed home:** Stress perfusion CMR › Technique
 - **Re-check:** agrees — For adenosine, 2-4 min fits SCMR (2-4 min infusion, contrast in the last minute), though it conflicts with the page's own "4-6 min". It is wrong for regadenoson (contrast about 45-60 s after the bolus) and does not apply to dobutamine (3-minute stages to target heart rate). The row makes no distinction between agents. (scmr-protocols-2020, Stress perfusion (vasodilator) p. 9, items 2-3; Stress function p. 9) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-15 · Contrast dose note (and row 7, same dose for both perfusion runs)
 
@@ -805,6 +883,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Proposed fix:** Add the injection rate and flush: 3–7 mL/s with a 30 mL saline flush (SCMR Table 1; Chiribiri 3–5 mL/s and 20–25 mL), halving the rate for a 1 mmol/mL agent such as gadobutrol.
 - **Proposed home:** Stress perfusion CMR › Technique
 - **Re-check:** agrees — 0.05-0.075 mmol/kg per run, with 0.1 as an alternative, is inside SCMR's 0.05-0.1, and the same dose for both runs matches p. 9. The stated reason is loosely worded: the sources speak of signal saturation at higher doses (SCMR post-processing p. 8), not a "T2* saturation artifact". Quotation is faithful: no injection rate (3-7 ml/s) or 30 ml flush on the page. (scmr-protocols-2020, Table 1 p. 4 and First pass perfusion p. 7; p. 9 item 4b; chiribiri-quant-perfusion-2025 (contrast dose section)) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-16 · Sequence row 8: delay before LGE
 
@@ -815,6 +894,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Proposed fix:** About 5 min after the second perfusion injection (SCMR pp. 8–9); 10 min applies after a single injection. A longer wait is not unsafe, so this saves time; it is not a safety fix.
 - **Proposed home:** Stress perfusion CMR › Technique
 - **Re-check:** disagreed — Reviewer: correct (management). 10-15 min satisfies SCMR's "at least 5 min after rest perfusion" and its general 10-minute rule, so it is safe, but SCMR says that after two perfusion injections only about 5 minutes is needed. The page is longer than the lead, not in conflict with its minimum. SCMR's option of a top-up to 0.1-0.2 mmol/kg total for LGE is not mentioned. (scmr-protocols-2020, Late gadolinium enhancement p. 8 item 2; p. 9 item 5a) (re-check 2026-11-29.) Resolution: Wrong against the lead (SCMR p. 8: after a second injection the wait "should only be approximately 5 min"), and the fix replaces the figure; not management, as a longer wait is not unsafe.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-17 · Reading: normal and perfusion-defect definitions
 
@@ -824,6 +904,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Source:** Schulz-Menger J, Bluemke DA, Bremerich J, et al. Standardized image interpretation and post-processing in cardiovascular magnetic resonance - 2020 update: Society for Cardiovascular Magnetic Resonance (SCMR): Board of Trustees Task Force on Standardized Post-Processing. J Cardiovasc Magn Reson. 2020;22(1):19. doi:10.1186/s12968-020-00610-6 — p. 7, (d) criteria for an inducible perfusion defect: occurs first when contrast arrives in the LV myocardium; persists beyond peak myocardial enhancement and for several RR intervals; is more than two pixels wide; usually most prominent subendocardially; often a transmural gradient; regresses from subepicardium to subendocardium; present at stress but not at rest; conforms to one or more coronary territories
 - **Proposed fix:** Add SCMR's criteria, especially "persists beyond peak myocardial enhancement" and "more than two pixels wide", which separate a true defect from the dark-rim artefact.
 - **Proposed home:** Stress perfusion CMR › Reporting
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-18 · Reading: dark rim artefact rule
 
@@ -834,6 +915,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Proposed fix:** Use SCMR's artefact features: about one pixel wide, appears as contrast reaches the blood pool, fades before peak myocardial enhancement, darker than pre-contrast myocardium, along the phase-encoding direction, or seen at both stress and rest with no LGE. Drop "limited to 1 slice and no corresponding LGE": inducible ischaemia has no LGE and can involve one slice, so this rule can call real ischaemia an artefact.
 - **Proposed home:** Stress perfusion CMR › Reporting
 - **Re-check:** agrees — "About one pixel wide" and "common" match SCMR. The decision rule does not: SCMR identifies the artefact by timing (appears as contrast reaches the LV cavity, transient, before peak myocardial enhancement), signal falling below baseline, the phase-encoding direction, and being present at rest as well as stress. "Limited to 1 slice and no corresponding LGE" is not an SCMR criterion, and a true inducible defect also has no LGE, so the rule could dismiss real ischaemia. "Especially at base" is in no readable source. (scmr-postprocessing-2020, Myocardial perfusion, visual analysis, items d and f, p. 7-8 (Fig. 3)) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-19 · Coronary territory table
 
@@ -844,6 +926,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Proposed fix:** Replace with the AHA 17-segment coronary assignment once Cerqueira 2002 is read, with Chiribiri's caveat that territories overlap. Drop "Septal perforators | LAD proximal" (a branch, not a wall) and recheck the two dominance rows.
 - **Proposed home:** Stress perfusion CMR › Reporting
 - **Re-check:** agrees — No readable source assigns segments to coronary arteries: SCMR only points to the AHA 17-segment model, and the guidelines searched (AHA/ACC 2021 and 2023, ESC 2024) give no territory map. The table rests on Cerqueira 2002 alone, so it cannot be checked, including the dominance rows and "septal perforators". (scmr-postprocessing-2020 p. 7 (item e) and scmr-reporting-2022 refer to the AHA 17-segment model (Cerqueira 2002), which is not readable) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-20 · Ischemia vs scar table: stress defect without LGE
 
@@ -854,6 +937,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Proposed fix:** Call it inducible ischaemia and report its extent (segments, transmurality, relation to any scar), as SCMR asks. Leave revascularization to the clinical decision ACC/AHA 2023 sets out (angina despite GDMT, or left main or multivessel disease with LVEF ≤35%), with ESC's ≥2 of 16 segments under "Other guidelines differ". "Stunned or hibernating" needs resting dysfunction on cine, not perfusion alone (ESC p. 3470).
 - **Proposed home:** Stress perfusion CMR › Reporting
 - **Re-check:** disagreed — Reviewer: unsourced (management). A stress defect with no LGE read as inducible ischaemia in viable myocardium fits SCMR. Two parts have no source: "stunned or hibernating" describe dysfunctional myocardium (ESC 2024: stunning from repeated ischaemic episodes, hibernation from chronic hypoperfusion), not a perfusion defect; and "candidate for revascularization" is not what ACC/AHA says, where stress imaging guides decisions in patients with chest pain despite medical therapy and moderate-severe ischaemia prompts consideration of angiography. The row also omits comparison with rest images. (scmr-postprocessing-2020 p. 7 (items b-e) and p. 9 (LGE item e.i); aha-acc-chest-pain-2021 section 5.2 (obstructive CAD, stress testing rec 5); aha-acc-ccd-2023 follow-up recs; esc-ccs-2024 section 4.4.3) (re-check 2026-11-29.) Resolution: Wrong: "candidate for revascularization" for any inducible defect contradicts the lead, ACC/AHA 2023, which ties revascularization to angina despite medical therapy or to high-risk anatomy; "stunned or hibernating" describes resting dysfunction, which the row does not state.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-21 · Ischemia vs scar table: stress defect with LGE >50% or <50% transmural
 
@@ -864,6 +948,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Proposed fix:** Say what the readable sources support: the likelihood of functional recovery falls as LGE transmurality rises (SCMR indications p. 13; Kim abstract), graded in SCMR's 25% bands; keep the 50% cut-off once Kim 2000 is read. Replace "revascularization unlikely to help", which no source states (in STICH and REVIVED-BCIS2 viability did not predict benefit), and report a defect that extends beyond the scar (SCMR post-processing p. 7).
 - **Proposed home:** Stress perfusion CMR › Reporting
 - **Re-check:** agrees — The 50% cut-off is not in any readable source. The Kim abstract states only that recovery falls progressively with transmural extent, with figures for 0% and >75%; SCMR grades LGE in 25% bands and gives no viability threshold; ESC 2024 notes the binary definition of viability is questioned. The 50% figure rests on Kim 2000 full text, which is not readable. (kim-lge-viability-2000-abstract; scmr-postprocessing-2020 p. 9 (LGE item e.ii); scmr-reporting-2022 (LGE extent)) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-22 · Ischemia vs scar table: no defect, no LGE
 
@@ -873,6 +958,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Source:** Schulz-Menger J, Bluemke DA, Bremerich J, et al. Standardized image interpretation and post-processing in cardiovascular magnetic resonance - 2020 update: Society for Cardiovascular Magnetic Resonance (SCMR): Board of Trustees Task Force on Standardized Post-Processing. J Cardiovasc Magn Reson. 2020;22(1):19. doi:10.1186/s12968-020-00610-6 — p. 7, (c): scar from LGE; p. 6–7, (a)(v): check the haemodynamic response to stress; p. 8, (g)(i) and (iii): balanced multivessel disease and inadequate vasodilation can give false negatives; Chiribiri A, Arai AE, DiBella E, et al. Society for Cardiovascular Magnetic Resonance expert consensus statement on quantitative myocardial perfusion cardiovascular magnetic resonance imaging. J Cardiovasc Magn Reson. 2025;27(2):101940. doi:10.1016/j.jocmr.2025.101940 — Interpretation and quality control: a uniform rise in MBF from rest to stress or a significant MPR confirms an adequate vasodilator response and a true negative test
 - **Proposed fix:** Optional: add "provided the stress response was adequate" (SCMR post-processing pp. 6–7) and the balanced multivessel pitfall (p. 8).
 - **Proposed home:** Stress perfusion CMR › Reporting
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-stress-perfusion-23 · Front-page row (shared/data/resources.ts, id cmr-stress-perfusion)
 
@@ -884,6 +970,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/stres
 - **Question for the owner:** Once the page follows the SCMR 2020 protocols, should its front-page label read "SCMR 2020" or stay "none"?
 - **Proposed home:** Front page row: Stress perfusion protocol
 - **Re-check:** agrees — Quotation is faithful. The title and summary describe what the page contains, and version "none" is right because the page follows no stated guideline version. (shared/data/resources.ts, id cmr-stress-perfusion; old page stress_perfusion.md) (re-check 2026-11-29.)
+- **Ruling:** change (2026-11-30) — (In chat.) Once the page follows the SCMR 2020 protocols, its front-page label reads "SCMR 2020".
 
 ## Cardiac masses protocol
 
@@ -898,6 +985,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Add a reference box: the SCMR 2020 protocols (p. 17) and the SCMR 2026 cardio-oncology statement for technique; the SCMR 2020 indications (Table 6, pp. 23-25) for indications and signal; the SCMR 2022 reporting recommendations (pp. 9, 12-13) for what to report; Angeli 2024 and Tyebally 2020 as teaching reviews for each mass. No society statement covers CMR of masses on its own.
 - **Proposed home:** Cardiac masses CMR › Background
 - **Re-check:** agrees — Quotation is faithful: neither protocol nor any table names a source. There is no society statement on CMR of masses; the technique can be checked against SCMR protocols 2020 p. 17 and SCMR indications 2020 Table 6, the tables only against reviews. (old page cardiac_masses.md at 83d0494 (whole page)) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-masses-02 · Indications line
 
@@ -908,6 +996,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Drop "vegetation" (vegetations are for TEE, not CMR) and word the rest as SCMR Table 6 does: suspected mass; benign vs malignant vs non-tumour; surgical or biopsy planning; follow-up; extension; haemodynamic impact, after echo.
 - **Proposed home:** Cardiac masses CMR › Applies to
 - **Re-check:** disagreed — Reviewer: unsourced (management). Tumour, thrombus and pericardial mass are supported by SCMR Table 6 (class I), and CMR after echo is consistent with it. "Vegetation" is supported by no statement: SCMR does not list it, and the Angeli review (teaching only) says CMR "is not indicated for evaluating valvular vegetations or small lesions (<1 cm)" and rates it "usually not indicated" for vegetations. (scmr-indications-2020, Table 6 (p. 23); angeli-cardiac-masses-2024 (review), CMR section and Table 1) (re-check 2026-11-29.) Resolution: Unsourced: SCMR indications Table 6 (the lead) does not list vegetation, and the Angeli review advises against CMR for it. Not management: the line already puts CMR after echo, so TEE still comes first.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-masses-03 · General considerations: size
 
@@ -918,6 +1007,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Both reviews give <1 cm, for small, highly mobile or valvular lesions where echo or TEE does better; reword as "small (<1 cm) or highly mobile lesions, especially on valves, are better seen on TEE" and keep the figure once its primary source is read.
 - **Proposed home:** Cardiac masses CMR › Technique
 - **Re-check:** disagreed — Reviewer: correct. As a teaching point it agrees with the review. No society statement gives a 1 cm limit, and the review's own references for it (8, 9, 21) were not read, so the number is taught, not verified. (angeli-cardiac-masses-2024 (review, treated as teaching), CMR "Strengths and weaknesses" and echocardiography "Tips and tricks") (re-check 2026-11-29.) Resolution: Source not readable: the < 1 cm figure appears only in the two reviews, which by the README are traced to the paper they cite (Fussen 2011), requested from the owner.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-masses-04 · General considerations: location and imaging planes
 
@@ -927,6 +1017,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Source:** Hundley WG, Bluemke DA, Bogaert J, et al. Society for Cardiovascular Magnetic Resonance (SCMR) guidelines for reporting cardiovascular magnetic resonance examinations. J Cardiovasc Magn Reson. 2022;24(1):29. doi:10.1186/s12968-021-00827-z — C. Masses (5 recommended elements), p. 9: location, size, relationship with other structures, criteria for malignancy, first-pass perfusion and LGE; L(a), p. 12: presence, number, location and extent; Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — Masses, p. 17: slices "through the mass and surrounding structures"; Angeli F, Bodega F, Bergamaschi L, et al. Multimodality imaging in the diagnostic work-up of patients with cardiac masses: JACC: CardioOncology state-of-the-art review. JACC CardioOncol. 2024;6(6):847-862. doi:10.1016/j.jaccao.2024.09.006 — CMR, Tips and tricks: "additional stacks in at least 2 orthogonal, customized imaging planes that optimally visualize the mass"
 - **Proposed fix:** Optional: list SCMR's five report elements (location, size, relations, malignancy criteria, perfusion and LGE) rather than location alone.
 - **Proposed home:** Cardiac masses CMR › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-masses-05 · Sequence Options table
 
@@ -937,6 +1028,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Use generic sequence names (DIRFSE, TIRFSE and LAVA are vendor names), give the TI that nulls thrombus for EGE and LGE (about 500-550 ms at 1.5 T and 850-900 ms at 3 T; SCMR 2026 gives 500-600 ms at 1.5 T), and say first-pass perfusion is for every mass, not only thrombus or haemangioma (SCMR p. 17).
 - **Question for the owner:** This table reads as a local GE protocol ("Required: At least one in two planes", DIRFSE, TIRFSE, LAVA, "T1G"). Keep it and label it local practice? And what are "T1 TIRFSE" (triple-inversion FSE is a T2-weighted STIR technique in SCMR's usage) and "T1G" meant to be?
 - **Proposed home:** Cardiac masses CMR › Technique
+- **Ruling:** change (2026-11-30) — (In chat, paraphrased.) Local practice: the sequence table stays, labelled local practice, with generic names beside the vendor ones. "T1 TIRFSE" is a T1-weighted triple-inversion-recovery sequence and "T1G" a post-contrast T1 sequence acquiring k-space radially. The proposed TI and first-pass perfusion lines stand.
 
 ### B4-cmr-masses-06 · Example Protocol table
 
@@ -947,6 +1039,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Merge it with the Sequence Options table into one SCMR-based protocol, adding the early post-contrast T1w FSE with fat suppression and early and late images with the TI set to null thrombus (SCMR p. 17). The row notes are right; add melanoma to the T1-bright list (SCMR indications p. 24).
 - **Proposed home:** Cardiac masses CMR › Technique
 - **Re-check:** agrees — The steps listed match SCMR as far as they go (cine, T1w, T2w with fat suppression, first-pass perfusion, LGE), and the notes on T1/T2 signal agree with SCMR indications 2020 p. 23-24. Quotation is faithful: the example leaves out SCMR's post-contrast T1w with fat suppression and the long-TI thrombus-nulling images, both of which the page's own Sequence Options table includes (rows 11-12). (scmr-protocols-2020, Cardiac and paracardiac masses, including thrombi, p. 17) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-masses-07 · Example Protocol: contrast dose
 
@@ -957,6 +1050,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Optional: add the perfusion injection rate (3-7 mL/s, halved for a 1 mmol/mL agent) and the 30 mL saline flush (SCMR Table 1 and Notes, pp. 3-4).
 - **Proposed home:** Cardiac masses CMR › Technique
 - **Re-check:** agrees — 0.1 mmol/kg as a single injection sits in both SCMR ranges (top of perfusion, bottom of LGE). (scmr-protocols-2020, Table 1, p. 4) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-masses-08 · Tissue characteristics table: thrombus row
 
@@ -967,6 +1061,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Tick High T2 for recent thrombus ("✓ (acute)"), as both reviews give it; the enhancement column is right.
 - **Proposed home:** Cardiac masses CMR › Categories
 - **Re-check:** agrees — No enhancement, low T1/T2 when chronic and high T1 when subacute agree with both reviews. "High T2: no" does not: Angeli gives acute thrombus as T2 hyperintense ("hyperintense if recent") and Tyebally shows T2 as low or high. Both are reviews (teaching); the row also disagrees with the page's own tip, which calls fresh thrombus intermediate. (angeli-cardiac-masses-2024 (review), CMR "What to look for" and Table 2; tyebally-cardiac-tumors-2020 (review), CMR tissue characterisation table) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-masses-09 · Tissue characteristics table: myxoma, fibroelastoma and angiosarcoma rows
 
@@ -977,6 +1072,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Myxoma and fibroelastoma are isointense on T1, not low: untick Low T1 (the table needs an "iso" option). Angiosarcoma can be T1-bright: mark High T1 "variable".
 - **Proposed home:** Cardiac masses CMR › Categories
 - **Re-check:** agrees — Against the two reviews (teaching): myxoma is T1 isointense (Angeli: iso- to hyperintense), not low, with high T2 and heterogeneous enhancement as the page says; fibroelastoma is T1 isointense, not low, and T2 hypointense (Tyebally) or isointense (Angeli), while the page ticks neither T2 column and elsewhere says "low T1/T2"; angiosarcoma can be T1 hyperintense (Angeli: isointense/hyperintense; Tyebally: high, iso or low), so "High T1: no" conflicts, while high T2 and heterogeneous enhancement agree. (tyebally-cardiac-tumors-2020 (review), CMR tissue characterisation table and fibroelastoma section; angeli-cardiac-masses-2024 (review), Table 2) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-masses-10 · Tissue characteristics table: lipoma, haemangioma, metastasis and pericardial cyst rows
 
@@ -986,6 +1082,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Source:** Angeli F, Bodega F, Bergamaschi L, et al. Multimodality imaging in the diagnostic work-up of patients with cardiac masses: JACC: CardioOncology state-of-the-art review. JACC CardioOncol. 2024;6(6):847-862. doi:10.1016/j.jaccao.2024.09.006 — Table 2: lipoma T1 and T2 hyperintense, dark on T1 fat-sat, no perfusion or LGE; cyst T1 hypointense, T2 hyperintense, no perfusion or LGE; metastases T1 hypointense (hyperintense in melanoma), T2 hyperintense, LGE heterogeneous. CMR, What to look for: iso- or hypointense T1 in highly vascular tumours such as haemangiomas; Leiner T, Bogaert J, Friedrich MG, et al. SCMR position paper (2020) on clinical indications for cardiovascular magnetic resonance. J Cardiovasc Magn Reson. 2020;22(1):76. doi:10.1186/s12968-020-00682-4 — pp. 24-25: haemangioma high T2, first-pass enhancement "particularly avid", later "strong almost homogenous enhancement"; cysts high T2 and low T1 when low-protein, enhancement "usually absent in cystic lesions"; Tyebally S, Chen D, Bhattacharyya S, et al. Cardiac tumors: JACC CardioOncology state-of-the-art review. JACC CardioOncol. 2020;2(2):293-311. doi:10.1016/j.jaccao.2020.05.009 — Table 1: lipoma T1 and T2 high, no LGE; cysts T1 low, T2 high, no LGE; metastasis T1 low, T2 high, heterogeneous LGE (melanoma T1 high, T2 low)
 - **Proposed fix:** Optional: metastases are usually low on T1 and high on T2, with melanoma T1-bright (both reviews), which says more than "variable" throughout.
 - **Proposed home:** Cardiac masses CMR › Categories
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-masses-11 · Thrombus tip: enhancement rule
 
@@ -995,6 +1092,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Source:** Baldassarre LA, Reinhardt SW, Jordan JH, et al. Cardiovascular magnetic resonance imaging in cardio-oncology: an expert consensus statement from the Society for Cardiovascular Magnetic Resonance. Endorsed by the International Cardio-Oncology Society (ICOS). J Cardiovasc Magn Reson. 2026;28(2):102818. doi:10.1016/j.jocmr.2026.102818 — Cardiac Masses, PDF p. 38: "thrombus is definable based on avascularity. Both resting first pass perfusion and LGE imaging can therefore help differentiate neoplasm from thrombus"; Hundley WG, Bluemke DA, Bogaert J, et al. Society for Cardiovascular Magnetic Resonance (SCMR) guidelines for reporting cardiovascular magnetic resonance examinations. J Cardiovasc Magn Reson. 2022;24(1):29. doi:10.1186/s12968-021-00827-z — L(b)(4), pp. 12-13: enhancement on first-pass perfusion "endorses vascularity or communication with the vascular space"; Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — Masses, p. 17, 7a-b: the TI set to null thrombus helps separate thrombus from tumour; serial imaging separates a hypoperfused necrotic tumour core from thrombus; Angeli F, Bodega F, Bergamaschi L, et al. Multimodality imaging in the diagnostic work-up of patients with cardiac masses: JACC: CardioOncology state-of-the-art review. JACC CardioOncol. 2024;6(6):847-862. doi:10.1016/j.jaccao.2024.09.006 — Table 2: thrombus perfusion absent, EGE no enhancement, LGE absent
 - **Proposed fix:** Optional: add that a non-enhancing necrotic tumour core can look like thrombus, which the thrombus-nulling TI and serial imaging help separate (SCMR p. 17).
 - **Proposed home:** Cardiac masses CMR › Categories
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-masses-12 · Thrombus tip: signal by age
 
@@ -1005,6 +1103,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** As Angeli gives it: acute thrombus is bright on T1 and T2, subacute mainly T1-bright with T2-dark areas, chronic dark on both. No read source calls fresh thrombus "intermediate".
 - **Proposed home:** Cardiac masses CMR › Categories
 - **Re-check:** agrees — Subacute T1 bright and chronic dark on both agree with the review; methaemoglobin as the cause of T1 brightness is in SCMR indications ("recent haemorrhage (due to methaemoglobin breakdown products)"). "Fresh thrombus is intermediate on T1 and T2" disagrees with the only readable source, which gives acute thrombus as hyperintense on both. That source is a review citing its reference 30, not read. (angeli-cardiac-masses-2024 (review), CMR "What to look for"; scmr-indications-2020 p. 23-24) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-masses-13 · Benign masses table: characteristics of myxoma, lipoma, haemangioma, rhabdomyoma, fibroma and cyst
 
@@ -1013,6 +1112,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **The page says:** "Myxoma | ... | Heterogeneous, mobile, jelly-like; T2 bright, variable enhancement"; "Lipoma | ... | Homogeneous T1 bright, suppressed on fat sat"; "Hemangioma | ... | Very T2 bright; early intense enhancement"; "Rhabdomyoma | ... | Infants; multiple; tuberous sclerosis"; "Fibroma | IVS / LV free wall | T1 iso, T2 dark, intense LGE (dense fibrous tissue)"; "Pericardial cyst | ... | Simple cyst; T2 bright, no enhancement".
 - **Source:** Tyebally S, Chen D, Bhattacharyya S, et al. Cardiac tumors: JACC CardioOncology state-of-the-art review. JACC CardioOncol. 2020;2(2):293-311. doi:10.1016/j.jaccao.2020.05.009 — Cardiac myxoma: most often in the left atrium on a stalk at the fossa ovalis, heterogeneous on T1 and T2, patchy delayed enhancement. Lipoma: homogeneous high T1 signal markedly suppressed by fat saturation, no perfusion. Rhabdomyoma: first year of life, multiple in 90%, association with tuberous sclerosis. Fibroma: LV free wall or interventricular septum, isointense on T1, homogeneous and hypointense on T2; Table 1 LGE "++++" (hyperenhancement), though its text says minimal or no enhancement; Leiner T, Bogaert J, Friedrich MG, et al. SCMR position paper (2020) on clinical indications for cardiovascular magnetic resonance. J Cardiovasc Magn Reson. 2020;22(1):76. doi:10.1186/s12968-020-00682-4 — pp. 24-25: haemangioma high T2, avid first-pass enhancement; fibroma low T2 and strong, almost homogeneous late enhancement (Fig. 13); cysts high T2, no enhancement; Angeli F, Bodega F, Bergamaschi L, et al. Multimodality imaging in the diagnostic work-up of patients with cardiac masses: JACC: CardioOncology state-of-the-art review. JACC CardioOncol. 2024;6(6):847-862. doi:10.1016/j.jaccao.2024.09.006 — Table 1 note: typical myxoma at the fossa ovalis; Table 2: myxoma T2 hyperintense, LGE heterogeneous; cyst no enhancement
 - **Proposed home:** Cardiac masses CMR › Categories
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-masses-14 · Benign masses table: myxoma percentages and three locations
 
@@ -1023,6 +1123,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Drop the 75% and 15% (or cite a primary series), "RA most common" for lipoma and "RV free wall" for haemangioma: no read source gives them. For the cyst say "typically paracardiac" (SCMR); check whether "cardiophrenic" was meant by "costophrenic".
 - **Proposed home:** Cardiac masses CMR › Categories
 - **Re-check:** agrees — Left atrium at the fossa ovalis is supported; the 75% and 15% figures are in no readable source. Lipoma "RA most common", hemangioma "RV free wall" and the pericardial cyst location are also in no readable source (Tyebally says half of lipomas are subendocardial and half subepicardial or myocardial). The cyst location reads "costophrenic" where the usual term is cardiophrenic; that is from general knowledge, not a source, and needs a reference before it is changed. (tyebally-cardiac-tumors-2020 (review), myxoma and lipoma sections; angeli-cardiac-masses-2024 (review), Tables 1-2) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-masses-15 · Benign masses table: fibroelastoma signal and rhabdomyoma location
 
@@ -1033,6 +1134,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Fibroelastoma: isointense on T1, iso or low on T2; the rest of the row is right. Rhabdomyoma: atria and ventricles on either side, usually multiple (Tyebally).
 - **Proposed home:** Cardiac masses CMR › Categories
 - **Re-check:** agrees — Fibroelastoma on valves, small, mobile, best seen on echo and poorly suited to CMR all agree with the reviews; low T2 agrees with Tyebally, but T1 is isointense in both reviews, not low. Rhabdomyoma in infants, multiple and linked to tuberous sclerosis agrees; "ventricular myocardium" does not match Tyebally, which reports no predilection for any chamber. Both sources are reviews (teaching). (tyebally-cardiac-tumors-2020 (review), papillary fibroelastoma and rhabdomyoma sections; angeli-cardiac-masses-2024 (review), Tables 1-2) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-masses-16 · Malignant masses table: angiosarcoma, undifferentiated sarcoma, metastasis and mesothelioma rows
 
@@ -1042,6 +1144,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Source:** Tyebally S, Chen D, Bhattacharyya S, et al. Cardiac tumors: JACC CardioOncology state-of-the-art review. JACC CardioOncol. 2020;2(2):293-311. doi:10.1016/j.jaccao.2020.05.009 — Angiosarcoma: right atrial origin in about 75%, infiltrates the pericardium, grossly haemorrhagic; pericardial invasion "often described as having a 'sunray' appearance due to avid late gadolinium enhancement along the prominent vasculature". Undifferentiated sarcoma: predilection for the left atrium (81%), invasive. Secondary cardiac tumors: melanoma has the greatest propensity; breast, lung and oesophageal carcinomas are the commonest carcinomas. Mesothelioma: arises from the pericardium; multiple enhancing, coalescing pericardial masses; Angeli F, Bodega F, Bergamaschi L, et al. Multimodality imaging in the diagnostic work-up of patients with cardiac masses: JACC: CardioOncology state-of-the-art review. JACC CardioOncol. 2024;6(6):847-862. doi:10.1016/j.jaccao.2024.09.006 — Table 2: angiosarcoma usually in the right atrium, T2 hyperintense, heterogeneous perfusion and LGE; Leiner T, Bogaert J, Friedrich MG, et al. SCMR position paper (2020) on clinical indications for cardiovascular magnetic resonance. J Cardiovasc Magn Reson. 2020;22(1):76. doi:10.1186/s12968-020-00682-4 — Fig. 12, p. 24: undifferentiated left atrial sarcoma, T1 isointense, STIR bright, extensive patchy enhancement
 - **Proposed fix:** Optional: "mimics myxoma" has no read source; say "left atrium, like myxoma, but invasive".
 - **Proposed home:** Cardiac masses CMR › Categories
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-masses-17 · Malignant masses table: lymphoma row
 
@@ -1052,6 +1155,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** Drop "preserves anatomy" (no read source) and add the right-heart, right-atrial predilection and the usual pericardial effusion (Tyebally; Angeli Table 2).
 - **Proposed home:** Cardiac masses CMR › Categories
 - **Re-check:** agrees — Diffuse infiltration is supported (Tyebally: "large focal mass, diffuse soft tissue infiltration, or multiple nodules"; Angeli: "homogeneous, infiltrating mass", usually with pericardial effusion). "Preserves anatomy" is in neither review, and the location misses the right-sided, right atrial predilection both describe. (tyebally-cardiac-tumors-2020 (review), primary cardiac lymphoma section; angeli-cardiac-masses-2024 (review), Table 2) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-masses-18 · Front-page row (shared/data/resources.ts, id cmr-masses)
 
@@ -1062,6 +1166,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/cardi
 - **Proposed fix:** "none" is right (the page states no version) and the summary matches it.
 - **Proposed home:** Front page row: Cardiac masses protocol
 - **Re-check:** agrees — Quotation is faithful. Title and summary describe the page, and version "none" is right because it follows no versioned guideline. (shared/data/resources.ts, id cmr-masses; old page cardiac_masses.md) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## Congenital / 4D flow protocol
 
@@ -1076,6 +1181,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Proposed fix:** Add a reference box naming the source of each section: Fratz 2013 (SCMR congenital protocols) for the sequence list, Bissell 2023 with Dyverfeldt 2015 for VENC, offset correction and 4D flow, Grosse-Wortmann 2024 for Qp:Qs, collaterals and reporting, Garcia 2026 for 4D flow outputs in CHD; link the 4D flow calculator page itself.
 - **Proposed home:** Congenital heart disease CMR › Background
 - **Re-check:** agrees — Quotation faithful: the page has no reference, citation, version or date, and no number on it names a source; the '4D Flow Calculator' link does go to calculators/index.md. Most of the content is sourceable to SCMR (Fratz 2013, Grosse-Wortmann 2024, Bissell 2023), which the page does not cite. (docs/cardiac_mri/protocols/congenital_4dflow.md at 83d0494 (whole page); fratz-chd-protocols-2013, Disease-specific protocols, pp. 17-21) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-congenital-4d-flow-02 · Indications line
 
@@ -1084,6 +1190,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **The page says:** 'Indications: Congenital heart disease (ASD, VSD, TOF, TGA, Fontan, coarctation), shunt quantification, valvular flow (AR/PR from CMR), vessel stenosis assessment.'
 - **Source:** Leiner T, Bogaert J, Friedrich MG, et al. SCMR position paper (2020) on clinical indications for cardiovascular magnetic resonance. J Cardiovasc Magn Reson. 2020;22(1):76. doi:10.1186/s12968-020-00682-4 — Table 1 'Indications for CMR in congenital heart disease', p. 3: measurement of Qp:Qs (class I); ASD and VSD (C III/A II); coarctation, tetralogy of Fallot, d-TGA (C II/A I); single ventricle (I); Dyverfeldt P, Bissell M, Barker AJ, et al. 4D flow cardiovascular magnetic resonance consensus statement. J Cardiovasc Magn Reson. 2015;17(1):72. doi:10.1186/s12968-015-0174-5 — Table 1, p. 4: 4D flow analysis for valve disease, shunts and collaterals (Qp/Qs), complex CHD incl. Fontan and tetralogy, and aortic disease incl. coarctation
 - **Proposed home:** Congenital heart disease CMR › Applies to
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-congenital-4d-flow-03 · Sequence order table, rows 1-5, 8 and 9
 
@@ -1093,6 +1200,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Source:** Fratz S, Chung T, Greil GF, et al. Guidelines and protocols for cardiovascular magnetic resonance in children and adults with congenital heart disease: SCMR expert consensus group on congenital heart disease. J Cardiovasc Magn Reson. 2013;15:51. doi:10.1186/1532-429X-15-51 — Spin echo, pp. 3-4: single-shot (HASTE) and fast spin echo give anatomy and are run before gadolinium; Ventriculography module, p. 18: LV 2- and 3-chamber, RV 3-chamber and 4-chamber cines plus a short-axis and/or axial stack; disease protocols pp. 18-21: CE-MRA or 3D SSFP for the thoracic vessels; Bissell MM, Raimondi F, Ait Ali L, et al. 4D flow cardiovascular magnetic resonance consensus statement: 2023 update. J Cardiovasc Magn Reson. 2023;25(1):40. doi:10.1186/s12968-023-00942-z — 'Where does 4D Flow CMR fit in a clinical protocol?', p. 10: when flow quantification is the indication (shunts, regurgitation) 4D flow may be acquired early and replace 2D flow; when contrast is given for other reasons, place it after the angiogram or in the LGE delay; Dyverfeldt P, Bissell M, Barker AJ, et al. 4D flow cardiovascular magnetic resonance consensus statement. J Cardiovasc Magn Reson. 2015;17(1):72. doi:10.1186/s12968-015-0174-5 — 4D flow data acquisition, p. 5: acquiring 4D flow after contrast raises SNR and VNR
 - **Proposed fix:** Optional: Fratz's protocols add an LGE module case by case (e.g. repaired TOF, Fontan, pp. 19 and 21), and Dyverfeldt notes 4D flow gains SNR after contrast (p. 5).
 - **Proposed home:** Congenital heart disease CMR › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-congenital-4d-flow-04 · Sequence order table, row 6 (right ventricular views)
 
@@ -1103,6 +1211,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Proposed fix:** Make the RV 3-chamber view part of every study (Fratz's ventriculography module) and the RVOT long-axis stack standard in repaired TOF; leave the RV 2-chamber view optional.
 - **Proposed home:** Congenital heart disease CMR › Technique
 - **Re-check:** agrees — Quotation faithful. SCMR's congenital protocols put the RV 3-chamber view in the standard ventriculography module for every study and make RVOT long-axis cines standard, not optional, in repaired TOF (and after the arterial switch). The page's wording is ambiguous ('optional, used for TOF' is a possible reading), but as written it marks these views optional for TOF. (fratz-chd-protocols-2013, Disease-specific protocols: Ventriculography module p. 18 and 'Tetralogy of Fallot following complete repair' p. 19; scmr-protocols-2020, RV structure and function, p. 7) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-congenital-4d-flow-05 · Sequence order table, row 7 (2D phase-contrast planes)
 
@@ -1113,6 +1222,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Proposed fix:** Add the SVC and the descending aorta at the diaphragm to the standard planes, the IVC/Fontan baffle and pulmonary veins for Fontan, and the DAo above and below the coarctation (Fratz pp. 18, 21; Garcia p. 4); without them, and without 4D flow, the page's own Qs and collateral items can't be measured.
 - **Proposed home:** Congenital heart disease CMR › Technique
 - **Re-check:** agrees — Quotation faithful. Ao, PA, LPA and RPA is SCMR's set for TOF, TGA and simple shunts, but for two of the page's own indications it is short: Fontan needs SVC and IVC as standard (and pulmonary veins for the collateral flow the page asks to be reported), and coarctation needs the descending aorta at the diaphragm. 'Optional if doing 4D flow' is not contradicted (Bissell 2023 p. 3 uses a 2D acquisition to set the VENC and for cross-checks). (fratz-chd-protocols-2013, Disease-specific protocols: coarctation p. 18, Fontan p. 21; grosse-wortmann-chd-reporting-2024, Disease-specific reporting (single ventricle), blood flows list and Table 4) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-congenital-4d-flow-06 · '2D PC vs. 4D Flow' note
 
@@ -1122,6 +1232,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Source:** Garcia J, Geiger J, Christopher A, et al. 4D flow cardiac magnetic resonance postprocessing in congenital heart disease: SCMR FLIICR workgroup recommendations. J Cardiovasc Magn Reson. Published online August 2026:102789. doi:10.1016/j.jocmr.2026.102789 — Introduction, manuscript pp. 4-5: 2D PC needs a plane and often repeated VENCs per vessel, which lengthens CHD exams; 4D flow allows retrospective planes in virtually all vessels and accelerated sequences shorten the exam; Introduction p. 6: wall shear stress and other advanced parameters are not part of routine use; Bissell MM, Raimondi F, Ait Ali L, et al. 4D flow cardiovascular magnetic resonance consensus statement: 2023 update. J Cardiovasc Magn Reson. 2023;25(1):40. doi:10.1186/s12968-023-00942-z — Advised acquisition parameters, p. 3: clinical 4D flow kept to 5-10 min
 - **Proposed fix:** Optional: call WSS a research parameter (Garcia p. 6), and note that when many vessels are needed, as in most CHD studies, 4D flow can be the faster choice (Garcia pp. 4-5).
 - **Proposed home:** Flow quantification (phase contrast and 4D flow) › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-congenital-4d-flow-07 · VENC rule
 
@@ -1132,6 +1243,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Proposed fix:** Optional: say 'about 10% above, never more than 25%' as Bissell does, and 'velocity-to-noise' rather than SNR; Fratz 2013 gave about 25% for 2D PC.
 - **Proposed home:** Flow quantification (phase contrast and 4D flow) › Technique
 - **Re-check:** agrees — Quotation faithful. No source prints '10-20%', but it sits inside what SCMR gives: 10% above (4D flow consensus 2015 and 2023), under 25% above (Bissell), about 25% above (Fratz, 2D). Raising the VENC for aliasing and the noise penalty of a high VENC are both as the sources say. (dyverfeldt-4d-flow-2015, Table 2, p. 6 and 'Signal-to-noise', p. 13; bissell-4d-flow-2023, p. 3 and Table 1, p. 4; fratz-chd-protocols-2013, p. 11; scmr-protocols-2020, Blood flow quantitation, p. 10) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-congenital-4d-flow-08 · Typical VENC values
 
@@ -1142,6 +1254,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Proposed fix:** Give the PA 150 cm/s, as for the aorta (Bissell; Fratz 200), not 100–130; keep the aorta at 150 and the SVC at 50–80 cm/s, and add 'start at 250 cm/s if a stenosis is suspected' and 50–80 cm/s for Fontan pathways and their PAs.
 - **Proposed home:** Flow quantification (phase contrast and 4D flow) › Technique
 - **Re-check:** disagreed — Reviewer: unsourced. Quotation faithful. No read source gives these three ranges. SCMR's starting values are 150 cm/s for both aorta and pulmonary artery (Bissell) or 200 arterial / 100 venous (Fratz); the page's PA 100-130 is below both, its aorta 150-180 brackets them, and its SVC 60-80 sits inside Bissell's 50-80. Bissell also advises 250 cm/s first when stenosis is suspected, which the page's indications (TOF, coarctation) make likely. (bissell-4d-flow-2023, Equipment and set-up, p. 3; fratz-chd-protocols-2013, Table 4, p. 11) (re-check 2026-11-29.) Resolution: Wrong: the PA's typical VENC (100–130 cm/s) contradicts both sources (Bissell 2023: 150; Fratz 2013: 200), and the fix replaces the figures; the aorta and SVC values sit near them.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-congenital-4d-flow-09 · Plane placement
 
@@ -1153,6 +1266,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Question for the owner:** No read source gives '1–2 cm from the valve'. Is it a local rule you want kept beside the anatomical landmarks?
 - **Proposed home:** Flow quantification (phase contrast and 4D flow) › Technique
 - **Re-check:** agrees — Quotation faithful. Perpendicular placement and avoiding turbulent flow are as Fratz says; the '1-2 cm from valve' figure is in no read source. SCMR places the plane at the sinotubular junction (aortic), about 5 mm above the pulmonic valve plane, or mid main pulmonary artery, and Fratz notes practice varies. (fratz-chd-protocols-2013, PC CMR, pp. 11-13; scmr-protocols-2020, Valvular disease, p. 16) (re-check 2026-11-29.)
+- **Ruling:** change (2026-11-30) — (In chat, paraphrased.) Local practice: "1–2 cm from the valve" stays beside the anatomical landmarks, labelled local practice.
 
 ### B4-cmr-congenital-4d-flow-10 · Background phase correction
 
@@ -1162,6 +1276,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Source:** Bissell MM, Raimondi F, Ait Ali L, et al. 4D flow cardiovascular magnetic resonance consensus statement: 2023 update. J Cardiovasc Magn Reson. 2023;25(1):40. doi:10.1186/s12968-023-00942-z — Step 1: Background phase offset correction, p. 5: 4D flow requires it; static-tissue fitting in post-processing performs as well as a phantom, and all software should have it; Garcia J, Geiger J, Christopher A, et al. 4D flow cardiac magnetic resonance postprocessing in congenital heart disease: SCMR FLIICR workgroup recommendations. J Cardiovasc Magn Reson. Published online August 2026:102789. doi:10.1016/j.jocmr.2026.102789 — Phase offset correction, manuscript p. 9: must be incorporated; use the same method for 2D and 4D flow; Zoghbi WA, Adams D, Bonow RO, et al. Recommendations for noninvasive evaluation of native valvular regurgitation: a report from the American Society of Echocardiography developed in collaboration with the Society for Cardiovascular Magnetic Resonance. J Am Soc Echocardiogr. 2017;30(4):303-371. doi:10.1016/j.echo.2017.01.007 — CMR, p. 317: consider phantom or background correction in every case if possible; Schulz-Menger J, Bluemke DA, Bremerich J, et al. Standardized image interpretation and post-processing in cardiovascular magnetic resonance - 2020 update: Society for Cardiovascular Magnetic Resonance (SCMR): Board of Trustees Task Force on Standardized Post-Processing. J Cardiovasc Magn Reson. 2020;22(1):19. doi:10.1186/s12968-020-00610-6 — Flow, quantitative analysis, p. 15: baseline correction may be considered; no dedicated statement
 - **Proposed fix:** Optional: say that for 4D flow it is required, not optional (Bissell p. 5; Garcia p. 9).
 - **Proposed home:** Flow quantification (phase contrast and 4D flow) › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-congenital-4d-flow-11 · Qp:Qs calculation
 
@@ -1172,6 +1287,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Proposed fix:** Say that PA/Ao flows hold for ASD and PAPVC (branch PAs for a VSD); in a PDA the ascending aorta and the branch PAs beyond the duct carry Qp, with Qs from SVC + IVC or SVC + DA, and combined shunts need total pulmonary venous flow over SVC + IVC (Grosse-Wortmann Table 3); check MPA against LPA + RPA (Bissell p. 9).
 - **Proposed home:** Shunts › Measurement
 - **Re-check:** disagreed — Reviewer: correct (management). Quotation faithful, and the formula is right for what the page calls the standard case (ASD, PAPVC, VSD by branch PAs). It is not right for every indication the page lists: Table 3 swaps the vessels for a duct (Qp = ascending aorta, Qs = main PA or the cavae) and allows only pulmonary venous over caval flow for combined shunts and unrepaired TOF with collaterals; Table 4 uses pulmonary veins and SVC + IVC after Fontan. The page gives none of these, so I called the stated formula correct and the omission the finding; see the calculator pieces B4-flow-4d-04 and -14. (scmr-postprocessing-2020, Flow, derived parameters, p. 17; garcia-4d-flow-chd-2026, formulas list, PDF p. 13; grosse-wortmann-chd-reporting-2024, Table 3 (shunt quantification) and Table 4) (re-check 2026-11-29.) Resolution: Wrong, and management: one formula (PA/Ao) is given on a page that lists lesions where the sources measure other vessels (a duct: Qp on the ascending aorta; Fontan: pulmonary veins and caval flow; Grosse-Wortmann Tables 3–4), so a left-to-right duct reads as right-to-left; the calculator's same fault (B4-flow-4d-04) was agreed.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-congenital-4d-flow-12 · Key reporting elements: situs and connections
 
@@ -1180,6 +1296,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **The page says:** 'Situs and connections: Situs (solitus/inversus/ambiguous), visceroatrial concordance, AV and ventriculoarterial concordance'.
 - **Source:** Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — 'Sequential segmental description of the anatomy': describe atria, ventricles and great arteries and each connection; Table 5 heterotaxy by segmental level
 - **Proposed home:** Congenital heart disease CMR › Reporting
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-congenital-4d-flow-13 · Key reporting elements: shunts
 
@@ -1189,6 +1306,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Source:** Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Disease-specific reporting, Shunt lesions: RV and LV volumes indexed to BSA and EFs, LV mass, RA and LA size, Qp, Qs and Qp:Qs (Table 3); ASD: number and location, defect size as longest and shortest diameters from en-face views
 - **Proposed fix:** Optional: report Qp and Qs as well as the ratio, and measure an ASD en face (longest and shortest diameters).
 - **Proposed home:** Shunts › Reporting
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-congenital-4d-flow-14 · Key reporting elements: biventricular function
 
@@ -1198,6 +1316,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Source:** Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Report outline, patient data: 'Height and weight, BSA and specific formula selected for BSA calculation', heart rate; disease sections: RV and LV volumes (indexed to BSA), LV mass (indexed) and EF
 - **Proposed fix:** Optional: add ESVi, LV mass index and the BSA formula used (Grosse-Wortmann).
 - **Proposed home:** Congenital heart disease CMR › Reporting
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-congenital-4d-flow-15 · Key reporting elements: flow measurements
 
@@ -1207,6 +1326,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Source:** Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Post-operative tetralogy of Fallot: pulmonary valve 'Regurgitant fraction and volume' (citing Wald 2009); Garcia J, Geiger J, Christopher A, et al. 4D flow cardiac magnetic resonance postprocessing in congenital heart disease: SCMR FLIICR workgroup recommendations. J Cardiovasc Magn Reson. Published online August 2026:102789. doi:10.1016/j.jocmr.2026.102789 — Output of basic 4D flow parameters, manuscript p. 12: net, antegrade and retrograde flow in mL/beat and L/min or L/min/m², RF and regurgitant volume; also heart rate and VENC; Hundley WG, Bluemke DA, Bogaert J, et al. Society for Cardiovascular Magnetic Resonance (SCMR) guidelines for reporting cardiovascular magnetic resonance examinations. J Cardiovasc Magn Reson. 2022;24(1):29. doi:10.1186/s12968-021-00827-z — G. Flow, p. 10: VENC setting (recommended), flow in mL or L per beat or per minute, peak and mean velocities
 - **Proposed fix:** Optional: add the PR regurgitant volume, forward and backward flows and the VENC used.
 - **Proposed home:** Flow quantification (phase contrast and 4D flow) › Reporting
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-congenital-4d-flow-16 · Key reporting elements: stenosis gradient
 
@@ -1217,6 +1337,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Proposed fix:** Say that a Bernoulli gradient from PC peak velocity tends to underestimate and is not a routine report item for valve stenosis (Grosse-Wortmann 2024); give it, if at all, as a minimum estimate beside echo or catheter data.
 - **Proposed home:** Flow quantification (phase contrast and 4D flow) › Reporting
 - **Re-check:** disagreed — Reviewer: correct (management). Quotation faithful and the method is SCMR's. The page leaves out Fratz's caution that phase-contrast peak velocity usually underestimates, so the gradient does too. (fratz-chd-protocols-2013, PC CMR, p. 13; dyverfeldt-4d-flow-2015, Table 1, p. 4) (re-check 2026-11-29.) Resolution: Wrong, and management: SCMR's congenital reporting document (Grosse-Wortmann 2024) says PC velocities "can be unreliable" and advises against routinely reporting them, and PC peak velocity usually underestimates (Fratz p. 13; SCMR post-processing p. 18), so a reported gradient can under-call a stenosis.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-congenital-4d-flow-17 · Key reporting elements: LPA:RPA ratio
 
@@ -1228,6 +1349,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Question for the owner:** Alsaied's >20% difference comes from Fontan patients, and SCMR's 2025 normal values give no branch flow split. Should the same flag apply to biventricular hearts, or is 60:40 there your local practice?
 - **Proposed home:** Flow quantification (phase contrast and 4D flow) › Measurement
 - **Re-check:** agrees — Quotation faithful. The page gives the split as 'LPA:RPA ~55:45', which puts the larger share on the left; the only read source says the right lung takes about 55%. The >60:40 line equals Alsaied's >20% difference, a research definition in Fontan patients, not a guideline threshold; SCMR (Grosse-Wortmann 2024, Fratz 2013) asks only that the percentages be reported. Branch PA stenosis is one cause among several. (alsaied-fontan-maldistribution-2018, Abstract p. 1, Background p. 2 and Discussion p. 7 (a research paper; the normal split is restated from its refs 23-24, not read)) (re-check 2026-11-29.)
+- **Ruling:** change (2026-11-30) — (In chat, paraphrased.) No local split threshold for biventricular hearts: the 60:40 flag goes there. RPA:LPA ≈ 55:45 is written the right way round, and the > 20% branch difference is flagged in Fontan patients only, where Alsaied 2018 defines it.
 
 ### B4-cmr-congenital-4d-flow-18 · Key reporting elements: Fontan collateral flow formula
 
@@ -1238,6 +1360,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Proposed fix:** Give APC flow as pulmonary venous return − (RPA + LPA), or ascending aorta − (SVC + IVC) (Grosse-Wortmann Table 4); with the page's own Qp (PA flow), PA flow − Fontan flow is about zero, since caval return is what fills the PAs.
 - **Proposed home:** Fontan circulation › Measurement
 - **Re-check:** agrees — Quotation faithful. With Qp defined on the page as PA flow (or LPA + RPA), 'Qp − Fontan flow' is branch PA flow minus caval flow, which is about zero in a Fontan circuit and is not collateral flow. SCMR's two estimates are pulmonary venous flow minus branch PA flow, and ascending aortic flow minus caval flow. (grosse-wortmann-chd-reporting-2024, Disease-specific reporting (single ventricle), Table 4) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cmr-congenital-4d-flow-19 · Key reporting elements: '>20%' collateral threshold
 
@@ -1249,6 +1372,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Question for the owner:** Is 20% (and of which flow: aortic, systemic or pulmonary venous) a local threshold for significant aortopulmonary collaterals?
 - **Proposed home:** Fontan circulation › Measurement
 - **Re-check:** agrees — Quotation faithful. No read source sets 20% (or any figure) as the line for significant collaterals, and the page does not say 20% of what; SCMR asks for the flow as a percentage of systemic flow and of pulmonary venous return, without a cut-off. Alsaied reports a median of 12% as a cohort finding only. (grosse-wortmann-chd-reporting-2024, Disease-specific reporting (single ventricle); alsaied-fontan-maldistribution-2018, Table 5 p. 8; no collateral threshold in garcia-4d-flow-chd-2026, bissell-4d-flow-2023, dyverfeldt-4d-flow-2015, fratz-chd-protocols-2013 or esc-achd-2020) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — (In chat.) Not local: the 20% collateral line goes.
 
 ### B4-cmr-congenital-4d-flow-20 · Front-page row
 
@@ -1259,6 +1383,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/cardiac_mri/protocols/conge
 - **Proposed fix:** Optional: the page states no version, so "none" is honest; when rebuilt on Fratz 2013, Grosse-Wortmann 2024 and Bissell 2023 the label should name them (owner signs off). The summary fits.
 - **Proposed home:** Front page row: Congenital / 4D flow protocol
 - **Re-check:** agrees — Quotation faithful and the row describes the page accurately (a sequence table, phase-contrast tips, a Qp:Qs formula, no version, no calculator on the page). It is right as a description even though several of the page's numbers are not. (shared/data/resources.ts, id cmr-congenital-4d-flow; old page at 83d0494) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## 4D flow calculator
 
@@ -1273,6 +1398,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Proposed fix:** Name the sources: Grosse-Wortmann 2024 (Qp and Qs by lesion, Fontan collaterals, BSA formula), SCMR post-processing 2020 (RF, cardiac output and index, lung split), ACC/AHA 2020 with ASE/SCMR 2017 (regurgitation grades, as ruled in batch 3), Garcia 2026 (4D flow outputs); label any band kept without a source as local practice.
 - **Proposed home:** 4D flow calculator › Background
 - **Re-check:** agrees — Quotation faithful: no reference box, citation, version or date; none of the colour bands is labelled or sourced, and Du Bois is named only in the code. The intro says 'All inputs in L/min' although the regurgitant volumes default to mL/beat and the stroke volumes are in mL. (docs/calculators/flow.md at 83d0494 (whole page) and docs/javascripts/calculators.js (computeBSA comment); garcia-4d-flow-chd-2026, reporting list, PDF pp. 12-13) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-flow-4d-02 · Patient parameters, BSA and indexing
 
@@ -1283,6 +1409,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Proposed fix:** Optional: name Du Bois beside the BSA (Grosse-Wortmann asks for the formula) and drop the 100 cm / 20 kg minimums, which the page doesn't enforce and which would exclude infants.
 - **Proposed home:** 4D flow calculator › Calculator
 - **Re-check:** agrees — Quotation faithful; the formula is Du Bois as SCMR prints it and both runs check by hand (1.81 and 0.21 m²; 5/1.81 = 2.76). Two things fall short of the same document: the formula used is not shown or copied (SCMR asks for the 'specific formula selected' to be reported, and Du Bois and Mosteller differ most in small patients), and the form's minimums of 100 cm and 20 kg are not enforced, so infant values pass silently. (grosse-wortmann-chd-reporting-2024, Normalization of measurements and reference values, Table 1; scmr-postprocessing-2020, Flow, derived parameters, p. 16) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-flow-4d-03 · Which flow is Qp (Standard tab)
 
@@ -1293,6 +1420,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Proposed fix:** Label the PA flow with the vessels it came from, and when MPA and LPA + RPA are both entered and differ by more than 5%, say so and show the ratio from each.
 - **Proposed home:** 4D flow calculator › Calculator
 - **Re-check:** disagreed — Reviewer: wrong (management). Quotation faithful. Either main PA or LPA + RPA over the aorta is an accepted Qp (Garcia lists both), so the choice is sound; the output is not. With all three entered the row reads 'PA Flow (MPA) 7.00' when the main PA typed was 6.00 and the 7.00 is the branch sum (the label tests whether an MPA value exists, not which was used), and the 6 vs 7 L/min disagreement, which SCMR treats as a consistency check, passes unremarked: Qp:Qs is shown as 1.40 where the main PA gives 1.20. (docs/javascripts/calculators.js calcStandardFlow (qp, qpSource); fratz-chd-protocols-2013, p. 13; bissell-4d-flow-2023, Within dataset validation, p. 9; garcia-4d-flow-chd-2026, formulas, PDF p. 13) (re-check 2026-11-29.) Resolution: Not management: the row's label is wrong (it shows the branch sum as the main PA), but the ratio itself uses a measure SCMR accepts as Qp; the fix relabels it.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-flow-4d-04 · One Qp:Qs formula for every lesion
 
@@ -1303,6 +1431,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Proposed fix:** Say under the inputs that PA/aortic flows give Qp:Qs only for ASD, PAPVC and VSD; for a PDA, combined shunts or MAPCAs use the flows in Grosse-Wortmann Table 3 (or add SVC, IVC, DA and PV fields and a lesion choice).
 - **Proposed home:** Shunts › Calculator
 - **Re-check:** agrees — Quotation faithful. For a duct, the ascending aorta carries Qp and the main PA carries Qs, so aorta 7.5 and main PA 5 L/min is a left-to-right shunt of 1.5; the calculator shows 0.67 in red and copies '(R→L shunt)', and with branch PAs measured beyond the duct it copies '(No shunt)'. Table 3 also allows only pulmonary venous over caval (or SVC + descending aorta) flow for combined shunts and unrepaired TOF with a duct or collaterals, and the Standard tab has no fields for those vessels. The 0.9 and 1.1 lines behind the shunt words are in no read source. (grosse-wortmann-chd-reporting-2024, Disease-specific reporting (shunt lesions), Table 3) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-flow-4d-05 · Qp:Qs significant-shunt line at 1.5
 
@@ -1313,6 +1442,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Proposed fix:** Keep the line above 1.5 if ACC/AHA 2025 agrees once read (ESC 2020: >1.5), and say it in words: 'significant L→R shunt (Qp:Qs >1.5)'.
 - **Proposed home:** Shunts › Categories
 - **Re-check:** disagreed — Reviewer: source-not-readable (management). Quotation faithful and the behaviour is as described (code: ratio > 1.5; 1.50 stays green). It matches ESC 2020 exactly, >1.5 with 1.5 itself not significant, but ACC/AHA leads here and its 2025 guideline cannot be read, so whether the lead says >1.5 or ≥1.5 is open. Neither body calls 1.1-1.5 'mild' or >1.5 'moderate'; the change is shown by colour alone with no words. (esc-achd-2020, recommendations for intervention in ASD p. 592, VSD p. 595, PDA p. 598 and the table of new recommendations p. 571 (the non-lead body); the lead, acc-aha-achd-2025, is not readable) (re-check 2026-11-29.) Resolution: Not management while unread: the page's > 1.5 matches ESC 2020 exactly (pp. 571, 592); whether the ACC/AHA 2025 guideline, which leads, differs is open until the owner's copy is read.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-flow-4d-06 · Other Qp:Qs bands and shunt words
 
@@ -1324,6 +1454,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Question for the owner:** Are the 0.7, 0.9, 1.1 and 2.0 Qp:Qs bands (and the words No shunt / R→L shunt) local practice you want kept?
 - **Proposed home:** Shunts › Categories
 - **Re-check:** agrees — Quotation faithful (code: >2.0, >1.5, >1.1, ≥0.9, ≥0.7). No read source grades a shunt at 2.0, 1.1, 0.9 or 0.7, calls 0.9-1.1 'no shunt' or reads a ratio under 0.9 as right-to-left; the only published line read is ESC's >1.5. A ratio near 1 does not exclude a shunt (bidirectional flow, or the wrong vessels for the lesion), and a low ratio from a duct is left-to-right (B4-flow-4d-04). (esc-achd-2020, pp. 592-598; bissell-4d-flow-2023, Within dataset validation, p. 9; scmr-postprocessing-2020, p. 17; garcia-4d-flow-chd-2026, PDF p. 13) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — (In chat.) Not local: the Qp:Qs colour bands and the "No shunt" and "R→L shunt" words go; the ratio is shown as a number against the guideline threshold.
 
 ### B4-flow-4d-07 · Range inputs and entry parsing
 
@@ -1334,6 +1465,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Proposed fix:** Show a range result as a range (or label it 'midpoint'), refuse anything that isn't a number or a two-number range (including '4,7' and 'to'), flag a zero or negative aortic flow, and correct the intro: regurgitant volumes are mL/beat (or L/min) and take single numbers.
 - **Proposed home:** 4D flow calculator › Calculator
 - **Re-check:** agrees — Quotation faithful and each run is as the code predicts. Not a source question but a fault in the tool: '4,7' is read as 4 and '4.5 to 4.9' as 4.5 with no warning, and the comma case moves the ratio from 1.32 to 1.55, across the 1.5 line. A range is collapsed to its midpoint and the result printed as a single figure (1.52 in orange for a true span of 1.36-1.70), which is less than 'supports ranges' promises; zero and negative flows are displayed without comment, and the regurgitant fields refuse the range format the intro advertises. (docs/javascripts/calculators.js parseFlowVal and fVal; docs/audit/batch-4/cases/flow_old.results.md (range-*, comma-decimal, ao-zero, ao-negative, ar-range-entry); esc-achd-2020, p. 592) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-flow-4d-08 · RPA/LPA split flag (Standard tab)
 
@@ -1344,6 +1476,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Proposed fix:** Flag a difference of more than 20% between branches (either branch above 60%), or drop the flag; a 55/45 right-dominant split must not be flagged (owner question at B4-cmr-congenital-4d-flow-17).
 - **Proposed home:** Flow quantification (phase contrast and 4D flow) › Calculator
 - **Re-check:** agrees — Quotation faithful. The rule is centred on the left lung taking 55%, the reverse of the only read source (right 55%). So the usual RPA 55 / LPA 45 is flagged and copied as '(asymmetric)', and RPA 36 / LPA 64 is not flagged. The usual-split case is flagged only through floating-point rounding (|0.45 − 0.55| computes just above 0.10), and the same split typed as 4.1 and 3.4 L/min is not. The rule also differs from the Fontan tab's and from the protocol page's >60:40. (docs/javascripts/calculators.js calcStandardFlow (asymmetric = |LPA/total − 0.55| > 0.10); alsaied-fontan-maldistribution-2018, Abstract p. 1 and Discussion p. 7) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — (Follows the owner's ruling at B4-cmr-congenital-4d-flow-17.) No split flag for biventricular hearts: the Standard tab's flag goes.
 
 ### B4-flow-4d-09 · Aortic and mitral regurgitant fraction bands
 
@@ -1354,6 +1487,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Proposed fix:** Use ACC/AHA's bands for AR and MR: RF <30% mild, 30–49% moderate, >=50% severe (the owner's batch 3 ruling, B3-valve-grading-01 and -10), with ESC 2025's CMR RF >40% for AR under 'Other guidelines differ', and write the grade in words.
 - **Proposed home:** Valvular heart disease › Categories
 - **Re-check:** agrees — Quotation faithful (code: <20 mild, <40 moderate, else severe, for every valve). For aortic and mitral regurgitation the lead bands are mild <30%, moderate 30-49%, severe ≥50%, and the batch 3 ruling fixed severe AR by CMR at RF ≥50%. So the calculator overcalls twice: 20-29% is shown as moderate, and 40-49% as severe (the runs at 25%, 40% and 45%). 20/40 is the pulmonary scale applied to the left-sided valves. ASE mentions outcome thresholds of >33% (AR) and >40% (MR) from single studies but does not adopt them as grades. The grade is colour only. (acc-aha-vhd-2020, Table 15 (Stages of Chronic AR) and Table 17 (Stages of Chronic Primary MR); ase-scmr-regurgitation-2017, Table 11 (AR) and Table 8 (MR), and 'Thresholds for regurgitation severity', p. 317; docs/audit/README.md, batch 3 ruling B3-valve-grading-10) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-flow-4d-10 · Pulmonary regurgitant fraction band
 
@@ -1364,6 +1498,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Proposed fix:** Make severe PR >40% (an RF of exactly 40% is moderate), as in B3-valve-grading-47.
 - **Proposed home:** Valvular heart disease › Categories
 - **Re-check:** agrees — Quotation faithful. The bands are ASE's for pulmonary regurgitation. The one difference is the edge: ASE's severe is >40%, the calculator's is ≥40%, so exactly 40% is red where the table says moderate (the same table's footnote ties another severe sign to a CMR fraction ≥40%, so the document is not consistent at the edge). ASE adds that no CMR-specific thresholds exist, these being borrowed, and ESC's 'severe' is >30-40%; ACC/AHA's 2020 valve guideline gives no PR fraction. The grade is colour only. (ase-scmr-regurgitation-2017, Table 16, p. 358 and 'CMR Methods in Evaluating PR', p. 358; esc-achd-2020, recommendations after TOF repair, footnote c, p. 614) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-flow-4d-11 · Tricuspid regurgitation grading
 
@@ -1373,6 +1508,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Source:** Zoghbi WA, Adams D, Bonow RO, et al. Recommendations for noninvasive evaluation of native valvular regurgitation: a report from the American Society of Echocardiography developed in collaboration with the Society for Cardiovascular Magnetic Resonance. J Am Soc Echocardiogr. 2017;30(4):303-371. doi:10.1016/j.echo.2017.01.007 — Table 14 'Grading the severity of chronic TR by echocardiography', p. 350 (PDF p. 48): RVol <30 mild, 30-44 moderate, >=45 mL severe; Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA guideline for the management of patients with valvular heart disease: a report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Circulation. 2021;143(5):e72-e227. doi:10.1161/CIR.0000000000000923 (also J Am Coll Cardiol. 2021;77(4):e25-e197). — Table 20 'Stages of TR', e132 (PDF p. 61): severe RVol >=45 mL
 - **Proposed home:** Valvular heart disease › Categories
 - **Re-check:** agrees — Quotation faithful. The three volume bands are ACC/AHA's and ASE's numbers, and the ACC 2025 pathway supports ≥45 mL/beat for a CMR-derived volume. Two caveats the page omits: these are echo PISA thresholds and ASE says no CMR-specific volume thresholds exist (the 30 mL mild/moderate line has no CMR support), and the fraction, which ASE and ACC do grade for CMR (>48% or ≥50% severe), is shown ungraded. A volume grade needs the heart rate to appear at all (B4-flow-4d-13). (acc-aha-vhd-2020, Table 20 (Stages of TR); ase-scmr-regurgitation-2017, Table 14, p. 350 and 'CMR assessment of TR', pp. 353-354; acc-ecdp-tr-2025, CMR section) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-flow-4d-12 · Regurgitant volume and fraction methods
 
@@ -1382,6 +1518,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Source:** Zoghbi WA, Adams D, Bonow RO, et al. Recommendations for noninvasive evaluation of native valvular regurgitation: a report from the American Society of Echocardiography developed in collaboration with the Society for Cardiovascular Magnetic Resonance. J Am Soc Echocardiogr. 2017;30(4):303-371. doi:10.1016/j.echo.2017.01.007 — Table 3 'CMR methods for valvular regurgitation', p. 315 (PDF p. 13): MR = LV SV − AO total forward SV; TR = RV SV − PA total forward SV; AR and PR by direct diastolic reverse volume; Schulz-Menger J, Bluemke DA, Bremerich J, et al. Standardized image interpretation and post-processing in cardiovascular magnetic resonance - 2020 update: Society for Cardiovascular Magnetic Resonance (SCMR): Board of Trustees Task Force on Standardized Post-Processing. J Cardiovasc Magn Reson. 2020;22(1):19. doi:10.1186/s12968-020-00610-6 — Flow, derived parameters, p. 16: RF = retrograde volume / antegrade volume x 100; cardiac output = net volume x heart rate / 1000; AV valve regurgitant volume = ventricular SV − forward flow across the matching semilunar valve
 - **Proposed home:** 4D flow calculator › Calculator
 - **Re-check:** agrees — Quotation faithful and each formula is the SCMR/ASE method: direct reverse volume over forward volume for the semilunar valves, stroke volume minus total forward flow for the atrioventricular valves, with the fraction over the ventricular stroke volume. The arithmetic in the runs is right (for example 100 − 60 = 40 mL, 40%). The grades put on these fractions are a separate matter (B4-flow-4d-09). (ase-scmr-regurgitation-2017, Table 3, p. 315 and Fig. 8; scmr-postprocessing-2020, Flow, derived parameters, pp. 16-17; bissell-4d-flow-2023, Indirect quantification, p. 9) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-flow-4d-13 · Missing heart rate and inconsistent stroke volumes
 
@@ -1392,6 +1529,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Proposed fix:** Ask for the heart rate when a mL/beat volume needs it, grade a mL/beat TR without it, never shade an empty tile or print 'NaN%', and flag a ventricular stroke volume smaller than the matching forward flow.
 - **Proposed home:** 4D flow calculator › Calculator
 - **Re-check:** agrees — Quotation faithful. With the default mL/beat units and no heart rate the fraction is not a number; because 'NaN < 20' and 'NaN < 40' are both false the aortic tile takes the 'severe' class (red) with a dash, and the copied report prints 'regurgitant fraction NaN%'. The tricuspid tile vanishes although 45 mL/beat needs no heart rate to be graded. A stroke volume below the forward flow is clamped to zero and hidden, where SCMR would have the mismatch looked into. Nothing prompts for the heart rate, which sits in a closed panel. (docs/javascripts/calculators.js calcStandardFlow (regurgToLmin returns NaN without a heart rate; arCls falls through to 'severe'); results cases ar-no-heart-rate, tr-no-heart-rate, hr-mr-lvsv-below-forward; garcia-4d-flow-chd-2026, PDF p. 12; bissell-4d-flow-2023, p. 9) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-flow-4d-14 · Fontan tab: what is called Qs and Qp:Qs
 
@@ -1402,6 +1540,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Proposed fix:** Call SVC + IVC (or SVC + DA) Qs and the aorta 'aortic flow'; make PV return / (SVC + IVC) the Fontan Qp:Qs (1.20 here), and don't apply the biventricular Qp:Qs colours in a Fontan.
 - **Proposed home:** Fontan circulation › Calculator
 - **Re-check:** agrees — Quotation faithful. After Fontan SCMR's Qs is caval return, not aortic flow (aortic flow includes the collateral flow), and Qp is pulmonary venous return. So the ratio the calculator highlights, branch PAs over aorta, is neither; in the run it is 0.83 in the right-to-left colour, while SCMR's Qp:Qs (pulmonary veins over SVC + IVC) is 1.20, which the calculator lists unshaded as 'Qpv:Qsv'. Labelling aortic flow 'Systemic Output (Qs)' conflicts with Table 4. (grosse-wortmann-chd-reporting-2024, Disease-specific reporting (single ventricle), Table 4 and Table 3 (combined shunts incl. fenestrated Fontan with APCs)) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-flow-4d-15 · Fontan collateral flow formulas
 
@@ -1411,6 +1550,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Source:** Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Single ventricle, Table 4: APC = (RUPV + RLPV + LUPV + LLPV) − (RPA + LPA), or APC = AAo − Qs, Qs = SVC + IVC
 - **Proposed home:** Fontan circulation › Calculator
 - **Re-check:** agrees — Quotation faithful; both formulas are Table 4's (pulmonary veins minus branch PAs; ascending aorta minus caval flow), and the arithmetic is right (0.80 by both; 5.0 − 3.9 = 1.10). The table's footnotes (veno-venous collaterals; the systemic estimate misses some flow) are not carried. Note that the protocol page gives a different, wrong formula (B4-cmr-congenital-4d-flow-18). (grosse-wortmann-chd-reporting-2024, Disease-specific reporting (single ventricle), Table 4 and its footnotes) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-flow-4d-16 · Fontan collateral flow as '% aortic flow' and the 20% shading
 
@@ -1421,6 +1561,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Proposed fix:** Report collateral flow as % of systemic flow (SVC + IVC) and % of PV return, as Grosse-Wortmann asks, and drop the 20% shading or label it local practice (owner question at B4-cmr-congenital-4d-flow-19).
 - **Proposed home:** Fontan circulation › Calculator
 - **Re-check:** agrees — Quotation faithful (code: > 0.2 × aortic flow). No read source gives 20% or any cut-off for collateral flow. The denominator is also not SCMR's: it asks for the flow as a percentage of systemic flow, which Table 4 defines as SVC + IVC, and of pulmonary venous return; against aortic flow the same 0.80 L/min reads 17% and stays unshaded where it is 20% of systemic flow. (grosse-wortmann-chd-reporting-2024, Disease-specific reporting (single ventricle), reporting list and Table 4; no threshold in garcia-4d-flow-chd-2026, bissell-4d-flow-2023, dyverfeldt-4d-flow-2015, fratz-chd-protocols-2013, esc-achd-2020) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — (Follows the owner's ruling at B4-cmr-congenital-4d-flow-19.) The 20% collateral shading goes; collateral flow is reported as % of systemic flow and of PV return.
 
 ### B4-flow-4d-17 · Averaged collateral flow ('Q coll-avg') and its bands
 
@@ -1432,6 +1573,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Question for the owner:** Are the averaged-collateral bands (0.5, 1.0 and 1.5 L/min/m²) local practice you want kept?
 - **Proposed home:** Fontan circulation › Calculator
 - **Re-check:** agrees — Quotation faithful (code bands 0.5, 1.0, 1.5 L/min/m²; 1.0 L/min without a BSA). SCMR gives the two estimates as alternatives and nowhere averages them, and no read source grades collateral flow at 0.5, 1.0 or 1.5 L/min/m². The grade words and the indexed value are computed but never displayed, so the shading cannot be read back to a number. (grosse-wortmann-chd-reporting-2024, Table 4; no averaged estimate or indexed band in any read source) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — (In chat.) Not local: the averaged collateral flow and its bands go.
 
 ### B4-flow-4d-18 · Negative pulmonary collateral flow
 
@@ -1442,6 +1584,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Proposed fix:** Treat PV return below branch PA flow as an inconsistency to flag (or report 0), never as positive collateral flow in the average.
 - **Proposed home:** Fontan circulation › Calculator
 - **Re-check:** agrees — Quotation faithful. Pulmonary venous return below branch PA flow is a measurement inconsistency (or missed veins), not a collateral, and SCMR's response is to check the data. The calculator shows it as a negative collateral and then adds its absolute value: 0.55 L/min is printed where the formula on its own copied label, (Qcoll-syst + Qcoll-pulm)/2, gives 0.25. So an error in the measurements raises the reported collateral flow, with no message. (docs/javascripts/calculators.js calcFontanFlow (avgCollateral = (Math.abs(pulCollateral) + systCollateral) / 2; report label '(Qcoll-syst + Qcoll-pulm)/2'); bissell-4d-flow-2023, Within dataset validation, pp. 9-10) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-flow-4d-19 · RPA/LPA split flag (Fontan tab)
 
@@ -1452,6 +1595,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Proposed fix:** Flag a branch difference above 20% (beyond 60/40), as Alsaied 2018 defines maldistribution in Fontan patients, and use one rule on both tabs.
 - **Proposed home:** Fontan circulation › Calculator
 - **Re-check:** agrees — Quotation faithful. No read source supports a 65/35 line. The one published definition read, in Fontan patients, is a difference above 20% (beyond 60/40), under which the unflagged 62/38 run is maldistribution. The rule also disagrees with the Standard tab's and with the protocol page's >60:40. Alsaied's definition is a research one (from Whitehead 2009, not read), so this could equally be filed as unsourced. (docs/javascripts/calculators.js calcFontanFlow (|LPA/Qp − 0.5| > 0.15); alsaied-fontan-maldistribution-2018, Abstract p. 1 and Methods/Background p. 2 (a research paper in Fontan patients, cited by Grosse-Wortmann 2024 for differential flow)) (re-check 2026-11-29.)
+- **Ruling:** change (2026-11-30) — (Follows the owner's ruling at B4-cmr-congenital-4d-flow-17.) The Fontan tab flags a branch difference above 20% (beyond 60/40, Alsaied 2018); the Standard tab has no split flag, so the rule is not shared.
 
 ### B4-flow-4d-20 · 'Copy to Report' text
 
@@ -1462,6 +1606,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Proposed fix:** Add the heart rate, BSA (Du Bois) and the vessels used for Qp and Qs to the copied text, drop 'estimated via 4D Flow MRI' unless 4D flow was used, and leave a slot for the VENC.
 - **Proposed home:** 4D flow calculator › Reporting
 - **Re-check:** agrees — Quotation faithful. Both headings assert 4D flow although the page's own intro accepts 2D phase-contrast numbers, and the text can carry 'regurgitant fraction NaN%'. It omits what SCMR asks a flow report to state (heart rate, VENC, the BSA formula) and does not say which vessels gave Qp and Qs, which matters because the ratio's meaning depends on them. The shunt and asymmetry words it adds are judged in B4-flow-4d-04, -06 and -08. (docs/javascripts/calculators.js (reportLines, rpt); garcia-4d-flow-chd-2026, reporting list, PDF pp. 12-13; grosse-wortmann-chd-reporting-2024, Report outline (patient data); bissell-4d-flow-2023, Table 3, pp. 13-15) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-flow-4d-21 · Front-page row
 
@@ -1472,6 +1617,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/flow/
 - **Proposed fix:** Optional: the page states no version, so "none" is honest; the summary could add regurgitant fractions. If the calculator is switched off for the management findings, the row should say so.
 - **Proposed home:** Front page row: 4D flow
 - **Re-check:** agrees — Quotation faithful and the row describes the page accurately (a Standard and a Fontan tab, Qp:Qs and flow splits, no version). It does not mention the regurgitant fractions the calculator also grades. Right as a description even though the calculator's Fontan and shunt outputs are not. (shared/data/resources.ts, id flow-4d; old page at 83d0494) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## ECV calculator (old page and the front page quick calculator)
 
@@ -1486,6 +1632,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/
 - **Proposed fix:** Cite Messroghli et al., JCMR 2017;19:75 (Table 1, p. 3) for the formula and SCMR 2020 for the technique lines (each finding below names its page), and say under the table that the bands are local practice, as the quick calculator already does.
 - **Proposed home:** ECV › Background
 - **Re-check:** agrees — Quotation faithful: the old page names no source, version or date anywhere. The formula is Messroghli's and should be cited; the bands are the owner's local practice and the page never says so. (messroghli-mapping-2017, Table 1 Definitions, p. 3; Normal/reference ranges, p. 3-4) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-ecv-02 · Intro and calculator heading
 
@@ -1494,6 +1641,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/
 - **The page says:** "Extracellular volume fraction from T1 mapping — requires pre- and post-contrast MOLLI (or ShMOLLI) and hematocrit." Card: "Extracellular volume fraction from pre- and post-contrast MOLLI — requires hematocrit".
 - **Source:** Messroghli DR, Moon JC, Ferreira VM, et al. Clinical recommendations for cardiovascular magnetic resonance mapping of T1, T2, T2* and extracellular volume: a consensus statement by the Society for Cardiovascular Magnetic Resonance (SCMR) endorsed by the European Association for Cardiovascular Imaging (EACVI). J Cardiovasc Magn Reson. 2017;19(1):75. doi:10.1186/s12968-017-0389-8 — Acquisition and processing strategies, T1 mapping and ECV, p. 9: ECV needs native and post-contrast T1 maps and a hematocrit correction; MOLLI, ShMOLLI, SASHA and others are named; synthetic ECV (hematocrit from blood T1) is "preliminary"; Kramer CM, Barkhausen J, Bucciarelli-Ducci C, Flamm SD, Kim RJ, Nagel E. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. J Cardiovasc Magn Reson. 2020;22(1):17. doi:10.1186/s12968-020-00607-1 — Advanced tissue characterization, 1. T1 mapping b, p. 11: "MOLLI or shortened MOLLI (ShMOLLI) or equivalent"
 - **Proposed home:** ECV › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-ecv-03 · Calculator: formula and arithmetic (calcECV, and the Reference section's formula)
 
@@ -1503,6 +1651,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/
 - **Source:** Messroghli DR, Moon JC, Ferreira VM, et al. Clinical recommendations for cardiovascular magnetic resonance mapping of T1, T2, T2* and extracellular volume: a consensus statement by the Society for Cardiovascular Magnetic Resonance (SCMR) endorsed by the European Association for Cardiovascular Imaging (EACVI). J Cardiovasc Magn Reson. 2017;19(1):75. doi:10.1186/s12968-017-0389-8 — Table 1 Definitions, p. 3: ECV = [(1/T1myo postGd − 1/T1myo native)/(1/T1blood postGd − 1/T1blood native)] × (100 − hematocrit), hematocrit in %; Terminology, p. 2: ECV "expressed as a percentage (e.g. 25% rather than 0.25)"; Schulz-Menger J, Bluemke DA, Bremerich J, et al. Standardized image interpretation and post-processing in cardiovascular magnetic resonance - 2020 update: Society for Cardiovascular Magnetic Resonance (SCMR): Board of Trustees Task Force on Standardized Post-Processing. J Cardiovasc Magn Reson. 2020;22(1):19. doi:10.1186/s12968-020-00610-6 — Post-processing of T1 mapping, Quantitative analysis l, p. 12: "ECV is given in %", the same formula
 - **Proposed home:** ECV › Calculator
 - **Re-check:** agrees — The page's formula and calcECV are Messroghli's formula (hct/100 as a fraction, ×100). I recomputed all 51 cases: 26.17 %, 21.64 %, the band-edge values and the refusals all match the run; the source sets no input limits, as stated. (messroghli-mapping-2017, Table 1 Definitions, p. 3 (same formula in scmr-postprocessing-2020, T1 mapping item l, p. 12)) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-ecv-04 · Calculator: hematocrit typed as a fraction, and T1s of 0 or below (old page only)
 
@@ -1513,6 +1662,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/
 - **Proposed fix:** Add the quick calculator's two checks to calcECV now: refuse a hematocrit under 1 ("Enter hematocrit as a percentage (e.g. 42, not 0.42).") and any T1 of 0 or below ("T1 values must be greater than 0 ms."). Both are in shared/calculators/ecv.ts and its tests.
 - **Proposed home:** ECV › Calculator
 - **Re-check:** agrees — Confirmed in code and by recomputation: the old page refuses only Hct ≤0 or ≥100 despite its own message '1–99%', so 0.42 gives 44.9 % Markedly elevated instead of 26.2 % Normal; it has no check that a T1 is above 0 (Infinity %, 0.0 % Normal, −69.0 % Normal). A fraction-style hematocrit silently moves a normal result into the amyloid band. (messroghli-mapping-2017, Table 1 Definitions, p. 3; Rationale, T1 mapping and ECV, p. 9) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-ecv-05 · Calculator band at the edges: unrounded value and floating point (old page and quick calculator)
 
@@ -1524,6 +1674,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/
 - **Question for the owner:** Should the band follow the value as shown (to 0.1 %), so that a "30.0%" always reads Borderline? It changes the label only within 0.05 of an edge: 29.95–29.99 becomes Borderline, 32.00–32.04 Borderline, 40.00–40.04 Elevated.
 - **Proposed home:** ECV › Calculator
 - **Re-check:** disagreed — Reviewer: wrong (management). Both forms band the unrounded value but print one decimal, so the printed number can contradict the printed label against the page's own table (30.0 % Normal, 32.0 % Elevated, 40.0 % Markedly elevated); I reproduced 29.955, 29.970, 32.004, 40.015 and the floating-point cases (29.999999999999993, 32.00000000000001, 40.000000000000014). The table lists 32 in two rows; the code puts 32.0 in Borderline. I did not re-run the 5/69, 35/94, 6/42 counts. No published source is involved: the bands are local practice. (the page's own band table (local practice); calcECV and shared/calculators/ecv.ts ecvBand) (re-check 2026-11-29.) Resolution: Not management: the label differs from the shown value only within 0.05 % of a local-practice band edge, well inside measurement error; it is still a fault, fixed by banding the rounded value.
+- **Ruling:** keep (2026-11-30) — (In chat.) Yes: the band follows the value as shown, to 0.1%.
 
 ### B4-ecv-06 · Calculator: an ECV over 100 % is shown with a band (old page and quick calculator)
 
@@ -1534,6 +1685,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/
 - **Proposed fix:** Refuse a result outside 0–100 % ("Check the T1 values: this gives an ECV over 100%.") on both forms, with a test.
 - **Proposed home:** ECV › Calculator
 - **Re-check:** agrees — Confirmed (3808.0 % and 47568.3 % on both forms, with the 'consider amyloid or severe fibrosis' note). ECV is a volume fraction, so a result over 100 % (or below 0) is an input error and should not get a band; neither form checks the result. The source gives no validation rule; this is an internal-consistency fault, and the absurd values are unlikely to be acted on. (messroghli-mapping-2017, Table 1 Definitions, p. 3) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-ecv-07 · Copy button: the report text (old page and quick calculator)
 
@@ -1544,6 +1696,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/
 - **Proposed fix:** Copy all four T1 values, the hematocrit and the ECV, and mark the label as local practice ("Normal, local bands"), leaving the sequence and contrast for the reader to add; the same change in both forms.
 - **Proposed home:** ECV › Reporting
 - **Re-check:** agrees — Code read (copyECVResult; report in ecv.ts): four lines, only the native myocardial T1 of the four T1s, no λ, and a band word with no reference range, sequence or contrast. The numbers copied are accurate; the fault is omission against the consensus's reporting items. The quoted example (42 %, 26.2 %) is illustrative: the unit test asserts the same wording with Hct 40 and 26.7 %. (messroghli-mapping-2017, Reporting 1-2, p. 7 (same in scmr-postprocessing-2020, T1 mapping n-o, p. 12)) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-ecv-08 · Reference table: the band cut-offs <30, 30–32, 32–40, >40
 
@@ -1554,6 +1707,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/
 - **Proposed fix:** Label the table "Bands: local practice", as the quick calculator does, and write the rows <30, 30–32, >32–40, >40 so each edge sits in one row (finding 05). The 40 % edge can also cite the amyloid consensus (ECV >0.40, Dorbala 2021 part 1 Table 3).
 - **Proposed home:** ECV › Categories
 - **Re-check:** disagreed — Reviewer: local-practice (management). The bands are the owner's local practice; no source gives 30/32/40 as universal (Kawel-Boehm's pooled upper limits run from 29 to 36 % by vendor and sequence). The old page states them with no field strength, scanner or sequence and does not call them local practice; the quick calculator does label them ('Bands: local practice'), correctly. (messroghli-mapping-2017, Normal/reference ranges 4c, p. 4; kawel-boehm-normals-2020, Table 61, p. 47) (re-check 2026-11-29.) Resolution: Not management: the bands are the owner's local practice; the finding is that the old page and the index card do not say so.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-ecv-09 · Reference table and result notes: what the bands below 40 % mean
 
@@ -1562,6 +1716,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/
 - **The page says:** Table: "Normal extracellular matrix", "Correlate with clinical context", "Diffuse fibrosis / edema". Result notes (both forms): "ECV <30% — normal extracellular matrix", "ECV 30–32% — borderline; correlate with clinical context", "ECV 32–40% — elevated; consistent with diffuse fibrosis or edema".
 - **Source:** Messroghli DR, Moon JC, Ferreira VM, et al. Clinical recommendations for cardiovascular magnetic resonance mapping of T1, T2, T2* and extracellular volume: a consensus statement by the Society for Cardiovascular Magnetic Resonance (SCMR) endorsed by the European Association for Cardiovascular Imaging (EACVI). J Cardiovasc Magn Reson. 2017;19(1):75. doi:10.1186/s12968-017-0389-8 — Table 5, p. 7: ECV mild increase in "diffuse fibrosis", moderate or severe increase in "amyloid, necrosis, scar"; Acute ischemic injury, p. 11: with interstitial edema "ECV is expanded in the areas of acute myocardial injury"
 - **Proposed home:** ECV › Categories
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-ecv-10 · Reference table and result note: what an ECV above 40 % means
 
@@ -1572,6 +1727,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/
 - **Proposed fix:** Make it "ECV >40% — markedly elevated; suggests amyloid (diffuse fibrosis rarely exceeds 40%); also seen over scar or necrosis", on the page and in the module (Messroghli p. 13, Table 5; Dorbala 2021 part 1 Table 3). "Markedly elevated" stays, as the owner kept it.
 - **Proposed home:** ECV › Categories
 - **Re-check:** agrees — 'Consider amyloid' above 40 % matches the lead amyloid imaging consensus. 'Severe fibrosis' is looser: Messroghli's Table 5 puts amyloid, necrosis and scar under moderate or severe ECV increase and diffuse fibrosis under mild increase, so 'scar/necrosis' is the sourced wording; no source ties 40 % to fibrosis. (dorbala-amyloid-imaging-1-2021, table of CMR parameters (T1 mapping post-contrast, ECV estimation); messroghli-mapping-2017, Table 5, p. 7) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-ecv-11 · Measurement tip: "the same 3 slices (base/mid/apex)"
 
@@ -1583,6 +1739,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/
 - **Question for the owner:** Is base/mid/apex pre- and post-contrast MOLLI your local protocol? The consensus asks for basal and mid short-axis maps, warns about the apex, and measures ECV in a septal ROI on the mid slice.
 - **Proposed home:** ECV › Technique
 - **Re-check:** agrees — Identical slice positions pre and post contrast is correct. The '3 slices (base/mid/apex)' set is not the consensus's: it asks for basal and mid short-axis maps (optional long axis) and says 'Caution is required in short axis views of the apex'; SCMR protocols 2020 p. 10-11 only require at least one short-axis map. The page omits the ROI rule (single septal ROI on the mid-cavity short-axis map). (messroghli-mapping-2017, Scan planning and acquisition 3, 5, 6a, p. 5; Visualization and analysis 3, p. 6) (re-check 2026-11-29.)
+- **Ruling:** change (2026-11-30) — (In chat, paraphrased.) Local practice: base, mid and apex pre- and post-contrast maps stay, labelled local practice; the same slice positions and phase, and the septal ROI on the mid short-axis map, are added as proposed.
 
 ### B4-ecv-12 · Measurement tip: blood pool ROI
 
@@ -1591,6 +1748,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/
 - **The page says:** "**Blood pool T1** measured from a ROI in the LV cavity (avoid trabeculae)".
 - **Source:** Schulz-Menger J, Bluemke DA, Bremerich J, et al. Standardized image interpretation and post-processing in cardiovascular magnetic resonance - 2020 update: Society for Cardiovascular Magnetic Resonance (SCMR): Board of Trustees Task Force on Standardized Post-Processing. J Cardiovasc Magn Reson. 2020;22(1):19. doi:10.1186/s12968-020-00610-6 — Post-processing of T1 mapping, Quantitative analysis j, p. 12: "a ROI in the center of the blood pool in the native and in the post-contrast T1 map should be drawn excluding papillary muscles and trabeculae"; Messroghli DR, Moon JC, Ferreira VM, et al. Clinical recommendations for cardiovascular magnetic resonance mapping of T1, T2, T2* and extracellular volume: a consensus statement by the Society for Cardiovascular Magnetic Resonance (SCMR) endorsed by the European Association for Cardiovascular Imaging (EACVI). J Cardiovasc Magn Reson. 2017;19(1):75. doi:10.1186/s12968-017-0389-8 — Table 1, p. 3: blood = "intracavitary blood pool"
 - **Proposed home:** ECV › Measurement
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-ecv-13 · Measurement tip: post-contrast timing, "ideally ≥10 min"
 
@@ -1601,6 +1759,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/
 - **Proposed fix:** Make it "Post-contrast T1 map 10–30 min after the contrast (timed from the last dose in a split-dose stress study); gadolinium 0.1–0.2 mmol/kg" (Messroghli p. 5; SCMR protocols 2020 p. 11).
 - **Proposed home:** ECV › Technique
 - **Re-check:** agrees — The 10 min lower limit matches (10 min 'now regarded sufficient', formerly 15). The page is incomplete rather than wrong: it gives no upper limit (30 min), no split-dose rule (time from the last dose) and no dose (0.1–0.2 mmol/kg); 'fully equilibrate' overstates the source's 'approach steady-state'. The amyloid consensus uses 15 min. (messroghli-mapping-2017, T1 mapping/ECV 4, 6, 7, p. 5; Discussion p. 21; scmr-protocols-2020, T1 mapping g, p. 10-11) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-ecv-14 · Measurement tip: hematocrit timing and point-of-care hematocrit
 
@@ -1612,6 +1771,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/
 - **Question for the owner:** Is a point-of-care hematocrit (e.g. from a blood gas) accepted locally for ECV? None of the SCMR documents mentions it; they ask for a hematocrit immediately before or within 24 h of the scan.
 - **Proposed home:** ECV › Technique
 - **Re-check:** disagreed — Reviewer: unsourced (management). 'Same-day' agrees with the sources (SCMR post-processing: 'hematocrit of the same day should be available'; Messroghli: immediately before, otherwise within 24 h). 'Point-of-care Hct is acceptable' appears in none of the three documents: that half is unsourced. The sources' fallback is synthetic ECV from native blood T1, which the page does not mention. (messroghli-mapping-2017, T1 mapping/ECV 5, p. 5; scmr-postprocessing-2020, T1 mapping k, p. 12; scmr-protocols-2020, h, p. 11) (re-check 2026-11-29.) Resolution: Not management: a point-of-care haematocrit shifts ECV by a point or so, not a band; the half no source supports goes to the owner as a local-practice question.
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) Local practice: a point-of-care hematocrit is accepted, labelled local practice, with the timing as proposed.
 
 ### B4-ecv-15 · Measurement tip: native T1 at 1.5 T and 3 T
 
@@ -1623,6 +1783,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/
 - **Question for the owner:** Are these native T1 figures from your own scanners? If so, the line should name the scanner and sequence; if not, it goes. Read as normal ranges they misclassify published normals: the 3 T range starts at 1150, above the 1097 ms mean for Philips MOLLI and the 1130 ms mean for ShMOLLI.
 - **Proposed home:** ECV › Measurement
 - **Re-check:** disagreed — Reviewer: unsourced (management). Stated as general figures with no scanner or sequence. No source gives 950–1050 or 1150–1300 ms: the pooled ranges are wider and differ by vendor and sequence (3 T ShMOLLI and Philips MOLLI normals run well below 1150 ms), and Messroghli says a local reference range should be primarily used. The blood T1 ranges (1600–1750, 1800–2000 ms) appear in none of the batch sources. (kawel-boehm-normals-2020, Table 61, p. 47; messroghli-mapping-2017, Normal/reference ranges 1 and 3, p. 3-4) (re-check 2026-11-29.) Resolution: Not management on this page: the T1 figures are a sanity check on what is typed, and the calculator uses the measured values; read as normal ranges they would mislead, which is why the fix removes them unless the owner confirms them as local.
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) Not the owner's current local values: the line goes, replaced by "use your scanner's local reference range".
 
 ### B4-ecv-16 · Front-page quick calculator (shared/calculators/ecv.ts): formula, checks, labels, citation
 
@@ -1632,6 +1793,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/
 - **Source:** Messroghli DR, Moon JC, Ferreira VM, et al. Clinical recommendations for cardiovascular magnetic resonance mapping of T1, T2, T2* and extracellular volume: a consensus statement by the Society for Cardiovascular Magnetic Resonance (SCMR) endorsed by the European Association for Cardiovascular Imaging (EACVI). J Cardiovasc Magn Reson. 2017;19(1):75. doi:10.1186/s12968-017-0389-8 — Title page, p. 1: Messroghli DR et al., J Cardiovasc Magn Reson (2017) 19:75; Table 1, p. 3: the formula, hematocrit in %; Terminology, p. 2: ECV as a percentage; Messroghli DR, Moon JC, Ferreira VM, et al. Correction to: Clinical recommendations for cardiovascular magnetic resonance mapping of T1, T2, T2* and extracellular volume: a consensus statement by the Society for Cardiovascular Magnetic Resonance (SCMR) endorsed by the European Association for Cardiovascular Imaging (EACVI). J Cardiovasc Magn Reson. 2018;20(1):9. doi:10.1186/s12968-017-0408-9 — p. 1: the article type is corrected to "Position paper" and the competing interests; no number changes
 - **Proposed home:** ECV › Calculator
 - **Re-check:** agrees — The module computes Messroghli's formula, cites it correctly (J Cardiovasc Magn Reson 2017;19:75) and labels the bands 'local practice', as the owner settled. Its 51 runs equal the old page's and my recomputation; it adds the refusals the old page lacks (fraction hematocrit, T1 ≤0). Remaining faults are pieces 05, 06 and 07; the '1–99%' message is slightly loose (99.5 is accepted). (messroghli-mapping-2017, Table 1 Definitions, p. 3; shared/calculators/ecv.ts) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-ecv-17 · Front-page row (shared/data/resources.ts, id ecv)
 
@@ -1641,6 +1803,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/
 - **Source:** Messroghli DR, Moon JC, Ferreira VM, et al. Clinical recommendations for cardiovascular magnetic resonance mapping of T1, T2, T2* and extracellular volume: a consensus statement by the Society for Cardiovascular Magnetic Resonance (SCMR) endorsed by the European Association for Cardiovascular Imaging (EACVI). J Cardiovasc Magn Reson. 2017;19(1):75. doi:10.1186/s12968-017-0389-8 — Table 1, p. 3: ECV from native and post-contrast T1 of myocardium and blood, and hematocrit
 - **Proposed home:** Front page row: Extracellular volume (ECV)
 - **Re-check:** agrees — Quotation faithful and the summary describes the calculator accurately. Version 'none' fits a formula-plus-local-bands tool, though the row itself does not show the Messroghli 2017 formula source. (shared/data/resources.ts, id ecv) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## Cardiac calculators index
 
@@ -1655,6 +1818,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/
 - **Proposed fix:** Retire the index at stage 3: the front page's Cardiac rows (ecv, flow-4d, bernoulli) already list the three calculators, two with quick views. Until then, "cardiac CT and MRI" can read "cardiac imaging".
 - **Proposed home:** Front page (Cardiac area)
 - **Re-check:** disagreed — Reviewer: wrong. Quotation faithful. 'Cardiac CT' contradicts the page's own contents: all three cards are CMR/Doppler tools, none CT. 'No data sent' holds: calculators.js makes no network request (only navigator.clipboard); MathJax is loaded from cdn.jsdelivr.net (mkdocs.yml). No clinical source needed. (docs/calculators/index.md at 83d0494; calculators.js; mkdocs.yml) (re-check 2026-11-29.) Resolution: Drop: the front page now lists every calculator, so the intro has no use; its one wrong claim ("cardiac CT" tools, of which there are none) goes with it.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-calculators-index-02 · ECV card
 
@@ -1664,6 +1828,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/
 - **Source:** Messroghli DR, Moon JC, Ferreira VM, et al. Clinical recommendations for cardiovascular magnetic resonance mapping of T1, T2, T2* and extracellular volume: a consensus statement by the Society for Cardiovascular Magnetic Resonance (SCMR) endorsed by the European Association for Cardiovascular Imaging (EACVI). J Cardiovasc Magn Reson. 2017;19(1):75. doi:10.1186/s12968-017-0389-8 — Table 1, p. 3: ECV from native and post-gadolinium T1 of myocardium and blood, and hematocrit; Rationale, p. 12: "the blood-tissue partition coefficient, lambda (a surrogate of ECV)"
 - **Proposed home:** Front page row: Extracellular volume (ECV)
 - **Re-check:** agrees — The card matches the ECV page, which shows λ and a band with a note. It does not say the bands are local practice (see B4-ecv-08). (docs/calculators/index.md and ecv.md at 83d0494; calcECV) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-calculators-index-03 · 4D flow card
 
@@ -1674,6 +1839,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/
 - **Proposed fix:** Make it "Qp:Qs, regurgitant fractions, pulmonary flow split and BSA-indexed flows, for standard and Fontan circulations." The flow calculator itself is audited on its own page (flow-4d).
 - **Proposed home:** Front page row: 4D flow
 - **Re-check:** agrees — The card promises 'Standard, Fontan, and quick modes'; the page has two tabs only and no quick mode (the name survives only in the code's header comment). 'Qp:Qs shunt fraction' is loose: the code reports a Qp:Qs ratio labelled L→R, R→L or no shunt. Regurgitant fractions, RPA/LPA flows and L/min/m² are present. (docs/calculators/flow.md at 83d0494, lines 46-49; calculators.js) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B4-cardiac-calculators-index-04 · Simplified Bernoulli card
 
@@ -1684,6 +1850,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/calculators/
 - **Proposed fix:** Make it "Peak pressure gradient from peak velocity and back, with stenosis grading tables by valve." Drop "TR jet → RVSP estimation" unless the rebuilt page adds the RAP step (ASE 2025 p. 160).
 - **Proposed home:** Front page row: Simplified Bernoulli
 - **Re-check:** agrees — The card promises 'Severity grading by valve' and 'TR jet → RVSP estimation'. The page only converts velocity and gradient both ways and shows four static stenosis reference tabs; nothing is graded from the typed value and there is no RVSP output or right atrial pressure field anywhere in the page or code. (docs/calculators/bernoulli.md at 83d0494; calculators.js initBernoulliCalc) (re-check 2026-11-29.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## Calculator usability
 

@@ -17,7 +17,7 @@ The owner is the clinical authority on every content change.
 - `review/`: the review page's source and the data it shows the owner.
 
 `batch-N.rulings.json` holds the owner's rulings: batch 1's as saved on the review page,
-batches 2 and 3 as given in chat (marked "(In chat.)", with `savedAt` times that only order them;
+batches 2 to 4 as given in chat (marked "(In chat.)", with `savedAt` times that only order them;
 the latest ruling on a finding wins). Where a note described the owner's own department or
 career it is paraphrased (marked "Paraphrased." or "(In chat, paraphrased.)"), so the public
 record states the ruling, not whose practice it is.
@@ -155,3 +155,34 @@ Batch 3 (2026-11-27):
   the volumes tip (B3-valve-grading-21, -23). Hell 2021, Pulerwitz 2020, Ranard 2023 and Pawar
   2026 are reviews, so their thresholds are traced to the papers they cite; Blanke 2015, Reid
   2021 and Korsholm 2020 and 2024 are treated as expert statements, as Hausleiter 2025 is.
+
+Batch 4 (2026-11-29 and -30):
+- Cardiac MRI follows SCMR's documents for technique, post-processing, mapping and normal
+  values (Kawel-Boehm 2025, which supersedes 2020). Where ACC/AHA and ESC both publish
+  criteria, ACC/AHA leads and ESC goes under "Other guidelines differ"; a dedicated imaging
+  consensus leads the CMR criteria themselves: Lake Louise 2018 for myocarditis, the 2021
+  multisociety consensus for amyloidosis (B4-cmr-cardiomyopathy-01).
+- Stress agents: the prescribing information governs safety (contraindications, warnings and
+  hold times) and SCMR 2020 the protocol, with the difference stated (B4-cmr-stress-perfusion-06,
+  -09). Stress perfusion comes before rest, as SCMR orders it (B4-cmr-stress-perfusion-12).
+- The T1, T2 and post-contrast T1 ranges on the old pages are not local values: they go, and
+  the pages ask for the scanner's own ranges, with SCMR 2025 as guidance
+  (B4-cardiac-mri-sequences-20, -22; B4-ecv-15). T2* for iron is given for 1.5 T only
+  (B4-cardiac-mri-sequences-23). The ECV bands (< 30, 30–32, > 32–40, > 40%) are local
+  practice, kept in one table on the ECV page and applied to the value as shown
+  (B4-cmr-cardiomyopathy-23, B4-ecv-05).
+- Local practice: the anaesthetic-risk list, GRE cines after contrast, cine IR and the raw
+  MOLLI images when LGE fails, the masses sequence table ("T1 TIRFSE" is a T1-weighted
+  triple-inversion-recovery sequence, "T1G" a post-contrast T1 sequence with radial k-space),
+  2D phase-contrast planes 1–2 cm from the valve, base, mid and apex mapping slices, and a
+  point-of-care hematocrit for ECV. Not local practice, so they go: the long-axis perfusion
+  slice, the Qp:Qs and collateral bands, the 20% collateral threshold and the 60:40 split for
+  biventricular hearts; the > 20% branch difference stays for Fontan patients, where Alsaied
+  2018 defines it (B4-cmr-congenital-4d-flow-17).
+- "Macrocyclic preferred" goes from the cardiac dose table, as from the contrast page
+  (B4-cmr-protocols-index-04). Once rebuilt, the overview's label names SCMR's 2025 reference
+  values and the stress perfusion page's "SCMR 2020" (B4-cardiac-mri-sequences-31,
+  B4-cmr-stress-perfusion-23).
+- Four papers are not yet read: Kim 2000, Cerqueira 2002, Fussen 2011 and the ACC/AHA 2025
+  adult congenital guideline (B4-cmr-stress-perfusion-19, -21, B4-cmr-masses-03,
+  B4-flow-4d-05).
