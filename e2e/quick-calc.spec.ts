@@ -15,14 +15,15 @@ test.beforeEach(async ({ page }) => {
   await page.route('https://dfergs93.github.io/**', (r) => r.fulfill({ body: 'ok', contentType: 'text/html' }));
 });
 
-test('calculators with a module get a quick-view button; the rest keep the plain label', async ({ page }) => {
+test('calculators with a module get a quick-view button; a switched-off one has no mark', async ({ page }) => {
   await page.goto('/');
   await expect(toggle(page, 'popular', 'ecv')).toBeVisible();
   await expect(toggle(page, 'popular', 'fleischner')).toBeVisible();
   await expect(row(page, 'popular', 'ecv').locator('.calc-label')).toBeHidden();
-  // 4D flow's calculator is on its own page, with no module yet.
+  // 4D flow's calculator was switched off on its old page after the batch 4 audit.
   await page.locator('.rail-item[data-list="cardiac"]').click();
-  await expect(row(page, 'cardiac', 'flow-4d').locator('.calc-label')).toBeVisible();
+  await expect(row(page, 'cardiac', 'flow-4d')).toBeVisible();
+  await expect(row(page, 'cardiac', 'flow-4d').locator('.calc-label')).toHaveCount(0);
   await expect(toggle(page, 'cardiac', 'flow-4d')).toHaveCount(0);
 });
 

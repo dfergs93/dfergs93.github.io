@@ -22,7 +22,7 @@ test.each([
   ['acr contrast', 'contrast-safety'],
 ])('%s finds %s first', (q, id) => expect(ids(q)[0]).toBe(id));
 
-test('qp qs finds the 4D flow calculator and the congenital flow protocol first', () =>
+test('qp qs finds the 4D flow page and the congenital flow protocol first', () =>
   expect(ids('qp qs').slice(0, 2).sort()).toEqual(['cmr-congenital-4d-flow', 'flow-4d']));
 
 test('a second word narrows the results (AND)', () => {
@@ -71,8 +71,8 @@ test.each([
 ])('a page without a calculator is still found first: %j finds %s', (q, id) => expect(ids(q)[0]).toBe(id));
 
 test('calculator lifts a calculator above a page that matches the other words as well', () => {
-  expect(ids('shunt')[0]).toBe('vsd');
-  expect(ids('shunt calculator')[0]).toBe('flow-4d');
+  expect(ids('nodules')[0]).toBe('adrenal');
+  expect(ids('nodules calculator')[0]).toBe('fleischner');
 });
 
 test('a word that only starts like calculator is searched as itself', () =>

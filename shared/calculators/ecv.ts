@@ -41,6 +41,8 @@ function compute(v: Values): Outcome {
   const dR1Blood = 1 / post_blood - 1 / pre_blood;
   const lambda = dR1Myo / dR1Blood;
   const value = (1 - hct / 100) * lambda * 100;
+  // An ECV over 100% is impossible: a typo, or a T1 typed in seconds (B4-ecv-06).
+  if (value > 100) return { status: 'invalid', message: 'Check the T1 values: this gives an ECV over 100%.' };
   const label = ecvBand(value);
   const shown = `${value.toFixed(1)}%`;
 

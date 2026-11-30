@@ -55,6 +55,15 @@ describe('ECV', () => {
     expect(ecv.compute({ ...WORKED, ...change })).toEqual({ status: 'invalid', message: 'T1 values must be greater than 0 ms.' });
   });
 
+  // B4-ecv-06: a blood T1 barely shorter than native (a typo), or one T1 typed in seconds,
+  // gave "3808.0%" or "48549.6%" with a "Markedly elevated" band.
+  test.each([
+    { post_myo: 300, post_blood: 1600 },
+    { post_myo: 0.45 },
+  ])('an ECV over 100% is refused, never banded (%o)', (change) => {
+    expect(ecv.compute({ ...WORKED, ...change })).toEqual({ status: 'invalid', message: 'Check the T1 values: this gives an ECV over 100%.' });
+  });
+
   test.each([0, 100, -5])('hematocrit %d is refused', (hct) => {
     expect(ecv.compute({ ...WORKED, hct })).toEqual({ status: 'invalid', message: 'Hematocrit must be between 1–99%.' });
   });
