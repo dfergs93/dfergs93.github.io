@@ -287,7 +287,7 @@
       },
       "ruling": {
         "decision": "keep",
-        "note": "(In chat, 2026-11-30.) The owner answered the batch's questions: \"The errors are all from LLM generation. Assume they need to be fixed rather than local practice. Follow guidelines.\" Taken as accepting the recommendation: until the rebuild the ten lesion tabs are switched off, leaving Normal and Copy, since a notice does not travel with copied text.",
+        "note": "(In chat, 2026-11-30.) The owner answered the batch's questions: \"The errors are all from LLM generation. Assume they need to be fixed rather than local practice. Follow guidelines.\" Taken as accepting the recommendation: until the rebuild the ten lesion tabs are switched off, leaving Normal and Copy, since a notice does not travel with copied text. The owner confirmed this in chat before the push (\"Yes ok to push\").",
         "date": "2026-11-30"
       }
     },
@@ -3198,7 +3198,7 @@
       "question": "Which guideline leads adult congenital heart disease where they differ: ACC/AHA 2025 or the Canadian CCS 2022 interventions guideline? Recommendation: ACC/AHA 2025 leads, as it does over ESC (B4-cmr-cardiomyopathy-01), with CCS 2022 and ESC 2020 under 'Other guidelines differ'; the findings where CCS differs list it, so the lead can switch without re-audit.",
       "ruling": {
         "decision": "keep",
-        "note": "(In chat, 2026-11-30.) The owner answered the batch's questions: \"The errors are all from LLM generation. Assume they need to be fixed rather than local practice. Follow guidelines.\" Taken as accepting the recommendation: ACC/AHA 2025 leads for adult congenital heart disease, and CCS 2022 and ESC 2020 go under \"Other guidelines differ\", as for ESC on 2026-11-29 (B4-cmr-cardiomyopathy-01).",
+        "note": "(In chat, 2026-11-30.) The owner answered the batch's questions: \"The errors are all from LLM generation. Assume they need to be fixed rather than local practice. Follow guidelines.\" Taken as accepting the recommendation: ACC/AHA 2025 leads for adult congenital heart disease, and CCS 2022 and ESC 2020 go under \"Other guidelines differ\", as for ESC on 2026-11-29 (B4-cmr-cardiomyopathy-01). The owner confirmed this in chat before the push (\"Yes ok to push\").",
         "date": "2026-11-30"
       }
     },
@@ -8353,7 +8353,7 @@
       },
       "ruling": {
         "decision": "keep",
-        "note": "(In chat, 2026-11-30.) The owner answered the batch's questions: \"The errors are all from LLM generation. Assume they need to be fixed rather than local practice. Follow guidelines.\" Taken as accepting the recommendation: the four passages come down from the public page now; the rebuilt page is written in its own words from the guidelines.",
+        "note": "(In chat, 2026-11-30.) The owner answered the batch's questions: \"The errors are all from LLM generation. Assume they need to be fixed rather than local practice. Follow guidelines.\" Taken as accepting the recommendation: the four passages come down from the public page now; the rebuilt page is written in its own words from the guidelines. The owner confirmed this in chat before the push (\"Yes ok to push\").",
         "date": "2026-11-30"
       }
     }

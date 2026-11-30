@@ -198,7 +198,8 @@ Batch 4 (2026-11-29 and -30):
 Batch 5 (2026-11-30):
 - The owner answered the batch's questions with "The errors are all from LLM generation.
   Assume they need to be fixed rather than local practice. Follow guidelines.", taken as
-  accepting the recommendations below where it did not name them.
+  accepting the recommendations below where it did not name them; the owner confirmed the
+  lead, the tabs and the DORV passages before the push.
 - Adult congenital heart disease: ACC/AHA 2025 leads, and CCS 2022 and ESC 2020 go under
   "Other guidelines differ" (B5-tof-05). SCMR's congenital documents (Fratz 2013 protocols,
   Grosse-Wortmann 2024 reporting) lead CMR technique and reporting. The textbook
