@@ -19,10 +19,27 @@ describe('ECV', () => {
     [45, 1000, 1600, 400, 300, '30.5%', 'Borderline'],
     [35, 1150, 1750, 380, 280, '38.2%', 'Elevated'],
     [30, 1100, 1700, 350, 300, '49.7%', 'Markedly elevated'],
-    // Unrounded 29.97: shows 30.0% but bands as Normal, as the current page does.
-    [44, 1000, 1700, 405, 300, '30.0%', 'Normal'],
   ])('parity: Hct %d, pre %d/%d, post %d/%d → %s %s', (hct, pre_myo, pre_blood, post_myo, post_blood, headline, label) => {
     expect(ecv.compute({ hct, pre_myo, pre_blood, post_myo, post_blood })).toMatchObject({ status: 'ok', headline, label });
+  });
+
+  // B4-ecv-05 (owner, 2026-11-30): the band follows the value as shown, to 0.1%. Unrounded, and
+  // through floating point, these fell on the other side of an edge from the number shown.
+  test.each([
+    ['29.955', 38, 1000, 1600, 423, 290, '30.0%', 'Borderline'],
+    ['29.97', 44, 1000, 1700, 405, 300, '30.0%', 'Borderline'],
+    ['30.0 in floating point', 43, 950, 1750, 399, 300, '30.0%', 'Borderline'],
+    ['32.004', 38, 1000, 1600, 412, 295, '32.0%', 'Borderline'],
+    ['32.0 in floating point', 40, 1000, 1600, 540, 450, '32.0%', 'Borderline'],
+    ['40.015', 38, 1000, 1600, 378, 315, '40.0%', 'Elevated'],
+    ['40.0 in floating point', 44, 1050, 1700, 300, 255, '40.0%', 'Elevated'],
+    ['31.961', 38, 1000, 1600, 397, 280, '32.0%', 'Borderline'],
+    ['39.999', 38, 1000, 1600, 364, 300, '40.0%', 'Elevated'],
+  ])('an unrounded ECV of %s is banded as shown', (_v, hct, pre_myo, pre_blood, post_myo, post_blood, headline, label) => {
+    const out = ecv.compute({ hct, pre_myo, pre_blood, post_myo, post_blood });
+    expect(out).toMatchObject({ status: 'ok', headline, label });
+    if (out.status !== 'ok') throw new Error('expected ok');
+    expect(out.report).toContain(`ECV: ${headline} (${label})`);
   });
 
   test.each([
@@ -53,6 +70,15 @@ describe('ECV', () => {
     { pre_myo: 0 },
   ])('a T1 of zero or below is refused, never banded (%o)', (change) => {
     expect(ecv.compute({ ...WORKED, ...change })).toEqual({ status: 'invalid', message: 'T1 values must be greater than 0 ms.' });
+  });
+
+  // B4-ecv-06: a blood T1 barely shorter than native (a typo), or one T1 typed in seconds,
+  // gave "3808.0%" or "48549.6%" with a "Markedly elevated" band.
+  test.each([
+    { post_myo: 300, post_blood: 1600 },
+    { post_myo: 0.45 },
+  ])('an ECV over 100% is refused, never banded (%o)', (change) => {
+    expect(ecv.compute({ ...WORKED, ...change })).toEqual({ status: 'invalid', message: 'Check the T1 values: this gives an ECV over 100%.' });
   });
 
   test.each([0, 100, -5])('hematocrit %d is refused', (hct) => {

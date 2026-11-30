@@ -1,12 +1,12 @@
 import type { Calculator, Outcome, Values } from './types.ts';
 
-// Extracellular volume from T1 mapping, exactly as the current ECV page computes
-// and words it (cardiac-imaging-resources/calculators/ecv/). The bands are local
-// practice; the owner reviews this text.
+// Extracellular volume from T1 mapping, as the old ECV page computes and words it
+// (cardiac-imaging-resources/calculators/ecv/), with the audit's fixes. The bands are
+// local practice; the owner reviews this text.
 
 export type EcvBand = 'Normal' | 'Borderline' | 'Elevated' | 'Markedly elevated';
 
-/** Applied to the unrounded value, as the current page does. */
+/** Applied to the value as shown, rounded to 0.1% (owner, B4-ecv-05). */
 export function ecvBand(value: number): EcvBand {
   if (value < 30) return 'Normal';
   if (value <= 32) return 'Borderline';
@@ -41,8 +41,12 @@ function compute(v: Values): Outcome {
   const dR1Blood = 1 / post_blood - 1 / pre_blood;
   const lambda = dR1Myo / dR1Blood;
   const value = (1 - hct / 100) * lambda * 100;
-  const label = ecvBand(value);
-  const shown = `${value.toFixed(1)}%`;
+  // An ECV over 100% is impossible: a typo, or a T1 typed in seconds (B4-ecv-06).
+  if (value > 100) return { status: 'invalid', message: 'Check the T1 values: this gives an ECV over 100%.' };
+  // The band follows the number shown, so a "30.0%" is never Normal (B4-ecv-05).
+  const rounded = Math.round(value * 10) / 10;
+  const label = ecvBand(rounded);
+  const shown = `${rounded.toFixed(1)}%`;
 
   return {
     status: 'ok',

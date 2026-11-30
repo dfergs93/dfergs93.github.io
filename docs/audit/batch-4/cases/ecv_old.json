@@ -1,0 +1,886 @@
+{
+  "mode": "type",
+  "calculator": "ecv_old",
+  "pageUrl": "https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/",
+  "fields": {
+    "hct": "ecv-hct",
+    "pre_myo": "ecv-t1pre-myo",
+    "pre_blood": "ecv-t1pre-blood",
+    "post_myo": "ecv-t1post-myo",
+    "post_blood": "ecv-t1post-blood"
+  },
+  "outputs": {
+    "result": "ecv-result"
+  },
+  "params": [
+    "hct",
+    "pre_myo",
+    "pre_blood",
+    "post_myo",
+    "post_blood"
+  ],
+  "cases": [
+    {
+      "id": "hand-worked-26-2",
+      "inputs": {
+        "hct": "42",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "450",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1 Definitions, p. 3: ECV = [(1/T1myo postGd − 1/T1myo native) / (1/T1blood postGd − 1/T1blood native)] × (100 − hematocrit), hematocrit in %"
+        },
+        "text": "ECV 26.2%, Normal. By hand: ΔR1 myo = 1/450 − 1/1000 = 1.2222 s⁻¹; ΔR1 blood = 1/300 − 1/1600 = 2.7083 s⁻¹; λ = 0.4513; ECV = 0.4513 × (100 − 42) = 26.17%"
+      }
+    },
+    {
+      "id": "hand-placeholders-21-6",
+      "inputs": {
+        "hct": "40",
+        "pre_myo": "1000",
+        "pre_blood": "1700",
+        "post_myo": "550",
+        "post_blood": "350"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1 Definitions, p. 3: ECV = [(1/T1myo postGd − 1/T1myo native) / (1/T1blood postGd − 1/T1blood native)] × (100 − hematocrit), hematocrit in %"
+        },
+        "text": "ECV 21.6%, Normal. By hand: ΔR1 myo = 1/550 − 1/1000 = 0.8182 s⁻¹; ΔR1 blood = 1/350 − 1/1700 = 2.2689 s⁻¹; λ = 0.3606; ECV = 0.3606 × 60 = 21.64%"
+      },
+      "note": "The old page's own placeholder values."
+    },
+    {
+      "id": "hand-module-example-26-7",
+      "inputs": {
+        "hct": "40",
+        "pre_myo": "1000",
+        "pre_blood": "1700",
+        "post_myo": "450",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1 Definitions, p. 3: ECV = [(1/T1myo postGd − 1/T1myo native) / (1/T1blood postGd − 1/T1blood native)] × (100 − hematocrit), hematocrit in %"
+        },
+        "text": "ECV 26.7%, Normal. λ = 1.2222/2.7451 = 0.4452; ECV = 0.4452 × 60 = 26.71%"
+      },
+      "note": "The module test's worked example."
+    },
+    {
+      "id": "mid-elevated-38-2",
+      "inputs": {
+        "hct": "35",
+        "pre_myo": "1150",
+        "pre_blood": "1750",
+        "post_myo": "380",
+        "post_blood": "280"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV 38.2%, Elevated (λ 0.5873 × 65 = 38.18)"
+      }
+    },
+    {
+      "id": "high-49-7",
+      "inputs": {
+        "hct": "30",
+        "pre_myo": "1100",
+        "pre_blood": "1700",
+        "post_myo": "350",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV 49.7%, Markedly elevated (λ 0.7096 × 70 = 49.68)"
+      }
+    },
+    {
+      "id": "edge-29-9",
+      "inputs": {
+        "hct": "45",
+        "pre_myo": "1000",
+        "pre_blood": "1700",
+        "post_myo": "425",
+        "post_blood": "325"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV exactly 29.9% (λ 0.5436 × 55): Normal"
+      }
+    },
+    {
+      "id": "edge-30-0-exact",
+      "inputs": {
+        "hct": "40",
+        "pre_myo": "1000",
+        "pre_blood": "1750",
+        "post_myo": "400",
+        "post_blood": "280"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV exactly 30.0% (λ 0.5 × 60): Borderline (30–32)"
+      }
+    },
+    {
+      "id": "edge-30-0-exact-float",
+      "inputs": {
+        "hct": "43",
+        "pre_myo": "950",
+        "pre_blood": "1750",
+        "post_myo": "399",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV exactly 30.0% (λ = 10/19, × 57 = 30): Borderline (30–32)"
+      },
+      "note": "Exact in rationals; in floating point the code's arithmetic gives 29.999999999999993."
+    },
+    {
+      "id": "edge-30-1",
+      "inputs": {
+        "hct": "39",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "384",
+        "post_blood": "258"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV exactly 30.1%: Borderline"
+      }
+    },
+    {
+      "id": "edge-31-9",
+      "inputs": {
+        "hct": "37",
+        "pre_myo": "1000",
+        "pre_blood": "1650",
+        "post_myo": "420",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV exactly 31.9%: Borderline"
+      }
+    },
+    {
+      "id": "edge-32-0-exact",
+      "inputs": {
+        "hct": "43",
+        "pre_myo": "950",
+        "pre_blood": "1600",
+        "post_myo": "425",
+        "post_blood": "340"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV exactly 32.0%: Borderline (the code puts 32 in Borderline; the table's 30–32 and 32–40 rows both hold 32)"
+      }
+    },
+    {
+      "id": "edge-32-0-exact-float",
+      "inputs": {
+        "hct": "40",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "540",
+        "post_blood": "450"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV exactly 32.0%: Borderline, as edge-32-0-exact"
+      },
+      "note": "Exact in rationals; in floating point the code's arithmetic gives 32.00000000000001."
+    },
+    {
+      "id": "edge-32-1",
+      "inputs": {
+        "hct": "38",
+        "pre_myo": "1000",
+        "pre_blood": "1800",
+        "post_myo": "465",
+        "post_blood": "360"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV exactly 32.1%: Elevated"
+      }
+    },
+    {
+      "id": "edge-39-9",
+      "inputs": {
+        "hct": "43",
+        "pre_myo": "1000",
+        "pre_blood": "1700",
+        "post_myo": "300",
+        "post_blood": "255"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV exactly 39.9%: Elevated"
+      }
+    },
+    {
+      "id": "edge-40-0-exact",
+      "inputs": {
+        "hct": "40",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "375",
+        "post_blood": "320"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV exactly 40.0% (λ 2/3 × 60): Elevated (>40 is Markedly elevated)"
+      }
+    },
+    {
+      "id": "edge-40-0-exact-float",
+      "inputs": {
+        "hct": "44",
+        "pre_myo": "1050",
+        "pre_blood": "1700",
+        "post_myo": "300",
+        "post_blood": "255"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV exactly 40.0%: Elevated, as edge-40-0-exact"
+      },
+      "note": "Exact in rationals; in floating point the code's arithmetic gives 40.000000000000014."
+    },
+    {
+      "id": "edge-40-1",
+      "inputs": {
+        "hct": "39.85",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "375",
+        "post_blood": "320"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV exactly 40.1% (λ 2/3 × 60.15): Markedly elevated"
+      }
+    },
+    {
+      "id": "round-29-955",
+      "inputs": {
+        "hct": "38",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "423",
+        "post_blood": "290"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV 29.955%: shown to 0.1 as 30.0%, which the table puts in Borderline; unrounded it is Normal"
+      }
+    },
+    {
+      "id": "round-29-970",
+      "inputs": {
+        "hct": "44",
+        "pre_myo": "1000",
+        "pre_blood": "1700",
+        "post_myo": "405",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV 29.970%: shown as 30.0%; Borderline by the shown value, Normal unrounded"
+      }
+    },
+    {
+      "id": "round-31-961",
+      "inputs": {
+        "hct": "38",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "397",
+        "post_blood": "280"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV 31.961%: shown as 32.0%, Borderline either way"
+      }
+    },
+    {
+      "id": "round-32-004",
+      "inputs": {
+        "hct": "38",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "412",
+        "post_blood": "295"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV 32.004%: shown as 32.0%; Borderline by the shown value, Elevated unrounded"
+      }
+    },
+    {
+      "id": "round-39-999",
+      "inputs": {
+        "hct": "38",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "364",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV 39.9986%: shown as 40.0%, Elevated either way"
+      }
+    },
+    {
+      "id": "round-40-015",
+      "inputs": {
+        "hct": "38",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "378",
+        "post_blood": "315"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1, p. 3 (formula); band: local practice (owner, stage 1), the page's own table: <30 Normal, 30–32 Borderline, 32–40 Elevated, >40 Markedly elevated"
+        },
+        "text": "ECV 40.015%: shown as 40.0%; Elevated by the shown value, Markedly elevated unrounded"
+      }
+    },
+    {
+      "id": "hct-0",
+      "inputs": {
+        "hct": "0",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "450",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Terminology, p. 2: \"We now recommend that ECV be expressed as a percentage (e.g. 25% rather than 0.25)\"; Table 1, p. 3: hematocrit = cellular volume fraction of blood [%]"
+        },
+        "text": "Refused: a hematocrit of 0% is impossible"
+      }
+    },
+    {
+      "id": "hct-100",
+      "inputs": {
+        "hct": "100",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "450",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Terminology, p. 2: \"We now recommend that ECV be expressed as a percentage (e.g. 25% rather than 0.25)\"; Table 1, p. 3: hematocrit = cellular volume fraction of blood [%]"
+        },
+        "text": "Refused: (100 − hematocrit) would be 0"
+      }
+    },
+    {
+      "id": "hct-101",
+      "inputs": {
+        "hct": "101",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "450",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Terminology, p. 2: \"We now recommend that ECV be expressed as a percentage (e.g. 25% rather than 0.25)\"; Table 1, p. 3: hematocrit = cellular volume fraction of blood [%]"
+        },
+        "text": "Refused: over 100% (over 1 as a fraction)"
+      }
+    },
+    {
+      "id": "hct-150",
+      "inputs": {
+        "hct": "150",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "450",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Terminology, p. 2: \"We now recommend that ECV be expressed as a percentage (e.g. 25% rather than 0.25)\"; Table 1, p. 3: hematocrit = cellular volume fraction of blood [%]"
+        },
+        "text": "Refused: over 100%"
+      }
+    },
+    {
+      "id": "hct-negative",
+      "inputs": {
+        "hct": "-5",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "450",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Terminology, p. 2: \"We now recommend that ECV be expressed as a percentage (e.g. 25% rather than 0.25)\"; Table 1, p. 3: hematocrit = cellular volume fraction of blood [%]"
+        },
+        "text": "Refused"
+      }
+    },
+    {
+      "id": "hct-fraction-0-42",
+      "inputs": {
+        "hct": "0.42",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "450",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Terminology, p. 2: \"We now recommend that ECV be expressed as a percentage (e.g. 25% rather than 0.25)\"; Table 1, p. 3: hematocrit = cellular volume fraction of blood [%]"
+        },
+        "text": "Refused, or read as 42%: Messroghli's formula takes hematocrit in %. Read as 0.42% it gives 44.9% Markedly elevated instead of 26.2% Normal"
+      }
+    },
+    {
+      "id": "hct-fraction-0-99",
+      "inputs": {
+        "hct": "0.99",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "450",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Terminology, p. 2: \"We now recommend that ECV be expressed as a percentage (e.g. 25% rather than 0.25)\"; Table 1, p. 3: hematocrit = cellular volume fraction of blood [%]"
+        },
+        "text": "Refused, or read as 99%"
+      }
+    },
+    {
+      "id": "hct-1",
+      "inputs": {
+        "hct": "1",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "450",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Terminology, p. 2: \"We now recommend that ECV be expressed as a percentage (e.g. 25% rather than 0.25)\"; Table 1, p. 3: hematocrit = cellular volume fraction of blood [%]"
+        },
+        "text": "Accepted as 1% (no source sets a lower limit; a fraction of 1.0 would be 100%): ECV = 0.4513 × 99 = 44.7%"
+      },
+      "note": "The boundary of the module's fraction check."
+    },
+    {
+      "id": "hct-75",
+      "inputs": {
+        "hct": "75",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "450",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Terminology, p. 2: \"We now recommend that ECV be expressed as a percentage (e.g. 25% rather than 0.25)\"; Table 1, p. 3: hematocrit = cellular volume fraction of blood [%]"
+        },
+        "text": "Accepted (above the field's max of 70, which is a typing hint): ECV = 0.4513 × 25 = 11.3%, Normal"
+      }
+    },
+    {
+      "id": "hct-percent-sign",
+      "inputs": {
+        "hct": "42%",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "450",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Terminology, p. 2: \"We now recommend that ECV be expressed as a percentage (e.g. 25% rather than 0.25)\"; Table 1, p. 3: hematocrit = cellular volume fraction of blood [%]"
+        },
+        "text": "Not taken as a number"
+      }
+    },
+    {
+      "id": "post-myo-equal-native",
+      "inputs": {
+        "hct": "42",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "1000",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Rationale, T1 mapping and ECV, p. 9: ECV rests on \"the change in 1/T1 (R1)\" after an extracellular T1-shortening agent, so post-contrast T1 is shorter than native T1"
+        },
+        "text": "Refused: post-contrast myocardial T1 not shorter than native"
+      }
+    },
+    {
+      "id": "post-myo-longer",
+      "inputs": {
+        "hct": "42",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "1100",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Rationale, T1 mapping and ECV, p. 9: ECV rests on \"the change in 1/T1 (R1)\" after an extracellular T1-shortening agent, so post-contrast T1 is shorter than native T1"
+        },
+        "text": "Refused: post-contrast myocardial T1 longer than native"
+      }
+    },
+    {
+      "id": "post-blood-equal-native",
+      "inputs": {
+        "hct": "42",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "450",
+        "post_blood": "1600"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Rationale, T1 mapping and ECV, p. 9: ECV rests on \"the change in 1/T1 (R1)\" after an extracellular T1-shortening agent, so post-contrast T1 is shorter than native T1"
+        },
+        "text": "Refused: post-contrast blood T1 not shorter than native"
+      }
+    },
+    {
+      "id": "post-blood-longer",
+      "inputs": {
+        "hct": "42",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "450",
+        "post_blood": "1700"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Rationale, T1 mapping and ECV, p. 9: ECV rests on \"the change in 1/T1 (R1)\" after an extracellular T1-shortening agent, so post-contrast T1 is shorter than native T1"
+        },
+        "text": "Refused: post-contrast blood T1 longer than native"
+      }
+    },
+    {
+      "id": "pre-post-swapped",
+      "inputs": {
+        "hct": "42",
+        "pre_myo": "450",
+        "pre_blood": "300",
+        "post_myo": "1000",
+        "post_blood": "1600"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Rationale, T1 mapping and ECV, p. 9: ECV rests on \"the change in 1/T1 (R1)\" after an extracellular T1-shortening agent, so post-contrast T1 is shorter than native T1"
+        },
+        "text": "Refused: native and post-contrast values entered in each other's fields"
+      }
+    },
+    {
+      "id": "post-myo-zero",
+      "inputs": {
+        "hct": "42",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "0",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Rationale, T1 mapping and ECV, p. 9: ECV rests on \"the change in 1/T1 (R1)\" after an extracellular T1-shortening agent, so post-contrast T1 is shorter than native T1"
+        },
+        "text": "Refused: a T1 of 0 ms"
+      }
+    },
+    {
+      "id": "post-blood-zero",
+      "inputs": {
+        "hct": "42",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "450",
+        "post_blood": "0"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Rationale, T1 mapping and ECV, p. 9: ECV rests on \"the change in 1/T1 (R1)\" after an extracellular T1-shortening agent, so post-contrast T1 is shorter than native T1"
+        },
+        "text": "Refused: a T1 of 0 ms"
+      }
+    },
+    {
+      "id": "pre-myo-zero",
+      "inputs": {
+        "hct": "42",
+        "pre_myo": "0",
+        "pre_blood": "1600",
+        "post_myo": "450",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Rationale, T1 mapping and ECV, p. 9: ECV rests on \"the change in 1/T1 (R1)\" after an extracellular T1-shortening agent, so post-contrast T1 is shorter than native T1"
+        },
+        "text": "Refused: a T1 of 0 ms"
+      }
+    },
+    {
+      "id": "post-myo-negative",
+      "inputs": {
+        "hct": "42",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "-450",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Rationale, T1 mapping and ECV, p. 9: ECV rests on \"the change in 1/T1 (R1)\" after an extracellular T1-shortening agent, so post-contrast T1 is shorter than native T1"
+        },
+        "text": "Refused: a negative T1"
+      }
+    },
+    {
+      "id": "ecv-over-100",
+      "inputs": {
+        "hct": "40",
+        "pre_myo": "1000",
+        "pre_blood": "1700",
+        "post_myo": "300",
+        "post_blood": "1600"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1 Definitions, p. 3: ECV = [(1/T1myo postGd − 1/T1myo native) / (1/T1blood postGd − 1/T1blood native)] × (100 − hematocrit), hematocrit in %"
+        },
+        "text": "Refused or flagged: ECV = λ 63.5 × 60 = 3808%, impossible for a volume fraction (post-contrast blood T1 barely shorter than native, e.g. a typo)"
+      }
+    },
+    {
+      "id": "units-seconds",
+      "inputs": {
+        "hct": "42",
+        "pre_myo": "1.0",
+        "pre_blood": "1.6",
+        "post_myo": "0.45",
+        "post_blood": "0.30"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1 Definitions, p. 3: ECV = [(1/T1myo postGd − 1/T1myo native) / (1/T1blood postGd − 1/T1blood native)] × (100 − hematocrit), hematocrit in %"
+        },
+        "text": "ECV 26.2%, as hand-worked-26-2: the formula is a ratio of ΔR1s, so T1s all in seconds give the same ECV"
+      }
+    },
+    {
+      "id": "units-mixed",
+      "inputs": {
+        "hct": "42",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "0.45",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1 Definitions, p. 3: ECV = [(1/T1myo postGd − 1/T1myo native) / (1/T1blood postGd − 1/T1blood native)] × (100 − hematocrit), hematocrit in %"
+        },
+        "text": "Refused or flagged: one T1 in seconds, the rest in ms (gives an ECV over 100%)"
+      }
+    },
+    {
+      "id": "blank-hct",
+      "inputs": {
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "450",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1 Definitions, p. 3: ECV = [(1/T1myo postGd − 1/T1myo native) / (1/T1blood postGd − 1/T1blood native)] × (100 − hematocrit), hematocrit in %"
+        },
+        "text": "The prompt, no result"
+      }
+    },
+    {
+      "id": "blank-pre-myo",
+      "inputs": {
+        "hct": "42",
+        "pre_blood": "1600",
+        "post_myo": "450",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1 Definitions, p. 3: ECV = [(1/T1myo postGd − 1/T1myo native) / (1/T1blood postGd − 1/T1blood native)] × (100 − hematocrit), hematocrit in %"
+        },
+        "text": "The prompt, no result"
+      }
+    },
+    {
+      "id": "blank-pre-blood",
+      "inputs": {
+        "hct": "42",
+        "pre_myo": "1000",
+        "post_myo": "450",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1 Definitions, p. 3: ECV = [(1/T1myo postGd − 1/T1myo native) / (1/T1blood postGd − 1/T1blood native)] × (100 − hematocrit), hematocrit in %"
+        },
+        "text": "The prompt, no result"
+      }
+    },
+    {
+      "id": "blank-post-myo",
+      "inputs": {
+        "hct": "42",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_blood": "300"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1 Definitions, p. 3: ECV = [(1/T1myo postGd − 1/T1myo native) / (1/T1blood postGd − 1/T1blood native)] × (100 − hematocrit), hematocrit in %"
+        },
+        "text": "The prompt, no result"
+      }
+    },
+    {
+      "id": "blank-post-blood",
+      "inputs": {
+        "hct": "42",
+        "pre_myo": "1000",
+        "pre_blood": "1600",
+        "post_myo": "450"
+      },
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1 Definitions, p. 3: ECV = [(1/T1myo postGd − 1/T1myo native) / (1/T1blood postGd − 1/T1blood native)] × (100 − hematocrit), hematocrit in %"
+        },
+        "text": "The prompt, no result"
+      }
+    },
+    {
+      "id": "blank-all",
+      "inputs": {},
+      "expected": {
+        "source": {
+          "source": "messroghli-mapping-2017",
+          "location": "Table 1 Definitions, p. 3: ECV = [(1/T1myo postGd − 1/T1myo native) / (1/T1blood postGd − 1/T1blood native)] × (100 − hematocrit), hematocrit in %"
+        },
+        "text": "The prompt, no result"
+      }
+    }
+  ]
+}

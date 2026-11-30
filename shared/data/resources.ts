@@ -53,7 +53,7 @@ export const RESOURCE_DATA = [
     title: '4D flow',
     area: 'cardiac',
     version: 'none',
-    calculator: true,
+    calculator: false, // switched off on the old page after the 2026-11-30 audit (batch 4)
     summary: 'Qp:Qs, shunt and flow balance from 4D flow or 2D phase-contrast measurements, including Fontan.',
     aliases: ['4d flow', 'phase contrast', 'qp qs', 'qpqs', 'shunt', 'flow quantification'],
     url: `${C}calculators/flow/`,

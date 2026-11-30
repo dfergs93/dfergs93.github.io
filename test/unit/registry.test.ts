@@ -146,12 +146,13 @@ describe('the real registry', () => {
 
   // Lung-RADS, adrenal, Bosniak and LI-RADS lost their calculators on the old pages after
   // the content audit (docs/audit/batch-1.md, 2026-11-25), and PI-RADS and TI-RADS after
-  // batch 2 (docs/audit/batch-2.md, 2026-11-26), so their rows carry no calc mark.
+  // batch 2 (docs/audit/batch-2.md, 2026-11-26), and 4D flow after batch 4
+  // (docs/audit/batch-4.md, 2026-11-30), so their rows carry no calc mark.
   // Fleischner's was rebuilt as a module (the front page's quick view).
-  test('has 34 entries, 4 calculators and these area counts', () => {
+  test('has 34 entries, 3 calculators and these area counts', () => {
     expect(RESOURCES).toHaveLength(34);
     expect(RESOURCES.filter((r) => r.calculator).map((r) => r.id).sort()).toEqual(
-      ['bernoulli', 'ecv', 'fleischner', 'flow-4d'],
+      ['bernoulli', 'ecv', 'fleischner'],
     );
     expect(areaCounts(RESOURCES)).toEqual({
       chest: 2, cardiac: 14, congenital: 11, abdomen: 2, 'gu-pelvis': 2,

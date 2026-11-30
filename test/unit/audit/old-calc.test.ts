@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { caseUrl, categoryOf, notAccepted, parseCaseFile, renderCaseResults, resultsPath, runModuleCase, toCaseResult } from '../../../scripts/audit/old-calc.ts';
+import { caseUrl, categoryOf, notAccepted, outputTarget, parseCaseFile, renderCaseResults, resultsPath, runModuleCase, toCaseResult } from '../../../scripts/audit/old-calc.ts';
 
 const FILE = {
   calculator: 'lung_rads',
@@ -166,6 +166,35 @@ describe('case file modes', () => {
 
   it('refuses a module that does not exist', () => {
     expect(() => parseCaseFile({ ...MODULE_FILE, module: 'tirads' })).toThrow(/tirads/);
+  });
+
+  // The 4D flow page hides inputs on a tab (batch 4): a type-mode case may click first.
+  it('accepts a type-mode case that clicks elements before typing', () => {
+    const file = parseCaseFile({ ...TYPE_FILE, cases: [{ ...TYPE_FILE.cases[0]!, click: ['#fontan-tab'] }] });
+    expect(file.cases[0]!.click).toEqual(['#fontan-tab']);
+  });
+
+  it('refuses clicks in a module-mode case, naming the case', () => {
+    const bad = { ...MODULE_FILE, cases: [{ ...MODULE_FILE.cases[0]!, click: ['#fontan-tab'] }] };
+    expect(() => parseCaseFile(bad)).toThrow(/v-4[^\n]*click/);
+  });
+});
+
+describe('outputTarget', () => {
+  // Severity on the 4D flow page is shown only by a row's colour class (batch 4).
+  it('reads an element by id, or one of its attributes with id@attribute', () => {
+    expect(outputTarget('flow-qpqs')).toEqual({ id: 'flow-qpqs' });
+    expect(outputTarget('ar-row@class')).toEqual({ id: 'ar-row', attr: 'class' });
+  });
+
+  // Its coloured rows have no ids, and its Copy-to-Report text is a page variable (batch 4).
+  it('reads an element by CSS selector, and a page variable with window.<name>', () => {
+    expect(outputTarget('#flow-std-result .flow-result-line:nth-child(3)@class')).toEqual({
+      selector: '#flow-std-result .flow-result-line:nth-child(3)',
+      attr: 'class',
+    });
+    expect(outputTarget('.regurg-result-item')).toEqual({ selector: '.regurg-result-item' });
+    expect(outputTarget('window.standardFlowReport')).toEqual({ global: 'standardFlowReport' });
   });
 });
 
