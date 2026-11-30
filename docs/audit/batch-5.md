@@ -17,6 +17,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/
 - **Proposed fix:** Retire the page at stage 3: the new front page already lists each cardiac and congenital page by area. Until then the subtitle is accurate (it could add 'and congenital heart disease'); correct the Valves and Calculators cards (B5-cardiac-home-04, -06).
 - **Proposed home:** Front page (Cardiac and Congenital areas)
 - **Re-check:** disagreed — Reviewer: correct. Faithful quotation. The site does hold calculators, valve grading tables and protocol pages, both buttons and all five cards resolve to pages in the nav, and the page makes no clinical statement of its own. It names no source, version or date, which for a landing page is a gap to fill at the rebuild, not an error; individual cards are judged separately (two are wrong). (docs/index.md and mkdocs.yml nav at ccf4d04; git log (b0ebcd8, 2026-02-25, the only commit touching index.md)) (re-check 2026-11-30.) Resolution: Drop: the page's words are accurate, as the reviewer found, but the new front page already lists every cardiac and congenital page by area, so the old landing page has no use after the rebuild; its two wrong cards are separate findings (-04, -06).
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cardiac-home-02 · Cardiac CT card
 
@@ -27,6 +28,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/
 - **Proposed fix:** Optional: at the rebuild drop 'links to scan protocols' (the owner ruled that the CT topics state the guideline acquisition points instead, B3-cardiac-site-01) and add 'device planning (TAVR, TMVR, TTVR, LAAO)'.
 - **Proposed home:** Front page (Cardiac area)
 - **Re-check:** agrees — The section fits the card: CAD-RADS reporting and a reporting checklist, troubleshooting, and one link to the old protocols site. 'Key measurements' are not on the page the card opens (it only says to document annular measurements); they are on the TAVR, TMVR, TTVR and LAAO pages beneath it in the same nav section, and 'links' is a single link. The opened page carries a dated notice (27 November 2026) that parts of it are wrong. (docs/cardiac_ct/index.md and nav 'Cardiac CT' at ccf4d04) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cardiac-home-03 · Cardiac MRI card
 
@@ -37,6 +39,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/
 - **Proposed fix:** Optional: name the normal values, which the overview carries (now under its notice).
 - **Proposed home:** Front page (Cardiac area)
 - **Re-check:** agrees — The overview has sequences, normal values, troubleshooting and standard views; the protocol guides and their reporting elements are the five pages under 'Protocols' in the same nav section (the overview itself has no reporting content). The overview carries a dated notice of 30 November 2026. (docs/cardiac_mri/index.md, docs/cardiac_mri/protocols/ and nav 'Cardiac MRI' at ccf4d04) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cardiac-home-04 · Valves card
 
@@ -47,6 +50,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/
 - **Proposed fix:** Make it 'Grading tables for stenosis and regurgitation (echo and CMR)' and move 'TAVR, TMVR, TTVR and LAAO planning' to the Cardiac CT card, where those pages are.
 - **Proposed home:** Front page (Cardiac area)
 - **Re-check:** agrees — The card promises 'TAVR/TMVR/LAAO planning', but the page it opens is the grading reference alone: it has no device-planning content and no link to it, and the Valves nav section has no other page. The planning pages (TAVR, TMVR, TTVR, LAAO) sit under Cardiac CT, and TTVR is not named. The grading half of the card is right. (docs/valves/index.md and mkdocs.yml nav at ccf4d04 ('Valves: Grading Reference' only; device planning under 'Cardiac CT > Device Planning CT')) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cardiac-home-05 · Congenital HD card
 
@@ -57,6 +61,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/
 - **Proposed fix:** Optional: add 'and a segmental reporting template'; the card still fits if the template's lesion tabs are switched off (B5-chd-overview-01).
 - **Proposed home:** Front page (Congenital area)
 - **Re-check:** agrees — The card fits the section: the page it opens has the segmental template and the General MRI Tips box and links ten lesion pages, which hold the entity-level content. It does not mention the report template, the page's main feature. (docs/congenital/index.md and nav 'Congenital HD' at ccf4d04) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cardiac-home-06 · Calculators card
 
@@ -67,6 +72,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/
 - **Proposed fix:** Make it 'ECV and Simplified Bernoulli (4D flow switched off)' until the 4D flow calculator returns; the calculators index has its own findings (B4-cardiac-calculators-index-01 to -04).
 - **Proposed home:** Front page (Cardiac area)
 - **Re-check:** agrees — The card still advertises '4D flow shunt/regurgitation', but that calculator was switched off on 30 November 2026 and the calculators page says so; ECV and Simplified Bernoulli are on. The home card should drop or mark the 4D flow calculator until it is rebuilt. (docs/calculators/index.md at ccf4d04, 4D Flow Analysis card) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## Congenital overview, segmental analysis and report template
 
@@ -82,6 +88,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Question for the owner:** The lesion tabs (B5-chd-overview-04 to -18) put unchecked or wrong findings into copied report text, and a notice on the page does not travel with the copied text. For the fix now: switch the ten lesion tabs off until the rebuild (keep Normal and Copy), or keep them under a dated notice above the template? Recommendation: switch them off; the ccTGA tab describes impossible anatomy.
 - **Proposed home:** Congenital heart disease CMR › Background
 - **Re-check:** agrees — The quotation is faithful: neither the page nor the template names a source, version or date, and the git dates check out (created 2026-02-25, last template change c155431 on 2026-03-16, both tab additions before the chapter generator 13dec0a of 2026-03-07; a69b9a6 fixed the ccTGA lesion page only). A segmental layout is what SCMR 2024 asks for, but the template's wording is not taken from any document in the source set; judged as batch 4 judged the congenital protocol page's missing reference box. (Page docs/congenital/index.md and docs/javascripts/segmental_analysis.js at ccf4d04 (git log); grosse-wortmann-chd-reporting-2024, 'Sequential segmental description of the anatomy') (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) The template's errors come from LLM generation and are fixed to the guidelines. Until the rebuild the ten lesion tabs are switched off, leaving Normal and Copy, since a notice does not travel with copied text.
 
 ### B5-chd-overview-02 · Template frame: field order, 'Using the Template' box and Copy button
 
@@ -91,6 +98,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Source:** Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — 'Sequential segmental description of the anatomy': atria, ventricles and great arteries, each with its connection to the next; 'Report outline' and each lesion section: RV and LV volumes indexed to BSA, EFs, mass, Qp and Qs; heterotaxy section: cardiac orientation and position (levo-, dextro-, mesocardia; levo-, dextro-, mesoposition) as their own items; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 3, Box 3.1, p. 14: the steps of sequential segmental analysis, ending with cardiac position and apex orientation; pp. 21-22: position and apex orientation described separately
 - **Proposed fix:** Optional: add a 'Cardiac position and apex' line, a quantitative block (RV and LV EDVi, ESVi, EF and mass, flows, BSA formula), and a line in the box saying the tab text is a draft to check line by line; nothing on the page highlights, so drop 'will highlight key anatomic features'.
 - **Proposed home:** Congenital heart disease CMR › Reporting
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-03 · Normal template (default text)
 
@@ -100,6 +108,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Source:** Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — 'Sequential segmental description of the anatomy'; heterotaxy section: describe each segmental level separately and avoid a single situs label when visceroatrial concordance fails; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 3, pp. 13-14: the atrial appendages decide atrial rightness and leftness; p. 15: the tricuspid septal leaflet hinges more apically than the mitral; p. 16: the pulmonary trunk passes anterior and to the left of the aortic root; p. 17: indirect clues to atrial arrangement are bronchial morphology and the great vessels below the diaphragm, and spleen associations are not absolute; pp. 17-18: right-hand topology is normal; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 31, p. 326: 'endocardial cushion defect' is a synonym for AVSD; p. 327: in AVSD both AV valves insert at the same septal level, unlike the normal offset; Franklin RCG, Béland MJ, Colan SD, et al. Nomenclature for congenital and paediatric cardiac disease: the International Paediatric and Congenital Cardiac Code (IPCCC) and the Eleventh Iteration of the International Classification of Diseases (ICD-11). Cardiol Young. 2017;27(10):1872-1938. doi:10.1017/S1047951117002244 — Usual atrial arrangement (atrial situs solitus), PDF p. 29 (p. 1900)
 - **Proposed fix:** Optional: base 'Situs solitus' on the atrial appendages or the bronchial and subdiaphragmatic vessel arrangement and give visceral situs (spleen, liver, stomach) as its own clause; replace 'An endocardial cushion ... present' (an embryological term; 'endocardial cushion defect' names AVSD) with 'two separate AV valves with normal offset'; lower-case 'Two'.
 - **Proposed home:** Congenital heart disease CMR › Reporting
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-04 · TOF template (default text)
 
@@ -110,6 +119,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** Make the arch side a choice ([left/right]; a right arch is common), the hypoplastic branch PAs and RVOT obstruction prompts rather than findings, and MAPCAs a prompt for pulmonary atresia with VSD; add a repaired-TOF set from Grosse-Wortmann and ACC/AHA rec 2: repair type, RVOT and patch, pulmonary RF and volume, RVEDVi, RVESVi, RVEF and LVEF (the rec 10 measures), residual VSD, TR, branch PA stenosis and flow split, aortic root.
 - **Proposed home:** Tetralogy of Fallot › Reporting
 - **Re-check:** disagreed — Reviewer: wrong. Each default sentence is true of unrepaired tetralogy (perimembranous VSD in about 80%, override, infundibular stenosis, LAD from the RCA, MAPCAs, all in the textbook chapter) and covers most of SCMR 2024's unrepaired list. It is wrong by omission for the patient an adult service actually scans: for repaired TOF the lead documents ask for RVOT patch or conduit and regional function, pulmonary regurgitant fraction and volume, tricuspid regurgitation, residual shunts, branch PA anatomy and flow split and aortic root size, and the template's only post-repair prompt is 'Assess for regurgitation post repair'; left unedited it reports a native VSD, RVOT obstruction and hypoplastic PAs. Judged as batch 4 judged an incomplete plane list (wrong, not management). (grosse-wortmann-chd-reporting-2024, disease-specific reporting, 'Post-operative Tetralogy of Fallot' list; acc-aha-achd-2025 §4.3.5 rec 2 (class 1, B-NR), PDF p. 68; fratz-chd-protocols-2013 repaired TOF key reporting elements, p. 19; gatzoulis-achd-2018 ch47 (teaching)) (re-check 2026-11-30.) Resolution: Wrong, and management. Management: the template's unbracketed defaults go into the copied report unless the reader edits them, and this one states as fact a finding the lead uses for a decision: "RVOT obstruction" and hypoplastic PAs for the adult with repaired TOF (RVOT obstruction is a reintervention criterion, ACC/AHA §4.3.5), with nothing for the PR fraction and RV volumes that decide valve replacement (recs 2, 10). The reviewer judged the omissions alone, which would not be management.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-05 · TOF template: aortic override range
 
@@ -120,6 +130,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** Drop the 25–50% range and ask for the estimated share of the aortic valve over the RV, noting that more than 50% makes it double outlet RV by the 50% rule.
 - **Proposed home:** Tetralogy of Fallot › Reporting
 - **Re-check:** agrees — No source gives 25-50% as the usual override; the textbook gives 5% to 95% and says that with more than half of the aorta over the right ventricle the heart is also double outlet right ventricle. The bracket should be an empty [X]%, and the aorta overrides the ventricular septum, not 'the ventricular septal defect'. (gatzoulis-achd-2018 ch47, 'Aortic overriding' (teaching); no guideline in the source set gives a range) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-06 · TGA template (default text)
 
@@ -130,6 +141,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** Add a repair choice: after atrial switch, replace 'Both ventricles normal in size and function' with systemic RV size and EF and TR, and add the systemic and pulmonary venous baffles (obstruction, leak); after arterial switch, describe the neo-aorta from the LV, neo-aortic root and RF, the branch PAs over the aorta with their flow split, and the reimplanted coronaries, instead of the native great-artery lines.
 - **Proposed home:** Transposition of the great arteries › Reporting
 - **Re-check:** disagreed — Reviewer: wrong. The native anatomy is right (concordant AV, discordant VA, aorta anterior and rightward, usual coronary pattern from the two facing sinuses, Lecompte manoeuvre; the Leiden shorthand '1LCx;2R, 1L;2RCx' is not in any source read, so not checked). It is wrong by omission: nothing covers the atrial switch (baffles, pulmonary and systemic venous pathways, baffle leak, systemic right ventricle, tricuspid regurgitation) or Rastelli repair, which SCMR 2024 and ACC/AHA 2025 list, and after an arterial switch the default lines still say the aorta arises from the right ventricle and 'both ventricles normal'. Arterial-switch prompts also lack neo-aortic root dimensions and branch PA flow split. (grosse-wortmann-chd-reporting-2024, 'Transposition of the great arteries', 'Post arterial switch repair' and 'Post atrial switch repair' lists; acc-aha-achd-2025 §4.4.1.1 rec 1 (class 1), PDF p. 77, §4.4.1.2 rec 1, PDF p. 81, §4.4.1.3, PDF p. 83; fratz-chd-protocols-2013 p. 18; gatzoulis-achd-2018 ch51 (teaching)) (re-check 2026-11-30.) Resolution: Wrong, and management. Management: the template's unbracketed defaults go into the copied report unless the reader edits them, and this one states as fact a finding the lead uses for a decision: "Both ventricles normal in size and function" after an atrial switch hides the systemic RV's size, function and TR, on which the lead's atrial-switch recommendations turn.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-07 · ccTGA template (default text)
 
@@ -140,6 +152,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** Correct the entry as commit a69b9a6 corrected the ccTGA page: systemic veins to the morphologic RA and pulmonary veins to the morphologic LA (the atria are usually in normal arrangement), morphologic RV to the aorta (anterior and leftward) and morphologic LV to the PA, the left-sided systemic AV valve is the tricuspid, and the outflow obstruction is subpulmonary. Make 'levocardia' a choice (dextrocardia in about 20%) and drop 'morphologic LV hypoplasia common' and 'anomalous pulmonary venous return common'.
 - **Proposed home:** Congenitally corrected transposition › Reporting
 - **Re-check:** agrees — The template contradicts the anatomy and itself. In the usual (situs solitus, L-loop) form the cavae drain to the morphologic right atrium and the pulmonary veins to the left atrium, the atria are not mirror-image, the morphologic left ventricle gives rise to the pulmonary artery and the systemic right ventricle to the aorta, which lies anterior and to the left. The template has the cavae draining to the left atrium, pulmonary veins to the right atrium, 'atrial arrangement inverted', the left ventricle giving the aorta ('posterior and to the left') and the right ventricle the pulmonary artery, calls the left AV valve 'mitral' (it is the tricuspid), says reduced PA flow with 'subaortic' stenosis (subpulmonary), and adds 'LV hypoplasia common' and 'anomalous pulmonary venous return common', which no source supports. Only the AV-connection sentence, the left-sided systemic right ventricle and the coronary note agree with the textbook. Copied into a report it misstates which ventricle supports the systemic circulation, so management. (gatzoulis-achd-2018 ch53, opening paragraphs and 'Coronary arteries' (teaching); franklin-ipccc-icd11-2017 PDF pp. 17-18 (discordant AV connections); acc-aha-achd-2025 §4.4.2, PDF pp. 84-85) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-08 · DORV template (default text)
 
@@ -150,6 +163,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** Name the VA connection 'double outlet from the RV' (not 'discordant from left ventricle perspective'), offer the VSD as subaortic, subpulmonary, doubly committed or non-committed (remote), drop '[rare]' (by the 50% rule the overriding artery often arises partly from the LV), and say the VSD is the left ventricle's outlet rather than a 'systemic-to-pulmonary connection'; fix 'relationshop' and tie repair to the VSD's relation to both great arteries.
 - **Proposed home:** Double outlet right ventricle › Reporting
 - **Re-check:** agrees — Three things are wrong. The ventriculoarterial connection is double outlet, not 'Discordant from left ventricle perspective'. The VSD list (subarterial/doubly committed, perimembranous, remote) leaves out the two commonest types, subaortic (about half) and subpulmonary (Taussig-Bing), and mixes a location term with the relationship terms. 'Systemic-to-pulmonary connection via VSD is essential for survival' misstates the physiology (the VSD is the left ventricle's outlet), and 'left ventricle contribution ... rare' sits oddly with a definition that allows up to half of a great artery over the left ventricle. Repair depends on the VSD's relation to both great arteries and on outflow obstruction, not on the pulmonary artery alone ('relationshop' is a typo). ACC/AHA 2025 has no DORV recommendations and ESC 2020 and CCS 2022 no DORV section. Descriptive errors, so not marked management. (gatzoulis-achd-2018 ch54, 'Definition' and 'Classification' (teaching); gatzoulis ch03 (VA connection described as concordant, discordant or double outlet); acc-aha-achd-2025 §4.4.4 and Table 41, PDF p. 86; grosse-wortmann-chd-reporting-2024 ('tetralogy-type' DORV under the TOF lists)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-09 · ASD template (default text)
 
@@ -160,6 +174,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** Make RV dilation and the enlarged PAs choices ([present/absent], with RVEDVi) rather than defaults, since RV dilation is a closure criterion (ACC/AHA rec 5); drop 'left atrial enlargement' (the shunt enlarges the right heart); add the coronary sinus and inferior sinus venosus types, en-face diameters and rims, and for a primum defect the left AV valve, which makes it a partial AVSD.
 - **Proposed home:** Atrial septal defect › Reporting
 - **Re-check:** disagreed — Reviewer: wrong. An atrial shunt loads the right heart, so 'Right and left atrial enlargement due to volume overload' is wrong, and the ventricles line contradicts itself ('Both ventricles normal in morphology' then 'Right ventricular dilation'). The type descriptions that are there are right (secundum in the oval fossa, superior or inferior sinus venosus at the caval junction with the right upper vein to the SVC). Missing against the lead documents: the coronary sinus type, the number of defects, rims and en-face diameters, and for a primum defect the AV valve (the AV line just says 'Concordant'). CCS 2022 lists the same four types including unroofed coronary sinus. (acc-aha-achd-2025 §4.1.1 synopsis and rec 1 (class 1, B-NR), PDF p. 35; grosse-wortmann-chd-reporting-2024, 'Shunt lesions' and 'Atrial septal defect'; fratz-chd-protocols-2013 secundum ASD key reporting elements, p. 19; ase-asd-pfo-2015 Table 7, p. 944; gatzoulis-achd-2018 ch29 (teaching)) (re-check 2026-11-30.) Resolution: Wrong, and management. Management: the template's unbracketed defaults go into the copied report unless the reader edits them, and this one states as fact a finding the lead uses for a decision: "Right ventricular dilation" is a class 1 criterion for ASD closure (ACC/AHA 2025 rec 5), so an unedited report states a closure criterion that may be absent.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-10 · ASD template: significant-shunt line at Qp:Qs > 1.5
 
@@ -170,6 +185,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** As B4-flow-4d-05: write 'Qp:Qs ≥ 1.5 or RV enlargement' (ACC/AHA 2025, as CCS 2022), with ESC 2020's > 1.5 under Other guidelines differ; the page's edge leaves exactly 1.5 below the lead's line.
 - **Proposed home:** Shunts › Categories
 - **Re-check:** agrees — The lead draws the line at Qp:Qs ≥ 1.5; the page's '> 1.5' is ESC 2020's wording and leaves exactly 1.5 below the line. Judged as batch 4 judged the same line on the 4D flow calculator (not-lead). ACC/AHA also counts right heart enlargement as significance in its own right, and closure (rec 5) needs RV dilation and PVR ≤ 2 WU as well. CCS 2022 agrees with ACC/AHA on ≥ 1.5 (RV enlargement and/or Qp:Qs ≥ 1.5) but sets pulmonary pressure limits differently (PAP < 50% systemic and/or PVR < 1/3 systemic). (acc-aha-achd-2025 Table 4 definitions, PDF p. 16, and §4.1.1 rec 5 (class 1, B-R), PDF p. 35; esc-achd-2020 ASD recommendations table, p. 592 (PDF p. 31); ccs-achd-interventions-2022 ASD recommendations 1-2 and flow chart, pp. 864-867) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — (Follows the owner's ruling at B5-tof-05.) ACC/AHA's Qp:Qs ≥ 1.5 leads; ESC's > 1.5 differs.
 
 ### B5-chd-overview-11 · VSD template (default text)
 
@@ -180,6 +196,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** Replace 'Biventricular enlargement' with '[Left atrial and left ventricular dilation present/absent] (LVEDVi [X])', since a left-to-right VSD loads the left heart and LV dilatation is the lead's closure criterion; use the ICD-11 types (perimembranous, inlet, trabecular muscular, outlet, doubly committed juxta-arterial) and ask for the relation to the aortic valve and cusp prolapse.
 - **Proposed home:** Ventricular septal defect › Reporting
 - **Re-check:** disagreed — Reviewer: wrong. 'Biventricular enlargement due to volume overload' is wrong as a default: a VSD's left-to-right shunt loads the left atrium and left ventricle (ACC/AHA, and the textbook in the same terms), and the lead's closure recommendation turns on LV dilatation. The rest holds: the four type words match CCS 2022's list (ICD-11 uses perimembranous, muscular and doubly committed juxta-arterial; Lopez 2018 is not readable), aortic regurgitation with an outlet defect is in ACC/AHA rec 6, and the Eisenmenger line is right. No prompt for a double-chambered right ventricle (rec 2), and Qp for a VSD should come from the branch PAs or pulmonary veins (SCMR 2024 Table 3), as batch 4 found. (acc-aha-achd-2025 §4.1.2 synopsis, rec 4 and rec 6, PDF pp. 39-40; grosse-wortmann-chd-reporting-2024, Table 3 (VSD row); gatzoulis-achd-2018 ch30 (teaching); ccs-achd-interventions-2022 p. 865 (VSD types)) (re-check 2026-11-30.) Resolution: Wrong, and management. Management: the template's unbracketed defaults go into the copied report unless the reader edits them, and this one states as fact a finding the lead uses for a decision: "Biventricular enlargement" where a VSD loads the left heart, and LV dilatation is the lead's closure criterion (rec 4).
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-12 · VSD template: closure line at Qp:Qs > 2.0
 
@@ -190,6 +207,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** Replace with the lead: closure is recommended with Qp:Qs ≥ 1.5, significant or progressive LV dilatation and PVR ≤ 2 WU (ACC/AHA 2025 rec 4, class 1), and not below 1.5 without another indication (rec 9); the > 2.0 line matches only the superseded CCS 2009 consensus (which said 2:1 or greater). Differs: CCS 2022 closes for LV volume overload and/or Qp:Qs ≥ 1.5 with PAP < 50% systemic and/or PVR < 1/3 SVR; ESC 2020 for LV volume overload with PVR < 3 WU.
 - **Proposed home:** Ventricular septal defect › Management
 - **Re-check:** disagreed — Reviewer: outdated (management). The page names no source; a 2:1 line matches only the superseded Canadian 2009 consensus ('Qp:Qs of 2:1 or greater', one of several features of a significant VSD), so by the batch rule it is outdated. The lead recommends closure at Qp:Qs ≥ 1.5 with significant or progressive LV dilatation and PVR ≤ 2 WU, and calls closure harmful in Eisenmenger syndrome; the ratio alone never warrants closure. A reader using > 2.0 would not flag a 1.5-2.0 shunt with a dilating left ventricle. CCS 2022: LV volume overload and/or Qp:Qs ≥ 1.5 with PAP < 50% systemic and/or PVR < 1/3 systemic. ESC 2020: LV volume overload with PVR < 3 WU (class I), Qp:Qs > 1.5 used at PVR 3-5 WU. (acc-aha-achd-2025 §4.1.2 rec 4 (class 1, B-NR) and rec 9 (class 3: no benefit), PDF pp. 39-40; ccs-achd-shunts-2010, 'Ventricular septal defect', Part V; ccs-achd-interventions-2022 Table 2 rec 1, p. 869; esc-achd-2020 VSD table, p. 595 (PDF p. 34)) (re-check 2026-11-30.) Resolution: Wrong against the lead (ACC/AHA 2025 rec 4, class 1: closure at Qp:Qs ≥ 1.5 with LV dilatation and PVR ≤ 2 WU), not outdated, though both readers said outdated: they followed my leads note, which was wrong; by the README an outdated page matches an old version it claims, and this page claims none (as B5-vsd-07).
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-13 · Fontan template: pathway, atria, AV valve and ventricle defaults
 
@@ -200,6 +218,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** Make the Fontan type a choice (atriopulmonary, lateral tunnel, extracardiac; fenestrated or not) and drop 'No connection to atrium', 'Single common atrium' and 'Morphologic right atrium absent or minimal'; let the AV valve be [single/two/common], send the SVC to the PA by its own cavopulmonary anastomosis rather than the 'Fontan conduit', and add thrombus, baffle leak and hepatic veins (Grosse-Wortmann).
 - **Proposed home:** Fontan circulation › Reporting
 - **Re-check:** disagreed — Reviewer: wrong. The defaults state as fact things that are true of only some Fontan patients: 'Single common atrium ... right atrium absent or minimal' and 'Single atrioventricular valve' (tricuspid atresia and double inlet left ventricle have a right atrium and one or two named valves; a lateral tunnel or atriopulmonary connection is built from the right atrium), 'No connection to atrium' (a fenestration is one, and older adults have atriopulmonary connections), and a conduit carrying 'SVC + IVC' (the SVC joins by the Glenn anastomosis). Against SCMR 2024 it has no prompt for the Fontan type, pathway obstruction or baffle leak, thrombus in the pathway (only 'PA ... thrombosis'), hepatic veins, veno-venous collaterals or the outflow/Damus anastomosis. Volumes, EF, AV valve regurgitation and the monitoring list are in line with the sources. (grosse-wortmann-chd-reporting-2024, 'Single ventricle physiology' list; fratz-chd-protocols-2013 Fontan key reporting elements, p. 21; acc-aha-achd-2025 §4.4.5 rec 6 (class 1), PDF pp. 87-89; gatzoulis-achd-2018 ch12, Fig. 12.1 and surgical history (teaching)) (re-check 2026-11-30.) Resolution: Wrong, and management. Management: the template's unbracketed defaults go into the copied report unless the reader edits them, and this one states as fact a finding the lead uses for a decision: it describes every Fontan as extracardiac, but an atriopulmonary connection changes management (ACC/AHA 2025 recommends anticoagulation for it, rec 12, class 1), and 20–60% of adults have one (textbook ch. 12).
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-14 · Fontan template: collateral flow and its '(normal <20%)'
 
@@ -210,6 +229,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** As B4-cmr-congenital-4d-flow-19 (owner's ruling: the 20% line goes): drop '(normal <20%)' and report APC flow in L/min and as a percentage of systemic flow and of pulmonary venous return (Grosse-Wortmann Table 4), not of 'total PA flow'.
 - **Proposed home:** Fontan circulation › Measurement
 - **Re-check:** agrees — No source gives a normal limit of 20% for collateral flow: SCMR 2024 asks for it as an absolute flow and as a percentage of systemic flow and of pulmonary venous return with no threshold, and ACC/AHA 2025 and ESC 2020 give none (closure is for symptoms or ventricular volume overload). The denominator is also off: collateral flow is not part of 'total PA flow' (it is pulmonary venous return minus branch PA flow). Same line the owner ruled 'goes' in batch 4 (B4-cmr-congenital-4d-flow-19), where it was marked management; 'normal' could reassure wrongly. (grosse-wortmann-chd-reporting-2024, single ventricle 'Blood flows' and Table 4; acc-aha-achd-2025 §4.4.5 rec 21 (class 2a) and its supportive text, PDF pp. 87 and 92; esc-achd-2020 Fontan table, p. 627) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-15 · CoA template (default text)
 
@@ -220,6 +240,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** Make collaterals a choice ([absent/present], with collateral flow if measured) and report the narrowest diameter against the descending aorta at the diaphragm (the ratio ACC/AHA Table 25 uses) instead of a phase-contrast 'velocity gradient' (as B4-cmr-congenital-4d-flow-16); add PDA, arch hypoplasia, repair type and repair-site aneurysm, with dissection and stent fracture under 'Monitor for' (ACC/AHA rec 2).
 - **Proposed home:** Coarctation of the aorta › Reporting
 - **Re-check:** disagreed — Reviewer: wrong. What is written is right (isthmus, juxtaductal, distal to the left subclavian; intercostal and internal thoracic collaterals; LV hypertrophy; the follow-up list as far as it goes). Borderline call, made wrong by omission as in batch 4: there is no reference diameter, so the lead's isthmus ratio (ESC and CCS: 50% narrowing against the aorta at the diaphragm) cannot be reported; the repaired option has no repair type and no prompt for repair-site aneurysm, pseudoaneurysm or stent fracture, which ACC/AHA rec 2 names; SCMR 2024 also asks for a PDA, post-stenotic descending aorta size, arch dimensions and the amount of collateral flow. The default asserts enlarged collaterals, and 'velocity gradient' is a CMR peak-velocity estimate, not one of Table 25's gradients. (acc-aha-achd-2025 §4.2.6 rec 2 (class 1, B-NR) and Table 25, PDF p. 57; grosse-wortmann-chd-reporting-2024, 'Coarctation of the aorta' list; fratz-chd-protocols-2013 coarctation, p. 18; esc-achd-2020 coarctation table, p. 604; ccs-achd-interventions-2022 pp. 874-876; gatzoulis-achd-2018 ch40 (teaching)) (re-check 2026-11-30.) Resolution: Wrong, and management. Management: the template's unbracketed defaults go into the copied report unless the reader edits them, and this one states as fact a finding the lead uses for a decision: enlarged collaterals are a criterion of significant coarctation (ACC/AHA 2025 Table 25), and the phase-contrast "velocity gradient" is the batch 4 fault (B4-cmr-congenital-4d-flow-16, management).
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-16 · CoA template: bicuspid aortic valve 'approximately 50%'
 
@@ -230,6 +251,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** Write 'more than 60%' (ACC/AHA 2025) and move the note to an aortic valve line (morphology, stenosis, regurgitation), which the template lacks; it is not a coronary finding.
 - **Proposed home:** Coarctation of the aorta › Background
 - **Re-check:** disagreed — Reviewer: unsourced. No source read gives 'approximately 50%'; the textbook says up to 85%, and ACC/AHA 2025, ESC 2020, CCS and the SCMR documents name the association without a number. The note also sits on the coronary arteries line; valve morphology belongs with the aorta or its own line (SCMR 2024 asks for 'Morphology of the aortic valve'). (gatzoulis-achd-2018 ch40, 'Bicuspid Aortic Valve' (teaching); acc-aha-achd-2025 §4.2.6 synopsis, PDF p. 57 (association named, no figure)) (re-check 2026-11-30.) Resolution: Wrong, not management: ACC/AHA 2025 (the lead) puts bicuspid aortic valve in more than 60% of patients with coarctation (§4.2.6, supportive text, PDF p. 58), which the reviewer missed; "approximately 50%" contradicts it.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-17 · Ebstein template (default text)
 
@@ -240,6 +262,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** Replace 'Functional right ventricle is diminished in size' and 'Left ventricle normal in size and function' with measured fields (functional RV EDVi and EF excluding the atrialized part, LV EDVi and EF), since RV enlargement bears on surgery (ACC/AHA rec 8), and add the anterior leaflet, rotation toward the outflow tract and the total right/left volume index (Grosse-Wortmann).
 - **Proposed home:** Ebstein anomaly › Reporting
 - **Re-check:** disagreed — Reviewer: correct. The template's elements match the sources: apical displacement of the septal and posterior leaflets with an indexed value (the textbook's diagnostic figure is 8 mm/m², which the template does not state), tricuspid regurgitation grade, atrialized volume, atrial shunt with right-to-left flow, and accessory pathways. Gaps, not errors: functional RV volume and EF, anterior leaflet morphology and RVOT obstruction are not prompted, and 'Functional right ventricle is diminished in size' is a default no source supports as a rule (it should be a measured value). The AATS 2025 Ebstein document is not readable. (grosse-wortmann-chd-reporting-2024, 'Ebstein anomaly' list; fratz-chd-protocols-2013 Ebstein key reporting elements, pp. 20-21; acc-aha-achd-2025 §4.3.1 rec 2 (class 2a), PDF p. 59; gatzoulis-achd-2018 ch43 (teaching)) (re-check 2026-11-30.) Resolution: Wrong, and management. Management: the template's unbracketed defaults go into the copied report unless the reader edits them, and this one states as fact a finding the lead uses for a decision: "Functional right ventricle is diminished in size" and "LV normal" by default, where the textbook describes significant RV enlargement (ch. 43) and progressive RV dilation supports surgery (ACC/AHA 2025 rec 8, 2a). The reviewer read the template's elements as matching and the defaults as gaps.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-18 · AVSD template (default text)
 
@@ -250,6 +273,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** Call the valves left and right AV valves (one common orifice in complete AVSD, two orifices in partial), tie the inlet VSD and 'Both ventricles enlarged' to the type and to measured volumes (a partial AVSD has no ventricular shunt), and reverse the causal clause: the gooseneck results from the unwedged, anteriorly displaced aortic valve, not the other way round.
 - **Proposed home:** Atrioventricular septal defect › Reporting
 - **Re-check:** disagreed — Reviewer: wrong. The text offers [Complete/partial] but then states a complete defect as fact: 'Inlet ventricular septal defect measuring [X] mm', 'Both ventricles enlarged' and the summary 'primum ASD, inlet VSD, and common AV valve'. A partial defect, the usual unrepaired adult form, has no ventricular shunt and two orifices in a common junction. 'Separate mitral and tricuspid components' uses terms the textbook says not to use (left and right AV valves), there is no prompt for the cleft (zone of apposition) of the left AV valve, and the aorta is unwedged and displaced cranially and anteriorly, which is fine for the VA line but 'Aorta is anteriorly positioned' on the arch line adds nothing. Goose-neck outflow, subaortic stenosis, left AV valve regurgitation, heart block and the Down syndrome association are all supported. Qp:Qs needs pulmonary venous over caval flow in a combined shunt (SCMR 2024 Table 3). (gatzoulis-achd-2018 ch31, 'Definitions' and 'Morphology' (teaching); acc-aha-achd-2025 §4.1.3 recs 3-5, PDF pp. 42-43; grosse-wortmann-chd-reporting-2024, Table 3 (combined shunts); franklin-ipccc-icd11-2017 PDF pp. 20-21) (re-check 2026-11-30.) Resolution: Wrong, and management. Management: the template's unbracketed defaults go into the copied report unless the reader edits them, and this one states as fact a finding the lead uses for a decision: "Both ventricles enlarged" and an inlet VSD by default, where significant chamber dilatation is a closure criterion (ACC/AHA 2025 rec 5) and the usual adult form, partial AVSD, has no ventricular shunt.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-19 · General MRI tips, steps 1, 2 and 4 (morphology, cine, LGE)
 
@@ -259,6 +283,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Source:** Fratz S, Chung T, Greil GF, et al. Guidelines and protocols for cardiovascular magnetic resonance in children and adults with congenital heart disease: SCMR expert consensus group on congenital heart disease. J Cardiovasc Magn Reson. 2013;15:51. doi:10.1186/1532-429X-15-51 — Spin echo, pp. 3-4: single-shot (HASTE) and fast spin echo give anatomy and are run before gadolinium; ventriculography, p. 8: stacks in short-axis or axial orientation covering both ventricles; LGE, pp. 15-16: described in repaired TOF, atrial switch, Fontan and ccTGA; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.1.1, supportive text for rec 1, PDF p. 78 (e192): LGE identifies scar associated with adverse markers in the systemic RV after atrial switch
 - **Proposed fix:** Optional: as B4-cmr-congenital-4d-flow-03 (dark blood before contrast); the ventricular stack may also be axial, which suits complex anatomy (Fratz p. 8).
 - **Proposed home:** Congenital heart disease CMR › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-20 · General MRI tips, step 3 (flow planes)
 
@@ -269,6 +294,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** As B4-cmr-congenital-4d-flow-05: add the SVC, the IVC or Fontan pathway, the descending aorta at the diaphragm and the pulmonary veins where the lesion needs them (Grosse-Wortmann Tables 3-4; Fratz p. 18).
 - **Proposed home:** Congenital heart disease CMR › Technique
 - **Re-check:** agrees — Same plane list batch 4 judged wrong on the congenital protocol page (B4-cmr-congenital-4d-flow-05), and it is still short: the SVC and descending aorta at the diaphragm are routine, and the IVC or Fontan pathway and the pulmonary veins are needed for Fontan flows, collateral flow and combined shunts. 'Any shunt vessel' does not cover these, since Qs by SVC + IVC or SVC + descending aorta is how SCMR 2024 quantifies those shunts. (garcia-4d-flow-chd-2026, Introduction (manuscript p. 4); fratz-chd-protocols-2013 disease protocols, pp. 18 and 21; grosse-wortmann-chd-reporting-2024, Tables 3 and 4) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-21 · General MRI tips, step 5 (T1/T2 mapping)
 
@@ -279,6 +305,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** Drop 'congestive hepatopathy' (no source read gives liver T1/T2 mapping as an indication; AHA 2019 calls it an emerging trend) and say myocardial native T1 and ECV may be added in any lesion, as Grosse-Wortmann lists them.
 - **Proposed home:** Congenital heart disease CMR › Technique
 - **Re-check:** agrees — Myocarditis and infiltrative disease are supported indications for mapping (SCMR/EACVI 2017, an expert consensus statement). 'Congestive hepatopathy' is not: no source read recommends T1 or T2 mapping for the congested liver; ACC/AHA 2025 speaks of liver MR imaging for nodules and fibrosis and of elastography, with a caution that stiffness is overestimated by venous congestion, and the AHA Fontan statement names MR elastography. For congenital disease SCMR 2024 lists myocardial native T1 and ECV as optional in repaired TOF, TGA, Ebstein, coarctation and single ventricle, which the tip does not mention. (messroghli-mapping-2017, clinical utility table and scenario table (p. 3 on); grosse-wortmann-chd-reporting-2024 (native T1/ECV 'optional, if images obtained' in each lesion list); acc-aha-achd-2025 §4.4.5 rec 2 supportive text, PDF p. 89; aha-fontan-2019 liver section) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-22 · Breath-holding and sedation lines
 
@@ -288,6 +315,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Source:** Fratz S, Chung T, Greil GF, et al. Guidelines and protocols for cardiovascular magnetic resonance in children and adults with congenital heart disease: SCMR expert consensus group on congenital heart disease. J Cardiovasc Magn Reson. 2013;15:51. doi:10.1186/1532-429X-15-51 — Sedation, p. 2: children younger than about 6 to 8 years typically need some sedation; infants under about 6 months can be scanned 'feed, swaddle, and sleep'; deep sedation or general anaesthesia otherwise; spin echo, p. 3: breath-hold, averages, bellows or navigator; p. 6: navigator-gated 3D SSFP; p. 10: free-breathing recommended for PC flow
 - **Proposed fix:** Optional: 'Young children (under about 6-8 years) usually need sedation or anaesthesia; infants can often be scanned feed-and-swaddle' (Fratz p. 2), and free-breathing with averages is preferred for phase-contrast flow in everyone (p. 10).
 - **Proposed home:** Congenital heart disease CMR › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-chd-overview-23 · Front-page row (shared/data/resources.ts, id chd-overview)
 
@@ -298,6 +326,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/
 - **Proposed fix:** Optional: 'none' is honest (the page names no source); the summary still fits if the lesion tabs are switched off (B5-chd-overview-01).
 - **Proposed home:** Front page row: Congenital heart disease: overview and MRI tips
 - **Re-check:** agrees — The row is quoted faithfully and describes the page: a segmental report template with lesion tabs, links to ten lesion pages and a General MRI Tips box. The page states no version, so 'none' is honest, and it has no calculator. Judged as batch 4 judged the congenital protocol page's row. (shared/data/resources.ts (id chd-overview) against docs/congenital/index.md at ccf4d04) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## Atrial septal defect
 
@@ -312,6 +341,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/
 - **Proposed fix:** Add a reference box: ACC/AHA 2025 §4.1.1 and §4.1.4 as the lead (closure, PAH assessment, imaging, anomalous pulmonary veins), ESC 2020 §4.1 and CCS 2022 (ASD) where they differ, ASE/SCAI 2015 for rims, balloon sizing and post-closure echo, Fratz 2013 and Grosse-Wortmann 2024 (Table 3) for CMR technique and Qp:Qs, and the textbook (ch. 29, 34) for teaching only.
 - **Proposed home:** Atrial septal defect › Background
 - **Re-check:** agrees — The quotation is faithful: the page names no guideline, version or reference, and its only commit is def86c6 (2026-02-25). Its subtype shares and its 1.5/2.0 bands match neither chapter 29 nor ACC/AHA 2025, so nothing on the page can be traced to a source. (Page docs/congenital/asd.md (whole page); git log of the old site; gatzoulis-achd-2018 ch29 (Genetics and Epidemiology)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-asd-02 · Classification table: prevalence column
 
@@ -322,6 +352,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/
 - **Proposed fix:** Use the lead's shares: secundum 80%, primum 15%, superior sinus venosus 5%, inferior sinus venosus <1%, unroofed coronary sinus 1% (ACC/AHA 2025); only the primum 15% matches today.
 - **Proposed home:** Atrial septal defect › Categories
 - **Re-check:** agrees — Only the primum share (15%) matches. The lead gives secundum 80% (page 70%), sinus venosus about 5-6% (page 10%) and coronary sinus 1% (page 5%); ESC 2020 gives the same figures as ACC/AHA. The textbook (teaching only) gives 60/20/15, also not the page's. (acc-aha-achd-2025 §4.1.1 Synopsis, PDF p35 (e149); esc-achd-2020 §4.1.1, PDF p30 (p. 591)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-asd-03 · Classification table: types and features
 
@@ -331,6 +362,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.1.1 Synopsis, PDF p. 35 (e149): subtypes by location; primum is partial AVSD; partial anomalous pulmonary venous return the commonest associated lesion; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.1.1, PDF p. 30 (p. 591): locations of each type; superior sinus venosus with right pulmonary veins to SVC/RA; unroofed coronary sinus; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 29, p. 306 and Box 29.1: oval fossa (secundum), primum within the AVSD, superior and inferior sinus venosus, coronary sinus (unroofing of the wall between coronary sinus and left atrium)
 - **Proposed fix:** Optional: reword the coronary sinus row (the wall between the coronary sinus and left atrium is deficient, so the left atrium communicates with the right through the coronary sinus orifice; textbook ch. 29, p. 306) and split sinus venosus into superior and inferior.
 - **Proposed home:** Atrial septal defect › Categories
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-asd-04 · Shunt magnitude: Qp:Qs <1.5 band
 
@@ -341,6 +373,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/
 - **Proposed fix:** Add the exception: closure is still recommended for paradoxical embolism whatever the Qp:Qs, provided there is no significant PAH or LV disease (ACC/AHA rec 7, class 1). Other guidelines differ: ESC 2020 (class I) and CCS 2022 (recs 1-2) close for RV enlargement even when Qp:Qs is under 1.5 (ESC needs no ratio; CCS says RV enlargement and/or Qp:Qs ≥1.5).
 - **Proposed home:** Atrial septal defect › Management
 - **Re-check:** agrees — Matches the lead: below Qp:Qs 1.5 with a normal RV there is no closure indication. Worth adding the two exceptions the lead keeps: paradoxical embolism (rec 7, COR 1, closure regardless of Qp:Qs) and assessment for PAH. The lead does not call such a defect "small" from the ratio alone. ESC 2020 and CCS 2022 agree. (acc-aha-achd-2025 §4.1.1 rec 5 (COR 1, B-R) and Figure 2, PDF pp35, 38 (e149, e152)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-asd-05 · Shunt magnitude: Qp:Qs 1.5-2.0 band
 
@@ -351,6 +384,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/
 - **Proposed fix:** Replace the monitoring band: with Qp:Qs ≥1.5 and RV dilation, closure is recommended when PVR ≤2 WU and there is no significant LV disease (ACC/AHA rec 5, class 1) and reasonable at PVR >2 to <5 WU (rec 8, 2a); drop the 2.0 cut, as B4-flow-4d-06. Other guidelines differ: ESC 2020 closes on RV volume overload with PVR <3 WU (I) and at PVR 3-5 WU with Qp:Qs >1.5 (IIa); CCS 2022 closes for RV enlargement and/or Qp:Qs ≥1.5 with PAP <50% systemic and/or PVR <1/3 SVR (strong if symptomatic, weak if not).
 - **Proposed home:** Atrial septal defect › Management
 - **Re-check:** agrees — The lead recommends closure (class 1) from Qp:Qs ≥ 1.5 with RV dilation, PVR ≤ 2 WU and no significant LV disease; the page says this band only "warrants monitoring", so a reader would watch a defect the lead closes. Other guidelines: ESC 2020 closes for RV volume overload with PVR < 3 WU (Qp:Qs > 1.5 used in its PAH rows); CCS 2022 uses RV enlargement and/or Qp:Qs ≥ 1.5 with PAP < 50% systemic and/or PVR < 1/3 SVR (strong if symptomatic, weak if not). (acc-aha-achd-2025 §4.1.1 rec 5 (COR 1, B-R), PDF p35 (e149); Figure 2 p38 (e152)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-asd-06 · Shunt magnitude: Qp:Qs >2.0 band
 
@@ -361,6 +395,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/
 - **Proposed fix:** Drop the 2.0 band (as B4-flow-4d-06) and tie closure to the lead's conditions at any Qp:Qs ≥1.5: RV dilation, PAH assessed and PVR ≤2 WU for class 1, no significant LV disease, never with Eisenmenger physiology (rec 13, 3: Harm). RV dilation is a precondition for closure, not what it prevents.
 - **Proposed home:** Atrial septal defect › Management
 - **Re-check:** agrees — No guideline in the set draws a closure line at Qp:Qs 2.0: the lead's threshold is ≥ 1.5 with RV dilation and PVR ≤ 2 WU (ESC > 1.5 / RV volume overload; CCS ≥ 1.5). The band also omits the conditions that make closure safe (PVR, LV disease, Eisenmenger = COR 3 Harm). Batch 4 judged the 2.0 band on the flow calculator unsourced and the owner removed it; here it is stated as the closure threshold, so it contradicts the lead. (acc-aha-achd-2025 §4.1.1 rec 5 (COR 1, B-R), PDF p35 (e149); Figure 2 p38 (e152)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-asd-07 · Volume overload signs
 
@@ -370,6 +405,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.1.1 Synopsis, PDF p. 35 (e149): left-to-right shunting enlarges the right heart chambers; Silvestry FE, Cohen MS, Armsby LB, et al. Guidelines for the echocardiographic assessment of atrial septal defect and patent foramen ovale: from the American Society of Echocardiography and Society for Cardiac Angiography and Interventions. J Am Soc Echocardiogr. 2015;28(8):910-958. doi:10.1016/j.echo.2015.05.015 — Right heart assessment, PDF p. 25 (p. 934): with RV volume overload the septum moves toward the LV in diastole (diastolic flattening, D shape); systolic flattening suggests pulmonary hypertension; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 29, p. 308: reduced LV diastolic dimensions with the volume-loaded RV; Box 29.3, p. 312: RA and RV dilation
 - **Proposed fix:** Optional: write 'septal flattening in diastole (D-shaped LV)', and add that flattening in systole points to raised RV pressure (ASE 2015, p. 934).
 - **Proposed home:** Atrial septal defect › Measurement
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-asd-08 · 4D flow: Qp:Qs calculation
 
@@ -379,6 +415,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/
 - **Source:** Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Shunt lesions, Table 3: pre-tricuspid shunts (ASD, PAPVC): Qp from main PA, RPA + LPA, total pulmonary venous flow or RV stroke volume; Qs from ascending aorta, SVC + IVC, SVC + DA or LV stroke volume; Fratz S, Chung T, Greil GF, et al. Guidelines and protocols for cardiovascular magnetic resonance in children and adults with congenital heart disease: SCMR expert consensus group on congenital heart disease. J Cardiovasc Magn Reson. 2013;15:51. doi:10.1186/1532-429X-15-51 — Secundum ASD protocol, p. 19: phase-contrast in the ascending aorta and main PA
 - **Proposed fix:** Optional: consistent with B4-cmr-congenital-4d-flow-11, which keeps PA/aortic flows for an ASD and PAPVC; cross-check the main PA against RPA + LPA.
 - **Proposed home:** Atrial septal defect › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-asd-09 · 4D flow: shunt location
 
@@ -388,6 +425,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/
 - **Source:** Dyverfeldt P, Bissell M, Barker AJ, et al. 4D flow cardiovascular magnetic resonance consensus statement. J Cardiovasc Magn Reson. 2015;17(1):72. doi:10.1186/s12968-015-0174-5 — Table 1, p. 4: for ASD and VSD, shunt flow and its direction shown with pathlines; shunt flow volume and Qp/Qs; Fratz S, Chung T, Greil GF, et al. Guidelines and protocols for cardiovascular magnetic resonance in children and adults with congenital heart disease: SCMR expert consensus group on congenital heart disease. J Cardiovasc Magn Reson. 2013;15:51. doi:10.1186/1532-429X-15-51 — Secundum ASD protocol, p. 19 and Figure 17: phase-contrast en face and in-plane across the atrial septum shows the shunt; Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Shunt lesions, ASD: number and location, longest and shortest diameters from en face views, rim sizes
 - **Proposed fix:** Optional: 4D flow shows the shunt jet and its direction; measure the defect itself on cine en face (longest and shortest diameters, Grosse-Wortmann 2024).
 - **Proposed home:** Atrial septal defect › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-asd-10 · 4D flow: anomalous pulmonary venous return
 
@@ -397,6 +435,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.1.1 Synopsis, PDF p. 35 (e149): partial anomalous pulmonary venous return is the commonest associated lesion; §4.1.4, PDF p. 45 (e159): the commonest isolated connection is right upper pulmonary vein to SVC; §4.1.4 rec 1 (1, B-NR), PDF p. 44 (e158): CMR to define the veins, RV size and function and Qp:Qs; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.1.1, PDF p. 30 (p. 591) and §4.1.5, PDF p. 31 (p. 592): superior sinus venosus defect with right pulmonary veins to SVC/RA; right upper vein to SVC the commonest; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 29, p. 306; ch. 34, p. 354: right upper pulmonary vein to SVC, usually with a superior sinus venosus defect; 'connection' is the anatomic term
 - **Proposed fix:** Optional: say 'connects' (the anatomic term, textbook ch. 34, p. 354) and add that CMR is recommended to define anomalous pulmonary veins, RV size and Qp:Qs (ACC/AHA §4.1.4 rec 1, class 1).
 - **Proposed home:** Atrial septal defect › Reporting
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-asd-11 · Closure sizing: balloon-stretched diameter
 
@@ -406,6 +445,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/
 - **Source:** Silvestry FE, Cohen MS, Armsby LB, et al. Guidelines for the echocardiographic assessment of atrial septal defect and patent foramen ovale: from the American Society of Echocardiography and Society for Cardiac Angiography and Interventions. J Am Soc Echocardiogr. 2015;28(8):910-958. doi:10.1016/j.echo.2015.05.015 — Transcatheter closure, PDF p. 42 (p. 951): balloon sizing under fluoroscopy and echo is recommended for device closure (some operators omit it); the stop-flow diameter is measured on colour Doppler; Key Points, PDF p. 44 (p. 953); Table 7, PDF p. 35 (p. 944): stop-flow diameter when balloon sizing is used; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.1.1 rec 4 (2b, C-LD), PDF p. 35 (e149): balloon test occlusion to assess haemodynamic change, a different test from sizing
 - **Proposed fix:** Optional: call it the stop-flow (balloon) diameter measured during the closure procedure on TEE or ICE with fluoroscopy (ASE 2015, p. 951), and drop '(hemodynamic)': the haemodynamic test is balloon test occlusion (ACC/AHA rec 4, 2b).
 - **Proposed home:** Atrial septal defect › Measurement
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-asd-12 · Closure sizing: CT/CMR measurements
 
@@ -415,6 +455,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.1.1 rec 1 (1, B-NR), PDF p. 35 (e149): CMR, TEE or cardiac CT to define defect size, morphology, rims and pulmonary venous connections; supportive text 1, PDF p. 36 (e150): CMR avoids radiation and quantifies the shunt; Nguyen ET, Green CR, Adams SJ, et al. CAR and CSTR Cardiac Computed Tomography (CT) Practice Guidelines: Part 2-Non-Coronary Imaging. Can Assoc Radiol J. 2024;75(3):502-517. doi:10.1177/08465371241233228 — Congenital heart disease, PDF p. 8 (p. 509): MRI is the primary modality in adult CHD; CT when MRI is contraindicated or not tolerated; Fratz S, Chung T, Greil GF, et al. Guidelines and protocols for cardiovascular magnetic resonance in children and adults with congenital heart disease: SCMR expert consensus group on congenital heart disease. J Cardiovasc Magn Reson. 2013;15:51. doi:10.1186/1532-429X-15-51 — Secundum ASD protocol, p. 19: cine stacks through the septum; key reporting elements include rim measurements
 - **Proposed fix:** Optional: put CMR first and CT for when MRI can't be done (CAR/CSTR 2024), name TEE as the other class 1 option (ACC/AHA rec 1), and drop 'static' (CMR cine shows the defect through the cycle).
 - **Proposed home:** Atrial septal defect › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-asd-13 · Closure sizing: rim length
 
@@ -425,6 +466,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/
 - **Proposed fix:** Write '≥5 mm' (ASE 2015: 5 mm or more is favourable) rather than '>5 mm', and add that a deficient aortic rim alone is not a contraindication (ASE p. 939; ESC 2020: 5 mm except towards the aorta).
 - **Proposed home:** Atrial septal defect › Measurement
 - **Re-check:** agrees — Right in substance: ASE/SCAI 2015 defines a deficient rim as < 5 mm (so adequate is ≥ 5 mm, not > 5 mm). Worth adding from the same document that a deficient aortic rim is not an absolute contraindication, while deficiency toward the pulmonary veins, AV valve or IVC precludes a device. ACC/AHA 2025 and CCS 2022 say only "adequate rims" with no number. (ase-asd-pfo-2015 Key Points and Table 8 (p. 946; PDF p37); acc-aha-achd-2025 §4.1.1 supportive text 6, PDF p37 (e151)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-asd-14 · Surgical rather than device closure
 
@@ -435,6 +477,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/
 - **Proposed fix:** Optional: add a defect over 38 mm (ASE Table 8; ESC ≤38 mm stretched; CCS <38 mm) and the non-secundum types (primum, sinus venosus, coronary sinus), noting that selected superior sinus venosus defects may now be closed by covered stent (ACC/AHA rec 11, 2b); say 'multiple defects that one device can't cover' (ASE Table 8).
 - **Proposed home:** Atrial septal defect › Management
 - **Re-check:** agrees — Matches ASE/SCAI Table 8 and the lead (transcatheter preferred for isolated secundum ASD; surgery when anatomy or other lesions require it). Two refinements: multiple or fenestrated defects are not always surgical (only those "unsuitable for percutaneous closure"), and ACC/AHA 2025 now allows transcatheter closure of a superior sinus venosus defect as COR 2b (rec 11), while CCS 2022 still recommends surgery for sinus venosus, primum and coronary sinus defects. (ase-asd-pfo-2015 Table 8 (p. 946); ccs-achd-interventions-2022 Table 1 rec 4, p. 866; acc-aha-achd-2025 §4.1.1 recs 6 and 11, PDF p35 (e149)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-asd-15 · Long-term follow-up after closure
 
@@ -445,6 +488,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/
 - **Proposed fix:** Make TTE the post-closure test (ASE 2015: before discharge, 1, 6 and 12 months, then every 1-2 years; ACC/AHA Table 12 intervals by stage), with CT or CMR only for a specific question such as suspected device erosion (ACC/AHA §4.1.1 supportive text 1).
 - **Proposed home:** Atrial septal defect › Management
 - **Re-check:** agrees — Echocardiography is right: the lead's follow-up table lists TTE (every 36-60 months in stage A down to 12 months in stages C-D) and ASE/SCAI asks for TTE before discharge, at 1, 6 and 12 months, then every 1-2 years. Cardiac CT as an equal routine alternative has no source: the lead reserves advanced imaging for specific reasons such as suspected device erosion. The page also gives no interval. (acc-aha-achd-2025 Table 12 and supportive text 1, PDF p36 (e150); ase-asd-pfo-2015 Table 1 (p. 925) and Follow-Up (p. 953)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-asd-16 · Front-page row
 
@@ -455,6 +499,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/asd/
 - **Proposed fix:** Optional: the page states no version, so 'none' is honest; once rebuilt on ACC/AHA 2025 the label should name it (owner signs off).
 - **Proposed home:** Front page row: Atrial septal defect
 - **Re-check:** agrees — The row is quoted faithfully and describes the page: it states no version, so "none" is honest, and the four topics are the page's sections. The "closure criteria" the summary promises are the bands judged wrong at B5-asd-05 and -06, so the summary should be revisited when the page is rebuilt. (shared/data/resources.ts lines 193-202; docs/congenital/asd.md) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## Ventricular septal defect
 
@@ -469,6 +514,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Proposed fix:** Add a reference box: ACC/AHA 2025 §4.1.2 (recs 1-10, Figure 3, Table 14) and §4.4.6 (Eisenmenger) as the lead, ESC 2020 §4.2 and CCS 2022 (VSD) where they differ, Franklin 2017 (ICD-11 terms, with Lopez 2018 once read) for the types, Grosse-Wortmann 2024 (VSD reporting, Table 3) for CMR, and the textbook (ch. 30) for teaching only.
 - **Proposed home:** Ventricular septal defect › Background
 - **Re-check:** agrees — Faithful quotation: no reference, version or date, one commit (def86c6), and the "Class I / IIa" labels name no guideline. The classes do not match ACC/AHA 2025 (see B5-vsd-14 to -16) and the bands are not the chapter's, so the page cannot be traced to any source. (Page docs/congenital/vsd.md (whole page); git log of the old site; gatzoulis-achd-2018 ch30 (size classification)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-vsd-02 · Classification table: perimembranous and muscular rows
 
@@ -478,6 +524,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Source:** Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.2.1, PDF p. 33 (p. 594): perimembranous 80%, extending into inlet, trabecular or outlet septum; muscular up to 15-20%, often multiple, spontaneous closure particularly frequent; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 30, p. 316 (types 2 and 4) and p. 318 (mechanisms of spontaneous closure); Franklin RCG, Béland MJ, Colan SD, et al. Nomenclature for congenital and paediatric cardiac disease: the International Paediatric and Congenital Cardiac Code (IPCCC) and the Eleventh Iteration of the International Classification of Diseases (ICD-11). Cardiol Young. 2017;27(10):1872-1938. doi:10.1017/S1047951117002244 — VSD hierarchy, PDF pp. 22-23 (pp. 1893-1894): perimembranous central, inlet and outlet perimembranous, trabecular muscular VSDs
 - **Proposed fix:** Optional: give muscular as 'up to 15-20%' (ESC 2020; no source gives the 5% floor) and add 'trabecular' to the perimembranous extensions; ACC/AHA 2025 gives no type shares.
 - **Proposed home:** Ventricular septal defect › Categories
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-vsd-03 · Classification table: outlet row
 
@@ -488,6 +535,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Proposed fix:** Locate it beneath (roofed by) the aortic and pulmonary valves, above the crista supraventricularis, and give 5% (ESC 2020); keep the aortic regurgitation risk.
 - **Proposed home:** Ventricular septal defect › Categories
 - **Re-check:** agrees — The location is wrong: an outlet (supracristal, doubly committed) VSD lies beneath the aortic and pulmonary valves, not above them. The aortic regurgitation risk is right (lead rec 6, COR 2a, covers closure for progressive AR). The share is about 5% in ESC 2020; "5-8%" has no source in the set (the textbook gives no shares; Lopez 2018 is not readable). (esc-achd-2020 §4.2.1, PDF p33 (p. 594); ccs-achd-shunts-2010, Ventricular septal defect (subarterial); acc-aha-achd-2025 §4.1.2 rec 6, PDF p39 (e153)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-vsd-04 · Classification table: inlet row
 
@@ -498,6 +546,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Proposed fix:** Drop '8-10%' (no source read gives a share) and 'endocardial cushion' (obsolete, CCS 2022); call the row 'inlet' and note that ICD-11 separates inlet perimembranous and inlet muscular VSDs from the AVSD type (Franklin 2017); the definitions are in Lopez 2018, not yet read.
 - **Proposed home:** Ventricular septal defect › Categories
 - **Re-check:** agrees — The location, the "endocardial cushion" synonym and the AVSD link are right (ESC 2020; CCS 2022 "AVSD (or inlet-type VSD) spectrum"). The 8-10% share is in no document in the set: ESC 2020 gives shares for the other three types only and the textbook gives none. With it the page's four shares can add to well over 100%. (esc-achd-2020 §4.2.1, PDF p33 (p. 594); ccs-achd-interventions-2022 p. 865) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-vsd-05 · Shunt magnitude table: Qp:Qs <1.5 row
 
@@ -508,6 +557,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Proposed fix:** Add the exceptions below 1.5: progressive moderate or greater AR from an outlet or perimembranous VSD (ACC/AHA rec 6, 2a) and recent endocarditis (rec 7, 2b). Other guidelines differ: ESC 2020 and CCS 2022 close for LV volume overload even when Qp:Qs is under 1.5.
 - **Proposed home:** Ventricular septal defect › Management
 - **Re-check:** agrees — Matches the lead. Worth adding the lead's "other indications" that apply below 1.5: outlet or perimembranous VSD with progressive moderate or greater AR (rec 6, COR 2a) and previous endocarditis (rec 7, COR 2b). The lead sizes VSDs by restriction (gradient > 64 mm Hg and a small shunt), not by Qp:Qs alone. CCS 2022 agrees (insignificant below 1.5 without LV overload). (acc-aha-achd-2025 §4.1.2 rec 9 (COR 3: No Benefit, B-NR), PDF p40 (e154); Figure 3 p41 (e155)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-vsd-06 · Shunt magnitude table: Qp:Qs 1.5-2.0 row
 
@@ -518,6 +568,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Proposed fix:** Keep 'moderate' for Qp:Qs 1.5 to <2 as the lead's synopsis does, but say closure is recommended when the LV is significantly or progressively dilated and PVR ≤2 WU (ACC/AHA rec 4, class 1) and reasonable at PVR >2 to <5 WU (rec 5, 2a); drop 2.0 as a closure line (as B4-flow-4d-06). Other guidelines differ: CCS 2022 closes for LV volume overload and/or Qp:Qs ≥1.5 with PAP <50% systemic and/or PVR <1/3 SVR; ESC 2020 class I for LV volume overload with PVR <3 WU.
 - **Proposed home:** Ventricular septal defect › Management
 - **Re-check:** agrees — The band itself is the lead's (moderate restrictive defects, "Qp:Qs ≥1.5 but <2"), but the action is understated: with Qp:Qs ≥ 1.5 the lead recommends closure (class 1) when LV dilatation is significant or progressive and PVR ≤ 2 WU, and finds it reasonable (2a) with PVR > 2 to < 5 WU. "May warrant monitoring; closure considered if progressive" leaves out established LV dilatation and the PVR conditions. ESC 2020: LV volume overload with no PAH (class I). CCS 2022: LV volume overload and/or Qp:Qs ≥ 1.5. (acc-aha-achd-2025 §4.1.2 Synopsis and rec 4 (COR 1, B-NR), PDF pp39-40 (e153-154)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-vsd-07 · Shunt magnitude table: Qp:Qs >2.0 row
 
@@ -528,6 +579,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Proposed fix:** The 2:1 line comes from the superseded CCS 2009 consensus; CCS 2022 and the lead call a shunt significant from Qp:Qs ≥1.5. Never write 'closure indicated' without the PAH check: closure needs PVR ≤2 WU for class 1 (ACC/AHA rec 4), is uncertain at PVR 5-8 WU (rec 8, 2b) and harmful with Eisenmenger physiology (rec 10); drop the 2.0 band, as B4-flow-4d-06.
 - **Proposed home:** Ventricular septal defect › Management
 - **Re-check:** agrees — "Closure indicated" above 2.0 is not what any guideline says. In the lead the ratio threshold is ≥ 1.5 and closure also needs LV dilatation and a PVR that allows it (COR 1 at ≤ 2 WU, 2a at > 2 to < 5, 2b at 5-8 falling to < 5 on therapy); large defects in adults are typically Eisenmenger, where closure is COR 3 Harm. The only 2.0 line in the set is the superseded CCS 2009 paper ("Qp:Qs of 2:1 or greater"); CCS 2022 uses ≥ 1.5. Batch 4 removed the 2.0 band from the flow calculator. (acc-aha-achd-2025 §4.1.2 recs 4 and 10 and Synopsis, PDF pp39-40 (e153-154); Figure 3 p41 (e155)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-vsd-08 · Eisenmenger syndrome
 
@@ -537,6 +589,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.6 Synopsis, PDF p. 94 (e208): high PVR with bidirectional shunting; rec 4 (1, B-R), PDF p. 93 (e207): PAH-directed therapy if symptomatic with LVEF >40%; rec 11 (3: Harm): no shunt closure; Table 43, PDF p. 94: endothelin receptor antagonists and PDE5 inhibitors class 1 as initial treatment; §4.1.2 rec 10 (3: Harm, B-NR), PDF p. 40 (e154); Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 30, p. 317: shunt reverses when PVR exceeds systemic, with desaturation and cyanosis; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.2.2, PDF p. 33 (p. 594): Eisenmenger VSD with right-to-left shunt and cyanosis
 - **Proposed fix:** Optional: say 'reversed or bidirectional' (ACC/AHA §4.4.6), 'PAH-directed therapy for symptomatic patients' (rec 4, class 1; Table 43) under specialist care (rec 2), and 'closure is harmful' (rec 10) instead of the RV-afterload wording, which no source gives.
 - **Proposed home:** Ventricular septal defect › Management
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-vsd-09 · Aortic regurgitation
 
@@ -546,6 +599,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.1.2 rec 6 (2a, C-LD), PDF p. 39 (e153): outlet or perimembranous VSD with progressive moderate or greater AR, closure reasonable; supportive text 6, PDF pp. 40-41; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.2.2, PDF p. 33 (p. 594): cusp prolapse in outlet (less often perimembranous) VSDs; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 30, p. 318 and Table 30.1, p. 320: AR from cusp prolapse in perimembranous and outlet defects; Dyverfeldt P, Bissell M, Barker AJ, et al. 4D flow cardiovascular magnetic resonance consensus statement. J Cardiovasc Magn Reson. 2015;17(1):72. doi:10.1186/s12968-015-0174-5 — Table 1, p. 4: regurgitant volume and fraction from 4D flow
 - **Proposed fix:** Optional: add perimembranous defects and the closure indication for progressive moderate or greater AR (ACC/AHA rec 6, 2a), and grade AR with the valve page's ACC/AHA regurgitant-fraction bands (batch 3 ruling).
 - **Proposed home:** Ventricular septal defect › Reporting
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-vsd-10 · Associated lesions
 
@@ -556,6 +610,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Proposed fix:** Replace 'Concomitant ASD in primum type' (a VSD with a primum ASD at a common AV junction is an AVSD, not a VSD type) with the lesions the sources list: RVOT obstruction or double-chambered RV (to exclude before perimembranous repair, ACC/AHA rec 2, class 1), subaortic stenosis, coarctation, bicuspid aortic valve and aortic cusp prolapse; keep pulmonary stenosis.
 - **Proposed home:** Ventricular septal defect › Background
 - **Re-check:** agrees — Garbled: "primum" is a type of atrial defect, not of VSD (the intended point is that an inlet VSD belongs to the AVSD spectrum with a primum ASD), and "pulmonary stenosis (cyanotic form)" describes tetralogy of Fallot, not an association of isolated VSD. The associations the sources name are aortic cusp prolapse and AR, sinus of Valsalva aneurysm, RVOT obstruction or double-chambered RV (lead rec 2, COR 1: exclude before perimembranous repair) and left-sided obstructive lesions (textbook). (acc-aha-achd-2025 §4.1.2 rec 2 and supportive text 2, PDF pp39-40 (e153-154); esc-achd-2020 §4.2.1, PDF p33 (p. 594); gatzoulis-achd-2018 ch30 (complications table)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-vsd-11 · CMR assessment: defect location and size
 
@@ -567,6 +622,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Question for the owner:** Is a dark-blood axial stack for locating and sizing a VSD your local practice? No SCMR document read names it; their septal-defect protocols use cine stacks.
 - **Proposed home:** Ventricular septal defect › Technique
 - **Re-check:** agrees — No SCMR document gives a VSD protocol, and none assigns defect location and size to a dark-blood axial stack. Fratz 2013 says spin echo gives anatomy (batch 4 accepted the axial dark-blood stack as a survey), but its septal-defect protocols use thin cine stacks and 3D SSFP, and SCMR's indications paper names 3D imaging for complex or multiple VSDs. What to report (number, location, relation to the semilunar valves, two diameters) is in Grosse-Wortmann 2024. Keep the stack as a survey; label the defect-sizing role local practice or move it to cine/3D. (fratz-chd-protocols-2013 pp4-5 (spin echo) and pp17-21 (no VSD protocol); grosse-wortmann-chd-reporting-2024, Ventricular septal defect; scmr-indications-2020 PDF p4) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) Not local practice: the defect is located and sized on cine stacks, as proposed.
 
 ### B5-vsd-12 · CMR assessment: flow calculation
 
@@ -577,6 +633,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Proposed fix:** As B4-cmr-congenital-4d-flow-11: for a VSD take Qp from RPA + LPA (or pulmonary venous flow) and Qs from the ascending aorta (Grosse-Wortmann Table 3); the main PA is not one of the listed VSD sites.
 - **Proposed home:** Ventricular septal defect › Technique
 - **Re-check:** agrees — Right in outline and consistent with batch 4 (PA and aortic flows hold for a VSD), but Table 3 lists the sum of the branch PA flows (or total pulmonary venous flow, or LV stroke volume) for Qp in a VSD, not main PA flow, and the ascending aorta or SVC + IVC for Qs. The page should say "branch pulmonary arteries (RPA + LPA)" and "ascending aorta", as batch 4's fix for the protocol page did. (grosse-wortmann-chd-reporting-2024 Table 3 (Shunt quantification), Ventricular septal defect row) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-vsd-13 · CMR assessment: ventricular function and LV dilation
 
@@ -586,6 +643,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Source:** Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Shunt lesions: report RV and LV volumes indexed to BSA, EFs, LV mass, atrial size; Fratz S, Chung T, Greil GF, et al. Guidelines and protocols for cardiovascular magnetic resonance in children and adults with congenital heart disease: SCMR expert consensus group on congenital heart disease. J Cardiovasc Magn Reson. 2013;15:51. doi:10.1186/1532-429X-15-51 — Ventriculography module, pp. 7-9: a cine stack in short-axis or axial planes covering both ventricles; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.1.2 supportive text 4, PDF p. 40 (e154): VSDs cause LV volume overload and progressive LV dilatation
 - **Proposed fix:** Optional: report indexed LV and RV volumes, EFs, LV mass and left atrial size (Grosse-Wortmann 2024).
 - **Proposed home:** Ventricular septal defect › Measurement
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-vsd-14 · Closure indications: Qp:Qs ≥1.5 (Class IIa)
 
@@ -596,6 +654,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Proposed fix:** Write the lead's tiers: Qp:Qs ≥1.5 with significant or progressive LV dilatation and PVR ≤2 WU, class 1 (rec 4); PVR >2 to <5 WU, 2a (rec 5); PVR 5-8 WU falling below 5 WU on PAH therapy, 2b (rec 8). Other guidelines differ: ESC 2020 class I for LV volume overload with PVR <3 WU and IIa at PVR 3-5 WU with Qp:Qs >1.5; CCS 2022 strong for LV volume overload and/or Qp:Qs ≥1.5 with PAP <50% systemic and/or PVR <1/3 SVR.
 - **Proposed home:** Ventricular septal defect › Management
 - **Re-check:** agrees — The ratio is the lead's but the class and conditions are not: Qp:Qs ≥ 1.5 with significant or progressive LV dilatation and PVR ≤ 2 WU is class 1; class 2a is the same shunt with LV volume overload and mild PAH (PVR > 2 to < 5 WU). Qp:Qs ≥ 1.5 alone carries no class. Other guidelines: ESC 2020 LV volume overload without PAH, class I (Qp:Qs > 1.5 with PVR 3-5 WU, IIa); CCS 2022 LV volume overload and/or Qp:Qs ≥ 1.5 with PASP < 50% systemic and/or PVR < 1/3 SVR. The page names no guideline for its classes. (acc-aha-achd-2025 §4.1.2 recs 4 and 5, PDF p39 (e153); Figure 3 p41 (e155)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-vsd-15 · Closure indications: Qp:Qs >2.0 in children (Class I)
 
@@ -606,6 +665,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Proposed fix:** Drop it: no source read gives a class I indication at Qp:Qs >2.0 in children (the adult guidelines don't cover children; the textbook's childhood rule is about RV pressure, ch. 30 p. 318), and in adults the class 1 line is Qp:Qs ≥1.5 with LV dilatation and PVR ≤2 WU (ACC/AHA rec 4).
 - **Proposed home:** Ventricular septal defect › Management
 - **Re-check:** agrees — No document in the set gives a class I recommendation for Qp:Qs > 2.0 in children: every guideline held is for adults, and the lead has no 2.0 line. The nearest text is the superseded CCS 2009 paper's adult definition of a significant VSD (Qp:Qs ≥ 2:1), replaced in CCS 2022 by ≥ 1.5. A paediatric indication needs a paediatric source, which the page does not name. (acc-aha-achd-2025 §4.1.2 recommendations, PDF pp39-40 (e153-154); ccs-achd-shunts-2010, Ventricular septal defect (indications)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-vsd-16 · Closure indications: pulmonary hypertension without reversal (Class I)
 
@@ -616,6 +676,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Proposed fix:** Replace with the PVR tiers: PVR >2 to <5 WU, closure reasonable (rec 5, 2a); PVR 5-8 WU, uncertain even if it falls below 5 WU on PAH therapy, in specialist centres (rec 8, 2b); Eisenmenger physiology or PVR >10 WU, harmful (rec 10). Pulmonary hypertension is never a class 1 indication for closure.
 - **Proposed home:** Ventricular septal defect › Management
 - **Re-check:** agrees — In the lead pulmonary hypertension lowers the class, it is not a class I indication: class 1 needs no PAH (PVR ≤ 2 WU); with PAH and Qp:Qs ≥ 1.5 closure is 2a at PVR > 2 to < 5 WU and 2b at 5-8 WU falling to < 5 on therapy; Eisenmenger is Harm. The lead's class 1 items about PAH are to assess for it and to involve PH specialists (recs 1, 3). ESC 2020: PVR 3-5 WU with Qp:Qs > 1.5 is IIa, ≥ 5 WU IIb. CCS 2022: moderate PAH "may be considered" (weak). (acc-aha-achd-2025 §4.1.2 recs 4, 5, 8 and 10, PDF pp39-40 (e153-154); Figure 3 p41 (e155)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-vsd-17 · Closure indications: Eisenmenger contraindication
 
@@ -626,6 +687,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Proposed fix:** Optional: add severe PAH with PVR >10 WU (ACC/AHA supportive text 10).
 - **Proposed home:** Ventricular septal defect › Management
 - **Re-check:** agrees — Matches the lead. ESC 2020 agrees (class III for Eisenmenger, or PVR ≥ 5 WU with exercise desaturation) and CCS 2022 recommends against closure with PAP or PVR > 2/3 systemic or a net right-to-left shunt. (acc-aha-achd-2025 §4.1.2 rec 10 (COR 3: Harm, B-NR), PDF p40 (e154)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-vsd-18 · Front-page row
 
@@ -636,6 +698,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/vsd/
 - **Proposed fix:** Optional: the page states no version, so 'none' is honest; once rebuilt on ACC/AHA 2025 the label should name it (owner signs off).
 - **Proposed home:** Front page row: Ventricular septal defect
 - **Re-check:** agrees — Faithful, and it describes the page; "none" is honest because the page names no guideline. The "indications for closure" it advertises are judged wrong or unsourced at B5-vsd-14 to -16, so the summary needs a second look after the rebuild. (shared/data/resources.ts lines 283-292; docs/congenital/vsd.md) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## Atrioventricular septal defect
 
@@ -650,6 +713,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Proposed fix:** Add a reference box: ACC/AHA 2025 §4.1.3 (recs 1-8, Table 15) as the lead, ESC 2020 §4.3 and CCS 2022 (AVSD) where they differ, Grosse-Wortmann 2024 (Table 3) and Garcia 2026 (valve tracking) for CMR flow, and the textbook (ch. 31) for anatomy and teaching only.
 - **Proposed home:** Atrioventricular septal defect › Background
 - **Re-check:** agrees — Faithful: no reference, version or date and a single commit (def86c6). The auditor's three examples hold: the Down syndrome figure is reversed (B5-avsd-20), the Rastelli wording is not the chapter's (B5-avsd-07) and the intermediate form is described differently (B5-avsd-06). Nothing on the page can be traced to a source. (Page docs/congenital/avsd.md (whole page); git log of the old site; gatzoulis-achd-2018 ch31 (Morphology; Genetics and epidemiology)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-02 · Anatomy: hallmark
 
@@ -660,6 +724,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Proposed fix:** Say the hallmark is a common AV junction (one annulus) with an abnormal five-leaflet valve; the defect may be atrial only (partial), rarely ventricular only, or both (intermediate and complete), with one orifice (complete) or two (ESC 2020; textbook ch. 31, p. 326). As written it describes only the complete form and contradicts the page's own table.
 - **Proposed home:** Atrioventricular septal defect › Background
 - **Re-check:** disagreed — Reviewer: correct. Acceptable as teaching, but it describes the complete form as if it were every AVSD: a partial defect has no ventricular communication and two valve orifices (lead synopsis), and the constant feature is the common AV junction (ESC). "Single valve tissue bridging both atria and ventricles" is loose: the bridging leaflets cross the ventricular septum. Optional rewording, not an error a reader would act on. (acc-aha-achd-2025 §4.1.3 Synopsis, PDF p43 (e157); esc-achd-2020 §4.3.1, PDF p35 (p. 596); gatzoulis-achd-2018 ch31 (Definitions)) (re-check 2026-11-30.) Resolution: Wrong, not management: as a hallmark of every AVSD it describes only the complete form; a partial AVSD has no ventricular communication and two valve orifices (ACC/AHA synopsis; textbook ch. 31), and the constant feature is the common AV junction (ESC 2020), which the fix states. The page's own table contradicts it.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-03 · Anatomy: left AV valve cleft and goose-neck
 
@@ -668,6 +733,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **The page says:** 'Left AV valve cleft: Separation between left superior and inferior bridging leaflets'; 'Goose-neck deformity: Elongation and narrowing of left ventricular outflow tract (LVOT)'.
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 31, p. 327: the cleft is the zone of apposition between the superior and inferior bridging leaflets, pointing to the mid septum; the goose neck is LVOT elongation from the displaced aortic root, a substrate for subaortic stenosis (Figs. 31.6-31.8); 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.1.3 supportive text 4, PDF p. 44 (e158): the AVSD cleft points to the mid ventricular septum, unlike an isolated mitral cleft
 - **Proposed home:** Atrioventricular septal defect › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-04 · Anatomy: aortic position
 
@@ -678,6 +744,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Proposed fix:** Replace with 'unwedged aorta: the aortic root sits higher and forward, out of its usual place between the AV valves, which lengthens the LVOT' (textbook ch. 31, p. 327); no source read places the pulmonary artery posterior in AVSD.
 - **Proposed home:** Atrioventricular septal defect › Background
 - **Re-check:** agrees — The aortic root in AVSD is unwedged: displaced away from its normal position between the two AV valves, which lengthens the LVOT. No source describes the aorta as anterior to a posteriorly placed pulmonary artery; that relation is transposition, not AVSD, where the great arteries are normally related unless another lesion is present. Reword to "unwedged (anteriorly and superiorly displaced) aortic root". (gatzoulis-achd-2018 ch31 (AV valves, LVOT anatomy; Fig. 31.7 legend); acc-aha-achd-2025 §4.1.3, PDF pp42-44) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-05 · Classification table: partial and complete rows
 
@@ -687,6 +754,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.1.3 Synopsis, PDF p. 43 (e157): partial AVSD has only an ASD component, often with a cleft left AV valve; complete AVSD has unfused bridging leaflets and large atrial and ventricular defects; Marelli A, Beauchesne L, Colman J, et al. Canadian Cardiovascular Society 2022 guidelines for cardiovascular interventions in adults with congenital heart disease. Can J Cardiol. 2022;38(7):862-896. doi:10.1016/j.cjca.2022.03.021 — AVSD background, p. 868: partial = primum ASD, intact ventricular septum, cleft left AV valve, two separate AV valve annuli; complete = nonrestrictive inlet VSD, common AV orifice, usually a primum ASD; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 31, pp. 326-327: partial forms have two orifices within one annulus; the valves should be called left and right AV valves, not mitral and tricuspid
 - **Proposed fix:** Optional: write 'cleft left AV valve' rather than 'MV' (ACC/AHA, CCS 2022; the textbook advises against 'mitral'), and add that a partial AVSD can rarely be ventricular only (ESC 2020 p. 595; textbook p. 326).
 - **Proposed home:** Atrioventricular septal defect › Categories
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-06 · Classification table: intermediate row
 
@@ -697,6 +765,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Proposed fix:** Define it as a primum ASD with a small (restrictive) inlet VSD and two AV valve orifices, the bridging leaflets joined by a tongue of tissue (also called transitional; ACC/AHA synopsis, textbook p. 326); 'common AV valve tissue above & below' matches no source.
 - **Proposed home:** Atrioventricular septal defect › Categories
 - **Re-check:** agrees — Incomplete and misleading: the intermediate (transitional) form is a primum ASD plus a restrictive VSD with two separate AV valve orifices on one annulus (lead, CCS 2022, textbook). The page leaves out the primum ASD and the two orifices, and "common AV valve tissue above & below" is in no source and reads as a single common valve. Only "small inlet VSD" is right. (acc-aha-achd-2025 §4.1.3 Synopsis, PDF p43 (e157); ccs-achd-interventions-2022 p. 868; gatzoulis-achd-2018 ch31 (Intermediate AVSDs)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-07 · Classification table: Rastelli types
 
@@ -707,6 +776,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Proposed fix:** Describe the types by the superior bridging leaflet's bridging and attachments (A: chords to the septal crest; B: anomalous RV papillary muscle; C: free-floating, attached to the anterior papillary muscle), for complete AVSD only, and note the textbook calls the scheme increasingly obsolete (ch. 31, p. 326).
 - **Proposed home:** Atrioventricular septal defect › Categories
 - **Re-check:** agrees — Rastelli A, B and C are not "symmetric / asymmetric / asymmetric with displacement": they grade how far the superior bridging leaflet crosses into the right ventricle and where it attaches (septal crest in A, an anomalous RV papillary muscle in B, free-floating to the anterior papillary muscle in C). They also subdivide complete AVSD only; the page lists them as a fourth type. No guideline in the set uses the classification. (gatzoulis-achd-2018 ch31 (Rastelli Classification, Fig. 31.4)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-08 · Hemodynamics: left-to-right shunting
 
@@ -717,6 +787,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Proposed fix:** Keep the atrial and ventricular levels but say the magnitude depends on defect size and the relative pulmonary and systemic resistances (textbook ch. 31, p. 332); AV valve regurgitation adds volume load and shapes the presentation (ESC 2020 p. 596) but no source names it as the determinant of shunt size.
 - **Proposed home:** Atrioventricular septal defect › Background
 - **Re-check:** disagreed — Reviewer: correct. Right as teaching: shunting is at atrial level, ventricular level or both, and the picture depends on shunt size and AV valve competence. Missing from the list is pulmonary vascular resistance, which the lead and the textbook both name as a determinant of shunt size and direction. (gatzoulis-achd-2018 ch31 (Unoperated patients); acc-aha-achd-2025 §4.1.3 Synopsis and supportive text 5, PDF pp43-44 (e157-158)) (re-check 2026-11-30.) Resolution: Unsourced: atrial and ventricular levels are right, but no source names AV valve regurgitation as what sets the shunt's size; the textbook names defect size and the relative pulmonary and systemic resistances (ch. 31). The fix replaces that claim, so the finding takes its status.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-09 · Pulmonary hypertension: common in unrepaired complete AVSD
 
@@ -726,6 +797,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.1.3 supportive text 8, PDF p. 44 (e158): unrepaired complete AVSD usually leads to irreversible pulmonary vascular disease and Eisenmenger physiology; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.3.2, PDF p. 35 (p. 596): the history of unoperated complete AVSD is that of Eisenmenger syndrome unless the VSD is small
 - **Proposed fix:** Optional: say 'usual' rather than 'common': an adult with an unrepaired complete AVSD usually has Eisenmenger physiology (ACC/AHA supportive text 8).
 - **Proposed home:** Atrioventricular septal defect › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-10 · Pulmonary hypertension and left AV valve regurgitation
 
@@ -736,6 +808,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Proposed fix:** Drop it: no source read links pulmonary hypertension to progressive left AV valve regurgitation (ACC/AHA §4.1.3, ESC §4.3 and textbook ch. 31 give the valve's own anatomy and repair as the causes).
 - **Proposed home:** Atrioventricular septal defect › Background
 - **Re-check:** agrees — That pulmonary hypertension is common in unrepaired complete AVSD is supported. That it "contributes to progressive left AV valve regurgitation" is in no document in the set: the sources attribute left AV valve regurgitation to the valve's own anatomy (cleft or zone of apposition, dysplastic leaflets), and list regurgitation and PVR as separate determinants. (acc-aha-achd-2025 §4.1.3 supportive text 8, PDF p44 (e158); gatzoulis-achd-2018 ch31) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-11 · CMR morphology: defect extent
 
@@ -747,6 +820,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Question for the owner:** Is a dark-blood stack for delineating the primum ASD and inlet VSD your local practice? No SCMR document read names it; their septal-defect protocols use cine stacks.
 - **Proposed home:** Atrioventricular septal defect › Technique
 - **Re-check:** agrees — No SCMR document gives an AVSD protocol or says dark-blood axial and coronal images delineate the primum ASD and inlet VSD. Spin echo for anatomy is general (Fratz), and batch 4 accepted the axial dark-blood stack as a survey, but SCMR's septal-defect protocols define defects on thin cine stacks; the 4-chamber cine is the view that shows both components. Label as local practice or re-base on cine. (fratz-chd-protocols-2013 pp4-5 and pp17-21 (no AVSD protocol); scmr-indications-2020 PDF p4; gatzoulis-achd-2018 ch31 (Cardiac MRI)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) Not local practice: the primum and inlet components are shown on cine, as proposed.
 
 ### B5-avsd-12 · CMR morphology: common AV valve
 
@@ -756,6 +830,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 31, p. 333: imaging should distinguish a common from a divided AV valve orifice and assess dysplasia, regurgitation and stenosis; Silversides CK, Dore A, Poirier N, et al. Canadian Cardiovascular Society 2009 Consensus Conference on the management of adults with congenital heart disease: shunt lesions. Can J Cardiol. 2010;26(3):e70-e79. doi:10.1016/s0828-282x(10)70354-8 — AVSD Part IV: document the AV valves, their connections and any straddling or overriding
 - **Proposed fix:** Optional: say 'common (one orifice) or divided (two orifices, with a cleft left component)' (textbook p. 333).
 - **Proposed home:** Atrioventricular septal defect › Reporting
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-13 · CMR morphology: LVOT narrowing
 
@@ -766,6 +841,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Proposed fix:** Image the LVOT in LV outflow (3-chamber) and coronal LVOT cine planes and report obstruction (ACC/AHA §4.1.3 recs 3 and 7); report AV valve straddling or override separately (CCS 2009 AVSD workup). No source read names sagittal views or a 'left AV valve override' for the goose neck.
 - **Proposed home:** Atrioventricular septal defect › Technique
 - **Re-check:** agrees — No source prescribes sagittal views for the LVOT in AVSD; the textbook describes the gooseneck on left ventriculography and echo, and on CMR the LVOT is normally shown in LVOT (three-chamber and coronal oblique) cines. "Left AV valve override" is not a term the sources use: override and straddling describe the common valve's commitment to each ventricle (balance), which is a separate question from LVOT narrowing. (gatzoulis-achd-2018 ch31 (gooseneck deformity; Fig. 31.7); fratz-chd-protocols-2013 (no AVSD protocol)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-14 · Ventricular function: LV
 
@@ -776,6 +852,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Proposed fix:** LV dilation comes from the ventricular shunt and left AV valve regurgitation; the atrial shunt dilates the right heart. Report LV end-systolic diameter and EF, which decide left AV valve surgery (ACC/AHA rec 4: LVESD ≥40 mm or LVEF <60%; ESC 2020: LVESD ≥45 mm and/or LVEF ≤60%; CCS 2022 rec 2: as mitral regurgitation guidelines).
 - **Proposed home:** Atrioventricular septal defect › Measurement
 - **Re-check:** agrees — An atrial-level shunt loads the right heart, not the left (the page's next line says so). In AVSD the LV dilates from the ventricular-level shunt and from left AV valve regurgitation, which is where the lead's LV thresholds sit (LVESD ≥ 40 mm, LVEF < 60%). Replace "from ASD and VSD" with "from the VSD and left AV valve regurgitation". (acc-aha-achd-2025 §4.1.3 rec 5 and supportive text 4, PDF pp43-44 (e157-158); esc-achd-2020 §4.3 recommendations table, PDF p36 (p. 597)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-15 · Ventricular function: RV
 
@@ -784,6 +861,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **The page says:** 'RV volume and EF: RV dilation from atrial-level shunting'.
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.1.1 Synopsis, PDF p. 35 (e149): left-to-right atrial shunting enlarges the right heart; §4.1.3 rec 5, PDF p. 43 (e157): atrial/ventricular dilatation as a closure criterion; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — AVSD recommendations, PDF p. 36 (p. 597): partial AVSD closure for significant RV volume overload (I)
 - **Proposed home:** Atrioventricular septal defect › Measurement
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-16 · Ventricular function: septation
 
@@ -794,6 +872,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Proposed fix:** Keep it, under anatomy rather than ventricular function: where the bridging leaflets attach sets the level of the communication (textbook ch. 31, p. 326). Add ventricular balance: whether the common AV junction is committed equally to both ventricles or mostly to one (textbook ch. 31; an extreme unbalanced AVSD is managed as a univentricular heart, ESC 2020 p. 623).
 - **Proposed home:** Atrioventricular septal defect › Measurement
 - **Re-check:** agrees — Supported as teaching: where the bridging leaflets attach determines the level of septal communication, so their position is worth describing. It is anatomy, though, and sits oddly under "Ventricular function"; the item that belongs there and is missing is ventricular balance (commitment of the common valve to each ventricle). Wording is vague rather than wrong. (gatzoulis-achd-2018 ch31 (Morphology: partial and complete AVSD)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-17 · AV valve regurgitation: left AV valve and grading
 
@@ -803,6 +882,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.1.3 Synopsis, PDF p. 43 (e157): left AV valve regurgitation is the commonest reason for reoperation; supportive text 4, PDF p. 44 (e158): indications mirror chronic mitral regurgitation guidelines; Garcia J, Geiger J, Christopher A, et al. 4D flow cardiac magnetic resonance postprocessing in congenital heart disease: SCMR FLIICR workgroup recommendations. J Cardiovasc Magn Reson. Published online August 2026:102789. doi:10.1016/j.jocmr.2026.102789 — Valve tracking, p. 13: semi-automated valve tracking improves AV valve regurgitation measurement in CHD; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 31, p. 334: 4D flow for left AV valve regurgitation, whose jets are often eccentric and multiple
 - **Proposed fix:** Optional: grade with the mitral regurgitant-fraction bands on the valve page (ACC/AHA, owner's batch 3 ruling), since ACC/AHA says left AV valve decisions mirror mitral regurgitation, and use valve tracking or LV stroke volume minus aortic forward flow.
 - **Proposed home:** Atrioventricular septal defect › Measurement
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-18 · AV valve regurgitation: right AV valve
 
@@ -813,6 +893,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Proposed fix:** Keep 'assess competence (and stenosis)' (ACC/AHA supportive text 4) and drop 'may have cleft': no source read describes a right AV valve cleft.
 - **Proposed home:** Atrioventricular septal defect › Reporting
 - **Re-check:** agrees — Assessing the right AV valve is supported by the lead. A cleft of the right AV valve is not: every source places the "cleft" (zone of apposition between the bridging leaflets) in the left AV valve and describes the right valve as four-leaflet, with no cleft mentioned. (gatzoulis-achd-2018 ch31 (Cleft, right and left AV valve characteristics); acc-aha-achd-2025 §4.1.3 supportive text 4, PDF p44 (e158)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-19 · Flow assessment
 
@@ -822,6 +903,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Source:** Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Shunt lesions, Table 3: combined pre- and post-tricuspid shunts (AVSD): Qp from total pulmonary venous flow, Qs from SVC + IVC or SVC + DA; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.6 Synopsis, PDF p. 94 (e208): high PVR with bidirectional shunting; Dyverfeldt P, Bissell M, Barker AJ, et al. 4D flow cardiovascular magnetic resonance consensus statement. J Cardiovasc Magn Reson. 2015;17(1):72. doi:10.1186/s12968-015-0174-5 — Table 1, p. 4: shunt flow and direction with pathlines
 - **Proposed fix:** Optional: name the vessels: for an AVSD with atrial and ventricular shunts, Qp from total pulmonary venous flow and Qs from SVC + IVC (Grosse-Wortmann Table 3), as B4-cmr-congenital-4d-flow-11; a partial AVSD behaves as an ASD.
 - **Proposed home:** Atrioventricular septal defect › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-20 · Associated findings: Down syndrome
 
@@ -832,6 +914,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Proposed fix:** Turn it round: about half of AVSDs (most of them complete) occur in Down syndrome, and about a quarter of people with Down syndrome have an AVSD (textbook ch. 31, p. 331); ESC 2020 puts Down syndrome in more than 75% of complete AVSDs.
 - **Proposed home:** Atrioventricular septal defect › Background
 - **Re-check:** agrees — Reversed: about 25% of people with Down syndrome have an AVSD, while roughly half of all AVSDs (textbook), and more than 75% of complete AVSDs (ESC 2020), occur in Down syndrome; the older CCS 2009 paper says 35-60% of AVSD patients. ACC/AHA 2025 gives no figure. "~25% of patients with AVSD" understates the association by half or more. (gatzoulis-achd-2018 ch31 (Genetics and epidemiology); esc-achd-2020 §4.3.1, PDF p35 (p. 596); ccs-achd-shunts-2010, AVSD) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-21 · Associated findings: heterotaxy and other lesions
 
@@ -841,6 +924,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 31, pp. 329 and 331: AVSD is common in heterotaxy; Table 31.1, p. 332: tetralogy of Fallot 9%, hypoplastic left or right ventricle 11% among associated defects; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.3.1, PDF p. 34 (p. 595): AVSD with TOF; unbalanced AVSD with ventricular hypoplasia
 - **Proposed fix:** Optional: say 'a hypoplastic ventricle (unbalanced AVSD)', which may be right or left, and add coarctation, the commonest associated defect in the textbook's Table 31.1.
 - **Proposed home:** Atrioventricular septal defect › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-22 · Surgical repair indications: significant shunting
 
@@ -851,6 +935,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Proposed fix:** Use the lead: close an unrepaired AVSD or residual shunt at Qp:Qs ≥1.5 (not >1.5) and/or significant or progressive chamber dilatation when PVR ≤2 WU (rec 5, class 1), reasonably at PVR >2 to <5 WU (rec 6, 2a), never with Eisenmenger physiology or PVR >10 WU (rec 8, 3: Harm); drop 'virtually all complete AVSD', since in adults an unrepaired complete AVSD is usually Eisenmenger. Other guidelines differ: ESC 2020 closes partial AVSD for RV volume overload (I) and bars repair at PVR ≥5 WU with exercise desaturation (III); CCS 2022 repairs at Qp:Qs ≥1.5 with PAP <50% systemic and/or PVR <1/3, may consider at PVR 1/3-2/3, not above 2/3.
 - **Proposed home:** Atrioventricular septal defect › Management
 - **Re-check:** disagreed — Reviewer: not-lead (management). The lead's line is Qp:Qs ≥ 1.5 (and/or chamber dilatation) with PVR ≤ 2 WU, class 1, for any unrepaired AVSD or residual shunt; "> 1.5" is ESC's way of writing the threshold, judged not-lead in batch 4, and CCS 2022 also uses ≥ 1.5 (with PAP < 50% systemic). Separately, "virtually all complete AVSD" holds for infants but not for adults: an unrepaired complete AVSD in an adult usually has Eisenmenger physiology, where closure is COR 3 Harm (rec 8, also PVR > 10 WU). The page gives no PVR condition at all. (acc-aha-achd-2025 §4.1.3 recs 5 and 8, PDF p43 (e157); esc-achd-2020 §4.3 table, PDF p36 (p. 597); ccs-achd-interventions-2022 Table 4, p. 871) (re-check 2026-11-30.) Resolution: Wrong, and management: "> 1.5" alone would be not-lead (ESC's wording, as B4-flow-4d-05), but "virtually all complete AVSD" contradicts the lead for adults, where an unrepaired complete AVSD usually has Eisenmenger physiology and closure is class 3: Harm (ACC/AHA 2025 rec 8). The fix replaces that claim, so the finding takes its status.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-23 · Surgical repair indications: symptomatic patients
 
@@ -861,6 +946,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Proposed fix:** Replace with the adult symptom-based indications: symptoms from LVOT obstruction (rec 3, class 1) or severe left AV valve regurgitation (rec 4, class 1); 'poor growth' is an infant sign and no source read lists recurrent infections as a repair indication.
 - **Proposed home:** Atrioventricular septal defect › Management
 - **Re-check:** disagreed — Reviewer: unsourced (management). Poor growth and recurrent infections are an infant presentation, and no guideline in the set (all adult) lists them as an indication for repair. The lead's indications are haemodynamic (shunt, chamber dilatation, PVR) or valve- and LVOT-based with symptoms; the superseded CCS 2009 paper mentions recurrent pulmonary infections only as an adult symptom. Needs a paediatric source or rewording for adults. (acc-aha-achd-2025 §4.1.3 recommendations, PDF pp42-43 (e156-157); ccs-achd-shunts-2010, AVSD (Partial/intermediate AVSD)) (re-check 2026-11-30.) Resolution: Unsourced, not management: poor growth and recurrent infections are an infant presentation that no adult guideline lists as a repair indication; on this adult page they would not send anyone to repair, and the adult indications sit beside them.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-24 · Surgical repair indications: earlier repair
 
@@ -870,6 +956,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 31, p. 335: repair before pulmonary vascular disease develops, complete AVSD at about 3 months; pp. 332-333: PVR stays high or rises early in Down syndrome; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.1.3 supportive text 8, PDF p. 44 (e158): most adults with complete AVSD were repaired in childhood
 - **Proposed fix:** Optional: say it concerns timing in infancy (complete AVSD at about 3 months); in an adult the question is PVR, not timing.
 - **Proposed home:** Atrioventricular septal defect › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-25 · Surgical technique
 
@@ -879,6 +966,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 31, p. 335 and Fig. 31.11: close the atrial and ventricular communications with a single, double or modified single patch, suture the left AV valve cleft, and create two competent, non-stenotic AV valves; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.1.3 supportive text 4, PDF p. 44 (e158): valve repair preferred to replacement when possible
 - **Proposed fix:** Optional: write 'patch closure (single, double or modified single patch)' rather than 'primary closure', which reads as direct suture.
 - **Proposed home:** Atrioventricular septal defect › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-26 · Post-repair complications: valve, outflow and conduction
 
@@ -888,6 +976,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.1.3 Synopsis, PDF p. 43 (e157): left AV valve regurgitation the commonest reason for reoperation, LVOT obstruction the second; displaced AV node and His bundle, late complete heart block; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 31, p. 336 and Box 31.1: reoperation for left AV valve regurgitation (5-10%) and LVOT obstruction (2-5%), repair or replacement; complete heart block; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.3.5, PDF p. 36 (p. 597): left AV valve regurgitation the commonest late problem
 - **Proposed fix:** Optional: add residual shunts, right AV valve regurgitation and atrial arrhythmias (Box 31.1; ACC/AHA synopsis).
 - **Proposed home:** Atrioventricular septal defect › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-27 · Post-repair complications: AV valve insufficiency recurrence
 
@@ -898,6 +987,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Proposed fix:** Say 'residual or recurrent AV valve regurgitation (left or right)' (ACC/AHA supportive text 4; textbook Box 31.1) without the degeneration mechanism, which no source read gives.
 - **Proposed home:** Atrioventricular septal defect › Background
 - **Re-check:** agrees — The bullet repeats the first complication on the same list (left AV valve regurgitation may progress), and its explanation, "valve leaflet degeneration", is in no source: the documents attribute recurrent regurgitation to the abnormal valve itself (cleft, dysplastic leaflets) and note older age at repair as a predictor. Merge with the first bullet and drop the mechanism. (Could equally be filed as duplicate.) (acc-aha-achd-2025 §4.1.3 Synopsis and supportive text 4, PDF pp43-44 (e157-158); gatzoulis-achd-2018 ch31 (reoperation)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-28 · Imaging follow-up
 
@@ -908,6 +998,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Proposed fix:** Follow with TTE and ECG at the lead's intervals (ACC/AHA Table 15), using CMR when volumes, AV valve regurgitation or shunt need quantifying for a decision (ESC 2020 p. 596); arrhythmia is followed with ECG and Holter, not imaging.
 - **Proposed home:** Atrioventricular septal defect › Management
 - **Re-check:** agrees — The list of what to watch matches the lead. Two refinements: the lead's routine test is transthoracic echo with an ECG at set intervals (24-36 months in stage A, 12-24 in B, 12 in C and D) and it sets no routine CMR interval for AVSD, and arrhythmia is followed by ECG, not imaging. ESC 2020 and CCS 2022 do not differ on what to follow. (acc-aha-achd-2025 §4.1.3 Synopsis and Table 15, PDF p43 (e157)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-avsd-29 · Front-page row
 
@@ -918,6 +1009,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/avsd/
 - **Proposed fix:** Optional: the page states no version, so 'none' is honest; once rebuilt on ACC/AHA 2025 the label should name it (owner signs off), and the summary could mention the repair indications the page also gives.
 - **Proposed home:** Front page row: Atrioventricular septal defect
 - **Re-check:** agrees — Faithful and accurate to the page: no version is claimed, so "none" is honest, and the summary matches the sections (it does not mention the repair indications the page also gives). (shared/data/resources.ts lines 203-212; docs/congenital/avsd.md) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## Tetralogy of Fallot
 
@@ -932,6 +1024,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/
 - **Proposed fix:** Add a reference box: ACC/AHA 2025 §4.3.5 for PVR criteria, risk factors and CMR intervals, with ESC 2020 §4.10 and CCS 2022 Table 10 under 'Other guidelines differ'; CAR 2024 CV06C for the order of tests; ASE/SCMR/SPR 2014 (Valente) for CMR technique; SCMR 2025 (Kawel-Boehm) for normal values; the textbook ch. 47 for teaching only, restated.
 - **Proposed home:** Tetralogy of Fallot › Background
 - **Re-check:** agrees — Quotation faithful and the history is as stated: the table and thresholds were in the overview page of the initial commit, the page was split out at def86c6 (the pre-repair paragraph first appears there), and it is byte-identical to the generator's TOF example. It names no source; its 150-160 mL/m2 matches the textbook chapter's figure, not the lead. (cardiac repo git history (b0ebcd8, def86c6, 13dec0a); gatzoulis-achd-2018 ch47, Box on reintervention) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tof-02 · Definition: the four components
 
@@ -941,6 +1034,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 47, p. 474: four constant features (subpulmonary infundibular stenosis, VSD, aortic override, RV hypertrophy), unified by anterocephalad deviation of the outlet septum; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.10.1, PDF p. 51 (p. 612): non-restrictive VSD, overriding aorta (<50%), infundibular, valvular, supravalvular and/or branch PA obstruction, and RV hypertrophy
 - **Proposed fix:** Optional: say the obstruction is infundibular in nearly all, often with valvar and branch PA levels, and that the aorta overrides by less than half (ESC 2020); beyond half it is DORV.
 - **Proposed home:** Tetralogy of Fallot › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tof-03 · Pre-repair paragraph
 
@@ -951,6 +1045,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/
 - **Proposed fix:** Say the cyanosis comes from right-to-left shunting across the VSD, its degree set by the RVOT obstruction; 'left-to-right shunting with cyanosis' contradicts itself. Keep 'adequate pulmonary arteries'.
 - **Proposed home:** Tetralogy of Fallot › Background
 - **Re-check:** agrees — Cyanosis in unrepaired tetralogy comes from right-to-left shunting across the VSD; 'left-to-right shunting with cyanosis' is a contradiction. The rest of the paragraph is unremarkable teaching. (gatzoulis-achd-2018 ch47, Early Presentation and Management) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tof-04 · CMR table: RV EDVi normal range
 
@@ -961,6 +1056,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/
 - **Proposed fix:** Give SCMR 2025's sex-specific limits (Table 8: men 49–117, women 47–99 mL/m²) with the contouring convention; 80–110 calls a woman's 100–110 mL/m² normal and every healthy value below 80 abnormal.
 - **Proposed home:** Tetralogy of Fallot › Measurement
 - **Re-check:** agrees — The page's normal range of 80-110 mL/m2 does not match SCMR's reference values: a lower limit of 80 is above the mean for women and would label most normal ventricles small, and no table gives 80-110 (ASE 2014 Table 5 adult means are 75-96). (kawel-boehm-normals-2025, Tables 8 and 9 (adult RV, bSSFP)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tof-05 · CMR table: RV EDVi concern (>160)
 
@@ -971,6 +1067,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/
 - **Proposed fix:** Lead with ACC/AHA 2025: report RVESVi (>80 mL/m²) and the RVEDV:LVEDV ratio (≥2) beside RVEDVi; put RVEDVi ≥160 (ESC 2020 with RVESVi ≥80, confirmed on repeat; CCS 2022 the same, either one) under 'Other guidelines differ'.
 - **Proposed home:** Tetralogy of Fallot › Management
 - **Re-check:** agrees — RVEDVi 160 mL/m2 is the ESC 2020 (≥160) and CCS 2022 (≥160) criterion; ACC/AHA 2025 dropped indexed RVEDV and uses RVESVi >80 mL/m2 and RVEDV ≥2× LVEDV instead. Also a single value above 160 shows dilation, not 'progressive' dilation. (acc-aha-achd-2025 §4.3.5 rec 10 (2a, B-NR) and supportive text 10, PDF pp. 68, 72-73 (e182, e186-187); esc-achd-2020 table p. 614; ccs-achd-interventions-2022 p. 878) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased: follow the guidelines.) The 2026-11-29 lead rule covers CCS too: for adult congenital heart disease ACC/AHA 2025 leads, and CCS 2022 and ESC 2020 go under "Other guidelines differ" (B4-cmr-cardiomyopathy-01).
 
 ### B5-tof-06 · CMR table: RV EF row
 
@@ -981,6 +1078,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/
 - **Proposed fix:** Flag RVEF ≤46%, ACC/AHA's PVR criterion (with moderate or greater PV dysfunction and one other criterion), and use SCMR 2025's lower limits for normal (44% men, 49% women); '<40%' leaves out the lead's 41–46% band.
 - **Proposed home:** Tetralogy of Fallot › Management
 - **Re-check:** agrees — RV EF >45% as normal fits SCMR's lower limits. '<40% = significant dysfunction' is in no guideline as a cut-off for repaired TOF (it appears only as a point in one risk score in ACC/AHA Table 33); the lead's actionable value is RVEF ≤46% (ASE 2014 surveillance uses ≤48%), so the row places concern too late. (acc-aha-achd-2025 §4.3.5 rec 10, PDF p. 68 (e182); kawel-boehm-normals-2025 Tables 8-9; ase-tof-imaging-2014 Table 6 p. 135) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tof-07 · CMR table: pulmonary RF row
 
@@ -991,6 +1089,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/
 - **Proposed fix:** Call RF <20% mild, not normal, keep severe >40% (ACC/AHA Table 27), and add the line that matters in TOF: moderate PR (RF >25%) is the PV dysfunction behind ACC/AHA recs 9–10. Under 'differ': ESC calls RF >30–40% severe; CCS calls RF >25% severe.
 - **Proposed home:** Tetralogy of Fallot › Categories
 - **Re-check:** agrees — Severe PR at RF >40% matches the lead's table (and batch 4's ruling, B4-flow-4d-10). Two cautions: <20% is graded mild, not normal, and the lead's pulmonary valve replacement criteria start at moderate PR (RF >25%), not severe. ESC 2020 calls RF >30-40% severe. (acc-aha-achd-2025 Table 27 (PR severity by CMR), PDF p. 63 (e177); §4.3.5 footnote PDF p. 68 (e182)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tof-08 · CMR table: LV EF row
 
@@ -1001,6 +1100,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/
 - **Proposed fix:** Optional: give SCMR 2025's limits (53% men, 55% women) and put ACC/AHA's LVEF ≤50% (a PVR criterion) in the concern column; LV dysfunction affects up to 20% of adults with TOF (ACC/AHA PDF p. 70).
 - **Proposed home:** Tetralogy of Fallot › Measurement
 - **Re-check:** agrees — LV EF >55% as normal is in line with SCMR's lower limits (51-55%). Note ACC/AHA 2025 counts LVEF ≤50% as a criterion for valve replacement in repaired TOF (rec 10). (kawel-boehm-normals-2025, adult LV tables (LVEF)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tof-09 · CMR table: QRS duration row
 
@@ -1011,6 +1111,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/
 - **Proposed fix:** Drop '<160 ms' as normal: no source gives it, and QRS ≥120 ms already scores in PREVENTION-ACHD (ACC/AHA Table 33). Keep the ≥180 ms risk factor, written as Table 32 has it.
 - **Proposed home:** Tetralogy of Fallot › Management
 - **Re-check:** disagreed — Reviewer: unsourced (management). The concern value is right: the lead lists QRS ≥180 ms as a risk factor for sustained VT and sudden death. The 'Normal <160 ms' column has no source: no document gives 160 ms as normal (a normal QRS is under 120 ms, and repaired TOF usually has right bundle branch block). Verdict is for the unsourced normal column. (acc-aha-achd-2025 Table 32, PDF p. 69 (e183), and supportive text 5, PDF p. 71 (e185)) (re-check 2026-11-30.) Resolution: Unsourced, not management: the ≥ 180 ms risk factor is right (ACC/AHA Table 32); "normal < 160 ms" has no source (a normal QRS is under 120 ms) and the fix drops it, so the finding takes its status. Not management: calling 150 ms normal changes no decision the lead ties to QRS.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tof-10 · Key findings: pulmonary regurgitation
 
@@ -1020,6 +1121,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/
 - **Source:** Valente AM, Cook S, Festa P, et al. Multimodality imaging guidelines for patients with repaired tetralogy of Fallot: a report from the American Society of Echocardiography: developed in collaboration with the Society for Cardiovascular Magnetic Resonance and the Society for Pediatric Radiology. J Am Soc Echocardiogr. 2014;27(2):111-141. doi:10.1016/j.echo.2013.11.009 — CMR assessment, PR, p. 123 (PDF p. 13): ECG-gated free-breathing cine phase contrast perpendicular to the proximal MPA is the reference standard; RF = retrograde/antegrade volume; report the retrograde volume too; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — Synopsis, PDF pp. 68–69 (e182–e183): RVOT dysfunction (PR, PS or both) is the commonest sequela of repair; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.10.4, PDF p. 52 (p. 613): PR is the most frequent reason for considering surgery
 - **Proposed fix:** Optional: name through-plane 2D phase contrast at the proximal MPA as the reference method and 4D flow as the alternative where available (as B4-cmr-congenital-4d-flow-03), and report the regurgitant volume with the RF.
 - **Proposed home:** Tetralogy of Fallot › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tof-11 · Key findings: residual RVOTO gradient
 
@@ -1030,6 +1132,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/
 - **Proposed fix:** As B4-cmr-congenital-4d-flow-16: a Bernoulli gradient from PC peak velocity tends to underestimate; grade RVOT obstruction by echo Doppler (ACC/AHA Table 27) and RV pressure (>2/3 systemic), giving any CMR gradient as a minimum.
 - **Proposed home:** Tetralogy of Fallot › Technique
 - **Re-check:** agrees — Same claim batch 4 ruled wrong and management: a Bernoulli gradient from phase-contrast peak velocity usually underestimates and SCMR does not recommend reporting it routinely. The lead defines significant RVOT obstruction by RV systolic pressure >2/3 systemic, not a CMR gradient. 'Often infundibular' is fair teaching. (grosse-wortmann-chd-reporting-2024, disease-specific reporting (aortic stenosis, function); fratz-chd-protocols-2013 p. 13; docs/audit/batch-4.json B4-cmr-congenital-4d-flow-16) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tof-12 · Key findings: branch PA stenosis
 
@@ -1039,6 +1142,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.3.5 synopsis, PDF p. 69 (e183): many adults have residual RVOT dysfunction and branch PA stenosis; rec 2 (1, B-NR), PDF p. 68: CMR for branch PA size and flow; Valente AM, Cook S, Festa P, et al. Multimodality imaging guidelines for patients with repaired tetralogy of Fallot: a report from the American Society of Echocardiography: developed in collaboration with the Society for Cardiovascular Magnetic Resonance and the Society for Pediatric Radiology. J Am Soc Echocardiogr. 2014;27(2):111-141. doi:10.1016/j.echo.2013.11.009 — p. 123 (PDF p. 13): differential PA flow by cine PC perpendicular to each branch; p. 114 (PDF p. 4): prior shunts point to the ipsilateral branch (Waterston to the RPA, Potts to the LPA); Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.10.2, PDF p. 51 (p. 612): residual obstruction can extend into the branches of the left and right PA
 - **Proposed fix:** Optional: say branch PA stenosis (either side; no source singles out the RPA) and compare branch flows without a split threshold, which the owner kept for Fontan patients only (B4-cmr-congenital-4d-flow-17).
 - **Proposed home:** Tetralogy of Fallot › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tof-13 · Key findings: aortic root
 
@@ -1048,6 +1152,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/
 - **Source:** Valente AM, Cook S, Festa P, et al. Multimodality imaging guidelines for patients with repaired tetralogy of Fallot: a report from the American Society of Echocardiography: developed in collaboration with the Society for Cardiovascular Magnetic Resonance and the Society for Pediatric Radiology. J Am Soc Echocardiogr. 2014;27(2):111-141. doi:10.1016/j.echo.2013.11.009 — CMR aorta, p. 126 (PDF p. 16): monitor the root and ascending aorta; sinuses and STJ on ECG-gated images, double-oblique cross-sections; echo protocol table p. 120 (PDF p. 10): annulus, root and ascending aorta; Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Aortic dimensions: sinuses (cusp-cusp and cusp-commissure), STJ and ascending aorta at the PA, on ECG-gated acquisitions; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.3.5 synopsis, PDF p. 70 (e184): aortic root dilation among the hemodynamic sequelae
 - **Proposed fix:** Optional: measure on ECG-gated images and say which sinus diameter was taken (SCMR 2024).
 - **Proposed home:** Tetralogy of Fallot › Measurement
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tof-14 · PVR timing
 
@@ -1058,6 +1163,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/
 - **Proposed fix:** Replace with ACC/AHA 2025: PVR for symptoms with moderate or greater PV dysfunction (RF >25% or RVSP >2/3 systemic) (1); without symptoms, that plus at least 2 of RVESVi >80, RVEDV ≥2× LVEDV, RVEF ≤46%, LVEF ≤50%, falling exercise capacity (2a). No guideline lets RF >40% or RVEDVi alone qualify; put ESC (RF >30–40% severe; RVESVi ≥80 and/or RVEDVi ≥160) and CCS (RF >25%; RVEDVi ≥160 or RVESVi ≥80) under 'differ'.
 - **Proposed home:** Tetralogy of Fallot › Management
 - **Re-check:** agrees — Contradicts the lead: ACC/AHA 2025 asks for at least moderate PR (RF >25%) plus two of RVESVi >80, RVEDV ≥2× LVEDV, RVEF ≤46%, LVEF ≤50% or falling exercise capacity, and says indexed RVEDV is no longer a criterion. RF >40% alone is an indication in no guideline. Others differ: ESC severe PR (RF >30-40%) with RVEDVi ≥160 or RVESVi ≥80; CCS RF >25% with RVEDVi ≥160 or RVESVi ≥80. The 150 figure matches only the textbook and ASE 2014's surveillance table. (acc-aha-achd-2025 §4.3.5 recs 9-10 and footnote, PDF p. 68 (e182); supportive text 10 pp. 72-73 (e186-187); esc-achd-2020 table p. 614; ccs-achd-interventions-2022 p. 878) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tof-15 · Complications: QRS and VT risk
 
@@ -1068,6 +1174,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/
 - **Proposed fix:** Optional: write ≥180 ms as Table 32 does and list its other factors (moderate or greater LV or RV dysfunction, prior ventriculotomy, late repair, symptomatic NSVT, QRS fragmentation, inducible VT).
 - **Proposed home:** Tetralogy of Fallot › Management
 - **Re-check:** agrees — Matches the lead (the table says ≥180 ms, the text >180 ms). ESC 2020 also lists QRS ≥180 ms. (acc-aha-achd-2025 Table 32, PDF p. 69 (e183); supportive text 5, PDF p. 71 (e185)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tof-16 · Complications: other items
 
@@ -1077,6 +1184,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.3.5 synopsis, PDF p. 70 (e184): LV dysfunction in up to 20% of adults, aortic root dilation, SCD about 1.5 per 1000 patient-years; Table 32 PDF p. 69: the established SCD factors (RV dilation itself is not one); supportive text 7, PDF p. 72: PVR has limited impact on VT/SCD risk; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.10.2, PDF p. 51 (p. 612): progressive aortic dilation and AR, rarely dissection; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 47, Box 47.1, p. 477: complications after repair include aortic regurgitation with or without root dilation, LV dysfunction, RV dysfunction and SCD
 - **Proposed fix:** Optional: say 'aortic root dilation and AR (rarely dissection)' rather than 'aneurysm', and tie SCD risk to the Table 32 factors rather than RV dilation alone.
 - **Proposed home:** Tetralogy of Fallot › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tof-17 · Front-page row
 
@@ -1087,6 +1195,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tof/
 - **Proposed fix:** Optional: 'none' is honest (the page names no source) and the summary matches it; once rebuilt the label should name ACC/AHA 2025 (owner signs off).
 - **Proposed home:** Tetralogy of Fallot › Background
 - **Re-check:** agrees — Row quoted faithfully; the page states no version, and the summary describes what the page holds. (shared/data/resources.ts, id tof; docs/congenital/tof.md) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## Transposition of the great arteries
 
@@ -1101,6 +1210,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tga/
 - **Proposed fix:** Add a reference box: ACC/AHA 2025 §4.4.1.1–4.4.1.2, with ESC 2020 §4.12 and CCS 2022 Table 12 under 'Other guidelines differ'; ASE/SCMR/SCCT 2016 (Cohen) for imaging; SCMR 2024 (Grosse-Wortmann) for reporting; the textbook ch. 51 for teaching, restated.
 - **Proposed home:** Transposition of the great arteries › Background
 - **Re-check:** agrees — Quotation faithful and the history is as stated: the bullets were in the overview page of the initial commit, expanded into this page at def86c6 and unchanged since, so it predates the generator. It names no source and does not track the textbook chapter (ch51) or ASE 2016. (cardiac repo git history (b0ebcd8, def86c6)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tga-02 · D-TGA anatomy and the arterial switch
 
@@ -1110,6 +1220,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tga/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 51, p. 515: the arterial switch transects both great arteries above the sinuses, moves the coronary arteries on buttons to the neoaorta and brings the pulmonary trunk forward; the LV becomes the systemic ventricle; Cohen MS, Eidem BW, Cetta F, et al. Multimodality imaging guidelines of patients with transposition of the great arteries: a report from the American Society of Echocardiography developed in collaboration with the Society for Cardiovascular Magnetic Resonance and the Society of Cardiovascular Computed Tomography. J Am Soc Echocardiogr. 2016;29(7):571-621. doi:10.1016/j.echo.2016.04.002 — Figure 2, p. 574 (PDF p. 4): arterial switch with the LeCompte manoeuvre
 - **Proposed fix:** Optional: add that the coronary arteries are transferred and that the LeCompte manoeuvre brings the pulmonary arteries in front of the aorta.
 - **Proposed home:** Transposition of the great arteries › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tga-03 · After arterial switch: neo-aortic root
 
@@ -1120,6 +1231,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tga/
 - **Proposed fix:** Optional: state ACC/AHA's criteria (severe dilation with progressive regurgitation, growth >3 mm/year, or a planned valve operation; 2b) and put ESC's >55 mm and CCS's ≥55 mm under 'Other guidelines differ'; measure on ECG-gated images (SCMR 2024).
 - **Proposed home:** Transposition of the great arteries › Management
 - **Re-check:** agrees — Correct but vague. The lead: root replacement may be considered (2b) for severe dilation with progressive regurgitation, rapid growth (>3 mm/year) or planned valve surgery, and notes no dissection has been reported at any diameter. Others differ: ESC >55 mm (IIa), CCS ≥55 mm. Strictly it is the native pulmonary root, not artery, that becomes the neo-aortic root. (acc-aha-achd-2025 §4.4.1.2 rec 1 (1, B-NR) and rec 7 (2b, B-NR), supportive text 1 and 7, PDF pp. 81-82 (e195-196); esc-achd-2020 table p. 620; ccs-achd-interventions-2022 pp. 880-886) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tga-04 · After arterial switch: neo-pulmonary position and stenosis
 
@@ -1130,6 +1242,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tga/
 - **Proposed fix:** After the LeCompte manoeuvre the pulmonary trunk lies in front of the aorta with the branches straddling it; say so, and add branch (especially left) PA stenosis beside the anastomotic narrowing.
 - **Proposed home:** Transposition of the great arteries › Background
 - **Re-check:** agrees — After the usual arterial switch with the LeCompte manoeuvre the pulmonary artery lies in front of the aorta, not behind it, with the branches draped either side of the ascending aorta (why branch stenosis is common). 'Narrowing at the anastomotic site' is right (supravalvar suture line). (ase-tga-imaging-2016, surgical overview of the arterial switch and LeCompte manoeuvre (Figure 2) and branch PA text; acc-aha-achd-2025 supportive text 5, PDF p. 82 (e196)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tga-05 · After arterial switch: grading neo-pulmonary stenosis
 
@@ -1140,6 +1253,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tga/
 - **Proposed fix:** As B4-cmr-congenital-4d-flow-16: grade by echo Doppler and RV pressure, report CMR anatomy and branch PA differential flow (SCMR 2024), and give any PC-derived gradient only as a minimum. ESC's >50% narrowing with RVSP >50 mm Hg and CCS's >64 mm Hg go under 'differ'.
 - **Proposed home:** Transposition of the great arteries › Technique
 - **Re-check:** agrees — Same claim batch 4 ruled wrong and management: phase-contrast peak velocity with Bernoulli tends to underestimate. ASE 2016 mentions the method only with a caution. The lead acts on moderate or greater supravalvar or branch PA stenosis with symptoms or RV hypertension, not a CMR gradient; branch PA flow split is the more robust CMR measure. (grosse-wortmann-chd-reporting-2024, disease-specific reporting; fratz-chd-protocols-2013 p. 13; ase-tga-imaging-2016 CMR after Rastelli/Nikaidoh; batch-4.json B4-cmr-congenital-4d-flow-16) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tga-06 · After arterial switch: coronary arteries
 
@@ -1149,6 +1263,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tga/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.1.2 rec 2 (1, C-LD) and rec 3 (2a, B-NR), PDF p. 81 (e195): coronary evaluation for ischaemic symptoms; baseline gated cardiac CT reasonable in asymptomatic adults; supportive text 2, PDF p. 82 (e196): CT is the gold standard and usually the first test, CMR diagnostic in up to 95%; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 51, p. 523 (teaching): selective coronary angiography or coronary CT when coronary disease is suspected
 - **Proposed fix:** Optional: add ACC/AHA's baseline gated CT for asymptomatic adults (2a) and that CMR with stress perfusion is the alternative.
 - **Proposed home:** Transposition of the great arteries › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tga-07 · After arterial switch: ventricular function
 
@@ -1157,6 +1272,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tga/
 - **The page says:** 'LV is now systemic ventricle (normal location); May show functional decline if post-ischemic complications'
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 51, p. 520: over 95% have normal LV function; severe dysfunction is occasional and often tied to coronary abnormalities; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.1.2 supportive text 1, PDF p. 81 (e195): ventricular dysfunction related to coronary complications among the late findings
 - **Proposed home:** Transposition of the great arteries › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tga-08 · Atrial switch: note and physiology
 
@@ -1165,6 +1281,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tga/
 - **The page says:** 'Note: This is older operative approach; fewer cases in modern practice but important for long-term follow-up' and 'Physiology: Intra-atrial baffle redirects inferior/superior vena cava to mitral valve and pulmonary veins to tricuspid valve. Systemic RV: RV remains systemic ventricle; bears pressure load chronically.'
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 51, p. 515: the Mustard and Senning baffles switch flow at atrial level, leaving the RV systemic; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.1.1 synopsis, PDF p. 77 (e191): replaced by the arterial switch over 3 decades ago, but a large adult population remains; the systemic ventricle is morphologically right and the systemic AV valve is tricuspid
 - **Proposed home:** Transposition of the great arteries › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tga-09 · Atrial switch: systemic RV function
 
@@ -1175,6 +1292,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tga/
 - **Proposed fix:** Optional: credit the 40% to ACC/AHA (mildly impaired 40–50%, stated in its ccTGA section) and ESC (EF >40% for TV surgery); put CCS's RVEF ≥45% for TV replacement under 'differ'.
 - **Proposed home:** Transposition of the great arteries › Categories
 - **Re-check:** agrees — The lead gives no EF cut-off for the atrial switch; systemic RV function is an independent predictor of outcome. Under 40% as more than mild dysfunction fits ACC/AHA's own banding in the ccTGA section, ESC (EF ≤40%) and CCS's 'significant systemic RV dysfunction (RVEF <40%)'; CCS uses RVEF ≥45% for tricuspid replacement after atrial switch. RV EDV as a prognostic marker is not stated by the lead. (acc-aha-achd-2025 §4.4.1.1 supportive text 1 and 5, PDF pp. 78-79 (e192-193); §4.4.2 supportive text 5, PDF p. 85 (e199); esc-achd-2020 p. 619; ccs-achd-interventions-2022 pp. 880, 884) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tga-10 · Atrial switch: baffle complications
 
@@ -1185,6 +1303,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tga/
 - **Proposed fix:** Say leaks shunt either way (left to right, volume-loading the ventricles, or right to left/bidirectional with cyanosis and paradoxical emboli), quantify Qp:Qs, and add pulmonary venous pathway obstruction (ACC/AHA recs 9–10).
 - **Proposed home:** Transposition of the great arteries › Background
 - **Re-check:** disagreed — Reviewer: wrong. Baffle leaks most often shunt left-to-right (pulmonary venous to systemic venous atrium) and are often silent; right-to-left or bidirectional flow with cyanosis and paradoxical embolism is the other form. The page gives only right-to-left. SVC and IVC limb stenosis are right, but pulmonary venous pathway obstruction is missing. (acc-aha-achd-2025 §4.4.1.1 synopsis, PDF p. 78 (e192); ase-tga-imaging-2016, postoperative atrial switch) (re-check 2026-11-30.) Resolution: Wrong, and management: baffle leaks most often shunt left to right and are often silent; a page that gives only right-to-left leaves the volume-loading leak unquantified, and the lead and CCS 2022 act on it (closure with a significant shunt, ACC/AHA atrial-switch recs; CCS Qp:Qs ≥ 1.5).
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tga-11 · Atrial switch: tricuspid regurgitation
 
@@ -1194,6 +1313,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tga/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.1.1 synopsis, PDF pp. 77–78 (e191–e192): the systemic tricuspid valve is prone to regurgitation (moderate or severe in a quarter); supportive text 11, PDF p. 80 (e194): TR secondary to systemic RV dilatation and dysfunction; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 51, p. 519 (teaching): mild to moderate TR is common, from septal geometry and the septal chordal attachments
 - **Proposed fix:** Optional: add that TR also follows the altered septal geometry and is a major contributor to heart failure.
 - **Proposed home:** Transposition of the great arteries › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tga-12 · Atrial switch: arrhythmias
 
@@ -1203,6 +1323,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tga/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.1.1 synopsis, PDF p. 78 (e192): atrial arrhythmias in 28.9%, related to the extensive surgical scar and hemodynamic load; progressive loss of sinus rhythm in 24.9%; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 51, pp. 517–518 (teaching): the commonest tachyarrhythmia is incisional intra-atrial reentry (atypical flutter, up to 50%); the commonest bradyarrhythmia is sinus node dysfunction
 - **Proposed fix:** Optional: name intra-atrial reentry around the surgical scars and sinus node dysfunction; stretch is only part of it.
 - **Proposed home:** Transposition of the great arteries › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tga-13 · Atrial switch: monitoring
 
@@ -1212,6 +1333,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tga/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.1.1 rec 1 (1, B-NR), PDF p. 77 (e191): TTE and CMR for ventricular, valve, baffle and pathway function; supportive text 1, PDF p. 78 (e192): CMR routinely, every 3–5 years with normal or mildly impaired RV function and no significant lesions, otherwise every 1–3 years; CT when devices preclude MR
 - **Proposed fix:** Optional: give ACC/AHA's CMR intervals (3–5 years, or 1–3 years with dysfunction or lesions) and CT when a device rules out MR.
 - **Proposed home:** Transposition of the great arteries › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-tga-14 · Front-page row
 
@@ -1222,6 +1344,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/tga/
 - **Proposed fix:** Optional: 'none' is honest and the summary matches the page; once rebuilt the label should name ACC/AHA 2025 (owner signs off).
 - **Proposed home:** Transposition of the great arteries › Background
 - **Re-check:** agrees — Row quoted faithfully; the page states no version and covers d-TGA after arterial and atrial switch, as the summary says. (shared/data/resources.ts, id for congenital/tga; docs/congenital/tga.md) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## Congenitally corrected transposition
 
@@ -1236,6 +1359,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Remove the Fathallah reference (no such paper), correct Presbitero to Br Heart J 1995;74:57–59 and the Paediatric Cardiology editors, and cite ACC/AHA 2025 §4.4.2 (ESC 2020 §4.13 and CCS 2022 Table 13 under 'Other guidelines differ'), SCMR 2024 for reporting and the textbook ch. 53 for teaching, restated.
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — None of the three references exists as cited. Insights Imaging 2020;11:122 is a spinal osteoblastoma paper; the 1995 Presbitero paper on corrected transposition is in Br Heart J 74:57-59 with other co-authors, not Am J Cardiol 76:153-157; the 3rd edition of Paediatric Cardiology (2010) is edited by Anderson, Baker, Penny, Redington, Rigby and Wernovsky, not Macartney. History as stated; the page's content contradicts the textbook chapter (ch53) in many places, so it was not drawn from it. (crossref-cctga-references (audit-sources/crossref-cctga-refs-*.json); cardiac repo git history (7f7bd86, a69b9a6)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-02 · Overview definition
 
@@ -1244,6 +1368,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **The page says:** 'Congenitally corrected transposition (also called L-transposition or L-TGA) is characterized by discordant atrioventricular and discordant ventriculoarterial connections. … the physiology is "corrected" at rest because systemic venous return ultimately reaches the lungs, and pulmonary venous return reaches the systemic circulation—however, the systemic right ventricle is at increased risk for ventricular dysfunction over time.'
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 53, p. 545: AV and VA discordance; also called ventricular inversion or L-transposition; the double discordance keeps the physiological direction of flow; dependence on a systemic RV shortens life; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.2 synopsis, PDF p. 84 (e198): AV and VA discordance with the RV as systemic ventricle, prone to systolic dysfunction
 - **Proposed home:** Congenitally corrected TGA › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-03 · Key features list
 
@@ -1254,6 +1379,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Call the left AV valve the systemic tricuspid valve (the mitral valve is subpulmonary), replace 'subaortic stenosis' with LV outflow (subpulmonary) obstruction, and say the heart is usually left-sided or midline, with dextrocardia in about 20%.
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — Double discordance and the L-loop description are right. Wrong: the systemic AV valve is the tricuspid valve, not a 'systemic mitral valve' (the page lists the same valve twice under two names), and the characteristic outflow lesion is pulmonary (subpulmonary LV outflow) stenosis, not subaortic stenosis. Dextrocardia is present in about 20%, so levocardia is usual, not a defining feature. (gatzoulis-achd-2018 ch53, Definition and Associated Anomalies; acc-aha-achd-2025 §4.4.2 synopsis, PDF p. 84 (e198)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-04 · Segmental anatomy: situs and orientation
 
@@ -1264,6 +1390,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Say situs solitus or (less often) inversus, heterotaxy uncommon (abdominal heterotaxy about 8%), and the heart left-sided or midline with dextrocardia in about 20%.
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — Heterotaxy is not common in ccTGA (about 8% in the textbook; the page's own table says 5-10%). Cardiac position is abnormal in about a fifth (dextrocardia 20%, also mesocardia), so 'normal cardiac position' overstates. Situs solitus as the usual arrangement is right. (gatzoulis-achd-2018 ch53, Definition and Other Associated Lesions; esc-achd-2020 §4.13 p. 621) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-05 · Segmental anatomy: venous drainage
 
@@ -1273,6 +1400,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 53, p. 545: systemic venous blood returns to the right atrium and passes through the mitral valve to the LV; pulmonary venous blood returns to the left atrium (situs solitus); p. 546: left SVC to the coronary sinus in 17%
 - **Proposed fix:** Optional: say 'in situs solitus', and note a left SVC to the coronary sinus in about 17%.
 - **Proposed home:** Congenitally corrected TGA › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-06 · Segmental anatomy: anomalous pulmonary venous return
 
@@ -1283,6 +1411,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Drop 'frequently associated' (no read source gives it); checking all four pulmonary veins stays as part of every segmental CMR.
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — No source lists anomalous pulmonary venous return as a frequent association of ccTGA; neither the textbook's list nor ESC or ACC/AHA mentions it. Checking the pulmonary veins is sound practice, the frequency claim is not supported. (gatzoulis-achd-2018 ch53, Other Associated Lesions; esc-achd-2020 §4.13 p. 621) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-07 · Segmental anatomy: AV connections
 
@@ -1293,6 +1422,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Replace 'Systemic mitral valve regurgitation … (acts as systemic AV valve)' with systemic tricuspid valve regurgitation; the mitral valve is the subpulmonary valve. The connection lines are right.
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — The two connection lines are right (RA-mitral-LV, LA-tricuspid-RV). 'Systemic mitral valve regurgitation ... acts as systemic AV valve' is wrong: the tricuspid valve is the systemic AV valve and the one that leaks; the mitral valve is subpulmonary. The Ebstein-like tricuspid line is right and describes that same valve. (gatzoulis-achd-2018 ch53, Definition and Systemic Atrioventricular Valve; acc-aha-achd-2025 §4.4.2 rec 1, PDF p. 84 (e198)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-08 · Segmental anatomy: ventricles and VSD
 
@@ -1303,6 +1433,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Give the VSD types as perimembranous or conoventricular (with inlet and muscular), not subarterial; drop 'small' for the subpulmonary LV and 'appears as RV/LV on echo' (the ventricles are identified by morphology); drop the restriction line.
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** disagreed — Reviewer: correct. VSD in about 70-80% fits the textbook (70-88%) and ESC (70%); progressive systemic RV dilation and dysfunction is right. Not supported: the subpulmonary LV as 'small' (no source says so), and 'usually perimembranous or subarterial' (the textbook gives perimembranous and conoventricular, then inlet). Borderline call: the unsupported descriptors are teaching colour, the numbers hold. (gatzoulis-achd-2018 ch53, Ventricular Septal Defect; esc-achd-2020 p. 621; acc-aha-achd-2025 §4.4.2 synopsis, PDF p. 84 (e198)) (re-check 2026-11-30.) Resolution: Unsourced, not management: the VSD frequency and the systemic RV's dilation are right (textbook ch. 53; ESC 2020), but no source calls the subpulmonary LV small or lists the VSD as subarterial (the textbook gives perimembranous and conoventricular, then inlet); the fix drops both, so the finding takes their status.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-09 · Segmental anatomy: VA connections
 
@@ -1311,6 +1442,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **The page says:** 'Morphologic left ventricle (subpulmonary) → pulmonary artery (posteriorly positioned, arises from right-sided ventricle)'; 'Morphologic right ventricle (systemic) → aorta (anteriorly positioned, arises from left-sided ventricle)'; 'Great arteries typically anterior–posterior relationship or side-by-side'
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 53, p. 545: the aorta is typically anterior and leftward; p. 549: great vessels side by side on the chest radiograph; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.13.1, PDF pp. 59–60 (pp. 620–621): aorta anterior from the RV (usually on the left), PA posterior from the LV (usually on the right); usual or mirror-image atrial arrangement; dextrocardia common (20%); associated lesions in 80–90%: VSD 70%, PS 40%, dysplastic systemic TV
 - **Proposed home:** Congenitally corrected TGA › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-10 · Coronary arteries
 
@@ -1321,6 +1453,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Both facing sinuses are posterior: drop '(anterior)' here and in the key teaching points; replace 'ostia may be higher' (no source read) with the single-coronary variant.
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — Which artery comes from which facing sinus is right (right coronary from the left-facing sinus, left from the right-facing sinus, the pattern following the ventricles). The labels '(anterior)' and '(posterior)' are wrong: both arise from the posterior, facing sinuses. A single coronary artery is the variant worth naming. (gatzoulis-achd-2018 ch53, Coronary Arteries) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-11 · Aorta
 
@@ -1331,6 +1464,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Make it anterior and to the left of the PA (the page's own VA section says anterior).
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — The aorta in ccTGA is anterior and to the left of the pulmonary artery, not posterior; the page contradicts its own ventriculoarterial section ('aorta, anteriorly positioned'). Origin from the left-sided morphologic RV is right. Aortic regurgitation 'related to VSD anatomy or endocarditis risk' has no source. (gatzoulis-achd-2018 ch53, Definition and Echocardiography) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-12 · Pulmonary arteries
 
@@ -1341,6 +1475,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Reduced pulmonary flow comes from LV outflow (subpulmonary) obstruction; subaortic obstruction would reduce systemic flow. Drop 'usually normally sized' unless sourced.
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — In ccTGA the left ventricular outflow tract is subpulmonary. Reduced pulmonary flow comes from pulmonary or subpulmonary (LVOT) stenosis, not 'subaortic stenosis'; the page equates the two. Pulmonary atresia occurs in a minority, so 'usually patent and normally sized' needs that caveat. (gatzoulis-achd-2018 ch53, Pulmonary Stenosis; acc-aha-achd-2025 §4.4.2 rec 8, PDF p. 84 (e198)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-13 · Associated lesions table: VSD, left AV valve regurgitation and heterotaxy rows
 
@@ -1350,6 +1485,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 53, p. 545: VSD 70–88%; p. 546: abdominal heterotaxy 8%; p. 548: systemic AV valve regurgitation in 28–67% of adults, in a vicious circle with SRV dilation and dysfunction; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.13.1, PDF pp. 59–60 (pp. 620–621): aorta anterior from the RV (usually on the left), PA posterior from the LV (usually on the right); usual or mirror-image atrial arrangement; dextrocardia common (20%); associated lesions in 80–90%: VSD 70%, PS 40%, dysplastic systemic TV
 - **Proposed fix:** Optional: name the left AV valve as the systemic tricuspid valve in this row too.
 - **Proposed home:** Congenitally corrected TGA › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-14 · Associated lesions table: pulmonary stenosis row
 
@@ -1360,6 +1496,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Give 40–70% (ESC 40%, the chapter 50–70%) and say PS loads the subpulmonary LV and tends to protect the systemic RV and tricuspid valve.
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — Both parts are wrong: the frequency is 40% (ESC) to 50-70% (textbook), not 25-30%, and pulmonary stenosis loads the subpulmonary LV, not the systemic RV; it is associated with less tricuspid regurgitation and RV dysfunction, not more. (gatzoulis-achd-2018 ch53, Pulmonary Stenosis; esc-achd-2020 §4.13 p. 621) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-15 · Associated lesions table: subaortic stenosis row
 
@@ -1370,6 +1507,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Replace with LV outflow (subpulmonary) obstruction, merged with the PS row; in ccTGA the LVOT leads to the PA, so 'subaortic stenosis' and 'LVOT obstruction' are not the same lesion.
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — No source gives subaortic stenosis as a 10-20% association. The page calls it 'LVOT obstruction', but in ccTGA the LVOT is the subpulmonary outflow, already covered by the pulmonary stenosis row; subaortic obstruction would be of the RV outflow. The row conflates the two. (gatzoulis-achd-2018 ch53, Associated Anomalies; acc-aha-achd-2025 §4.4.2 synopsis and rec 8, PDF pp. 84-85 (e198-199)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-16 · Associated lesions table: tricuspid abnormality row
 
@@ -1380,6 +1518,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Give 29–70% and merge with the 'left AV valve regurgitation' row: in ccTGA that valve is the tricuspid valve, so the table counts one valve twice.
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — The tricuspid valve is abnormal in 29-70%, not 10-30%, and it is the systemic (left-sided) AV valve, so this row and the table's 'Left AV valve regurgitation 40-50%' row describe the same valve (textbook: systemic AV valve regurgitation in 28-67% of adults). (gatzoulis-achd-2018 ch53, Systemic Atrioventricular Valve; esc-achd-2020 p. 621) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-17 · Associated lesions table: conduction row
 
@@ -1390,6 +1529,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Give AV block as about half of one adult series (complete in 22%) with about 2% a year becoming complete; drop 80% and the garbled heterotaxy clause.
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — Heart block is common and pacing often needed, but 50-80% matches no source (complete block about 8% of children, 2% a year after; any AV block about half in one ECG series; pacemakers in 14-47% of adult cohorts). The clause 'CNS heterotaxy may have situs inversus totalis with right-sided IVC/SVC' is meaningless and has no source. (gatzoulis-achd-2018 ch53, Heart Block and Electrocardiogram; acc-aha-achd-2025 §4.4.2 supportive text 3, PDF p. 85 (e199)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-18 · CMR pearls: recognising the inversion
 
@@ -1400,6 +1540,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Identify the atria by appendage morphology (with the IVC and hepatic veins and bronchial anatomy as supporting clues), not by which atrium receives the venae cavae; the ventricle and L-loop lines are right.
 - **Proposed home:** Congenitally corrected TGA › Technique
 - **Re-check:** agrees — Sound as far as it goes: ventricles are identified by trabeculation, the moderator band and AV valve attachments, and in situs solitus the morphologic RV is left-sided. Atrial morphology is properly defined by the appendages; venous return (the IVC especially) is a guide, not the definition. 'L-loop' holds for situs solitus; {I,D,D} is the mirror form. (grosse-wortmann-chd-reporting-2024, sequential segmental description (atrial appendage morphology, Table 5); gatzoulis-achd-2018 ch53, Echocardiography) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-19 · CMR pearls: chamber size and function
 
@@ -1410,6 +1551,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Call the left AV valve the systemic tricuspid valve and drop 'usually small' (no source read); keep measuring systemic RV volumes and EF.
 - **Proposed home:** Congenitally corrected TGA › Technique
 - **Re-check:** agrees — Measuring systemic RV volumes and EF is the lead's recommendation. Wrong: the regurgitation to quantify is of the systemic tricuspid valve, not a 'systemic mitral' valve; and no source says the subpulmonary LV is 'usually small'. (acc-aha-achd-2025 §4.4.2 rec 2 (2a, B-NR), PDF p. 84 (e198); fogel-chd-cmr-2022 systemic RV summary, p. 45) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-20 · CMR pearls: VSD localisation
 
@@ -1418,6 +1560,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **The page says:** 'Careful cine imaging in multiple planes to define VSD type'; 'Position relative to great arteries (important for operative planning)'
 - **Source:** Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Shunt lesions, VSD: number and location, relationship to the semilunar valves, size (longest and shortest diameters)
 - **Proposed home:** Congenitally corrected TGA › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-21 · CMR pearls: flow imaging
 
@@ -1428,6 +1571,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Quantify systemic tricuspid regurgitation as systemic RV stroke volume minus aortic forward flow; take the VSD's Qp from the branch PAs or pulmonary veins (as B4-cmr-congenital-4d-flow-11); grade the LV outflow (subpulmonary) obstruction by echo Doppler, a PC gradient being a minimum (as B4-cmr-congenital-4d-flow-16).
 - **Proposed home:** Congenitally corrected TGA › Technique
 - **Re-check:** agrees — Shunt and branch PA flows are reasonable. Wrong: the systemic AV valve is the tricuspid, not the mitral; the common outflow obstruction is subpulmonary (LVOT), not subaortic; and a gradient from phase-contrast velocity underestimates (batch 4 ruling). A VSD shunt here is between the ventricles, not 'systemic-to-pulmonary' in the collateral sense. (acc-aha-achd-2025 §4.4.2 rec 2 and supportive text 2, PDF pp. 84-85 (e198-199); grosse-wortmann-chd-reporting-2024 disease-specific reporting; batch-4.json B4-cmr-congenital-4d-flow-16) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-22 · CMR pearls: LGE
 
@@ -1438,6 +1582,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Keep 'assess the systemic RV for LGE'; say its link with dysfunction is unsettled (the arrhythmia association is reported for the atrial-switch systemic RV).
 - **Proposed home:** Congenitally corrected TGA › Technique
 - **Re-check:** agrees — Supported by the SCMR paediatric CHD guideline: LGE in the systemic RV is associated with lower RVEF and arrhythmia. The textbook is more guarded (the link with RV dysfunction 'remains controversial'), so 'associated with' is safer than 'correlates with'. (fogel-chd-cmr-2022, systemic RV section, p. 45; gatzoulis-achd-2018 ch53, Myocardial Ischemia and Scar) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-23 · CMR pearls: associated anomalies
 
@@ -1446,6 +1591,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **The page says:** 'Pulmonary and systemic venous return anatomy'; 'Coronary artery origins and course (may require dedicated coronary CMR protocol)'; 'Situs and other congenital associations'
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.2 rec 2 and supportive text 2, PDF pp. 84–85: CMR for associated lesions and the relation of the LVOT or conduit to the coronary arteries; Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Sequential segmental description; Table 5 heterotaxy by level
 - **Proposed home:** Congenitally corrected TGA › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-24 · Clinical staging: uncorrected ccTGA
 
@@ -1456,6 +1602,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** The circulation is in series, so mixing is not the issue: cyanosis comes from a VSD with LV outflow (pulmonary) obstruction, and a large unobstructed VSD causes overcirculation and heart failure. Restate the ages from the chapter (by 45 years, a third of isolated and half of complex cases).
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — The cyanosis line treats ccTGA like d-TGA: the circulation is in series, so no mixing is needed and isolated ccTGA is acyanotic; cyanosis comes from a VSD with pulmonary (LVOT) obstruction. The timing is also early: patients without associated defects may have no symptoms until 40-50 years; by 45 years RV dysfunction is 32% (isolated) to 56% (complex). Arrhythmia and heart failure as complications are right. (gatzoulis-achd-2018 ch53, Definition, Presentation in Childhood, Unoperated Patient) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-25 · Clinical staging: post-surgical
 
@@ -1466,6 +1613,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** 'Atrial switch + arterial switch' is the double switch, not a separate historical repair; replace 'RV outflow tract procedures' with LV-to-PA outflow relief or conduit, and add conventional repair and the atrial switch–Rastelli.
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — The double switch is the atrial switch plus arterial switch; the page lists them as two operations and calls the second 'historical', when it is the current anatomic repair (with atrial switch plus Rastelli when there is pulmonary stenosis). The list omits systemic tricuspid valve replacement, the main operation in adults (ACC/AHA class 1), and LV-to-PA conduits. (gatzoulis-achd-2018 ch53, Anatomic Repair and Conventional Repairs; acc-aha-achd-2025 §4.4.2 synopsis and recs 4-5, PDF p. 84 (e198)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-26 · Associated findings: cardiac
 
@@ -1475,6 +1623,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 53, pp. 545–546: the AV node lies anteriorly; p. 548: complete AV block about 2% a year, arrhythmias commoner with age and complex anatomy; p. 549: AV block of any degree in about half of one adult series (complete 22%), pre-excitation 2% with an Ebstein-like valve; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.13.3, PDF p. 60 (p. 621): WPW in 2–4%; §3.4.6, PDF p. 24 (p. 585): endocarditis risk in ACHD is higher than in the general population, varying by lesion
 - **Proposed fix:** Optional: say AV block of any degree in about half of one adult series, complete in about a fifth, accruing about 2% a year.
 - **Proposed home:** Congenitally corrected TGA › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-27 · Associated findings: extracardiac
 
@@ -1485,6 +1634,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Dextrocardia is common (about 20%), not rare; drop the Down syndrome association (no source read gives it).
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — Dextrocardia is not rare in ccTGA (about 20%; ESC calls it common), and no source links ccTGA to Down syndrome; the textbook says chromosomal anomalies are rare. Assessing for heterotaxy is reasonable (association in about 8%). (gatzoulis-achd-2018 ch53, Definition and Genetics; esc-achd-2020 p. 621) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-28 · Prognosis: natural history
 
@@ -1495,6 +1645,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Drop the growth and duct-closure claim; restate the timing with the chapter's or ESC's figures.
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — Cyanosis in ccTGA reflects a VSD with pulmonary stenosis; nothing supports it improving 'with growth or spontaneous closure of PDA' (duct closure would lower pulmonary flow). Children who present are often cyanotic (47-54%), but that is not the natural state of the lesion. RV dysfunction in the third to fourth decade is early for isolated ccTGA (symptoms at 40-50; 32-56% dysfunction by 45). The last line, on survival and associated lesions, is right. (gatzoulis-achd-2018 ch53, Presentation in Childhood and Unoperated Patient) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-29 · Management considerations 1–2
 
@@ -1505,6 +1656,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Drop the septostomy (ccTGA has no mixing problem; cyanosis is treated by shunt or repair) and do not call a large VSD 'uncomplicated'.
 - **Proposed home:** Congenitally corrected TGA › Management
 - **Re-check:** agrees — Balloon atrial septostomy for 'inadequate mixing' is d-TGA management; ccTGA has a series circulation and no source gives septostomy a role (a cyanosed child gets a systemic-to-pulmonary shunt or repair). 'Uncomplicated ccTGA with large VSD' contradicts itself: a large VSD causes overcirculation and heart failure. Serial follow-up of RV size and function is right. (gatzoulis-achd-2018 ch53, Presentation and Management in Childhood) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-30 · Management: progressive RV dysfunction and valve regurgitation
 
@@ -1515,6 +1667,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Lead with ACC/AHA 2025: systemic tricuspid valve replacement for severe systemic TR while RVEF is still 40–50% or better (1 with symptoms, 2a without); GDMT may be reasonable (2b); physiological pacing; advanced heart failure referral. Say the double switch is rarely an option in adults. Under 'differ': ESC (EF >40% I/IIa, ≤40% IIb; no routine HF drugs) and CCS (caution below RVEF 40%).
 - **Proposed home:** Congenitally corrected TGA › Management
 - **Re-check:** agrees — Wrong by omission and emphasis: for severe systemic tricuspid regurgitation the lead recommends valve replacement while RV function is normal or mildly impaired (EF 40-50%; class 1 if symptomatic, 2a if not), which the page never mentions. Medical therapy is only 2b, and trials of RAAS inhibitors and beta blockers in systemic RVs found no benefit. Anatomic repair in adults is for selected patients only (textbook: almost never done in adults). Transplant referral is right. Others: ESC uses EF >40% (≤40% IIb); CCS cautions when RVEF <40%. Judgement call between wrong and incomplete. (acc-aha-achd-2025 §4.4.2 recs 4, 5 and 7 and supportive text 5 and 7, PDF pp. 84-85 (e198-199); §4.4.1.1 supportive text 15, PDF p. 80 (e194); esc-achd-2020 table p. 621; ccs-achd-interventions-2022 pp. 884-886) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-31 · Management: endocarditis prophylaxis
 
@@ -1525,6 +1678,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Limit it to high-risk patients (prosthetic valve or ring, previous endocarditis, cyanosis, prosthetic material within 6 months or next to a residual shunt or leak), as ESC 2020 §3.4.6; a VSD or abnormal valve alone does not qualify. ACC/AHA defers to the endocarditis guidelines (AHA 2021 statement, not read).
 - **Proposed home:** Congenitally corrected TGA › Management
 - **Re-check:** agrees — Prophylaxis is not recommended for a VSD or valve abnormality as such. ACC/AHA (2a) and ESC limit it to high-risk groups: prosthetic valves or prosthetic valve-repair material, previous endocarditis, unrepaired cyanotic disease, and repairs with prosthetic material for 6 months or with a residual defect beside it. ACC/AHA 2025 has no separate rule. (acc-aha-vhd-2020 §2.4.2 IE Prophylaxis rec 1 (2a, C-LD); esc-achd-2020 §3.4.6 p. 585) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-32 · Key teaching points
 
@@ -1535,6 +1689,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Drop '(anterior)', replace 'subaortic stenosis' with LV outflow (pulmonary) obstruction, and replace 'Heterotaxy is frequent' with 'dextrocardia in about 20%; heterotaxy uncommon'.
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — Repeats three errors from the body: the right coronary's sinus is posterior (facing), not anterior; the outflow lesion to stress is pulmonary/subpulmonary stenosis, not subaortic stenosis; heterotaxy is not frequent (about 8%). The first and third points (double discordance, late systemic RV failure) are right. (gatzoulis-achd-2018 ch53, Coronary Arteries, Associated Anomalies, Other Associated Lesions) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-cctga-33 · Front-page row
 
@@ -1545,6 +1700,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/cctga/
 - **Proposed fix:** Optional: 'none' is honest and the summary matches the page; it describes content that is largely wrong until rebuilt, and once rebuilt the label should name ACC/AHA 2025 (owner signs off).
 - **Proposed home:** Congenitally corrected TGA › Background
 - **Re-check:** agrees — Row quoted faithfully and it describes the page; no version is claimed. The row is accurate even though much of the page it points to is not. (shared/data/resources.ts, id for congenital/cctga; docs/congenital/cctga.md) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## Double outlet right ventricle
 
@@ -1559,6 +1715,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** Add a reference box: ACC/AHA 2025 §4.4.4 with the sections it points to (§4.3.5 TOF, §4.3.7 conduits, §4.4.1.2–4.4.1.3 arterial switch and Rastelli, §4.4.5 Fontan) and the AHA 2019 Fontan statement; SCMR 2024 (tetralogy-type DORV reporting); the textbook ch. 54 for teaching, restated rather than paraphrased. ESC 2020 and CCS 2022 have no DORV section.
 - **Proposed home:** Double-outlet right ventricle › Background
 - **Re-check:** agrees — Quotation faithful and the history is as stated. The rewrite at c155431 follows the textbook chapter closely (VSD-type frequencies, coarctation up to 50%, trisomy 13/18 and 22q11, 5-50% reoperation, 'routability', the complications box and the pregnancy paragraph), so it reads as generator output from ch54. The numeric thresholds are not in the chapter: they repeat the generator's TOF example, and the follow-up intervals match no source. (cardiac repo git history (7f7bd86, 13dec0a, c155431); gatzoulis-achd-2018 ch54) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-02 · Definition
 
@@ -1567,6 +1724,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **The page says:** 'Key anatomy/defining feature: Both great arteries arise entirely or predominantly (>50% each) from the morphologic RV, with physiology spanning VSD → TOF → TGA → single ventricle depending on VSD location and associated lesions.'
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 54, p. 553: the congenital surgery nomenclature consensus definition (both great vessels entirely or predominantly from the RV), read as the 50% rule; physiology ranges from tetralogy to transposition to single ventricle; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.4 Double-Outlet Right Ventricle, PDF p. 86 (e200): synopsis only, no recommendations; manage an adult with repaired DORV by the recommendations for lesions of similar anatomy and repair (e.g. TOF with RV-to-PA conduit, d-TGA with arterial switch); Table 41 repairs by DORV type; Franklin RCG, Béland MJ, Colan SD, et al. Nomenclature for congenital and paediatric cardiac disease: the International Paediatric and Congenital Cardiac Code (IPCCC) and the Eleventh Iteration of the International Classification of Diseases (ICD-11). Cardiol Young. 2017;27(10):1872-1938. doi:10.1017/S1047951117002244 — DORV in the ICD-11/IPCCC hierarchy, PDF pp. 17–18 (pp. 1888–1889)
 - **Proposed home:** Double-outlet right ventricle › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-03 · Classification table by VSD location
 
@@ -1576,6 +1734,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 54, Table 54.1, p. 554 (VSD location, associated lesions, physiology, intervention); p. 554: subaortic about 50%, subpulmonary about 30%, doubly committed perhaps 5%; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.4 Table 41, PDF p. 86 (e200): VSD type → LV-to-aorta baffle; TOF type → baffle with RVOT reconstruction or RV-to-PA conduit; d-TGA type → arterial switch with VSD closure, Rastelli-type repair or aortic translocation; single-ventricle type → Fontan
 - **Proposed fix:** Optional: when rebuilt, restate rather than copy Table 54.1's layout (its columns and the 'Physiology (like)' heading are the book's), and cite ACC/AHA Table 41 for the repairs.
 - **Proposed home:** Double-outlet right ventricle › Categories
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-04 · Great artery relationships and fibrous continuity
 
@@ -1586,6 +1745,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** Keep the relationships; say that loss of semilunar–AV valve continuity is present only in some hearts and is a supporting sign, not a defining one (ACC/AHA: 'occasionally').
 - **Proposed home:** Double-outlet right ventricle › Background
 - **Re-check:** agrees — The great artery relationships match the chapter. On fibrous continuity the page is firmer than its sources: the textbook says 'some suggest' it as an extra criterion and the lead says discontinuity is occasional, so it should read as a helpful, not defining, feature. (gatzoulis-achd-2018 ch54, Definition and Great Artery Relationships; acc-aha-achd-2025 §4.4.4 synopsis, PDF p. 86 (e200)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-05 · Associations
 
@@ -1594,6 +1754,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **The page says:** 'Associations: Coarctation/arch hypoplasia (especially with subpulmonary VSD, up to 50%), AV valve straddling, ventricular hypoplasia, right atrial isomerism, 22q11 deletion, trisomy 13/18.'
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 54, p. 553: arch obstruction at the transposition end, right atrial isomerism, trisomy 13 and 18 and 22q11 deletion; p. 554: coarctation or arch hypoplasia in up to 50% of neonates with a subpulmonary VSD; p. 555: AV valve straddling and ventricular hypoplasia; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.4 Double-Outlet Right Ventricle, PDF p. 86 (e200): synopsis only, no recommendations; manage an adult with repaired DORV by the recommendations for lesions of similar anatomy and repair (e.g. TOF with RV-to-PA conduit, d-TGA with arterial switch); Table 41 repairs by DORV type
 - **Proposed home:** Double-outlet right ventricle › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-06 · Approach: tailor CMR to the repair
 
@@ -1603,6 +1764,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.4 Double-Outlet Right Ventricle, PDF p. 86 (e200): synopsis only, no recommendations; manage an adult with repaired DORV by the recommendations for lesions of similar anatomy and repair (e.g. TOF with RV-to-PA conduit, d-TGA with arterial switch); Table 41 repairs by DORV type; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 54, p. 553: DORV spans almost the whole range of cardiac physiology; Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Disease-specific reporting: tetralogy-type DORV reported with repaired TOF
 - **Proposed fix:** Optional: reword the tip's first sentence, which is close to the chapter's own words (p. 553).
 - **Proposed home:** Double-outlet right ventricle › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-07 · Measurement rows without cut-offs
 
@@ -1612,6 +1774,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Source:** Valente AM, Cook S, Festa P, et al. Multimodality imaging guidelines for patients with repaired tetralogy of Fallot: a report from the American Society of Echocardiography: developed in collaboration with the Society for Cardiovascular Magnetic Resonance and the Society for Pediatric Radiology. J Am Soc Echocardiogr. 2014;27(2):111-141. doi:10.1016/j.echo.2013.11.009 — CMR, p. 124 (PDF p. 14): ECG-gated cine SSFP short-axis stack is the standard for LV and RV volumes; Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Repaired TOF and TGA after arterial switch: RV and LV volumes, branch PA differential flow, neo-aortic root dimensions and regurgitant fraction; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 54, p. 558: neoaortic valve regurgitation is commoner after the arterial switch for DORV than for plain transposition
 - **Proposed fix:** Optional: a split threshold applies to Fontan patients only (B4-cmr-congenital-4d-flow-17); 'tunnel-related obstruction' loads rather than dilates the RV.
 - **Proposed home:** Double-outlet right ventricle › Measurement
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-08 · Measurement table: RV EF
 
@@ -1622,6 +1785,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** For TOF-type and conduit repairs use ACC/AHA's RVEF ≤46% (a PVR criterion, with one other) and SCMR 2025's lower limits for normal (44% men, 49% women); '<40–45%' misses part of the lead's band.
 - **Proposed home:** Double-outlet right ventricle › Management
 - **Re-check:** agrees — No guideline gives '<40-45%' as significant RV dysfunction for repaired DORV; the lead has no DORV recommendations and sends the reader to the matching lesion, where for TOF-type repairs the criterion is RVEF ≤46%. The row comes from the generator's TOF example. (acc-aha-achd-2025 §4.3.5 rec 10, PDF p. 68 (e182); §4.4.4 PDF p. 86 (e200)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-09 · Measurement table: pulmonary RF
 
@@ -1632,6 +1796,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** Keep the grades (moderate 20–40%, severe >40%; ACC/AHA Table 27) but drop 'severe = threshold for reintervention': in TOF-type repairs moderate PR (RF >25%) qualifies with symptoms or 2 criteria, and with a conduit moderate regurgitation qualifies with symptoms (ACC/AHA §4.3.5 recs 9–10, §4.3.7 recs 6–8).
 - **Proposed home:** Double-outlet right ventricle › Management
 - **Re-check:** agrees — The grades fit the lead's table (moderate 20-40%, severe >40%), but '>40% severe, threshold for reintervention' is wrong: the lead's pulmonary valve replacement criteria start at moderate PR (RF >25%) with symptoms or two further criteria, and no guideline makes RF >40% alone the trigger. ESC differs: severe PR is RF >30-40%. (acc-aha-achd-2025 Table 27, PDF p. 63 (e177); §4.3.5 footnote and recs 9-10, PDF p. 68 (e182); esc-achd-2020 p. 614) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-10 · Gradients measured by PC velocity (table and key findings)
 
@@ -1642,6 +1807,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** As B4-cmr-congenital-4d-flow-16: grade the tunnel, RVOT, supravalvar and conduit obstruction by echo Doppler and RV pressure, and give any PC-derived gradient only as a minimum; keep PC for flow and regurgitation.
 - **Proposed home:** Double-outlet right ventricle › Technique
 - **Re-check:** agrees — Four places make phase-contrast peak velocity the measure of tunnel, RVOT, supravalvar and conduit obstruction. Batch 4 ruled the same claim wrong and management: PC peak velocity usually underestimates, and long conduits and tunnels defeat the Bernoulli estimate (ASE 2016). Anatomy on cine/3D, branch flow split and RV pressure from echo should carry the assessment, with any PC velocity given as a minimum. (grosse-wortmann-chd-reporting-2024, disease-specific reporting; fratz-chd-protocols-2013 p. 13; ase-tga-imaging-2016 CMR after Rastelli/Nikaidoh; batch-4.json B4-cmr-congenital-4d-flow-16) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-11 · Measurement table: RVOT/conduit velocity cut-off
 
@@ -1652,6 +1818,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** Optional: name the grades (moderate 3–4 m/s, severe >4 m/s, by echo Doppler; ACC/AHA Table 27) instead of 'significant'.
 - **Proposed home:** Double-outlet right ventricle › Categories
 - **Re-check:** agrees — The numbers match the lead's severity table (moderate 3-4 m/s, severe >4 m/s; CCS the same; ESC moderate >3 m/s). They are Doppler values, though: read against a phase-contrast velocity they will under-call stenosis (see dorv-10). (acc-aha-achd-2025 Table 27, PDF p. 63 (e177); ccs-achd-interventions-2022 RVOT obstruction grading; esc-achd-2020 p. 614 footnote) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-12 · Tunnel obstruction risk (table row and warning box)
 
@@ -1660,6 +1827,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **The page says:** Table: 'Progressive obstruction common (5–50% reop rate)'. Warning box: 'Complex intraventricular tunnels carry the highest risk of progressive subaortic obstruction (up to 50% reintervention in subpulmonary VSD tunneled to aorta). Serial measurement of tunnel gradient is essential.'
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 54, p. 558: complex tunnels carry a substantial risk of subaortic stenosis; reoperation risk roughly 5–50% by anatomy, highest after tunnel repair of DORV with subpulmonary VSD; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.4 Double-Outlet Right Ventricle, PDF p. 86 (e200): synopsis only, no recommendations; manage an adult with repaired DORV by the recommendations for lesions of similar anatomy and repair (e.g. TOF with RV-to-PA conduit, d-TGA with arterial switch); Table 41 repairs by DORV type
 - **Proposed home:** Double-outlet right ventricle › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-13 · Measurement table: QRS
 
@@ -1670,6 +1838,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** Optional: write ≥180 ms, as ACC/AHA Table 32 does.
 - **Proposed home:** Double-outlet right ventricle › Management
 - **Re-check:** agrees — Matches the lead's TOF risk factor (≥180 ms), which the lead applies to TOF-type DORV by analogy; the chapter says QRS prolongation may suggest higher risk in tetralogy-like repairs. (acc-aha-achd-2025 Table 32, PDF p. 69 (e183); gatzoulis-achd-2018 ch54, Arrhythmias and Sudden Cardiac Death) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-14 · Key findings: intraventricular tunnel repair
 
@@ -1679,6 +1848,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.4, PDF p. 86 (e200): look routinely for patch leaks along the VSD repair; LVOT (baffle) obstruction handled like other LVOT obstruction; Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Table 3 (VSD): Qp from pulmonary venous flow, RPA + LPA, or LV stroke volume; Qs from the ascending aorta or caval flows
 - **Proposed fix:** Optional: name the Qp:Qs vessels for a VSD-level shunt (SCMR 2024 Table 3; as B4-cmr-congenital-4d-flow-11).
 - **Proposed home:** Double-outlet right ventricle › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-15 · TOF-type repair: PVR thresholds (key findings and indications table)
 
@@ -1689,6 +1859,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** Use ACC/AHA's TOF criteria (as B5-tof-14): PVR for symptoms with moderate or greater PV dysfunction (RF >25% or RVSP >2/3 systemic), or without symptoms with that plus 2 of RVESVi >80, RVEDV ≥2× LVEDV, RVEF ≤46%, LVEF ≤50%, falling exercise capacity; ESC and CCS under 'differ'.
 - **Proposed home:** Double-outlet right ventricle › Management
 - **Re-check:** agrees — Same error as the TOF page (tof-14): the lead no longer uses indexed RVEDV and asks for at least moderate PR (RF >25%) plus two of RVESVi >80, RVEDV ≥2× LVEDV, RVEF ≤46%, LVEF ≤50% or falling exercise capacity. ESC: severe PR with RVEDVi ≥160 or RVESVi ≥80; CCS: RF >25% with the same volumes. (acc-aha-achd-2025 §4.3.5 recs 9-10 and supportive text 10, PDF pp. 68, 72-73 (e182, e186-187); §4.4.4 PDF p. 86 (e200); esc-achd-2020 p. 614; ccs-achd-interventions-2022 p. 878) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-16 · Key findings: TOF-type branch PAs
 
@@ -1697,6 +1868,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **The page says:** 'Residual RVOT obstruction: … assess for transannular patch or infundibular resection adequacy'; 'RPA/LPA stenosis: Compare branch PA flows; evaluate with MRA or 3D SSFP.'
 - **Source:** Valente AM, Cook S, Festa P, et al. Multimodality imaging guidelines for patients with repaired tetralogy of Fallot: a report from the American Society of Echocardiography: developed in collaboration with the Society for Cardiovascular Magnetic Resonance and the Society for Pediatric Radiology. J Am Soc Echocardiogr. 2014;27(2):111-141. doi:10.1016/j.echo.2013.11.009 — PAs, p. 123 (PDF p. 13): differential PA flow by cine PC perpendicular to each branch; MRA valuable for branch PA anatomy and stenosis
 - **Proposed home:** Double-outlet right ventricle › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-17 · Key findings: arterial switch repairs
 
@@ -1706,6 +1878,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.1.2 rec 1 (1, B-NR), rec 2 (1, C-LD) and rec 3 (2a, B-NR), PDF p. 81 (e195): echo and CMR for neoaortic size and valve; coronary evaluation for symptoms; baseline gated cardiac CT reasonable if asymptomatic; supportive text 2, PDF p. 82 (e196): CT is the coronary gold standard and usually the first test, CMR diagnostic in up to 95%; Fratz S, Chung T, Greil GF, et al. Guidelines and protocols for cardiovascular magnetic resonance in children and adults with congenital heart disease: SCMR expert consensus group on congenital heart disease. J Cardiovasc Magn Reson. 2013;15:51. doi:10.1186/1532-429X-15-51 — Coarctation protocol, p. 18: arch imaging, flow above and below the coarctation and collateral assessment; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 54, p. 558: more neoaortic regurgitation after the switch in DORV than in plain TGA
 - **Proposed fix:** Optional: add ACC/AHA's preference for gated CT as the first coronary test (CMR the alternative).
 - **Proposed home:** Double-outlet right ventricle › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-18 · Key findings: Rastelli / REV / Nikaidoh
 
@@ -1714,6 +1887,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **The page says:** 'RV-PA conduit: … Conduit degeneration is inevitable — serial monitoring required.'; 'Subaortic tunnel patency: Same concerns as tunnel repair above.'; 'RV dilation/dysfunction: REV procedure avoids conduit but may cause significant RV dilation.'
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.3.7 synopsis, PDF p. 75 (e189): all conduits deteriorate, typically within 10–15 years; §4.4.1.3 synopsis, PDF p. 83 (e197): the REV reconstructs the RVOT directly, leaving pulmonary insufficiency; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 54, p. 558: Rastelli-type repairs will need conduit replacement; the REV lessens reoperation at the cost of RV dilatation and late RV failure
 - **Proposed home:** Double-outlet right ventricle › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-19 · Key findings: Fontan pathway
 
@@ -1722,6 +1896,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **The page says:** 'Fontan pathway flow: Assess for obstruction at cavopulmonary connections (cine + PC flow). Look for fenestration patency.'; 'Systemic ventricular function: Single RV function (SSFP volumetrics).'; 'PA size and flow distribution: MRA for pulmonary arterial anatomy.'; 'Hepatic assessment: Liver congestion — note hepatic vein flow patterns.'
 - **Source:** Fratz S, Chung T, Greil GF, et al. Guidelines and protocols for cardiovascular magnetic resonance in children and adults with congenital heart disease: SCMR expert consensus group on congenital heart disease. J Cardiovasc Magn Reson. 2013;15:51. doi:10.1186/1532-429X-15-51 — Single ventricle after Fontan, p. 21: pathway and PA anatomy, ventricular function, flows; Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Single ventricle/Fontan reporting and Table 4 (Qp, Qs, collateral flow; baffle above the fenestration)
 - **Proposed home:** Double-outlet right ventricle › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-20 · Key findings: Fontan AV valve regurgitation formula
 
@@ -1732,6 +1907,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** Reverse it: regurgitant volume = ventricular stroke volume minus aortic forward flow (the page's order gives a negative number).
 - **Proposed home:** Double-outlet right ventricle › Technique
 - **Re-check:** agrees — The subtraction is backwards: AV valve regurgitant volume is ventricular stroke volume minus forward flow, not forward flow minus stroke volume (which is negative). In a DORV Fontan heart both great arteries may leave the ventricle, so forward flow is all semilunar outflow, not the aorta alone. (grosse-wortmann-chd-reporting-2024, atrioventricular valve anomalies (regurgitation quantification); batch-4.json B4-flow-4d-12) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-21 · 3D imaging and advanced techniques
 
@@ -1741,6 +1917,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 54, p. 556 and Box 54.1: MRI for 3D relationships of chambers and great vessels; 3D-printed models from MRI/CT help judge whether the LV can be routed to the aorta; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.3.5 rec 2 and Table 33, PDF pp. 68–69: LGE assesses fibrosis; RV LGE extent scores in the Brompton VT/SCD score (TOF); Dyverfeldt P, Bissell M, Barker AJ, et al. 4D flow cardiovascular magnetic resonance consensus statement. J Cardiovasc Magn Reson. 2015;17(1):72. doi:10.1186/s12968-015-0174-5 — Table 1, p. 4: 4D flow for complex congenital disease and multiple vessels
 - **Proposed fix:** Optional: say LGE's arrhythmia link is shown in repaired TOF (ACC/AHA Table 33), not in DORV itself.
 - **Proposed home:** Double-outlet right ventricle › Technique
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-22 · Indications table: subaortic (tunnel) obstruction
 
@@ -1751,6 +1928,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** Optional: add ACC/AHA's caveat that the subaortic stenosis recommendations cover discrete membranes and that reoperation for baffle obstruction is a surgical-team decision.
 - **Proposed home:** Double-outlet right ventricle › Management
 - **Re-check:** agrees — Consistent with the lead, which gives no DORV-specific threshold and defers to its LVOT obstruction recommendations (symptoms, LV dysfunction), adding that baffle reoperation is complex and needs a surgical-team decision. The page gives no number, which is right. (acc-aha-achd-2025 §4.4.4 synopsis, PDF p. 86 (e200); §4.2.3 subaortic stenosis recs) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-23 · Indications table: conduit
 
@@ -1761,6 +1939,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** Use ACC/AHA §4.3.7: intervene for severe stenosis (>64 mm Hg, >4 m/s) or severe regurgitation with symptoms or arrhythmia (1), moderate with symptoms (2a), or severe without symptoms when RVEF falls, the RV dilates or TR progresses (2a). 50 mm Hg is in no read guideline; ESC's RVSP >60 mm Hg goes under 'differ'.
 - **Proposed home:** Double-outlet right ventricle › Management
 - **Re-check:** agrees — A peak gradient of 50 mmHg is in no current guideline. The lead: intervene for severe conduit stenosis (>64 mmHg) or regurgitation with symptoms, falling capacity or arrhythmia (class 1), for moderate dysfunction with those (2a), and when asymptomatic and severe with reduced RV EF, RV dilation or progressive TR (2a). ESC: RVSP >60 mmHg if symptomatic, >80 if not; CCS: >64 mmHg or RVSP ≥2/3 systemic. (acc-aha-achd-2025 §4.3.7 recs 6-8 and Table 27, PDF pp. 63, 74-76 (e177, e188-190); esc-achd-2020 p. 622; ccs-achd-interventions-2022 d-TGA/ccTGA conduit definitions) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-24 · Indications table: neoaortic regurgitation
 
@@ -1771,6 +1950,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** Make it severe neoaortic regurgitation timed by the ACC/AHA valve guideline (symptoms, LVEF ≤55%, LVESD >50 mm or LVESDi >25 mm/m²); CCS's LVEF <50% under 'differ'.
 - **Proposed home:** Double-outlet right ventricle › Management
 - **Re-check:** agrees — Not wrong but loose: the lead sends severe neoaortic regurgitation to the aortic valve guideline (symptoms; LVEF ≤55%; LVESD >50 mm), so 'progressive AR with LV dilation' should say severe AR and name those triggers. That neoaortic regurgitation is commoner in DORV than standard transposition is the chapter's teaching. (acc-aha-achd-2025 §4.4.1.2 synopsis, PDF p. 81 (e195); acc-aha-vhd-2020 chronic AR timing recommendations) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-25 · Indications table: residual coarctation
 
@@ -1781,6 +1961,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** Optional: say which gradient (arm-leg, Doppler mean or catheter peak-to-peak) and that ACC/AHA wants anatomic and hemodynamic significance; ESC's and CCS's ≥20 with hypertension go under 'differ'.
 - **Proposed home:** Double-outlet right ventricle › Management
 - **Re-check:** agrees — Matches the lead's features of significance (gradient >20 mmHg; collaterals; treat anatomically and haemodynamically significant coarctation). Worth adding which gradient (arm-leg systolic, Doppler mean or catheter peak-to-peak) and the lead's footnote that gradients can be lower with extensive collaterals. ESC and CCS use ≥20 mmHg with hypertension, or >50% narrowing. (acc-aha-achd-2025 §4.2.6 rec 8 and Table 25, PDF p. 57 (e171); esc-achd-2020 p. 604; ccs-achd-interventions-2022 pp. 874-876) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-26 · Indications table: Fontan pathway obstruction
 
@@ -1791,6 +1972,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** Optional: say the trigger is a hemodynamically significant stenosis (ACC/AHA rec 20); cyanosis, exercise intolerance and PLE are reasons to look for one.
 - **Proposed home:** Double-outlet right ventricle › Management
 - **Re-check:** agrees — No source gives these three findings as the trigger. The lead's indication is a haemodynamically significant stenosis itself (a 25% reduction in size or a 1 mmHg pullback gradient has been used), whether or not symptoms have appeared; the listed features are reasons to look for obstruction, among other causes. Judgement call between unsourced and loosely correct. (acc-aha-achd-2025 §4.4.5 rec 20 (2a, C-EO) and supportive text 20, Fontan section PDF pp. 87-92 (e201-206)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-27 · Complications list
 
@@ -1800,6 +1982,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 54, Box 54.2, p. 559: the same complications in nearly the same order; p. 555: the conduction tissue is at risk at the tricuspid annulus near the crux; p. 559: complex tunnels and severely stenosed conduits add arrhythmia and SCD risk
 - **Proposed fix:** Optional: when rebuilt, reorder and restate rather than follow Box 54.2 item by item.
 - **Proposed home:** Double-outlet right ventricle › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-28 · Pregnancy risk
 
@@ -1809,6 +1992,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 54, p. 559: after biventricular repair the risk is assumed low, as in tetralogy, given good function, normal saturations and no significant residual lesions; after a Fontan, comparable to other Fontan patients; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — Table 10, PDF p. 31 (e145): Fontan physiology among congenital conditions carrying significantly high pregnancy risk
 - **Proposed fix:** Optional: reword; the biventricular sentence follows the chapter's wording closely (p. 559).
 - **Proposed home:** Double-outlet right ventricle › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-29 · Pregnancy: pre-conception CMR for all
 
@@ -1820,6 +2004,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Question for the owner:** Is a pre-conception CMR for every patient with DORV your local practice, to keep and label as such, or should the page only require ACHD preconception counselling?
 - **Proposed home:** Double-outlet right ventricle › Management
 - **Re-check:** agrees — Pre-conception counselling by an ACHD cardiologist is the lead's class 1 recommendation and the chapter's advice. Neither they nor ESC make CMR 'mandatory' or required for all before conception; that is the page's own addition. The risk statements (biventricular low risk, Fontan as other Fontan patients) follow the chapter. (acc-aha-achd-2025 §3.8 pregnancy rec 2 (1), PDF pp. 30-31 (e144-145); gatzoulis-achd-2018 ch54, Pregnancy) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) Not local practice: 'CMR mandatory' goes; the page asks for preconception counselling with an ACHD cardiologist, with imaging as that assessment needs.
 
 ### B5-dorv-30 · Imaging follow-up: simple biventricular repairs
 
@@ -1830,6 +2015,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** Use ACC/AHA's TOF intervals: every 3–5 years when ventricular function is normal and PR no more than mild, every 2–3 years with dysfunction or moderate or greater PR; ASE 2014's 12 months for moderate or progressive dilatation could be cited for 'borderline'.
 - **Proposed home:** Double-outlet right ventricle › Management
 - **Re-check:** agrees — The lead has no DORV schedule and defers to the matching lesion: for repaired TOF, CMR every 3-5 years when function is normal and PR no more than mild, every 2-3 years with dysfunction or at least moderate PR. The page's 2-3 years for stable patients and yearly for 'borderline' is more frequent. ASE 2014: 36 months if stable, 12 months with moderate or progressive RV dilation or dysfunction. (acc-aha-achd-2025 §4.3.5 supportive text 2, PDF p. 71 (e185); ase-tof-imaging-2014 Table 6 p. 135) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-31 · Imaging follow-up: complex tunnel repairs
 
@@ -1841,6 +2027,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Question for the owner:** Is CMR every 1–2 years after complex tunnel repair your local practice, or should the interval follow the echo-led subaortic stenosis schedule?
 - **Proposed home:** Double-outlet right ventricle › Management
 - **Re-check:** agrees — No source gives a CMR interval for intraventricular tunnel repairs. The nearest lead guidance (Rastelli, which includes an LV-to-aorta baffle) is 3-5 years when there is no significant lesion and 1-3 years otherwise, so 1-2 years for all is the page's own figure. The risk of subaortic obstruction is the chapter's teaching. (acc-aha-achd-2025 §4.4.4 PDF p. 86 (e200); §4.4.1.3 supportive text 1, PDF p. 83 (e197)) (re-check 2026-11-30.)
+- **Ruling:** change (2026-11-30) — (In chat, paraphrased.) Not local practice: the 1–2-year CMR interval goes, and a tunnel repair is followed for subaortic obstruction at ACC/AHA 2025's echo intervals.
 
 ### B5-dorv-32 · Imaging follow-up: conduit-bearing repairs
 
@@ -1851,6 +2038,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** Use ACC/AHA's Rastelli intervals: every 3–5 years without significant conduit dysfunction, every 1–3 years with it.
 - **Proposed home:** Double-outlet right ventricle › Management
 - **Re-check:** agrees — The lead's interval after Rastelli repair is 3-5 years without significant conduit stenosis or regurgitation and 1-3 years otherwise, not 1-2 years for everyone. The REV procedure uses no conduit (as the page says elsewhere), so 'conduit replacement is inevitable' applies to Rastelli-type repairs only. (acc-aha-achd-2025 §4.4.1.3 supportive text 1, PDF p. 83 (e197)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-33 · Imaging follow-up: after arterial switch
 
@@ -1861,6 +2049,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** Use ACC/AHA's intervals: every 3–5 years with a neoaorta <5 cm and unobstructed or mildly obstructed branch PAs; every 1–2 years above 5 cm or with moderate or greater branch PA stenosis.
 - **Proposed home:** Double-outlet right ventricle › Management
 - **Re-check:** agrees — The lead: every 3-5 years when the neoaorta is under 5 cm and the branch PAs are unobstructed or mildly obstructed; every 1-2 years when it exceeds 5 cm or there is at least moderate branch PA stenosis. The page's 2-3 years is not the lead's, and its triggers (regurgitation, coronary concerns) are not the lead's either. (acc-aha-achd-2025 §4.4.1.2 supportive text 1, PDF pp. 81-82 (e195-196)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-34 · Imaging follow-up: Fontan patients
 
@@ -1871,6 +2060,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** Use the AHA 2019 Fontan statement's every 2–3 years for adults (Table 13), more often when the clinical picture changes.
 - **Proposed home:** Double-outlet right ventricle › Management
 - **Re-check:** agrees — The AHA Fontan statement puts adult cardiac MRI every 2-3 years, not 1-2. ACC/AHA 2025 gives no routine CMR interval for Fontan patients (its table points to text that gives none) but does ask for liver imaging and labs at least yearly, which 'hepatic assessment' on CMR does not replace. (aha-fontan-2019 Table 13, PDF p. 28; acc-aha-achd-2025 Table 42 and rec 2, Fontan section PDF pp. 87-88 (e201-202)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-35 · Imaging follow-up: escalation
 
@@ -1879,6 +2069,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **The page says:** 'Escalate imaging for new symptoms, declining exercise capacity, new arrhythmias, or approaching intervention thresholds.'
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.1.1 rec 1 (1, B-NR), PDF p. 77 (e191), and §4.3.7 rec 4 (2a), PDF p. 74 (e188): imaging or catheterisation for new exercise intolerance, heart failure, arrhythmia or ventricular dysfunction
 - **Proposed home:** Double-outlet right ventricle › Management
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-dorv-36 · Front-page row
 
@@ -1889,6 +2080,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/dorv/
 - **Proposed fix:** Optional: 'none' is honest and the summary matches the page; its 'follow-up imaging' intervals are mostly unsourced or differ from the lead until rebuilt (owner signs off the label).
 - **Proposed home:** Double-outlet right ventricle › Background
 - **Re-check:** agrees — Row quoted faithfully; the page states no version and holds what the summary lists. (shared/data/resources.ts, id for congenital/dorv; docs/congenital/dorv.md) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## Fontan circulation
 
@@ -1903,6 +2095,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Proposed fix:** Add a reference box: ACC/AHA 2025 §4.4.5 for management and follow-up (ESC 2020 §4.16 under 'Other guidelines differ'), the AHA 2019 Fontan statement for physiology and surveillance (Table 13), Grosse-Wortmann 2024 (Table 4) and Fratz 2013 (p. 21) for CMR flows and protocol, Alsaied 2018 for branch PA maldistribution, and textbook ch. 12 for teaching only.
 - **Proposed home:** Fontan circulation › Background
 - **Re-check:** agrees — Quotation is faithful: the page has no reference box, citation, version or date, and none of its numbers names a source. The history checks out (added in def86c6, unchanged since). (docs/congenital/fontan.md at ccf4d04 (whole page); git log def86c6 (2026-02-25), 13dec0a (2026-03-07)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-02 · Physiology: goal and types of Fontan
 
@@ -1912,6 +2105,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 12, pp. 163-166: Fontan repair separates the circulations without a subpulmonary pump; atriopulmonary (1970s-1995), lateral tunnel and extracardiac TCPC; Rychik J, Atz AM, Celermajer DS, et al. Evaluation and management of the child and adult with Fontan circulation: a scientific statement from the American Heart Association. Circulation. 2019;140(6):e234-e284. doi:10.1161/CIR.0000000000000696 — PDF pp. 2-3 (e2-e3): atriopulmonary connections abandoned for total cavopulmonary connections (lateral tunnel or extracardiac); some centres fenestrate every Fontan, others only high-risk patients; Marelli A, Beauchesne L, Colman J, et al. Canadian Cardiovascular Society 2022 guidelines for cardiovascular interventions in adults with congenital heart disease. Can J Cardiol. 2022;38(7):862-896. doi:10.1016/j.cjca.2022.03.021 — p. 888 (PDF p. 28): Fontan types met in adults (atriopulmonary, lateral tunnel, extracardiac, intra-atrial conduit, RA-RV connection)
 - **Proposed fix:** Optional: name the two TCPC forms (lateral tunnel and extracardiac conduit), as AHA 2019 (p. e2) and CCS 2022 (p. 888) do, since the type predicts which complications to look for.
 - **Proposed home:** Fontan circulation › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-03 · Physiology: staged approach
 
@@ -1922,6 +2116,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Proposed fix:** Say the Norwood adds either a Blalock-Taussig-Thomas shunt or an RV-to-PA conduit, and that stage 2 is a bidirectional Glenn or a hemi-Fontan (two different operations), not 'Glenn (hemi-Fontan)'.
 - **Proposed home:** Fontan circulation › Background
 - **Re-check:** agrees — The three stages are right. Two loose points, neither an error: the Norwood shunt may be a Blalock-Taussig-Thomas shunt instead of an RV-to-PA shunt, and the hemi-Fontan is an alternative to the bidirectional Glenn, not another name for it. (acc-aha-achd-2025 §4.4.5.1 synopsis, PDF pp. 92-93 (e206-e207); aha-fontan-2019 PDF p. 3; fogel-chd-cmr-2022 p. 4) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-04 · CMR critical parameters: systemic ventricle EF and EDVi as the primary prognostic marker
 
@@ -1932,6 +2127,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Proposed fix:** Drop 'primary prognostic marker': report the volumes, mass and EF of the ventricle(s) that contribute (Grosse-Wortmann 2024), and say Fontan circulatory failure often occurs with preserved EF (AHA 2019 pp. e7-e8; textbook ch. 12 pp. 177-178).
 - **Proposed home:** Fontan circulation › Measurement
 - **Re-check:** agrees — CMR ventricular parameters do relate to outcome (Fogel, citing one cohort), but no source calls EF and EDVi the primary prognostic marker or says that a progressive decline predicts outcome; the AHA statement stresses that Fontan failure often occurs with preserved EF. (fogel-chd-cmr-2022 p. 7; aha-fontan-2019 PDF p. 7 and Table 1 (p. 8)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-05 · CMR critical parameters: 'EF > 40% is favorable'
 
@@ -1943,6 +2139,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Question for the owner:** Is 'EF > 40% favourable' a local reporting habit you want kept (labelled local practice), or does it go?
 - **Proposed home:** Fontan circulation › Measurement
 - **Re-check:** disagreed — Reviewer: unsourced. No readable source gives an EF of 40% as a favourable cut-off in a Fontan ventricle. ACC/AHA 2025 and ESC 2020 give no imaging-derived numeric thresholds for Fontan. (acc-aha-achd-2025 §4.4.5, PDF pp. 87-92 (e201-e206); esc-achd-2020 §4.16 (pp. 625-627); aha-fontan-2019 PDF p. 7) (re-check 2026-11-30.) Resolution: Unsourced, and management: no source gives a Fontan EF cut-off (AHA 2019: no agreed normal values for single or right ventricles), and a "favourable" EF above 40% grades function with no source behind it, which can reassure where the AHA statement warns that failure often comes with preserved EF; as for the unsourced grading bands in batch 4 (B4-flow-4d-06, -17).
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) Not local practice: the 40% line goes.
 
 ### B5-fontan-06 · CMR critical parameters: Fontan conduit flow and the collateral flow formula
 
@@ -1953,6 +2150,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Proposed fix:** As B4-cmr-congenital-4d-flow-18: give APC flow as pulmonary venous return − (RPA + LPA), or ascending aorta − (SVC + IVC) (Grosse-Wortmann Table 4); PA flow minus caval flow is about zero, since caval return is what fills the PAs. Call SVC + IVC 'systemic venous return', not 'conduit flow', and measure the IVC below and the baffle above any fenestration.
 - **Proposed home:** Fontan circulation › Measurement
 - **Re-check:** agrees — Aortopulmonary collateral flow is pulmonary venous return minus branch PA flow, or ascending aorta minus caval return. The page subtracts caval return from PA flow, which is about zero because caval return is what fills the PAs. It also defines "Fontan conduit flow" as SVC + IVC, when the conduit/baffle carries the IVC return and is listed separately from the SVC. Same error as batch 4 (B4-cmr-congenital-4d-flow-18). (grosse-wortmann-chd-reporting-2024, Table 4 and the single-ventricle flow list; fratz-chd-protocols-2013 p. 21) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-07 · CMR critical parameters: collateral flow 'normal < 20%' and 'significant > 20%'
 
@@ -1963,6 +2161,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Proposed fix:** As B4-cmr-congenital-4d-flow-19 (owner's ruling: not local practice, the 20% line goes): report APC flow absolute, as % of systemic flow (SVC + IVC) and % of pulmonary venous return, without a normal/significant cut-off; ACC/AHA 2025 ties closure to symptoms or ventricular volume overload (rec 21, 2a).
 - **Proposed home:** Fontan circulation › Measurement
 - **Re-check:** agrees — No source gives 20% as the line between normal and significant collateral flow, and none expresses it as a share of "systemic cardiac output" (SCMR asks for % of systemic flow, SVC + IVC, and % of pulmonary venous return). The owner already ruled in batch 4 that the 20% collateral line goes; judged the same way. (grosse-wortmann-chd-reporting-2024, single-ventricle list and Table 4; acc-aha-achd-2025 §4.4.5 rec 21 (2a) and text, PDF pp. 88, 92; batch 4 ruling B4-cmr-congenital-4d-flow-19 (docs/audit/README.md)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-08 · CMR critical parameters: what significant collaterals do
 
@@ -1973,6 +2172,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Proposed fix:** Say aortopulmonary collaterals add systemic arterial blood to the pulmonary bed, volume-loading the ventricle and raising PA (Fontan) pressure (ACC/AHA 2025 p. e206); it is veno-venous collaterals that bypass the lungs.
 - **Proposed home:** Fontan circulation › Background
 - **Re-check:** agrees — Aortopulmonary collaterals feed the pulmonary bed from the aorta; they do not bypass it. Their effect is a volume load on the ventricle, higher PA pressure and lower systemic output. Bypassing the lungs describes veno-venous collaterals, which the page lists separately. (acc-aha-achd-2025 §4.4.5 supportive text 21, PDF p. 92 (e206); fogel-chd-cmr-2022 p. 4) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-09 · CMR critical parameters: pulmonary artery flow distribution and the LPA:RPA target
 
@@ -1983,6 +2183,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Proposed fix:** As B4-cmr-congenital-4d-flow-17 and B4-flow-4d-19 (owner's ruling): report the RPA:LPA split as percentages and flag a branch difference of more than 20% (beyond 60:40 either way) as maldistribution in Fontan patients (Alsaied 2018). An LPA:RPA ratio of 0.4 (about 29:71) is well inside maldistribution, so ≥ 0.4 must not be called balanced.
 - **Proposed home:** Fontan circulation › Measurement
 - **Re-check:** agrees — The only sourced definition (Alsaied 2018, research paper, kept for Fontan by the owner's ruling) flags a branch difference above 20%, that is beyond 60:40, an LPA:RPA ratio below about 0.67. A ratio of 0.4 is a 29:71 split, so "≥ 0.4" would pass as balanced a distribution the source calls maldistributed. No source gives 0.4. (alsaied-fontan-maldistribution-2018, Abstract and Background p. 2; batch 4 ruling B4-cmr-congenital-4d-flow-17) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-10 · CMR critical parameters: systemic venous collaterals and scan coverage
 
@@ -1994,6 +2195,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Question for the owner:** Is extending Fontan CMR coverage to the abdomen and inguinal region a local protocol you want kept (labelled local practice)?
 - **Proposed home:** Fontan circulation › Technique
 - **Re-check:** agrees — Veno-venous collaterals as a route around the Fontan circuit is right (AHA, G-W). The rest has no source: portosystemic collaterals are not systemic venous collaterals of this kind and no document ties them to IVC pressure (the AHA statement lists varices among signs of portal hypertension in Fontan liver disease), and no protocol asks for coverage to the inguinal region; SCMR's stack runs from mid-liver to the top of the arch. (grosse-wortmann-chd-reporting-2024, single-ventricle list and Table 4 footnote a; fratz-chd-protocols-2013 p. 21; aha-fontan-2019 PDF p. 8) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) Not local practice: the abdominal and inguinal coverage goes. Coverage follows Fratz 2013 (mid-liver to the aortic arch), and the collateral wording changes as proposed.
 
 ### B5-fontan-11 · AV valve function
 
@@ -2003,6 +2205,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Source:** Rychik J, Atz AM, Celermajer DS, et al. Evaluation and management of the child and adult with Fontan circulation: a scientific statement from the American Heart Association. Circulation. 2019;140(6):e234-e284. doi:10.1161/CIR.0000000000000696 — PDF p. 9 (e9) and Table 2: AVV regurgitation develops insidiously with continuous decline in a subset; moderate or greater regurgitation is a significant risk factor for long-term mortality; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.5 supportive text 24, PDF p. 92 (e206): AV valve dysfunction relatively common; moderate or greater regurgitation associated with increased mortality; Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Atrioventricular valve anomalies: RF and volume by indirect calculation (ventricular stroke volume minus semilunar forward flow, and others) or directly by 4D flow with valve tracking; 2D PC direct quantification not recommended
 - **Proposed fix:** Optional: say 'moderate or greater' regurgitation carries the risk (AHA 2019 Table 2; ACC/AHA 2025 p. e206), and give the indirect method (ventricular stroke volume − aortic forward flow) beside 4D flow valve tracking (Grosse-Wortmann 2024).
 - **Proposed home:** Fontan circulation › Measurement
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-12 · Additional assessments: LGE, and collateral flow with Fontan pressure
 
@@ -2012,6 +2215,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 12, p. 175: LGE fibrosis in 28% of Fontan patients, associated with lower EF and higher ventricular mass; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.16.3, PDF p. 65 (p. 626): CMR regularly performed for ventricular volumes, pathway, flows, AV valve regurgitation and myocardial fibrosis; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.5 supportive text 21, PDF p. 92 (e206): collaterals can raise PA pressure
 - **Proposed fix:** Optional: retitle the second line 'Collateral flow and Fontan pressure' (it is not a PVR marker), and say LGE fibrosis goes with lower EF and higher mass (textbook ch. 12, p. 175) rather than 'early remodeling'.
 - **Proposed home:** Fontan circulation › Measurement
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-13 · Additional assessments: retrograde IVC flow
 
@@ -2022,6 +2226,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Proposed fix:** Drop the line unless a source is found: no document read calls retrograde IVC flow a Fontan prognostic marker.
 - **Proposed home:** Fontan circulation › Measurement
 - **Re-check:** agrees — No readable source says retrograde IVC flow marks raised IVC pressure or a poor prognosis after Fontan. SCMR only asks for azygos/hemiazygos flow direction (G-W) and net, antegrade and retrograde flows (Garcia). (searched acc-aha-achd-2025 §4.4.5, esc-achd-2020 §4.16, aha-fontan-2019, fogel-chd-cmr-2022, grosse-wortmann-chd-reporting-2024, garcia-4d-flow-chd-2026, gatzoulis ch. 12) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-14 · Fenestration: what it is and why
 
@@ -2031,6 +2236,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Source:** Rychik J, Atz AM, Celermajer DS, et al. Evaluation and management of the child and adult with Fontan circulation: a scientific statement from the American Heart Association. Circulation. 2019;140(6):e234-e284. doi:10.1161/CIR.0000000000000696 — PDF p. 3 (e3): a fenestration between the systemic venous return and the pulmonary venous atrium creates a controlled right-to-left shunt, augments preload and partly offloads systemic venous hypertension; its main benefit is less pleural drainage; Marelli A, Beauchesne L, Colman J, et al. Canadian Cardiovascular Society 2022 guidelines for cardiovascular interventions in adults with congenital heart disease. Can J Cardiol. 2022;38(7):862-896. doi:10.1016/j.cjca.2022.03.021 — p. 888 (PDF p. 28): fenestration by a surgically created ASD or connection to the pulmonary venous atrium, permitting limited right-to-left shunting to enhance systemic output; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.16.1, PDF p. 64 (p. 625): fenestration shunts deoxygenated blood to the systemic circulation at atrial level, improving output at the expense of cyanosis
 - **Proposed fix:** Optional: say the fenestration connects the Fontan pathway to the pulmonary venous atrium (AHA 2019 p. e3; CCS 2022 p. 888).
 - **Proposed home:** Fontan circulation › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-15 · Fenestration: expected oxygen saturation
 
@@ -2041,6 +2247,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Proposed fix:** Say resting saturation in Fontan patients is commonly 90–95% and a fenestration or veno-venous collaterals can bring it below 90% (AHA 2019 p. e8); no source gives 92–95% as the fenestration range.
 - **Proposed home:** Fontan circulation › Background
 - **Re-check:** agrees — Mild cyanosis as the price of a fenestration is right, but no source gives 92-95% for a fenestrated Fontan. The AHA statement gives 90-95% for Fontan patients in general and names a fenestration as a cause of resting saturations below 90%. (aha-fontan-2019, Cyanosis, PDF p. 8) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-16 · Fenestration: expected CMR findings
 
@@ -2051,6 +2258,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Proposed fix:** Say a fenestration's right-to-left flow lowers Qp:Qs but collateral (APC) flow raises it, so the ratio can be ≥ 1 with an open fenestration; quantify fenestration flow as IVC (below it) − baffle (above it), and report Qp, Qs and APC flow as Grosse-Wortmann Tables 3-4 define them.
 - **Proposed home:** Fontan circulation › Measurement
 - **Re-check:** agrees — A fenestration is a right-to-left shunt, but no source says to expect Qp:Qs below 1.0. Aortopulmonary collaterals add to Qp, so pulmonary venous return over SVC + IVC is often 1 or more despite a fenestration (SCMR treats the fenestrated Fontan with collaterals as a combined shunt). No source says the fenestration jet is seen on 4D flow. (grosse-wortmann-chd-reporting-2024, Table 3 (combined shunts) and Table 4; fogel-chd-cmr-2022 p. 8) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-17 · Long-term complications: protein-losing enteropathy
 
@@ -2061,6 +2269,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Proposed fix:** Say PLE is enteric protein loss from congested, leaking intestinal lymphatics (not obstruction), with high venous pressure, pathway obstruction, ventricular dysfunction and low output as contributors (AHA 2019 p. e11); drop 'severe collaterals', which no source read names as a PLE risk factor.
 - **Proposed home:** Fontan circulation › Background
 - **Re-check:** agrees — Protein loss into the gut and the role of raised systemic venous pressure are supported. The AHA statement describes lymphatic congestion and leak, not obstruction, and adds low cardiac output and mesenteric resistance; no source lists a low EF or severe collaterals as risk factors. (aha-fontan-2019, Protein-Losing Enteropathy, PDF p. 11) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-18 · Long-term complications: atrial arrhythmias, ventricular dysfunction, cirrhosis
 
@@ -2070,6 +2279,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.4.5 supportive text 4, PDF p. 89 (e203): atrial arrhythmias in > 60% of adults; text 19, p. 91 (e205): scar-mediated IART and focal atrial tachycardia predominate; text 2, p. 88 (e202): risk of cirrhosis and hepatocellular carcinoma; Rychik J, Atz AM, Celermajer DS, et al. Evaluation and management of the child and adult with Fontan circulation: a scientific statement from the American Heart Association. Circulation. 2019;140(6):e234-e284. doi:10.1161/CIR.0000000000000696 — PDF p. 7 (e7): systolic function relatively preserved for decades, then declines; Table 4, p. 11: atrial tachycardia in > 50% late after Fontan; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 12, pp. 173-174: atrial tachycardia and liver fibrosis/cirrhosis from chronic venous congestion
 - **Proposed fix:** Optional: add hepatocellular carcinoma beside cirrhosis (ACC/AHA 2025 rec 2).
 - **Proposed home:** Fontan circulation › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-19 · Long-term complications: when to anticoagulate
 
@@ -2080,6 +2290,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Proposed fix:** Say anticoagulation is recommended for a known or suspected thrombus, an atriopulmonary Fontan, prior thromboembolism or sustained (> 30 s) atrial flutter or fibrillation, and aspirin or anticoagulation for every other adult Fontan without bleeding contraindications (ACC/AHA 2025 recs 12-13, class 1). Other guidelines differ: ESC 2020 anticoagulates for atrial thrombus, atrial arrhythmias or thromboembolic events (I, C); CCS 2022 does not address it.
 - **Proposed home:** Fontan circulation › Management
 - **Re-check:** agrees — The lead recommends anticoagulation (class 1, not "consider") for any history of sustained atrial flutter or fibrillation (> 30 s), and also for known or suspected thrombus, prior thromboembolism and an atriopulmonary Fontan; everyone else gets aspirin or anticoagulation (class 1). The page understates the strength and limits it to persistent AF. ESC 2020 agrees in substance (anticoagulation indicated with atrial thrombus, atrial arrhythmias or thromboembolic events, class I, p. 627). CCS 2022 has no Fontan antithrombotic recommendation that I found. (acc-aha-achd-2025 §4.4.5 recs 12 and 13 (both COR 1, B-NR), PDF p. 87 (e201); supportive text 12, PDF p. 90 (e204)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-20 · Imaging follow-up: CMR interval and what it tracks
 
@@ -2090,6 +2301,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Proposed fix:** Replace 'yearly in young children' with AHA 2019's toolkit: CMR every 2–3 years in adolescents and adults (once every 3 years in children), sooner when clinically indicated; ACC/AHA 2025 sets no CMR interval. Add liver imaging at least yearly (ACC/AHA 2025 rec 2, class 1). Other guidelines differ: ESC 2020 leaves CMR intervals to the individual case.
 - **Proposed home:** Fontan circulation › Management
 - **Re-check:** agrees — No source asks for yearly CMR in young children: the AHA statement gives once every 3 years in childhood and every 2-3 years after, and the SCMR paediatric guideline every 2-3 years; yearly is the echo interval. ACC/AHA 2025 states no CMR interval for adult Fontan (its table points to supportive text that gives none). Protein-losing enteropathy is diagnosed from albumin and stool alpha-1 antitrypsin, not on CMR. (aha-fontan-2019 Table 13, PDF p. 28; fogel-chd-cmr-2022 p. 10 (Class I, LOE B); acc-aha-achd-2025 Table 42, PDF p. 88 (e202)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-fontan-21 · Front-page row
 
@@ -2100,6 +2312,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/fontan/
 - **Proposed fix:** Optional: 'none' is honest for a page that cites nothing; once rebuilt on ACC/AHA 2025, AHA 2019 and Grosse-Wortmann 2024 the label should name them (owner signs off). The summary fits.
 - **Proposed home:** Front page row: Fontan circulation
 - **Re-check:** agrees — The row matches the page: title, congenital area, no version (the page states none), not a calculator, and the summary names the page's four main sections. (shared/data/resources.ts, id "fontan" (lines 253-262); docs/congenital/fontan.md) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## Coarctation of the aorta
 
@@ -2114,6 +2327,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **Proposed fix:** Add a reference box: ACC/AHA 2025 §4.2.6 (Tables 24-25) for significance, intervention and follow-up, with ESC 2020 §4.6 and CCS 2022 under 'Other guidelines differ'; Fratz 2013 (p. 18) and Grosse-Wortmann 2024 for the CMR protocol and report; EACVI 2023 (Key point 14) and CAR/CSTR 2024 part 2 (p. 8) for imaging and CT technique; textbook ch. 40 for teaching only.
 - **Proposed home:** Coarctation of the aorta › Background
 - **Re-check:** agrees — Quotation is faithful: no reference box, citation, version or date, and no number on the page names a source. History as stated. (docs/congenital/coa.md at ccf4d04 (whole page); git log def86c6) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-coarctation-02 · Anatomy: location
 
@@ -2122,6 +2336,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **The page says:** 'Location: Narrowing of descending thoracic aorta, typically at the isthmus (just distal to left subclavian artery takeoff).'
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 40, p. 409: in adults almost always at the junction of the distal arch and descending aorta just below the left subclavian origin; rarely ascending, arch, descending thoracic or abdominal; Evangelista A, Sitges M, Jondeau G, et al. Multimodality imaging in thoracic aortic diseases: a clinical consensus statement from the European Association of Cardiovascular Imaging and the European Society of Cardiology working group on aorta and peripheral vascular diseases. Eur Heart J Cardiovasc Imaging. 2023;24(5):e65-e85. doi:10.1093/ehjci/jead024 — PDF p. 17 (p. e80): typically where the ductus inserts, just distal to the subclavian artery; Marelli A, Beauchesne L, Colman J, et al. Canadian Cardiovascular Society 2022 guidelines for cardiovascular interventions in adults with congenital heart disease. Can J Cardiol. 2022;38(7):862-896. doi:10.1016/j.cjca.2022.03.021 — p. 873 (PDF p. 13): usually at the level of the ductus; discrete just distal to the left subclavian artery or diffuse
 - **Proposed home:** Coarctation of the aorta › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-coarctation-03 · Anatomy: classification by the ductus
 
@@ -2132,6 +2347,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **Proposed fix:** Replace the three ductal types with discrete (shelf) coarctation versus long-segment tubular hypoplasia of the arch or isthmus, noting typical coarctation is juxtaductal (textbook ch. 40, p. 409; ESC 2020 p. 603); the length of narrowing steers stent versus surgery (CCS 2022 Table 8).
 - **Proposed home:** Coarctation of the aorta › Background
 - **Re-check:** agrees — Juxtaductal as the usual site is supported. No guideline uses the preductal / juxtaductal / postductal classification, and the textbook says every typical coarctation is juxtaductal; "preductal: rare" has no source. The documents describe a discrete stenosis versus a long hypoplastic segment instead. (esc-achd-2020 §4.6.1, p. 603; fogel-chd-cmr-2022 p. 30; eacvi-thoracic-aorta-2023 p. e80; gatzoulis-achd-2018 ch. 40 (Definition and morphology)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-coarctation-04 · Hemodynamics: native anatomy and collaterals
 
@@ -2140,6 +2356,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **The page says:** 'Native anatomy: Narrowing causes proximal hypertension and reduced distal flow'; 'Collateral development: Intercostal, internal mammary vessels enlarge to decompress proximal aorta (can be prominent on imaging)'.
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 40, p. 414: upper-body hypertension, weak delayed femoral pulses; collaterals from the subclavian, axillary, internal thoracic, scapular and intercostal arteries; Fig. 40.1, p. 410; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.6.3, PDF pp. 42-43 (pp. 603-604): arm-leg gradient, rib notching from collaterals; CMR and CT depict collaterals
 - **Proposed home:** Coarctation of the aorta › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-coarctation-05 · Hemodynamics: gradient by phase contrast and Bernoulli, and the collateral caveat
 
@@ -2150,6 +2367,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **Proposed fix:** As B4-cmr-congenital-4d-flow-16: don't grade coarctation by a CMR Bernoulli gradient; report the narrowest diameter and isthmus ratio, collateral flow and the diastolic tail, and say extensive collaterals make any gradient underestimate the severity of the narrowing (ACC/AHA 2025 Table 25, p. e173). Other guidelines differ: ESC 2020 and CCS 2022 rely on the catheter peak-to-peak gradient and narrowing on CMR/CT.
 - **Proposed home:** Coarctation of the aorta › Measurement
 - **Re-check:** disagreed — Reviewer: correct. Both statements are supported: phase-contrast peak velocity with the modified Bernoulli equation estimates the gradient, and collaterals make it underestimate severity. SCMR adds that PC peak velocities should be used cautiously for technical reasons as well. (fratz-chd-protocols-2013 p. 13; acc-aha-achd-2025 Table 25 footnote, PDF p. 57 (e171); esc-achd-2020 §4.6.3, p. 604; eacvi-thoracic-aorta-2023 p. e80) (re-check 2026-11-30.) Resolution: Wrong, and management, as the owner's batch 4 record has it (B4-cmr-congenital-4d-flow-16): SCMR's 2024 reporting guideline says PC velocities can be unreliable and advises against reporting them routinely, and the page grades coarctation by that gradient (B5-coarctation-08); the collateral caveat covers one cause of underestimation, not the method.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-coarctation-06 · CMR imaging: morphology sequences and the shelf measurement
 
@@ -2160,6 +2378,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **Proposed fix:** Make CE-MRA or 3D SSFP and a cine in the long-axis arch plane the standard, with dark-blood imaging optional (Fratz 2013 p. 18); measure the narrowest diameter, smallest area, length of narrowing and the descending aorta at the diaphragm, and give the isthmus ratio (ACC/AHA 2025 Table 25: < 0.5–0.7).
 - **Proposed home:** Coarctation of the aorta › Technique
 - **Re-check:** agrees — SCMR's protocol images the arch with cine in the long-axis arch plane and measures on contrast MRA or 3D SSFP; spin echo (dark blood) is optional and in the long-axis arch plane, not axial. The page makes axial dark blood the morphology sequence and leaves out the 3D angiogram the measurements come from. Reports give location, minimum diameter or area and length of the narrowing, not a "shelf" measurement. (fratz-chd-protocols-2013, Coarctation of the aorta, p. 18; grosse-wortmann-chd-reporting-2024, Coarctation of the aorta and aortic dimensions) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-coarctation-07 · Bicuspid aortic valve frequency (CMR Imaging and Associated Findings)
 
@@ -2170,6 +2389,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **Proposed fix:** Say BAV is present in more than 60% (ACC/AHA 2025 p. e172; up to 85% in ESC 2020 and the textbook), and that it raises the risk of root and ascending aortic aneurysm.
 - **Proposed home:** Coarctation of the aorta › Background
 - **Re-check:** agrees — Every source puts bicuspid aortic valve in more than half of coarctation patients; the lead says more than 60%, ESC up to 85%. "About 50%" understates it. A minor teaching number. (acc-aha-achd-2025 §4.2.6 supportive text 2, PDF p. 58 (e172); esc-achd-2020 p. 603; eacvi-thoracic-aorta-2023 p. e80; fogel-chd-cmr-2022 p. 30) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-coarctation-08 · CMR flow assessment: severity bands by peak velocity
 
@@ -2181,6 +2401,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **Question for the owner:** Are the < 2 m/s 'mild' and > 2 m/s 'moderate–severe' CMR bands a local reporting habit to keep (labelled local practice), or do they go?
 - **Proposed home:** Coarctation of the aorta › Categories
 - **Re-check:** agrees — No source grades coarctation by a phase-contrast peak velocity of 2 m/s (the arithmetic, 4 x 2 squared = 16 mmHg, is right). The lead judges significance by arm-leg systolic difference > 20 mmHg, Doppler mean gradient > 20 mmHg, catheter peak-to-peak > 20 mmHg, an isthmus ratio below 0.5-0.7 and collaterals; 16 mmHg peak instantaneous meets none of them, and SCMR warns PC peak velocity underestimates. Other guidelines: ESC uses invasive peak-to-peak ≥ 20 mmHg or ≥ 50% narrowing relative to the aorta at the diaphragm; CCS uses arm-leg difference ≥ 20 mmHg with hypertension, peak-to-peak ≥ 20 mmHg or > 50% narrowing on CMR. (The textbook's Doppler velocities cannot verify a threshold.) (acc-aha-achd-2025 Table 25 and rec 8 (COR 1), PDF p. 57 (e171), text p. 59 (e173); esc-achd-2020 table p. 604; ccs-achd-interventions-2022 pp. 874, 876) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) Not local practice: the 2 m/s bands go.
 
 ### B5-coarctation-09 · CMR flow assessment: proximal versus distal flow
 
@@ -2191,6 +2412,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **Proposed fix:** Measure collateral flow as descending aortic flow at the diaphragm minus flow just distal (or proximal) to the coarctation (Fratz 2013 p. 18) and report it; ascending aortic flow includes the head and arm vessels, so ascending versus descending flow does not measure collaterals.
 - **Proposed home:** Coarctation of the aorta › Measurement
 - **Re-check:** agrees — The comparison that means something is within the descending aorta: flow just proximal or distal to the coarctation against flow at the diaphragm, the increase being collateral flow. Ascending against descending aortic flow always differs by the head and arm vessels, so it measures neither collateral flow nor severity. SCMR does list AAo, MPA and DAo at the diaphragm as standard planes, but not as a comparison. Batch 4 (B4-cmr-congenital-4d-flow-05) asked for the same planes. (fratz-chd-protocols-2013 p. 18; fogel-chd-cmr-2022 p. 32) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-coarctation-10 · CMR imaging: aortic root and ascending aorta measurements
 
@@ -2201,6 +2423,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **Proposed fix:** Add the ascending aorta (at the level of the PA), the transverse arch, the isthmus and the descending aorta at the diaphragm to the measured sites, ECG-gated with the cardiac phase stated (Grosse-Wortmann 2024); the ascending aorta is where coarctation-related aneurysms form (ACC/AHA 2025 rec 2).
 - **Proposed home:** Coarctation of the aorta › Measurement
 - **Re-check:** agrees — The list stops at the sinotubular junction: it omits the ascending aorta itself (at the pulmonary artery level), the arch, the isthmus and the descending aorta at the diaphragm, which SCMR asks for and which the lead's isthmus ratio needs; SCMR does not list an annulus measurement. "Common and progressive" is stronger than the lead, which says patients with coarctation and a bicuspid valve are at increased risk of root and ascending aneurysm. (grosse-wortmann-chd-reporting-2024, aortic dimensions (Fig. 1) and Coarctation of the aorta; acc-aha-achd-2025 §4.2.6 text 2 and Table 25, PDF pp. 57-58) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-coarctation-11 · Associated findings: arch hypoplasia, mitral valve, VSD
 
@@ -2210,6 +2433,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 40, p. 409: complex CoA with BAV, VSD, mitral valve abnormalities, intracranial aneurysms and Turner, Williams-Beuren or Noonan syndromes; tubular hypoplasia of the arch or post-subclavian aorta; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.2.6 synopsis, PDF p. 57 (e171): arch hypoplasia, BAV, subaortic stenosis and LV inflow disease (supravalvar mitral stenosis, mitral stenosis, parachute mitral valve); Marelli A, Beauchesne L, Colman J, et al. Canadian Cardiovascular Society 2022 guidelines for cardiovascular interventions in adults with congenital heart disease. Can J Cardiol. 2022;38(7):862-896. doi:10.1016/j.cjca.2022.03.021 — p. 874 (PDF p. 14): BAV, Shone complex, VSD, PDA and intracranial aneurysm
 - **Proposed fix:** Optional: name the mitral lesions (parachute mitral valve, supravalvar mitral ring, Shone complex; ACC/AHA 2025 p. e171) and add subaortic stenosis and intracranial aneurysm to the list (textbook ch. 40, p. 413: up to 11%).
 - **Proposed home:** Coarctation of the aorta › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-coarctation-12 · Associated findings: Turner syndrome
 
@@ -2220,6 +2444,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **Proposed fix:** Keep the Turner association, but drop 'renal' or source it: no document read mentions renal screening; the textbook lists Turner's cardiac associations (aortic dilatation, AS, BAV, CoA, HLHS, PAPVR; ch. 4, Table 4.2).
 - **Proposed home:** Coarctation of the aorta › Background
 - **Re-check:** disagreed — Reviewer: correct. The association and the search for other cardiac lesions are supported (ESC, EACVI). Screening for renal abnormalities is not in any source in the set; it is outside the cardiac imaging guidelines, not contradicted. (esc-achd-2020 §4.6.1 p. 603 and §4.7.3 p. 607; eacvi-thoracic-aorta-2023 p. e80) (re-check 2026-11-30.) Resolution: Unsourced: the Turner association and the search for other cardiac lesions are supported (ESC 2020, EACVI 2023), but no source read mentions renal screening; the fix drops it or asks for a source, so the finding takes that claim's status.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-coarctation-13 · Post-repair complications: re-coarctation rate
 
@@ -2228,6 +2453,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **The page says:** 'Re-coarctation: Narrowing at repair site; occurs in 10–20% over years'.
 - **Source:** Marelli A, Beauchesne L, Colman J, et al. Canadian Cardiovascular Society 2022 guidelines for cardiovascular interventions in adults with congenital heart disease. Can J Cardiol. 2022;38(7):862-896. doi:10.1016/j.cjca.2022.03.021 — p. 874 (PDF p. 14): 'Re-CoA occurs in 10%-20% of patients'; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 40, p. 412: 3-15% after operation (up to 41%; 34% in one 2015 series); up to 20% within 20 years after repair of native CoA
 - **Proposed home:** Coarctation of the aorta › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-coarctation-14 · Post-repair complications: aneurysm and aortic root changes
 
@@ -2237,6 +2463,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 40, pp. 412-413: aneurysms of the ascending aorta or repair site carry rupture risk; 33-51% after Dacron patch aortoplasty in older studies; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.6.5, PDF pp. 43-44 (pp. 604-605): patch repairs (e.g. Dacron) at particular risk of repair-site aneurysm; aneurysms of the ascending aorta or intervention site risk rupture and death; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.2.6 rec 2 (1, B-NR), PDF p. 57 (e171): root/ascending aneurysm and repair-site aneurysm, pseudoaneurysm and dissection
 - **Proposed fix:** Optional: say 'aortic root and ascending aorta', and add dissection (ACC/AHA 2025 rec 2).
 - **Proposed home:** Coarctation of the aorta › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-coarctation-15 · Post-repair complications: balloon-expandable stent
 
@@ -2246,6 +2473,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.2.6 rec 8 (1, B-NR), PDF p. 57 (e171), and supportive text 8, p. 59 (e173): surgery or stent for native or recurrent COA; stents carry more reintervention for stent fracture, restenosis and aneurysm/pseudoaneurysm; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.6.4, PDF p. 43 (p. 604): stenting the first choice in native and recurrent coarctation in many centres; covered stents preferred; Marelli A, Beauchesne L, Colman J, et al. Canadian Cardiovascular Society 2022 guidelines for cardiovascular interventions in adults with congenital heart disease. Can J Cardiol. 2022;38(7):862-896. doi:10.1016/j.cjca.2022.03.021 — Table 8 rec 2 (strong, moderate), p. 876 (PDF p. 16): stent for significant discrete native or recurrent coarctation; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 40, pp. 410-413: catheter treatment with covered stents is the treatment of choice in adults; aneurysm after angioplasty 3-20%
 - **Proposed fix:** Optional: say stents treat native as well as recurrent coarctation, often first choice for a discrete narrowing in adults (ESC 2020 p. 604; CCS 2022 Table 8), and add aneurysm or pseudoaneurysm to the complications (ACC/AHA 2025 p. e173).
 - **Proposed home:** Coarctation of the aorta › Management
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-coarctation-16 · Hypertension management
 
@@ -2255,6 +2483,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.2.6 recs 3 (1), 4 (2a), 5 (2a) and 9 (1), PDF p. 57 (e171); supportive text 3, p. 58 (more than half of adults with repaired COA are hypertensive, even without residual COA) and 9, p. 59 (target systolic < 130 mm Hg); Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 40, pp. 411-412: hypertension in 25-68% after treatment, related to aortic stiffness and other factors
 - **Proposed fix:** Optional: add arm and leg BP at every visit, ambulatory BP and exercise testing (ACC/AHA 2025 recs 3-5) and the systolic target < 130 mm Hg (p. e173).
 - **Proposed home:** Coarctation of the aorta › Management
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-coarctation-17 · Imaging follow-up
 
@@ -2264,6 +2493,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.2.6 rec 2 (1, B-NR), PDF p. 57 (e171), and supportive text 2, p. 58 (e172): CMR preferred (no radiation), CT angiography after stent implantation; every 5 years when there is no aneurysm or residual COA, more often by severity; Table 24 for clinic, ECG and TTE intervals; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.6.5, PDF p. 44 (p. 605): aortic imaging, preferably CMR, commonly every 3-5 years; Marelli A, Beauchesne L, Colman J, et al. Canadian Cardiovascular Society 2022 guidelines for cardiovascular interventions in adults with congenital heart disease. Can J Cardiol. 2022;38(7):862-896. doi:10.1016/j.cjca.2022.03.021 — p. 874 (PDF p. 14): regular CMR follow-up, 'possibly every 5 years'; Evangelista A, Sitges M, Jondeau G, et al. Multimodality imaging in thoracic aortic diseases: a clinical consensus statement from the European Association of Cardiovascular Imaging and the European Society of Cardiology working group on aorta and peripheral vascular diseases. Eur Heart J Cardiovasc Imaging. 2023;24(5):e65-e85. doi:10.1093/ehjci/jead024 — Key point 14, PDF p. 17 (p. e80): mild coarctation not needing intervention, TTE every 1-2 years and CT or MRI every 3-5 years; CT or CMR after intervention; Nguyen ET, Green CR, Adams SJ, et al. CAR and CSTR Cardiac Computed Tomography (CT) Practice Guidelines: Part 2-Non-Coronary Imaging. Can Assoc Radiol J. 2024;75(3):502-517. doi:10.1177/08465371241233228 — PDF p. 8 (p. 509): gating required for root measurement; non-gated CTA acceptable for isolated coarctation without BAV or root dilatation
 - **Proposed fix:** Add the interval: CMR or CT angiography every 5 years when there is no aneurysm or residual coarctation, more often by severity (ACC/AHA 2025 p. e172); CMR preferred, CT after stenting; ECG-gated CT when the root is measured, non-gated CTA acceptable for isolated coarctation without BAV or root dilatation (CAR/CSTR 2024 part 2, p. 8). Say 'root and ascending aorta' and drop 'peak velocity'. Other guidelines differ: ESC 2020 and EACVI 2023 every 3–5 years.
 - **Proposed home:** Coarctation of the aorta › Management
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-coarctation-18 · Front-page row
 
@@ -2274,6 +2504,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/coa/
 - **Proposed fix:** Optional: 'none' is honest for a page that cites nothing; once rebuilt on ACC/AHA 2025, Fratz 2013 and Grosse-Wortmann 2024 the label should name them (owner signs off). The summary fits.
 - **Proposed home:** Front page row: Coarctation of the aorta
 - **Re-check:** agrees — The row matches the page: title, congenital area, no version, not a calculator, and the summary names sections the page has. (shared/data/resources.ts, id "coarctation" (lines 223-232); docs/congenital/coa.md) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## Ebstein anomaly
 
@@ -2288,6 +2519,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Proposed fix:** Add a reference box: ACC/AHA 2025 §4.3.1 (recs 1-10, Table 26, CMR intervals in supportive text 2) for indications and follow-up, with ESC 2020 §4.9 and CCS 2022 (Table 11) under 'Other guidelines differ'; Grosse-Wortmann 2024 and Fratz 2013 (p. 20) for CMR; textbook ch. 43 for teaching only; the AATS 2025 consensus once read.
 - **Proposed home:** Ebstein anomaly › Background
 - **Re-check:** agrees — Quotation is faithful: no reference box, citation, version or date, and no number names a source. I confirmed the page text equals the generator script's _EBSTEIN_EXAMPLE (the only difference is the string's opening line-continuation), so it was the example, not an output. (docs/congenital/ebstein.md at ccf4d04 (whole page); scripts/generate_lesion_page.py (_EBSTEIN_EXAMPLE); git log def86c6, 13dec0a) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-02 · Anatomy: hallmark
 
@@ -2297,6 +2529,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 43, p. 442: failure of delamination; apical displacement of the functional annular hinge points (septal > posterior > anterior); large sail-like anterior leaflet; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.9.1, PDF p. 49 (p. 610): anterior leaflet at the annulus but enlarged and sail-like; septal and posterior leaflets displaced toward the apex and tethered; Marelli A, Beauchesne L, Colman J, et al. Canadian Cardiovascular Society 2022 guidelines for cardiovascular interventions in adults with congenital heart disease. Can J Cardiol. 2022;38(7):862-896. doi:10.1016/j.cjca.2022.03.021 — p. 880 (PDF p. 20): incomplete delamination and rotational displacement of the septal with or without posterior leaflet; elongated anterior leaflet
 - **Proposed fix:** Optional: add failure of delamination and the large, sail-like anterior leaflet (textbook ch. 43, p. 442; ESC 2020 p. 610).
 - **Proposed home:** Ebstein anomaly › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-03 · Anatomy: diagnostic displacement criterion
 
@@ -2307,6 +2540,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Proposed fix:** Optional: cite ESC 2020 (≥ 0.8 cm/m², p. 611), as ACC/AHA 2025 gives no criterion, and note CCS 2022 writes > 8 mm/m² (p. 880). The reference level ('below the mitral valve annulus') is not stated in the sources read.
 - **Proposed home:** Ebstein anomaly › Measurement
 - **Re-check:** agrees — The echo criterion matches ESC 2020 (≥ 0.8 cm/m² BSA); CCS 2022 writes it as > 8 mm/m². ACC/AHA 2025 gives no displacement number. No guideline states the reference point; the page's "below the mitral valve annulus level" is the usual echo convention and is not contradicted. (esc-achd-2020 §4.9.3, p. 611; ccs-achd-interventions-2022 pp. 879-880; gatzoulis-achd-2018 ch. 43 (Imaging)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-04 · Anatomy: the atrialized RV
 
@@ -2316,6 +2550,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 43, p. 442: the atrialized portion is thinned and dilated without trabeculation; Marelli A, Beauchesne L, Colman J, et al. Canadian Cardiovascular Society 2022 guidelines for cardiovascular interventions in adults with congenital heart disease. Can J Cardiol. 2022;38(7):862-896. doi:10.1016/j.cjca.2022.03.021 — p. 880 (PDF p. 20): three components, the morphological RA, the atrialized RV and the functional RV; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.9.1, PDF p. 49 (p. 610): morphological RA, atrialized portion of the RV and remaining functional RV
 - **Proposed fix:** Optional: 'contractually' should read 'contractile'.
 - **Proposed home:** Ebstein anomaly › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-05 · Anatomy: the functional RV
 
@@ -2326,6 +2561,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Proposed fix:** Say the functional RV varies in size and is often dilated, with an intrinsic cardiomyopathy (textbook ch. 43, p. 442; ACC/AHA 2025 p. e174); drop 'often hypertrophic and restricted'.
 - **Proposed home:** Ebstein anomaly › Background
 - **Re-check:** agrees — The sources describe a functional RV that is reduced in size by the atrialized portion but dilated and myopathic, with a thin wall; none describes it as hypertrophic or restrictive. "Small" holds for severe forms only. (gatzoulis-achd-2018 ch. 43 (Anatomic features); acc-aha-achd-2025 §4.3.1 synopsis, PDF p. 60 (e174); esc-achd-2020 §4.9.1, p. 610) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-06 · Physiology: tricuspid regurgitation
 
@@ -2335,6 +2571,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 43, p. 442: TV regurgitation is common and stenosis rare; small dysplastic tethered posterior and septal leaflets; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.9.1, PDF p. 49 (p. 610): 'the TV is often regurgitant'; Marelli A, Beauchesne L, Colman J, et al. Canadian Cardiovascular Society 2022 guidelines for cardiovascular interventions in adults with congenital heart disease. Can J Cardiol. 2022;38(7):862-896. doi:10.1016/j.cjca.2022.03.021 — p. 880 (PDF p. 20): a varying degree of TR
 - **Proposed fix:** Optional: 'common' rather than 'almost universal' (textbook ch. 43, p. 442; ESC 2020 p. 610).
 - **Proposed home:** Ebstein anomaly › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-07 · Physiology: frequency of an interatrial communication
 
@@ -2345,6 +2582,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Proposed fix:** Say an interatrial communication (PFO or ASD) is present in 75–95% (textbook ch. 43, p. 442).
 - **Proposed home:** Ebstein anomaly › Background
 - **Re-check:** agrees — The mechanism (right-to-left shunting and cyanosis when right atrial pressure rises) is right. The frequency is low: the only source with a number gives 75-95%, not about 70%; the guidelines give no figure. Minor. (gatzoulis-achd-2018 ch. 43 (Anatomic features); acc-aha-achd-2025 §4.3.1 synopsis, PDF p. 60; esc-achd-2020 §4.9.1, p. 610) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-08 · Physiology: degree of cyanosis
 
@@ -2355,6 +2593,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Proposed fix:** Drop the 90–95% range (no source read gives it) and say cyanosis ranges from none to marked and may appear only on exercise (textbook ch. 43, p. 442).
 - **Proposed home:** Ebstein anomaly › Background
 - **Re-check:** agrees — No source says cyanosis in Ebstein anomaly is typically mild or gives 90-95% as the usual saturation. The sources describe rest or exercise-induced cyanosis of any degree; the only number is the < 90% used as an intervention criterion by ESC and CCS. (acc-aha-achd-2025 §4.3.1, PDF pp. 59-61; esc-achd-2020 §4.9.2, p. 610; gatzoulis-achd-2018 ch. 43) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-09 · Physiology: arrhythmias and accessory pathways
 
@@ -2364,6 +2603,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 43, p. 443: atrial tachycardia in 25-65%, accessory pathways such as WPW in 10-45%, AV nodal reentry in about 10%; more than one pathway in 6-36%; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.3.1 supportive text 1, PDF p. 60 (e174): about one-third with preexcitation have multiple pathways; high prevalence of atrial tachyarrhythmias; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.9.1, PDF p. 49 (p. 610): (concealed) accessory pathways, including Mahaim-type
 - **Proposed fix:** Optional: retitle 'Arrhythmias' and give both: atrial tachyarrhythmias in 25–65% and accessory pathways in 10–45%, often multiple (textbook ch. 43, p. 443; ACC/AHA 2025 p. e174).
 - **Proposed home:** Ebstein anomaly › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-10 · CMR assessment: ventricular volumes and function
 
@@ -2373,6 +2613,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Source:** Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Ebstein anomaly: degree of atrialization; atrialized and functional RV volumes (Fig. 2); functional RV EF excluding the atrialized portion; total right heart volume index = (RA + total RV volume) / (LA + LV volume); findings of non-compaction; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.3.1 rec 2 (2a, B-NR), PDF p. 59 (e173): CMR to define anatomy, RV dimensions and systolic function for surgical planning; rec 6 (1, B-NR), p. 60: progressive RV systolic dysfunction; Fratz S, Chung T, Greil GF, et al. Guidelines and protocols for cardiovascular magnetic resonance in children and adults with congenital heart disease: SCMR expert consensus group on congenital heart disease. J Cardiovasc Magn Reson. 2013;15:51. doi:10.1186/1532-429X-15-51 — p. 20: cine axial stack from diaphragm to arch; ventriculography with contiguous slices in the RV 3-chamber and 4-chamber views; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 43, p. 443: paradoxical septal motion and LV dysfunction from interventricular interaction
 - **Proposed fix:** Optional: also report the atrialized RV volume and the total right heart volume index, and look for LV non-compaction (Grosse-Wortmann 2024); write 'progressive dysfunction' rather than 'severe dysfunction', as ACC/AHA rec 6 does.
 - **Proposed home:** Ebstein anomaly › Measurement
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-11 · CMR assessment: tricuspid regurgitation
 
@@ -2382,6 +2623,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Source:** Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Atrioventricular valve anomalies (applied to Ebstein TR): RF and volume by indirect calculation or directly by 4D flow with valve tracking; 2D PC direct quantification not recommended; Fratz S, Chung T, Greil GF, et al. Guidelines and protocols for cardiovascular magnetic resonance in children and adults with congenital heart disease: SCMR expert consensus group on congenital heart disease. J Cardiovasc Magn Reson. 2013;15:51. doi:10.1186/1532-429X-15-51 — p. 20: PC of the tricuspid valve; cine stack parallel to the functional tricuspid valve plane for en-face anatomy or flow quantification (Fig. 19); Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 43, p. 442: dysplastic, tethered leaflets with fenestrations
 - **Proposed fix:** Optional: plan the valve plane on the displaced functional orifice (Fratz 2013 p. 20) and give the indirect method beside 4D flow valve tracking (Grosse-Wortmann 2024).
 - **Proposed home:** Ebstein anomaly › Measurement
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-12 · CMR assessment: atrial shunt and other structural abnormalities
 
@@ -2391,6 +2633,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Source:** Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Ebstein anomaly: quantification of atrial level shunt; RV outflow obstruction and regurgitation; findings of cardiomyopathy (non-compaction); Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 43, p. 442: associated MVP, LV non-compaction, PA hypoplasia and pulmonary stenosis; p. 443: LVOT obstruction rare, from septal displacement; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.3.1 synopsis, PDF p. 60 (e174): associated ASD, VSD and pulmonary stenosis
 - **Proposed fix:** Optional: add LV non-compaction, VSD and mitral valve prolapse, and say LVOT obstruction is rare and secondary to septal displacement (textbook ch. 43, pp. 442-443).
 - **Proposed home:** Ebstein anomaly › Reporting
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-13 · CMR assessment: electrophysiology referral
 
@@ -2401,6 +2644,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Proposed fix:** Optional: say an EP study is recommended with preexcitation or symptomatic arrhythmia (ACC/AHA 2025 rec 1, class 1) and reasonable before any tricuspid surgery (rec 3, 2a).
 - **Proposed home:** Ebstein anomaly › Management
 - **Re-check:** disagreed — Reviewer: wrong (management). The direction is right but the strength is understated: the lead recommends (class 1) an EP study for ventricular pre-excitation even without symptoms, and for symptomatic arrhythmia without a WPW pattern, and ablation of high-risk or multiple pathways (class 1). "Consider" matches the 2018 guideline's class 2a, which 2025 upgraded. ESC 2020 agrees with the lead (EP testing and ablation, class I, p. 611). The lead also notes pre-excitation can be hard to see on the surface ECG. (acc-aha-achd-2025 §4.3.1 rec 1 (COR 1, B-NR) and rec 7 (COR 1), PDF pp. 59-60 (e173-e174); revision table (2018 COR 2a to COR 1)) (re-check 2026-11-30.) Resolution: Correct, not management: the page points the right way (EP referral with pre-excitation); the fix tightens "consider" to the lead's class 1 recommendation and adds symptomatic arrhythmia without pre-excitation, which by the README's rule for splits leaves it correct.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-14 · Atrial enlargement: right atrium
 
@@ -2409,6 +2653,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **The page says:** 'RA dilation: Often marked'.
 - **Source:** Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 43, pp. 442-443: highly compliant RA; globular cardiomegaly from RA enlargement; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.9.1, PDF p. 49 (p. 610): regurgitation into the atrialized ventricle or RA, which tend to dilate
 - **Proposed home:** Ebstein anomaly › Background
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-15 · Atrial enlargement: left atrium
 
@@ -2419,6 +2664,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Proposed fix:** Say tricuspid regurgitation enlarges the right atrium, not the left; LA enlargement points to LV dysfunction or mitral regurgitation (ACC/AHA 2025 p. e174; textbook ch. 43, pp. 443, 448).
 - **Proposed home:** Ebstein anomaly › Background
 - **Re-check:** disagreed — Reviewer: unsourced. No source discusses left atrial size in Ebstein anomaly, and the mechanism offered does not hold: tricuspid regurgitation loads the right atrium, not the left. The left-sided features the sources name are LV dysfunction, non-compaction and mitral valve disease. (searched acc-aha-achd-2025 §4.3.1, esc-achd-2020 §4.9, ccs-achd-interventions-2022 pp. 879-882, grosse-wortmann-chd-reporting-2024 (Ebstein), gatzoulis ch. 43) (re-check 2026-11-30.) Resolution: Wrong, not management: tricuspid regurgitation loads the right atrium, not the left, so the page's mechanism contradicts the textbook's physiology (ch. 43), and left atrial enlargement points to LV dysfunction or mitral disease (ACC/AHA 2025 §4.3.1 text, p. e174).
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-16 · Indications for surgery: the list as a whole
 
@@ -2429,6 +2675,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Proposed fix:** Lead with ACC/AHA 2025: surgery is recommended for at least moderate TR with heart-failure symptoms, worsening exercise capacity or progressive RV systolic dysfunction (rec 6, class 1), and is reasonable in asymptomatic adults with at least moderate TR plus progressive RV enlargement, desaturation, recurrent arrhythmias or paradoxical embolism (rec 8, 2a). Other guidelines differ: ESC 2020 (I) and CCS 2022 (strong) require severe TR.
 - **Proposed home:** Ebstein anomaly › Management
 - **Re-check:** agrees — The list misses the lead's main indication. Every surgical recommendation starts from at least moderate tricuspid regurgitation: with heart failure, worsening exercise capacity or progressive RV systolic dysfunction (class 1), or, if asymptomatic, with progressive RV enlargement, desaturation from a right-to-left atrial shunt, recurrent arrhythmias or paradoxical embolism (class 2a). The page names none of TR, heart failure or exercise capacity and adds numbers the lead does not give ("precise thresholds ... have not been delineated"). Other guidelines: ESC 2020 starts from severe TR with symptoms or falling exercise capacity (class I, p. 611); CCS 2022 from severe TR, symptomatic NYHA ≥ 2 (strong) or asymptomatic with its listed criteria (weak, Table 11, p. 879). (acc-aha-achd-2025 §4.3.1 recs 6 (COR 1, B-NR) and 8 (COR 2a, B-NR), PDF p. 60 (e174); text 2, PDF p. 61 (e175)) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-17 · Indications for surgery: cyanosis with saturation < 90%
 
@@ -2439,6 +2686,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Proposed fix:** Follow ACC/AHA 2025, which sets no saturation number: desaturation from a right-to-left atrial shunt with at least moderate TR makes surgery reasonable (rec 8, 2a), and isolated ASD/PFO closure may be considered for cyanosis (rec 10, 2b). Other guidelines differ: CCS 2022 (surgery with severe TR, or device closure) and ESC 2020 (device closure only) use < 90%.
 - **Proposed home:** Ebstein anomaly › Other guidelines differ
 - **Re-check:** agrees — The 90% figure is CCS 2022's and ESC 2020's, not the lead's. ACC/AHA 2025 names desaturation from a right-to-left atrial shunt without a number, as a class 2a reason for surgery only alongside at least moderate TR, or as a reason to consider isolated ASD/PFO closure (2b). CCS 2022 (lead status undecided): < 90% with severe TR in an asymptomatic adult, weak recommendation. ESC uses < 90% at rest for isolated device closure (IIb), not for surgery. The page also drops the TR condition all three share. (acc-aha-achd-2025 §4.3.1 rec 8 (COR 2a) and rec 10 (COR 2b), PDF p. 60 (e174); ccs-achd-interventions-2022 Table 11 rec 2, p. 879; esc-achd-2020 table p. 611) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — (Follows the owner's ruling at B5-tof-05.) ACC/AHA sets no saturation number; CCS's and ESC's < 90% go under "Other guidelines differ".
 
 ### B5-ebstein-18 · Indications for surgery: RV dysfunction threshold
 
@@ -2449,6 +2697,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Proposed fix:** Replace with 'progressive RV enlargement or progressive RV systolic dysfunction on serial CMR' (ACC/AHA 2025 recs 6 and 8); no guideline gives an RVEF cut-off, and waiting for severe dysfunction runs against ACC/AHA's warning that delay worsens outcomes (p. e175). ESC 2020 and CCS 2022 likewise give no number.
 - **Proposed home:** Ebstein anomaly › Management
 - **Re-check:** agrees — No source gives an RV EF of 35%. The guidelines act on progressive RV enlargement or progressive decline in RV systolic function (with at least moderate TR), and treat severe RV dysfunction as a reason for caution: catheterization and a possible Glenn shunt (ACC/AHA 2b), sharply higher surgical risk (CCS), transplantation in the extreme. CCS adds that RV volume thresholds from other lesions do not apply to Ebstein anomaly. (acc-aha-achd-2025 §4.3.1 recs 5, 6, 8, 9 and text 2, PDF pp. 60-61; ccs-achd-interventions-2022 Table 11 and text pp. 879-882; esc-achd-2020 table p. 611) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-19 · Indications for surgery: arrhythmias
 
@@ -2459,6 +2708,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Proposed fix:** Optional: say 'recurrent arrhythmias, or arrhythmias refractory to drugs and catheter ablation' (ACC/AHA 2025 rec 8 and p. e176; textbook Box 43.2).
 - **Proposed home:** Ebstein anomaly › Management
 - **Re-check:** agrees — "Refractory" is CCS 2022's wording (refractory atrial arrhythmias with severe TR, weak recommendation). The lead says recurrent arrhythmias with at least moderate TR (class 2a) and makes EP study and catheter ablation the arrhythmia treatment (class 1, and 2a before valve surgery), so the test is not failure of drugs. ESC: EP testing and ablation, or arrhythmia surgery at planned heart surgery (class I). The page again drops the TR condition. (acc-aha-achd-2025 §4.3.1 recs 1, 3, 7 and 8, PDF pp. 59-60 (e173-e174); ccs-achd-interventions-2022 Table 11 rec 2 and Figure 15, pp. 879-880; esc-achd-2020 table p. 611) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — (Follows the owner's ruling at B5-tof-05.) ACC/AHA's wording leads.
 
 ### B5-ebstein-20 · Indications for surgery: paradoxical embolism
 
@@ -2469,6 +2719,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Proposed fix:** Make documented paradoxical embolism, not its 'risk' from a large defect, the trigger: surgery with at least moderate TR (ACC/AHA 2025 rec 8, 2a) or isolated ASD/PFO closure after haemodynamic assessment (rec 10, 2b). Other guidelines differ: ESC 2020 puts device closure for paradoxical embolism at IIa.
 - **Proposed home:** Ebstein anomaly › Management
 - **Re-check:** disagreed — Reviewer: wrong (management). The guidelines act on a paradoxical embolism that has happened, or on desaturation, not on embolic "risk" from a large defect; defect size is not a criterion in any of them. In the lead, paradoxical embolism with at least moderate TR is a class 2a reason for surgery, and without that, isolated ASD/PFO closure may be considered (2b) after haemodynamic assessment. ESC: device closure for documented systemic embolism (IIa); CCS: paradoxical emboli, with device closure of the interatrial communication when TR is not severe. (acc-aha-achd-2025 §4.3.1 rec 8 (COR 2a) and rec 10 (COR 2b, C-LD), PDF p. 60 (e174); esc-achd-2020 table p. 611; ccs-achd-interventions-2022 Table 11 and Figure 15) (re-check 2026-11-30.) Resolution: Unsourced, and management: the lead acts on cyanosis or a paradoxical embolism that has happened (rec 10, 2b: isolated ASD/PFO closure may be considered; rec 8, 2a: surgery with at least moderate TR), which the page's "large PFO/ASD with cyanosis" partly matches; what no source gives is embolic "risk" from a large defect, which the fix replaces, so the finding takes that claim's status.
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-21 · Surgical options
 
@@ -2478,6 +2729,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.3.1 supportive text 6, PDF p. 61 (e175): TV repair (Cone) or replacement, atrialized RV plication, reduction atrioplasty, arrhythmia surgery and ASD/PFO closure; rec 9 (2b, B-NR), p. 60: bidirectional Glenn at TV surgery for severe RV dysfunction; Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.9 recommendation table, PDF p. 50 (p. 611): ASD/PFO closure at valve repair if expected to be tolerated (I, C); Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 43, pp. 445-447: cone reconstruction, bioprosthetic replacement, bidirectional cavopulmonary shunt, intraoperative arrhythmia procedures
 - **Proposed fix:** Optional: add the bidirectional Glenn for a failing RV (ACC/AHA 2025 rec 9, 2b) and say arrhythmia surgery also treats atrial tachyarrhythmias (Maze), not only WPW (p. e176).
 - **Proposed home:** Ebstein anomaly › Management
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-22 · Medical management
 
@@ -2487,6 +2739,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Source:** Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.9.4, PDF p. 50 (p. 611): oral anticoagulation for a history of paradoxical embolism or AF; symptomatic rhythm disorders treated conservatively or, preferably, by EP intervention; 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.3.1 rec 7 (1, B-NR), PDF p. 60 (e174): catheter ablation for high-risk or multiple accessory pathways to reduce the risk of sudden death; Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1 — ch. 43, p. 444: medical management for asymptomatic patients
 - **Proposed fix:** Optional: say catheter ablation is preferred for accessory pathways (ACC/AHA 2025 rec 7, class 1; ESC 2020 p. 611), and add paradoxical embolism as a reason to anticoagulate (ESC 2020 p. 611).
 - **Proposed home:** Ebstein anomaly › Management
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-23 · Imaging follow-up
 
@@ -2496,6 +2749,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Source:** 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432) — §4.3.1 supportive text 2, PDF p. 61 (e175): baseline CMR at transfer to adult care; surveillance CMR every 36-60 months if stable and not meeting intervention criteria, every 12-24 months with moderate or severe TR and/or RV systolic dysfunction; CT only if CMR not feasible; Table 26, PDF p. 60 (e174): TTE every 12-24 months (stages A-B) to 12 months (C-D); Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554 — §4.9.5, PDF p. 50 (p. 611): regular follow-up at least yearly in specialised centres; Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062 — Ebstein anomaly: the measurements to repeat (functional RV volumes and EF, TR, atrial shunt)
 - **Proposed fix:** Add ACC/AHA 2025's intervals: baseline CMR at transfer to adult care, then every 36–60 months if stable, or every 12–24 months with moderate or severe TR or RV dysfunction (p. e175). Arrhythmias and symptoms are followed clinically, not by CMR.
 - **Proposed home:** Ebstein anomaly › Management
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ### B5-ebstein-24 · Front-page row
 
@@ -2506,6 +2760,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/congenital/ebstein/
 - **Proposed fix:** Optional: 'none' is honest for a page that cites nothing; once rebuilt on ACC/AHA 2025 and Grosse-Wortmann 2024 the label should name them (owner signs off). The summary fits.
 - **Proposed home:** Front page row: Ebstein anomaly
 - **Re-check:** agrees — The row matches the page: title, congenital area, no version, not a calculator, and the summary names content the page has. (shared/data/resources.ts, id "ebstein" (lines 243-252); docs/congenital/ebstein.md) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — Kept with the questions answered (owner's rule from batch 2).
 
 ## Cardiac site (site-wide)
 
@@ -2521,6 +2776,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/
 - **Question for the owner:** The DORV page follows the textbook's wording and its Table 54.1 closely in four places, on a public site. Take those four passages down now, or leave them until the rebuild rewrites the page?
 - **Proposed home:** Congenital heart disease › Background
 - **Re-check:** agrees — The pageSays quotation is faithful and I agree with all four DORV passages: they should be rewritten. (1) Tip box: the first sentence is the chapter's opening sentence nearly word for word (a seven-word run, 'cardiac' changed to 'CHD'); the clearest case. (2) Complications list: 11 bullets that follow Box 54.2's 11 items in the same order (subaortic, subpulmonary/conduit, AV valve, neoaortic, coarctation/recoarctation, RV, rhythm, sudden death, endocarditis, thromboembolic), with only the conduit item merged and heart block split out; the glosses on the arrhythmia and sudden-death bullets ('complex tunnel', 'severely stenosed conduits', Fontan = atrial) are lifted from the adjoining p. 559 paragraph. (3) Pregnancy: the two bullets condense the paragraph in its order, keeping its three-condition list (good biventricular function, normal saturations, no significant residual haemodynamic lesions) and the Fontan 'comparable to other Fontan patients' sentence; the info box below opens on the paragraph's closing sentence ('All ... patients contemplating') before turning to CMR. (4) Classification table: same four VSD-location rows in Table 54.1's order, the distinctive heading 'Physiology (like)' kept verbatim, cell content the same with sub-rows merged; it is the weakest of the four, since the page drops 'Associated Lesions' for a Frequency column, renames the other heads and the four-type order is the standard one, but taken with the heading it still tracks the table. Small extra echoes on the same page ('coarctation or arch hypoplasia ... up to 50%', conduit replacement 'inevitable') are facts in a few stock words and need no action by themselves. For the rest I agree: a word-run comparison of every docs/congenital page and segmental_analysis.js against the eleven chapters found nothing longer than lesion names and stock anatomical phrases (e.g. 'superior and inferior bridging leaflets', 'apical displacement of the septal', 'posterior and to the left'), and reading the chapters' boxes and tables against the ASD, VSD, AVSD, CoA, Ebstein, TOF, TGA, ccTGA pages showed different items, order and structure (the ASD, VSD and AVSD classification tables, the ccTGA associated-lesions table and the complication lists are not the book's). Method limit: word-run matching plus reading of boxes/tables is a spot-check, not a line-by-line comparison of every paragraph; fontan.md was checked by word runs only. (gatzoulis-achd-2018, ch54: opening paragraph p. 553; Table 54.1 p. 554 (cited from p. 553); Box 54.2 and the 'Arrhythmias and Sudden Cardiac Death' and 'Pregnancy' paragraphs p. 559. Spot-checked against ch03, 12, 29 (Box 29.2), 30 (Table 30.1), 31 (Box 31.1), 40 (Table 40.2, Box 40.1), 43 (Box 43.2), 47 (Boxes 47.4-47.5), 51 (Boxes 51.1-51.2), 53 (Table 53.2).) (re-check 2026-11-30.)
+- **Ruling:** keep (2026-11-30) — (In chat, paraphrased.) The four passages come down from the public page now; the rebuilt page is written in its own words from the guidelines.
 
 ## Changed after this batch started
 
