@@ -182,10 +182,12 @@ export function parseGaps(raw: unknown): Gap[] {
  * sources.json, or not yet read, by link), and a gap to be written has a lead.
  */
 export function gapProblems(gaps: Gap[], sources: Source[]): string[] {
-  const known = new Set(sources.map((s) => s.id));
+  const known = new Map(sources.map((s) => [s.id, s]));
   const problems: string[] = [];
   for (const g of gaps) {
-    if (g.leadSource && !known.has(g.leadSource)) problems.push(`${g.id}: leadSource ${g.leadSource} is not in sources.json`);
+    const read = g.leadSource ? known.get(g.leadSource) : undefined;
+    if (g.leadSource && !read) problems.push(`${g.id}: leadSource ${g.leadSource} is not in sources.json`);
+    if (read?.access === 'not-readable') problems.push(`${g.id}: leadSource ${g.leadSource} was not readable: give its leadUrl`);
     if (g.leadSource && g.leadUrl) problems.push(`${g.id}: give leadSource (read) or leadUrl (not yet read), not both`);
     if (g.lead !== 'to find' && !g.leadSource && !g.leadUrl) problems.push(`${g.id}: lead "${g.lead}" needs leadSource or leadUrl`);
     if (g.priority && g.priority !== 'no' && g.lead === 'to find') problems.push(`${g.id}: priority ${g.priority} needs a lead`);

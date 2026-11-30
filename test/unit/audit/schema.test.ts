@@ -198,6 +198,12 @@ describe('gapProblems', () => {
     expect(check({ ...GAP, lead: 'X', leadSource: 'nowhere-2020' })).toEqual(['dvt-svt: leadSource nowhere-2020 is not in sources.json']);
   });
 
+  it('reports a lead source that could not be read', () => {
+    expect(gapProblems(parseGaps([{ ...GAP, lead: 'X', leadSource: 'locked-2020' }]), parseSources([SOURCE, LOCKED]))).toEqual([
+      'dvt-svt: leadSource locked-2020 was not readable: give its leadUrl',
+    ]);
+  });
+
   it('reports a lead given both as a read source and as a link', () => {
     expect(check({ ...GAP, lead: 'X', leadSource: 'fleischner-2017', leadUrl: 'https://doi.org/10.1000/xyz' })).toEqual([
       'dvt-svt: give leadSource (read) or leadUrl (not yet read), not both',
