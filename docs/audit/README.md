@@ -113,10 +113,12 @@ owner's answer.
 ## Which guideline leads
 
 The lead guideline comes first and carries the main tables; other bodies get short notes
-of where they differ. Pancreatic cysts: Kyoto. Obstetric ultrasound: Perinatal Services
-BC. Otherwise CAR wherever CAR has published guidance; where it hasn't, the established
-system (Fleischner; the ACR's LI-RADS, PI-RADS, BI-RADS, TI-RADS, Lung-RADS, O-RADS).
-Judgement calls go to the owner.
+of where they differ. Pancreatic cysts: Kyoto (for IPMN; CAR 2021 for other cysts).
+Obstetric ultrasound: Perinatal Services BC. Otherwise CAR wherever CAR has published
+guidance; where it hasn't, the established system (Fleischner; the ACR's LI-RADS, PI-RADS,
+BI-RADS, TI-RADS, Lung-RADS, O-RADS); where neither covers a topic, the North American or
+Canadian document, with the European one as the "differs" note (batch 6). Judgement calls go
+to the owner.
 
 The owner's lead rulings so far (batch 1, 2026-11-25):
 - Lung cancer screening: the BC Lung Screening Protocol (v2.0, January 2026) leads;
@@ -245,3 +247,23 @@ Batch 5 (2026-11-30):
   down now (B5-cardiac-site-01).
 - A segmental-template default that states, unbracketed, a finding the lead uses for a
   decision is marked management: copied reports carry it unedited.
+
+Batch 6, the gap list (2026-11-30):
+- The owner answered the gap list's questions with "Agree w recommended no aml rule and
+  LIRADS can add US surveillance but not CEUS.", taken as accepting the recommendations it did
+  not name (`gaps.rulings.json`). The other 120 gaps keep their proposed priorities: now 45,
+  soon 40, later 20, no 22 of 127. CAR guidance covers 64.
+- Where neither CAR nor an ACR system covers a topic, the North American or Canadian document
+  leads and the European one goes under "Other guidelines differ", as for ACC/AHA over ESC:
+  SOGC 2024 for the endometrium, SAR for rectal MRI staging, HRS 2019 for ARVC.
+- Breast screening: the BC Cancer screening program leads, as for lung screening, and CAR's
+  breast referral guideline differs.
+- Pancreatic cysts: Kyoto leads for IPMN, and CAR 2021 applies to cysts not presumed to be
+  IPMN, on one page.
+- Renal angiomyolipoma under 4 cm: no local rule; the page states CAR 2019's wording.
+- LI-RADS may add US surveillance (v2024). CEUS LI-RADS is out of scope.
+- Obstetric ultrasound: Perinatal Services BC leads, but its guidance hub refuses automated
+  reading, so the gap links the hub until the owner names the document.
+- Lung-RADS v2026 (ACR, October 2026) replaces v2022 as lung screening's "differs" note
+  (`lung-rads-2026`). The ACR contrast manual's 2026-11-18 re-issue changed the CI-AKI chapter
+  only, so the contrast page's corrected doses stand (`acr-contrast-2026`).
