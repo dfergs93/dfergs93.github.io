@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { needsRecheck, parseBatch, parseGaps, parseSources, reviewProblems } from '../../../scripts/audit/schema.ts';
+import { gapProblems, needsRecheck, parseBatch, parseGaps, parseSources, reviewProblems } from '../../../scripts/audit/schema.ts';
 
 const SOURCE = {
   id: 'fleischner-2017',
@@ -160,5 +160,56 @@ describe('parseGaps', () => {
     expect(parseGaps([GAP])).toHaveLength(1);
     expect(() => parseGaps([GAP, GAP])).toThrow(/dvt-svt.*duplicate gap id/);
     expect(() => parseGaps([{ ...GAP, raisedBy: 'resident' }])).toThrow(/raisedBy/);
+  });
+
+  it('accepts a lead reference, a proposal and a question', () => {
+    const full = { ...GAP, lead: 'Fleischner 2017', leadSource: 'fleischner-2017', proposed: { priority: 'soon', why: 'Owner raised it.' }, question: 'Which?' };
+    expect(parseGaps([full])[0]).toMatchObject({ leadSource: 'fleischner-2017', proposed: { priority: 'soon' }, question: 'Which?' });
+    expect(parseGaps([{ ...GAP, leadUrl: 'https://doi.org/10.1148/radiol.2017161659' }])[0]!.leadUrl).toMatch(/^https:/);
+  });
+
+  it('rejects a lead link that is not https and a proposal outside the four priorities', () => {
+    expect(() => parseGaps([{ ...GAP, leadUrl: 'http://example.org/guideline' }])).toThrow(/leadUrl/);
+    expect(() => parseGaps([{ ...GAP, proposed: { priority: 'urgent', why: 'x' } }])).toThrow(/proposed.priority/);
+  });
+});
+
+describe('gapProblems', () => {
+  const sources = parseSources([SOURCE]);
+  const GAP = {
+    id: 'dvt-svt',
+    topic: 'DVT and superficial vein thrombosis',
+    raisedBy: 'owner',
+    lead: 'to find',
+    alternatives: [],
+    car: 'unknown',
+    today: 'Nothing on the site.',
+    home: 'New vascular topic',
+  };
+  const check = (g: object) => gapProblems(parseGaps([g]), sources);
+
+  it('is empty for a gap still to find, and for one whose lead names a read source or a link', () => {
+    expect(check(GAP)).toEqual([]);
+    expect(check({ ...GAP, lead: 'Fleischner 2017', leadSource: 'fleischner-2017' })).toEqual([]);
+    expect(check({ ...GAP, lead: 'Some guideline 2024', leadUrl: 'https://doi.org/10.1000/xyz' })).toEqual([]);
+  });
+
+  it('reports a lead source that is not in sources.json', () => {
+    expect(check({ ...GAP, lead: 'X', leadSource: 'nowhere-2020' })).toEqual(['dvt-svt: leadSource nowhere-2020 is not in sources.json']);
+  });
+
+  it('reports a lead given both as a read source and as a link', () => {
+    expect(check({ ...GAP, lead: 'X', leadSource: 'fleischner-2017', leadUrl: 'https://doi.org/10.1000/xyz' })).toEqual([
+      'dvt-svt: give leadSource (read) or leadUrl (not yet read), not both',
+    ]);
+  });
+
+  it('reports a named lead with neither a source nor a link', () => {
+    expect(check({ ...GAP, lead: 'Some guideline 2024' })).toEqual(['dvt-svt: lead "Some guideline 2024" needs leadSource or leadUrl']);
+  });
+
+  it('reports a gap to be written whose lead is still to find', () => {
+    expect(check({ ...GAP, priority: 'now' })).toEqual(['dvt-svt: priority now needs a lead']);
+    expect(check({ ...GAP, priority: 'no' })).toEqual([]);
   });
 });

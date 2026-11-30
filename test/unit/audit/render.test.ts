@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { renderBatch, renderGaps, reviewData } from '../../../scripts/audit/render.ts';
-import { applyRulings, keepUnquestioned } from '../../../scripts/audit/rulings.ts';
+import { applyGapRulings, applyRulings, keepProposed, keepUnquestioned } from '../../../scripts/audit/rulings.ts';
 import { parseBatch, parseGaps, parseSources } from '../../../scripts/audit/schema.ts';
 
 const sources = parseSources([
@@ -102,6 +102,55 @@ describe('renderGaps', () => {
     ]);
     const md = renderGaps(gaps);
     expect(md).toContain('| DVT \\| SVT | owner | to find |');
+  });
+
+  it('shows the lead with its source id or link, and the reason for the priority', () => {
+    const gaps = parseGaps([
+      { ...GAP, lead: 'Fleischner 2017', leadSource: 'fleischner-2017', proposed: { priority: 'soon', why: 'Section of a rebuilt page.' }, priority: 'soon' },
+      { ...GAP, id: 'kyoto', lead: 'Kyoto 2023', leadUrl: 'https://doi.org/10.1016/j.pan.2023.12.009' },
+    ]);
+    const md = renderGaps(gaps);
+    expect(md).toContain('| Priority | Why |');
+    expect(md).toContain('| Fleischner 2017 (fleischner-2017) |');
+    expect(md).toContain('| Kyoto 2023 (https://doi.org/10.1016/j.pan.2023.12.009) |');
+    expect(md).toContain('| soon | Section of a rebuilt page. |');
+  });
+});
+
+const GAP = { id: 'dvt-svt', topic: 'DVT', raisedBy: 'owner', lead: 'to find', alternatives: [], car: 'no', today: 'Nothing.', home: 'Vascular' } as const;
+
+describe('applyGapRulings', () => {
+  const gaps = parseGaps([{ ...GAP, proposed: { priority: 'later', why: 'w' }, question: 'New area?' }]);
+  const r = (priority: 'now' | 'soon' | 'later' | 'no', savedAt: string, id = 'dvt-svt') => ({ id, priority, note: priority, date: savedAt.slice(0, 10), savedAt });
+
+  it("sets the owner's latest priority", () => {
+    const out = applyGapRulings(gaps, [r('now', '2026-12-01T10:00:00Z'), r('no', '2026-12-01T09:00:00Z')]);
+    expect(out[0]!.priority).toBe('now');
+    expect(gaps[0]!.priority).toBeUndefined();
+  });
+
+  it('throws on a ruling for an unknown gap', () => {
+    expect(() => applyGapRulings(gaps, [r('now', '2026-12-01T10:00:00Z', 'nowhere')])).toThrow(/unknown gap id\(s\): nowhere/);
+  });
+});
+
+describe('keepProposed', () => {
+  const gaps = parseGaps([
+    { ...GAP, proposed: { priority: 'later', why: 'w' }, question: 'New area?' },
+    { ...GAP, id: 'other', proposed: { priority: 'soon', why: 'w' } },
+  ]);
+
+  it('throws, naming them, while a question has no ruled priority', () => {
+    expect(() => keepProposed(gaps)).toThrow(/unanswered question\(s\): dvt-svt/);
+  });
+
+  it('gives every unruled gap its proposed priority once the questions are answered', () => {
+    const ruled = applyGapRulings(gaps, [{ id: 'dvt-svt', priority: 'now', note: 'n', date: '2026-12-01', savedAt: '2026-12-01T10:00:00Z' }]);
+    expect(keepProposed(ruled).map((g) => g.priority)).toEqual(['now', 'soon']);
+  });
+
+  it('throws on a gap with neither a ruling nor a proposal', () => {
+    expect(() => keepProposed(parseGaps([GAP]))).toThrow(/no proposed priority: dvt-svt/);
   });
 });
 

@@ -5,8 +5,8 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { parseCaseFile } from '../../../scripts/audit/old-calc.ts';
 import { AUDIT_DIR, renderedFiles } from '../../../scripts/audit/render.ts';
-import { applyRulings, type SavedRuling } from '../../../scripts/audit/rulings.ts';
-import { parseBatch, parseSources, reviewProblems } from '../../../scripts/audit/schema.ts';
+import { applyGapRulings, applyRulings, type SavedGapRuling, type SavedRuling } from '../../../scripts/audit/rulings.ts';
+import { gapProblems, parseBatch, parseGaps, parseSources, reviewProblems } from '../../../scripts/audit/schema.ts';
 
 describe('the committed audit record', () => {
   const files = renderedFiles(AUDIT_DIR);
@@ -64,5 +64,25 @@ describe('the ruled batches', () => {
       .filter((f) => !ruled.has(f.id) || JSON.stringify(f.ruling) !== JSON.stringify(owners.get(f.id)))
       .map((f) => f.id);
     expect(wrong, 'run the rulings through applyRulings, then keepUnquestioned').toEqual([]);
+  });
+});
+
+// The gap list is ruled once gaps.rulings.json exists (the owner has answered its questions).
+describe('the gap list', () => {
+  const read = (path: string) => JSON.parse(readFileSync(new URL(path, AUDIT_DIR), 'utf8'));
+  const sources = parseSources(read('sources.json'));
+  const gaps = parseGaps(read('gaps.json'));
+  const ruled = readdirSync(AUDIT_DIR).includes('gaps.rulings.json');
+
+  it('names every lead by a read source or a link, and has no gap to write without a lead', () => {
+    expect(gapProblems(gaps, sources)).toEqual([]);
+  });
+
+  it.runIf(ruled)("once ruled, every gap has a priority and every question carries the owner's latest ruling", () => {
+    const saved: SavedGapRuling[] = read('gaps.rulings.json');
+    const owners = new Map(applyGapRulings(gaps, saved).map((g) => [g.id, g.priority]));
+    const answered = new Set(saved.map((r) => r.id));
+    expect(gaps.filter((g) => !g.priority).map((g) => g.id), 'run keepProposed').toEqual([]);
+    expect(gaps.filter((g) => g.question && (!answered.has(g.id) || g.priority !== owners.get(g.id))).map((g) => g.id)).toEqual([]);
   });
 });

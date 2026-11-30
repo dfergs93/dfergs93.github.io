@@ -101,17 +101,22 @@ export function renderBatch(b: Batch, sourceList: Source[]): string {
   return out.join('\n') + '\n';
 }
 
+function leadCell(g: Gap): string {
+  const ref = g.leadSource ?? g.leadUrl;
+  return ref ? `${g.lead} (${ref})` : g.lead;
+}
+
 export function renderGaps(gaps: Gap[]): string {
   const rows = gaps.map((g) =>
-    `| ${[g.topic, g.raisedBy, g.lead, g.alternatives.join(', ') || '—', g.car, g.today, g.home, g.priority ?? '—'].map(cell).join(' | ')} |`,
+    `| ${[g.topic, g.raisedBy, leadCell(g), g.alternatives.join(', ') || '—', g.car, g.today, g.home, g.priority ?? '—', g.proposed?.why ?? '—'].map(cell).join(' | ')} |`,
   );
   return [
     '# Gaps',
     '',
     'Generated from `gaps.json`; do not edit.',
     '',
-    '| Topic | Raised by | Lead | Alternatives | CAR guidance | Today | Proposed home | Priority |',
-    '|---|---|---|---|---|---|---|---|',
+    '| Topic | Raised by | Lead | Alternatives | CAR guidance | Today | Proposed home | Priority | Why |',
+    '|---|---|---|---|---|---|---|---|---|',
     ...rows,
   ].join('\n') + '\n';
 }
