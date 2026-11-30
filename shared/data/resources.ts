@@ -11,8 +11,10 @@ import type { Resource } from '../schema.ts';
 // - Pages that exist only as empty placeholders are left out until they have
 //   content; see docs/audit-notes.md.
 
-const G = 'https://dfergs93.github.io/guidelines_manager/';
-const C = 'https://dfergs93.github.io/cardiac-imaging-resources/';
+export const OLD_GUIDELINES_URL = 'https://dfergs93.github.io/guidelines_manager/';
+export const OLD_CARDIAC_URL = 'https://dfergs93.github.io/cardiac-imaging-resources/';
+const G = OLD_GUIDELINES_URL;
+const C = OLD_CARDIAC_URL;
 
 export const RESOURCE_DATA = [
   // Chest
