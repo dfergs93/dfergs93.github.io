@@ -125,8 +125,9 @@ Batch 3 (2026-11-27):
   ESC/EACTS 2025 under "Other guidelines differ"; echo grading follows the ASE/EACVI
   documents (B3-valve-grading-01). So a Vmax of 2.0–2.5 m/s is mild AS (B3-bernoulli-05),
   severe AR by CMR is RF ≥ 50% (B3-valve-grading-10), and the calcium score thresholds are
-  ACC/AHA's (B3-valve-grading-06). 3D VCA for severe TR: ASE 2017's > 0.4 cm²
-  (B3-valve-grading-40).
+  ACC/AHA's (B3-valve-grading-06). 3D VCA for severe TR: ≥ 0.75 cm² (ESC 2025, the ACC 2025
+  TR pathway and TVARC 2023), replacing ASE 2017's > 0.4 cm² by the owner's later ruling
+  (2026-11-29) to follow the most up-to-date documents (B3-valve-grading-40).
 - Coronary CTA: CAR/CSTR 2024 leads; the CAD-RADS score may sit beside a written conclusion
   but does not replace it, with SCCT 2026 noted (B3-cardiac-ct-ccta-23).
 - Structural heart CT: CAR/CSTR 2024 part 2 where it gives a number; SCCT 2019 for the rest of

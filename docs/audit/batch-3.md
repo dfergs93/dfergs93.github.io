@@ -1531,7 +1531,7 @@ https://dfergs93.github.io/cardiac-imaging-resources/valves/
 - **Question for the owner:** Which 3D VCA cut-off for severe TR should the page use: ASE 2017's >0.4 cm², ESC 2025's ≥0.75 cm², or Benzoni 2026's five grades (secondary TR only)?
 - **Proposed home:** Valvular heart disease › Categories
 - **Re-check:** agrees — No 'Adamo et al EHJ 2025' study is among the sources. The massive and torrential cells match Benzoni's JASE 2026 abstract, but mild (<0.20), moderate (0.20-0.40) and the lower bound of severe (0.40) do not: Benzoni gives <0.43, 0.43-0.67 and 0.68-0.88, and ESC 2025 puts severe at 3D VCA >=0.75 cm2. The page's lower rows appear to be the 2D EROA cut-offs copied across; a VCA of 0.45 cm2 would be called severe here and mild by the study. Citation is also wrong. (benzoni-tr-vca-2026-abstract (abstract only); esc-eacts-vhd-2025, Figure 15 p. 50; go-tr-grading-2018, Table 1)
-- **Ruling:** keep (2026-11-27) — (In chat.) As recommended: one scheme, ASE 2017's 3D VCA >0.4 cm² for severe TR; ESC 2025's ≥0.75 cm² and Benzoni 2026's five grades (secondary TR) noted. The unsourced mild and moderate values and the 'Adamo' caption go.
+- **Ruling:** keep (2026-11-29) — (In chat, paraphrased.) 3D VCA is an echo measurement; follow the most up-to-date documents. One scheme: severe TR at ≥0.75 cm² (75–94.9 mm²), massive 95–114.9 mm² and torrential ≥115 mm² (ESC 2025; ACC 2025 TR pathway Table 2; TVARC 2023 Table 4), with ASE 2017's >0.4 cm² and Benzoni 2026's five grades (secondary TR) noted. The unsourced mild and moderate values and the 'Adamo' caption go.
 
 ### B3-valve-grading-41 · TR table caption: sources and endorsements
 
