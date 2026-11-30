@@ -66,7 +66,7 @@ Workspace: `.superpowers/sdd/2026-11-30-content-audit-batch-6/` (git-ignored).
   - a `priority` of now/soon/later whose lead is still "to find".
 - **`SavedGapRuling = { id, priority, note, date, savedAt }`**
 - **`applyGapRulings(gaps, saved): Gap[]`** (the latest `savedAt` wins; throws on an unknown id)
-- **`keepProposed(gaps, date): Gap[]`**:
+- **`keepProposed(gaps): Gap[]`** (built without the `date` this line first gave: gaps carry no ruling record to date):
   - throws, naming them, while a gap with a `question` has no ruled priority;
   - otherwise sets `priority = proposed.priority` on every unruled gap;
   - throws on a gap with neither.

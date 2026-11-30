@@ -94,7 +94,8 @@ guidelines site, or a candidate found while auditing a page.
 - otherwise `leadUrl` (a DOI link where there is one), confirmed on Crossref or on the
   publisher's page.
 
-Naming a lead does not verify content: stage 3 reads it before writing. `car` says whether a CAR
+Naming a lead does not verify content: stage 3 reads it before writing. Where a lead names two
+documents, the link (and the Crossref check) is the first one's. `car` says whether a CAR
 document covers the topic (`car-guidance.md`).
 
 **Priorities.** Each gap carries a proposed priority with its reason. The owner rules on the
@@ -104,11 +105,13 @@ questions, and the rest are kept as proposed, as for findings:
 - **soon:** the next round.
 - **later:** when time allows.
 - **no:** not written as a gap. Either it is already covered (a kept finding's fix writes it in,
-  named in the reason), or it is a source to read, a local value, or outside the site's scope.
+  named in the reason), or it is merged into another gap's page (named), a source to read, a
+  local value, or outside the site's scope.
 
 The unit tests check that a named lead has a source or a link, that a gap to be written has a
-lead, and, once `gaps.rulings.json` exists, that every gap has a priority and every question the
-owner's answer.
+lead, that a proposal comes with a CAR answer, and, once `gaps.rulings.json` exists, that every
+gap has a priority and every question the owner's answer. `gaps.md` marks the priorities the
+owner set with "(owner)".
 
 ## Which guideline leads
 
@@ -264,6 +267,12 @@ Batch 6, the gap list (2026-11-30):
 - LI-RADS may add US surveillance (v2024). CEUS LI-RADS is out of scope.
 - Obstetric ultrasound: Perinatal Services BC leads, but its guidance hub refuses automated
   reading, so the gap links the hub until the owner names the document.
+- Lead calls made by the auditor, each with its reason in the gap, open to the owner: congenital
+  "which test" follows the CAR/CSTR 2024 cardiac CT guideline (CAR's document covers it);
+  PI-QUAL stays CAR-led, with PI-QUAL v2 (2024) noted as newer; TAVR valve sizing is "no", as
+  device sizing was ruled for LAAO (B3-laao-ct-13); the EASL-ERN 2023 liver document leads
+  Fontan liver surveillance method and nodule reading (a dedicated document leads its criteria,
+  batch 4), under ACC/AHA 2025's yearly interval.
 - Lung-RADS v2026 (ACR, October 2026) replaces v2022 as lung screening's "differs" note
   (`lung-rads-2026`). The ACR contrast manual's 2026-11-18 re-issue changed the CI-AKI chapter
   only, so the contrast page's corrected doses stand (`acr-contrast-2026`).

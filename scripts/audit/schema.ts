@@ -179,7 +179,8 @@ export function parseGaps(raw: unknown): Gap[] {
 
 /**
  * The gap list's rules beyond its shape: a named lead points at its document (read, in
- * sources.json, or not yet read, by link), and a gap to be written has a lead.
+ * sources.json, or not yet read, by link), a gap to be written has a lead, and a proposal
+ * comes with a CAR answer.
  */
 export function gapProblems(gaps: Gap[], sources: Source[]): string[] {
   const known = new Map(sources.map((s) => [s.id, s]));
@@ -191,6 +192,7 @@ export function gapProblems(gaps: Gap[], sources: Source[]): string[] {
     if (g.leadSource && g.leadUrl) problems.push(`${g.id}: give leadSource (read) or leadUrl (not yet read), not both`);
     if (g.lead !== 'to find' && !g.leadSource && !g.leadUrl) problems.push(`${g.id}: lead "${g.lead}" needs leadSource or leadUrl`);
     if (g.priority && g.priority !== 'no' && g.lead === 'to find') problems.push(`${g.id}: priority ${g.priority} needs a lead`);
+    if (g.proposed && g.car === 'unknown') problems.push(`${g.id}: answer car yes or no before proposing a priority`);
   }
   return problems;
 }

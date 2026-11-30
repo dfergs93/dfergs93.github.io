@@ -214,6 +214,13 @@ describe('gapProblems', () => {
     expect(check({ ...GAP, lead: 'Some guideline 2024' })).toEqual(['dvt-svt: lead "Some guideline 2024" needs leadSource or leadUrl']);
   });
 
+  it('reports a gap proposed for a priority whose CAR answer is still unknown', () => {
+    expect(check({ ...GAP, proposed: { priority: 'no', why: 'Out of scope.' } })).toEqual([
+      'dvt-svt: answer car yes or no before proposing a priority',
+    ]);
+    expect(check({ ...GAP, car: 'no', proposed: { priority: 'no', why: 'Out of scope.' } })).toEqual([]);
+  });
+
   it('reports a gap to be written whose lead is still to find', () => {
     expect(check({ ...GAP, priority: 'now' })).toEqual(['dvt-svt: priority now needs a lead']);
     expect(check({ ...GAP, priority: 'no' })).toEqual([]);

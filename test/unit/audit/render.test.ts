@@ -115,6 +115,16 @@ describe('renderGaps', () => {
     expect(md).toContain('| Kyoto 2023 (https://doi.org/10.1016/j.pan.2023.12.009) |');
     expect(md).toContain('| soon | Section of a rebuilt page. |');
   });
+
+  it("marks the priorities the owner ruled, leaving the kept proposals plain", () => {
+    const gaps = parseGaps([
+      { ...GAP, proposed: { priority: 'soon', why: 'Asked.' }, priority: 'later' },
+      { ...GAP, id: 'kept', proposed: { priority: 'now', why: 'Kept.' }, priority: 'now' },
+    ]);
+    const md = renderGaps(gaps, new Set(['dvt-svt']));
+    expect(md).toContain("| later (owner) | Asked. |");
+    expect(md).toContain('| now | Kept. |');
+  });
 });
 
 const GAP = { id: 'dvt-svt', topic: 'DVT', raisedBy: 'owner', lead: 'to find', alternatives: [], car: 'no', today: 'Nothing.', home: 'Vascular' } as const;

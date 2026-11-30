@@ -412,7 +412,7 @@
     "id": "rectal-cancer-staging",
     "topic": "Rectal cancer staging",
     "raisedBy": "placeholder",
-    "lead": "SAR rectal MRI primary-staging synoptic report user guide (Abdominal Radiology 2022), with SAR's 2023 rectal cancer lexicon",
+    "lead": "SAR rectal MRI primary-staging synoptic report user guide (Abdominal Radiology 2022, read with its 2022 correction, doi 10.1007/s00261-022-03656-5), with SAR's 2023 rectal cancer lexicon",
     "leadUrl": "https://doi.org/10.1007/s00261-022-03578-2",
     "alternatives": [
       "ESGAR 2026 updated consensus on MRI in rectal cancer, parts I (primary staging) and II (restaging)",
@@ -437,7 +437,7 @@
     "lead": "BC Lung Screening Protocol v2.0 (BC Cancer Lung Screening Program Standards and Protocols, April 2026)",
     "leadSource": "bc-lung-screening-2026",
     "alternatives": [
-      "Lung-RADS v2026 (ACR, November 2026; replaces v2022)",
+      "Lung-RADS v2026 (ACR, October 2026; replaces v2022)",
       "CAR/CSTR 2025 practice guideline on CT screening for lung cancer"
     ],
     "car": "yes",
@@ -996,7 +996,7 @@
       "CSBI 2026 position statement on breast density and supplemental screening"
     ],
     "car": "yes",
-    "today": "Not on the site. The BI-RADS page touches density only (a density table and a note on US state notification laws, lines 271–281), and its \"Breast MRI Screening Indications (planned)\" link goes nowhere (line 308; B2-bi-rads-49 removes it).",
+    "today": "Not on the site. The BI-RADS page touches density only (a density table and a note on US state notification laws, lines 271–281), and its \"Breast MRI Screening Indications (planned)\" link goes nowhere (line 307; B2-bi-rads-49 removes it).",
     "home": "Breast cancer screening (new topic page) › Applies to and Management",
     "proposed": {
       "priority": "soon",
@@ -1362,7 +1362,7 @@
     "priority": "later"
   },
   {
-    "id": "local-native-t1-t2-and-ecv-reference-ranges-for-the-site-s-s",
+    "id": "scanner-specific-native-t1-t2-and-ecv-reference-ranges",
     "topic": "Scanner-specific native T1, T2 and ECV reference ranges",
     "raisedBy": "candidate",
     "lead": "SCMR 2025 reference values (Kawel-Boehm), as guidance",
@@ -1613,7 +1613,7 @@
     "home": "Cardiac masses CMR: benign or malignant (criteria, then histology)",
     "proposed": {
       "priority": "soon",
-      "why": "One line beside the malignancy criteria, and it changes the report's recommendation."
+      "why": "One line beside the malignancy criteria, and it changes the report's recommendation; a teaching review can't carry it, so stage 3 finds a guideline for it (ESC 2022 cardio-oncology first) or the line goes."
     },
     "priority": "soon"
   },

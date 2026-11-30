@@ -1,7 +1,7 @@
 // Renders the audit record (docs/audit/*.json) to Markdown for reading on GitHub, and to
 // the data the review page shows the owner. Usage: npm run audit:render
 
-import { readdirSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { parseBatch, parseGaps, parseSources, VERDICTS, type Batch, type Finding, type Gap, type Source } from './schema.ts';
 
 export const AUDIT_DIR = new URL('../../docs/audit/', import.meta.url);
@@ -106,9 +106,15 @@ function leadCell(g: Gap): string {
   return ref ? `${g.lead} (${ref})` : g.lead;
 }
 
-export function renderGaps(gaps: Gap[]): string {
+function priorityCell(g: Gap, ruled: Set<string>): string {
+  if (!g.priority) return '—';
+  return ruled.has(g.id) ? `${g.priority} (owner)` : g.priority;
+}
+
+/** The gap list as a table; `ruled` holds the ids whose priority the owner set. */
+export function renderGaps(gaps: Gap[], ruled: Set<string> = new Set()): string {
   const rows = gaps.map((g) =>
-    `| ${[g.topic, g.raisedBy, leadCell(g), g.alternatives.join(', ') || '—', g.car, g.today, g.home, g.priority ?? '—', g.proposed?.why ?? '—'].map(cell).join(' | ')} |`,
+    `| ${[g.topic, g.raisedBy, leadCell(g), g.alternatives.join(', ') || '—', g.car, g.today, g.home, priorityCell(g, ruled), g.proposed?.why ?? '—'].map(cell).join(' | ')} |`,
   );
   return [
     '# Gaps',
@@ -149,7 +155,9 @@ const readJson = (dir: URL, name: string): unknown => JSON.parse(readFileSync(ne
 /** Every generated file (path relative to `dir`) with the content it should have. */
 export function renderedFiles(dir: URL): { path: string; content: string }[] {
   const sources = parseSources(readJson(dir, 'sources.json'));
-  const files = [{ path: 'gaps.md', content: renderGaps(parseGaps(readJson(dir, 'gaps.json'))) }];
+  const gapRulings = existsSync(new URL('gaps.rulings.json', dir)) ? (readJson(dir, 'gaps.rulings.json') as { id: string }[]) : [];
+  const ruled = new Set(gapRulings.map((r) => r.id));
+  const files = [{ path: 'gaps.md', content: renderGaps(parseGaps(readJson(dir, 'gaps.json')), ruled) }];
   const batchFiles = readdirSync(dir).filter((name) => /^batch-\d+\.json$/.test(name)).sort();
   for (const name of batchFiles) {
     const b = parseBatch(readJson(dir, name), sources);
