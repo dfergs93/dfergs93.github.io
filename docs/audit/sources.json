@@ -640,9 +640,9 @@
     "version": "2015",
     "year": 2015,
     "url": "https://doi.org/10.1016/j.jcmg.2015.08.004",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Cited by tmvr.md as its foundational consensus (the page's year, 2015, is right). Free to read on the publisher site (Elsevier open archive; OpenAlex 'bronze'), but jacc.org and sciencedirect.com answered 403 behind a Cloudflare 'Just a moment...' bot check on 2026-11-27 (not circumvented); no repository or PMC copy. Owner to supply a copy."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Cited by tmvr.md as its foundational consensus (the page's year, 2015, is right). Read 2026-11-29 from the owner's copy of the publisher's PDF (18 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "reid-neo-lvot-2021",
@@ -651,9 +651,9 @@
     "version": "2021",
     "year": 2021,
     "url": "https://doi.org/10.1016/j.jcmg.2020.09.027",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Cited by tmvr.md for the neo-LVOT simulation method and the <=1.7 cm2 threshold. Free to read on the publisher site (Elsevier open archive), but jacc.org and sciencedirect.com answered 403 behind a Cloudflare 'Just a moment...' bot check on 2026-11-27 (not circumvented); no repository or PMC copy. Owner to supply a copy."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Cited by tmvr.md for the neo-LVOT simulation method and the <=1.7 cm2 threshold. Read 2026-11-29 from the owner's copy of the publisher's PDF (13 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "pulerwitz-mv-tv-ct-2020",
@@ -662,9 +662,9 @@
     "version": "2020",
     "year": 2020,
     "url": "https://doi.org/10.1016/j.jcmg.2019.01.041",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Cited by tmvr.md for CT protocol. Free to read on the publisher site (Elsevier open archive), but jacc.org and sciencedirect.com answered 403 behind a Cloudflare 'Just a moment...' bot check on 2026-11-27 (not circumvented); no repository or PMC copy. Owner to supply a copy."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Cited by tmvr.md for CT protocol. Read 2026-11-29 from the owner's copy of the publisher's PDF (15 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "escr-nasci-tmvr-2026",
@@ -673,9 +673,9 @@
     "version": "2026 (online first, 2026-11-06)",
     "year": 2026,
     "url": "https://doi.org/10.1007/s00330-026-12955-0",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Newest society document on CT for TMVR (found by PubMed search; not cited by the page). Crossref lists CC BY 4.0, but link.springer.com answered the article and its PDF with a JavaScript 'Client Challenge' page on 2026-11-27 (not circumvented); not yet in PMC/Europe PMC and no repository copy. Worth retrying once it reaches PMC, or the owner can supply it."
+    "access": "open",
+    "reuse": "reproduce",
+    "note": "Newest society document on CT for TMVR (found by PubMed search; not cited by the page); leads TMVR CT by the owner's ruling (B3-tmvr-ct-17). Open access under CC BY 4.0 (p. 1). Read 2026-11-29 from the publisher's PDF (23 pages, online first), which the owner supplied; link.springer.com had answered automated requests with a 'Client Challenge' page on 2026-11-27. Its own tables may be reproduced with attribution and a link to the licence; third-party images keep their own terms."
   },
   {
     "id": "eacvi-structural-2023",
@@ -695,9 +695,9 @@
     "version": "2021 (online 2020-11-28)",
     "year": 2021,
     "url": "https://doi.org/10.1093/ehjci/jeaa308",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Cited by ttvr.md (citation correct). Closed access per Crossref/OpenAlex (OUP); academic.oup.com answered 403 behind a Cloudflare 'Just a moment...' bot check on 2026-11-27 (not circumvented); no PMC or repository copy. Owner to supply a copy."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Cited by ttvr.md (citation correct). Read 2026-11-29 from the owner's copy of the publisher's PDF (10 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "hausleiter-ttvr-2025",
@@ -728,9 +728,9 @@
     "version": "2020",
     "year": 2020,
     "url": "https://doi.org/10.1016/j.jcin.2019.08.054",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "laao.md has no references at all; this is the expert CT document for its planning content. Free to read on the publisher site (Elsevier open archive), but jacc.org and sciencedirect.com answered 403 behind a Cloudflare 'Just a moment...' bot check on 2026-11-27 (not circumvented); no PMC or repository copy. Owner to supply a copy."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "laao.md has no references at all; this is the expert CT document for its planning content. Read 2026-11-29 from the owner's copy of the publisher's PDF (16 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "korsholm-laao-post-ct-2024",
@@ -739,9 +739,9 @@
     "version": "2024",
     "year": 2024,
     "url": "https://doi.org/10.1016/j.jcin.2024.04.050",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Free to read on the publisher site (Elsevier open archive; OpenAlex 'bronze'), but jacc.org answered 403 behind a Cloudflare 'Just a moment...' bot check on 2026-11-27 (not circumvented); no PMC or repository copy. Owner to supply a copy."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "The expert CT document for imaging after LAA occlusion (not cited by laao.md). Read 2026-11-29 from the owner's copy of the publisher's PDF (18 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "eacvi-la-laa-2025",
@@ -827,9 +827,9 @@
     "version": "2025 (online 2025-09-25; print 2026)",
     "year": 2025,
     "url": "https://doi.org/10.1016/j.jacc.2025.07.002",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "valves/index.md relies on it for the 5-grade TR scheme and the referral advice. jacc.org answered 403 behind a Cloudflare 'Just a moment...' bot check on 2026-11-27 (not circumvented); acc.org's page for it (acc.org/Guidelines/Guidelines/2025/09/25/10/06/10-Issues-Tricuspid-Regurgitation-ECDP) loads no document text; OpenAlex lists no open copy. Owner to supply a copy."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "valves/index.md relies on it for the 5-grade TR scheme and the referral advice. Read 2026-11-29 from the owner's copy of the publisher's PDF (40 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "myerson-ar-cmr-2012",
@@ -838,9 +838,9 @@
     "version": "2012",
     "year": 2012,
     "url": "https://doi.org/10.1161/CIRCULATIONAHA.111.083600",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Primary paper for the page's 'RF >33%: 85% vs 8% progression to surgery (Myerson)'. Free to read on ahajournals.org (OpenAlex 'bronze'), but the site answered 403 behind a Cloudflare 'Just a moment...' bot check on 2026-11-27 (not circumvented); no PMC or repository copy. The PubMed abstract (PMID 22879371) gives: 113 patients; 85% of 39 with regurgitant fraction >33% progressed to surgery vs 8% of 74 with RF <=33%; AUC 0.93; LVEDV >246 mL also discriminated. Owner to supply the full text if the abstract is not enough."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Primary paper for the page's 'RF >33%: 85% vs 8% progression to surgery (Myerson)'. Read 2026-11-29 from the owner's copy of the publisher's PDF (9 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "myerson-mr-cmr-2016",
@@ -893,9 +893,9 @@
     "version": "2022",
     "year": 2022,
     "url": "https://doi.org/10.1001/jamacardio.2022.2108",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "Found as the likely primary paper for the page's 'RF >=32-35%' and 'LVESVi >=45 mL/m2' rows (the page cites only the reviews). Free in PMC (PMC9301594) but PMC answers curl with a reCAPTCHA page, Europe PMC does not serve its full text, and jamanetwork.com answered 403 behind a Cloudflare 'Just a moment...' bot check on 2026-11-27 (not circumvented). The PubMed abstract (PMID 35857306) gives: 178 patients; LVESVi >=45 mL/m2 and aortic regurgitant fraction >=32% independently associated with the composite end point."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "The likely primary paper for the page's 'RF >=32-35%' and 'LVESVi >=45 mL/m2' rows (the page cites only the reviews). Read 2026-11-29 from the owner's copy of the publisher's PDF (10 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "ranard-ar-imaging-2023",
@@ -904,9 +904,9 @@
     "version": "2023",
     "year": 2023,
     "url": "https://doi.org/10.1016/j.jacc.2023.08.051",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "valves/index.md AR reference 1 (citation correct). A review: per README its thresholds are traced to the papers it cites. Free to read on jacc.org (Elsevier open archive), but the site answered 403 behind a Cloudflare 'Just a moment...' bot check on 2026-11-27 (not circumvented); no PMC or repository copy. Owner to supply a copy so the remaining CMR rows (RVol >38-47 mL, LVEDVi >155, CMR-GLS -16 to -19%) can be traced."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "valves/index.md AR reference 1 (citation correct). A review: per README its thresholds are traced to the papers it cites. Read 2026-11-29 from the owner's copy of the publisher's PDF (14 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "pawar-ar-review-2026",
@@ -915,9 +915,9 @@
     "version": "2026",
     "year": 2026,
     "url": "https://doi.org/10.1016/j.jacc.2025.10.026",
-    "access": "not-readable",
-    "reuse": "unknown",
-    "note": "valves/index.md AR reference 2 (citation correct). Closed access per Crossref/OpenAlex; jacc.org answered 403 behind a Cloudflare 'Just a moment...' bot check on 2026-11-27 (not circumvented). A review: thresholds are traced to its cited papers. Owner to supply a copy."
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "valves/index.md AR reference 2 (citation correct). Read 2026-11-29 from the owner's copy of the publisher's PDF (29 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
   },
   {
     "id": "hahn-tr-grading-2017",
@@ -1049,7 +1049,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/22879371/",
     "access": "open",
     "reuse": "unknown",
-    "note": "The authors' own abstract of myerson-ar-cmr-2012 (full text not readable), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/myerson-ar-cmr-2012-abstract.txt. Verifies only the numbers the abstract states (coordinator's ruling: abstract only). No copyright line in the PubMed record."
+    "note": "The authors' own abstract of myerson-ar-cmr-2012 (full text not readable), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/myerson-ar-cmr-2012-abstract.txt. Verifies only the numbers the abstract states (coordinator's ruling: abstract only). No copyright line in the PubMed record. Superseded 2026-11-29 by the full text (myerson-ar-cmr-2012); no finding cites it now."
   },
   {
     "id": "malahfji-ar-cmr-2023-abstract",
@@ -1093,7 +1093,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/35857306/",
     "access": "open",
     "reuse": "unknown",
-    "note": "The authors' own abstract of hashimoto-ar-cmr-2022 (full text not readable here), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/hashimoto-ar-cmr-2022-abstract.txt. Abstract only. No copyright line in the PubMed record."
+    "note": "The authors' own abstract of hashimoto-ar-cmr-2022 (full text not readable here), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/hashimoto-ar-cmr-2022-abstract.txt. Abstract only. No copyright line in the PubMed record. Superseded 2026-11-29 by the full text (hashimoto-ar-cmr-2022); no finding cites it now."
   },
   {
     "id": "benzoni-tr-vca-2026-abstract",
@@ -1105,5 +1105,60 @@
     "access": "open",
     "reuse": "restate-and-link",
     "note": "The authors' own abstract of benzoni-tr-vca-2026 (full text not readable), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/benzoni-tr-vca-2026-abstract.txt. Abstract only. 'Copyright © 2025 American Society of Echocardiography. Published by Elsevier Inc. All rights reserved.'"
+  },
+  {
+    "id": "faber-ar-cmr-2021",
+    "title": "Predicting the need of aortic valve surgery in patients with chronic aortic regurgitation: a comparison between cardiovascular magnetic resonance imaging and transthoracic echocardiography",
+    "citation": "Faber M, Sonne C, Rosner S, et al. Predicting the need of aortic valve surgery in patients with chronic aortic regurgitation: a comparison between cardiovascular magnetic resonance imaging and transthoracic echocardiography. Int J Cardiovasc Imaging. 2021;37(10):2993-3001. doi:10.1007/s10554-021-02255-7",
+    "version": "2021",
+    "year": 2021,
+    "url": "https://doi.org/10.1007/s10554-021-02255-7",
+    "access": "owner-supplied",
+    "reuse": "reproduce",
+    "note": "Primary paper Ranard 2023 (ref. 22) cites for the CMR regurgitant fraction (32%) that predicts the need for aortic valve surgery (B3-valve-grading-11). Read 2026-11-29 from the owner's copy of the publisher's PDF (9 pages). Open access under CC BY 4.0, so its tables may be reproduced with attribution and a link to the licence."
+  },
+  {
+    "id": "vejpongsa-ar-remodelling-2022",
+    "title": "Differences in Cardiac Remodeling in Left-Sided Valvular Regurgitation: Implications for Optimal Definition of Significant Aortic Regurgitation",
+    "citation": "Vejpongsa P, Xu J, Quinones MA, Shah DJ, Zoghbi WA. Differences in cardiac remodeling in left-sided valvular regurgitation: implications for optimal definition of significant aortic regurgitation. JACC Cardiovasc Imaging. 2022;15(10):1730-1741. doi:10.1016/j.jcmg.2022.05.006",
+    "version": "2022",
+    "year": 2022,
+    "url": "https://doi.org/10.1016/j.jcmg.2022.05.006",
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Primary paper Ranard 2023 (ref. 23) cites for the 35% regurgitant fraction (B3-valve-grading-11, -16). Read 2026-11-29 from the owner's copy of the publisher's PDF (12 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+  },
+  {
+    "id": "seldrum-lv-remodelling-2019",
+    "title": "Assessment of Left Ventricular Reverse Remodeling by Cardiac MRI in Patients Undergoing Repair Surgery for Severe Aortic or Mitral Regurgitation",
+    "citation": "Seldrum S, de Meester C, Pierard S, et al. Assessment of left ventricular reverse remodeling by cardiac MRI in patients undergoing repair surgery for severe aortic or mitral regurgitation. J Cardiothorac Vasc Anesth. 2019;33(7):1901-1911. doi:10.1053/j.jvca.2018.11.013",
+    "version": "2019",
+    "year": 2019,
+    "url": "https://doi.org/10.1053/j.jvca.2018.11.013",
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Primary paper Ranard 2023 (ref. 56) cites for LVEDVi >155 mL/m2 (B3-valve-grading-20). Read 2026-11-29 from the owner's copy of the publisher's PDF (11 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+  },
+  {
+    "id": "fernandez-golfin-ar-strain-2021",
+    "title": "Prognostic implications of cardiac magnetic resonance feature tracking derived multidirectional strain in patients with chronic aortic regurgitation",
+    "citation": "Fernández-Golfín C, Hinojar-Baydes R, González-Gómez A, et al. Prognostic implications of cardiac magnetic resonance feature tracking derived multidirectional strain in patients with chronic aortic regurgitation. Eur Radiol. 2021;31(7):5106-5115. doi:10.1007/s00330-020-07651-6",
+    "version": "2021",
+    "year": 2021,
+    "url": "https://doi.org/10.1007/s00330-020-07651-6",
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Primary paper Ranard 2023 (ref. 59) and Pawar 2026 (ref. 67) cite for the CMR global longitudinal strain figure (B3-valve-grading-21). Read 2026-11-29 from the owner's copy of the publisher's PDF (10 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+  },
+  {
+    "id": "tvarc-tr-2023",
+    "title": "Tricuspid Valve Academic Research Consortium Definitions for Tricuspid Regurgitation and Trial Endpoints",
+    "citation": "Hahn RT, Lawlor MK, Davidson CJ, et al. Tricuspid Valve Academic Research Consortium definitions for tricuspid regurgitation and trial endpoints. Eur Heart J. 2023;44(43):4508-4532. doi:10.1093/eurheartj/ehad653",
+    "version": "2023",
+    "year": 2023,
+    "url": "https://doi.org/10.1093/eurheartj/ehad653",
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "Academic research consortium definitions; the ACC 2025 TR pathway credits its Table 2 five-grade TR scale to it (B3-valve-grading-41). Read 2026-11-29 from the owner's copy of the publisher's PDF (25 pages). Open access under CC BY-NC-ND 4.0: it may be shared unchanged, non-commercially, with attribution, but not adapted, so its tables are restated and linked."
   }
 ]

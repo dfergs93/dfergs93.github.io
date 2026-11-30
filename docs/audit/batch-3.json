@@ -1710,25 +1710,25 @@
       "says": "\"(typically 5–10% R-R intervals)\"",
       "sources": [
         {
+          "source": "escr-nasci-tmvr-2026",
+          "location": "CT protocol, Acquisition protocol and reconstruction, p. 6: \"Isotropic voxels (≤ 1.0 mm) should be reconstructed at 5–10% intervals throughout the R-R cycle\"; in atrial fibrillation or high heart rates, \"reconstructions at absolute time delays (every 50 ms post-R peak)\". Table 2, p. 9: \"Images with isotropic voxels ≤ 1.0 mm should be reconstructed at 5–10% intervals throughout the whole R–R cycle\" (Strong)"
+        },
+        {
+          "source": "reid-neo-lvot-2021",
+          "location": "Segmentation and measurement of the neo-LVOT, p. 855: \"reconstructed at minimum of 10% R-R interval (preferably at 5% of R-R intervals [i.e., 20 phases])\", with 50-ms absolute reconstructions in atrial fibrillation or faster rates; Central Illustration, p. 856: \"Data Set Reconstruction of 5%-10% Interval\""
+        },
+        {
           "source": "pulerwitz-mv-tv-ct-2020",
-          "location": "Not readable (publisher site behind a Cloudflare check; owner asked for a copy); the page's protocol reference"
-        },
-        {
-          "source": "car-cstr-cardiac-ct-2-2024",
-          "location": "PDF p. 7 (p. 508): no reconstruction interval for TMVR"
-        },
-        {
-          "source": "scct-tavi-2019",
-          "location": "Reconstruction Technique (for TAVI, not TMVR): intervals \"≤10%\" across the acquired cycle, or 50 ms absolute steps in arrhythmia"
+          "location": "Data collimation and image reconstruction, p. 842: \"The complete R-R interval should be reconstructed by 10% intervals at the minimum, but ideally 5% increments allowing for a 0% to 95% phase dataset\""
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "correct",
       "management": false,
-      "fix": "Check against Pulerwitz 2020 once a copy is read; until then the nearest readable advice is SCCT's for TAVI (≤10% intervals, or 50 ms steps in arrhythmia).",
+      "fix": "Optional: add the lead's isotropic voxels ≤ 1.0 mm and, in atrial fibrillation or fast rates, reconstructions every 50 ms after the R peak (ESCR/NASCI p. 6).",
       "home": "TMVR planning CT › Technique",
       "recheck": {
         "agrees": true,
-        "note": "Full-cycle ECG-gated acquisition is confirmed by CAR, but no readable source gives a reconstruction interval; the \"5–10% R-R\" figure would come from Pulerwitz 2020, which is not readable. CAR also requires delayed venous imaging of the abdomen and pelvis to the femoral heads, which the page's acquisition box omits. (car-cstr-cardiac-ct-2-2024, \"Transcatheter Mitral Valve Replacement (TMVR)\", pp. 507–508 (PDF 6–7); car-cstr-cardiac-ct-1-2024 Table 1 p. 490)"
+        "note": "Matches the lead word for word. Reid ('minimum of 10% R-R interval (preferably at 5%)') and Pulerwitz ('10% intervals at the minimum, but ideally 5% increments') agree. The lead also allows prospective triggering with full-cycle coverage on single-beat scanners, where the page says retrospective gating is 'required', and adds 50 ms absolute-delay reconstructions in atrial fibrillation; neither is part of this piece. (escr-nasci-tmvr-2026, Table 2 (p. 9) and 'Acquisition protocol and reconstruction' (p. 6); reid-neo-lvot-2021, p. 855; pulerwitz-mv-tv-ct-2020, p. 842) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -1745,26 +1745,29 @@
       "says": "\"The mitral annulus is saddle-shaped and D-shaped — measure in end-systole when the annulus is smallest and most reproducible.\" Acquisition box: \"end-systole for annulus; multiphase for neo-LVOT simulation\".",
       "sources": [
         {
-          "source": "car-cstr-cardiac-ct-2-2024",
-          "location": "PDF pp. 6–7 (pp. 507–508): \"The complex saddle shape of the annulus can be simplified into a “D” shape in a 2-dimensional plane on CT to assist in selection of TMVR size\"; no phase given"
+          "source": "escr-nasci-tmvr-2026",
+          "location": "Table 3, p. 12: \"Diastolic phases, when the annular dimensions are larger, should be preferred for annulus sizing and device planning\" (Strong); \"The cardiac phase in which the mitral annulus is measured should be reported as % of R–R interval\" (Strong); \"Segmentation of the mitral annulus with D-shaped configuration is preferred\" (Strong). Annulus sizing, p. 9: segmentation \"in the cardiac phase, when the annular dimensions are larger, usually in mid- to late-diastole\", \"repeated in mid- or end-systole, which serves as the anatomic landmark for CT-based virtual simulation\". MV anatomy, p. 3: the D-shaped annulus \"is more reproducible for device sizing\". p. 13: \"Multiple systolic phases need to be investigated\" for the neo-LVOT"
         },
         {
           "source": "blanke-tmvr-2015",
-          "location": "Not readable (publisher site behind a Cloudflare check; owner asked for a copy); the page's source for annular segmentation and sizing"
+          "location": "Mitral annular dynamics, p. 1199: \"Although minimal MA dimensions are present in early systole, MA dimensions increase toward late systole\", which \"emphasizes the importance of multiphasic annular measurements\"; Determination of TMVI feasibility, p. 1200: \"annular dimensions should be assessed at multiple phases throughout the cardiac cycle\""
         },
         {
-          "source": "escr-nasci-tmvr-2026",
-          "location": "Not readable (Springer JavaScript challenge; not yet in PMC); the newest society document on TMVR CT"
+          "source": "reid-neo-lvot-2021",
+          "location": "pp. 855–856: \"Typically, pre-TMVR, 3-dimensional segmentation of the mitral annulus is performed in end-diastole\"; \"This same segmentation is repeated in mid- or end-systole\" for the virtual implantation"
+        },
+        {
+          "source": "car-cstr-cardiac-ct-2-2024",
+          "location": "PDF pp. 6–7 (pp. 507–508): the saddle shape \"can be simplified into a “D” shape\" for TMVR sizing; no phase given"
         }
       ],
-      "verdict": "source-not-readable",
-      "management": false,
-      "fix": "Keep \"saddle-shaped, simplified to a D shape for sizing\" (CAR); the phase, and the claim that the annulus is smallest in end-systole, need Blanke 2015 or the ESCR/NASCI 2026 document before they stay.",
+      "verdict": "wrong",
+      "management": true,
+      "fix": "Size the D-shaped annulus in diastole, when it is largest (usually mid- to late diastole), report that phase as % of the R–R interval, and repeat the segmentation in mid- or end-systole for the device simulation (ESCR/NASCI Table 3, p. 12; p. 9). Drop \"when the annulus is smallest and most reproducible\": the annulus is smallest in early systole (Blanke p. 1199), and it is the D shape, not a phase, that is more reproducible (ESCR/NASCI p. 3).",
       "home": "TMVR planning CT › Measurement",
       "recheck": {
-        "agrees": false,
-        "note": "Reviewer: source-not-readable (management). The shape statement agrees with CAR (saddle-shaped, simplified to a D for sizing). The phase does not appear in any readable source: neither CAR nor EACVI says which phase to size the mitral annulus in, nor that it is \"smallest and most reproducible\" at end-systole. The page's own references (blanke-tmvr-2015, reid-neo-lvot-2021, pulerwitz-mv-tv-ct-2020) are not readable. The claim that the annulus is smallest at end-systole needs checking against Blanke 2015 in particular, since sizing in the smallest phase would undersize. (car-cstr-cardiac-ct-2-2024, \"Transcatheter Mitral Valve Replacement (TMVR)\", pp. 507–508 (PDF 6–7))",
-        "resolution": "Stands without management: nothing readable states it or shows it wrong; it is first to check when the owner's copies arrive (the policy for unread pieces since batch 2)."
+        "agrees": true,
+        "note": "The page sizes the annulus in end-systole; the lead says diastole (mid to late), when the annulus is largest, with the segmentation repeated in mid or end-systole only as the landmark for the virtual implant. Reid says the same ('performed in end-diastole ... repeated in mid- or end-systole'), so this is not a Blanke/Reid-versus-lead difference: no readable source sizes in end-systole. The page's reason is also wrong: Blanke puts the smallest annulus in early systole, enlarging toward late systole, and asks for multiphasic measurement; nothing calls end-systole 'most reproducible' (the lead uses that word for the D-shaped contour). 'Saddle-shaped and D-shaped' blurs the point: the anatomy is a saddle, the D shape is the simplified contour preferred for sizing (Strong). The lead also wants the phase reported as % R–R. (escr-nasci-tmvr-2026, Table 3 (p. 12) and 'Annulus sizing' (p. 9); reid-neo-lvot-2021, pp. 855–856; blanke-tmvr-2015, 'Mitral annular dynamics' (p. 1199)) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -1781,26 +1784,29 @@
       "says": "\"Annular perimeter | Trace the full hinge-point ring in systole using sagittal + coronal oblique planes\"; \"Anteroposterior (AP) diameter | Mid-point from anterior mitral valve leaflet (AMVL) to posterior mitral valve leaflet (PMVL) insertion\"; \"Mediolateral (ML) diameter | Intercommissural distance\"; \"Annular area | Planimetry in reformatted plane perpendicular to the annular ring\"; \"Annular height | Septo-aortic horn (SAo) to inferior ventricular (IVt) commissural plane\"",
       "sources": [
         {
+          "source": "escr-nasci-tmvr-2026",
+          "location": "Annulus sizing, p. 8: a simplified \"D-shaped\" configuration \"better represents the anatomical landing zone\"; the annulus is found at \"the basal insertion points of the anterior and posterior mitral leaflets\"; MPRs give \"annular area, total perimeter (posterior segment plus trigone-to-trigone distance, TT), TT, septal–lateral diameter (SL), and intercommissural diameter (IC)\"; \"The IC distance is the maximum annulus diameter parallel to the TT distance\"; \"The SL diameter is perpendicular to the IC diameter, and it is larger for the saddle-shaped than for the D-shaped annulus\". p. 9: reports include \"area, perimeter, TT, IC and SL diameters, neo-LVOT\". Table 3, p. 12: D-shaped segmentation and diastolic phases preferred (both Strong). Fig. 3, p. 5: the D-shaped area is smaller than the saddle-shaped one. No annular height"
+        },
+        {
           "source": "blanke-tmvr-2015",
-          "location": "Not readable (publisher site behind a Cloudflare check; owner asked for a copy)"
+          "location": "3D annular segmentation, p. 1197: seeds along the posterior leaflet insertion, the anterior horn \"truncated along the TT distance to form the D shape\"; perimeter = posterior annulus plus TT; area from the least-squares annular plane (projection, p. 1197 and Figure 5, p. 1198); IC \"parallel ... to the TT distance, while transecting through the centroid\", SL perpendicular to TT and IC (pp. 1197–1198). Table 1, p. 1193: SL also called \"anterior-posterior distance\", IC also \"medial-to-lateral distance\". p. 1193: \"the anterior MA does not correspond to the hinge point of the AML\". No \"annular height\", \"SAo\" or \"IVt\" (only \"saddle height\", p. 1198)"
+        },
+        {
+          "source": "reid-neo-lvot-2021",
+          "location": "p. 855: the D-shaped annulus is formed \"by truncating the anterior horn from the saddle-shaped annulus at the level of the fibrous trigones\"; segmentation in end-diastole at \"the basal insertion points of the anterior and posterior mitral leaflets\" (pp. 855–856); Figure 3, p. 859: area, SL and IC used for eligibility and sizing"
         },
         {
           "source": "car-cstr-cardiac-ct-2-2024",
           "location": "PDF pp. 6–7 (pp. 507–508): sizing on the D-shaped simplification of the saddle (no measurement definitions)"
-        },
-        {
-          "source": "eacvi-structural-2023",
-          "location": "Annuloplasty, p. e242 (not TMVR): area, circumference, AP and intercommissural diameters are the annular parameters used to plan annuloplasty"
         }
       ],
-      "verdict": "source-not-readable",
-      "management": false,
-      "fix": "Check each definition against Blanke 2015 once read; say whether \"the full hinge-point ring\" means the saddle or the D-shaped contour CAR describes, and spell out \"SAo\" and \"IVt\", which no readable source uses.",
+      "verdict": "wrong",
+      "management": true,
+      "fix": "Segment the D-shaped annulus (the saddle truncated at the trigone-to-trigone line) in diastole and report area, perimeter (posterior annulus plus TT), TT, IC (largest diameter parallel to TT) and SL (perpendicular to IC) (ESCR/NASCI pp. 8–9, Table 3), with area taken on the annular plane the 3D contour projects onto (Blanke p. 1197). Drop \"annular height\" with \"SAo\" and \"IVt\", which no source uses.",
       "home": "TMVR planning CT › Measurement",
       "recheck": {
-        "agrees": false,
-        "note": "Reviewer: source-not-readable (management). The readable sources confirm only that perimeter/area and AP and intercommissural diameters are measured; none gives the page's method for each row. Two rows look doubtful and need the original: \"trace the full hinge-point ring\" for the perimeter sits uneasily with the D-shaped simplification CAR endorses for sizing, and the \"annular height\" row (\"Septo-aortic horn (SAo) to inferior ventricular (IVt) commissural plane\") uses terms found in no readable source. The page's own references (blanke-tmvr-2015, reid-neo-lvot-2021, pulerwitz-mv-tv-ct-2020) are not readable. (car-cstr-cardiac-ct-2-2024, \"Transcatheter Mitral Valve Replacement (TMVR)\", pp. 507–508 (PDF 6–7); eacvi-structural-2023, mitral annuloplasty planning, p. e242 (area, circumference, AP and intercommissural diameters))",
-        "resolution": "Stands without management: nothing readable states it or shows it wrong; it is first to check when the owner's copies arrive (the policy for unread pieces since batch 2)."
+        "agrees": true,
+        "note": "The quotation is faithful. Against the lead (and Blanke, which agrees): (1) perimeter is the D-shaped one, posterior annulus plus the trigone-to-trigone line, not 'the full hinge-point ring', and it is sized in diastole, not systole; (2) the trigone-to-trigone distance, a standard reported measurement, is missing; (3) the SL diameter runs from the TT line to P2, perpendicular to the IC diameter through the centroid, not 'mid-point from AMVL to PMVL insertion'; (4) area is the contour projected onto the annular plane, not a plane 'perpendicular to the annular ring'; (5) 'annular height' with 'SAo' and 'IVt' appears in no readable source and is not among the lead's measurements. Only the IC row stands (the lead adds: the maximum diameter parallel to TT). 'Sagittal + coronal oblique planes' is not how either source describes it (seed points on long- and short-axis reformats aligned to the LV long axis). (escr-nasci-tmvr-2026, 'Annulus sizing' (pp. 8–9) and Table 3 (p. 12); blanke-tmvr-2015, '3D annular segmentation' (pp. 1197–1198)) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -1817,21 +1823,21 @@
       "says": "\"The mitral annulus has two high points (anteroseptal and posterolateral) and two low points (intercommissural). Perimeter- and area-derived sizing are preferred; 2D diameters alone underestimate true dimensions.\"",
       "sources": [
         {
-          "source": "blanke-tmvr-2015",
-          "location": "Not readable (publisher site behind a Cloudflare check; owner asked for a copy)"
+          "source": "escr-nasci-tmvr-2026",
+          "location": "MV anatomy and diseases, p. 3: \"This saddle-shaped annulus has its posterior peak formed by the insertion of the posterior MV leaflet. The anterior peak extends to the level of the aortic valve, and the nadirs are located at the level of the fibrous trigones\"; the D-shaped annulus \"is more reproducible for device sizing\". Annulus sizing, p. 8: \"Area and perimeter are the most commonly used measurements for device sizing\"; p. 10: valve-in-MAC sizing relies \"on area and average diameter rather than perimeter\". Nothing on 2D diameters underestimating"
         },
         {
-          "source": "car-cstr-cardiac-ct-2-2024",
-          "location": "PDF pp. 6–7 (pp. 507–508): \"complex saddle shape\"; no description of its high and low points"
+          "source": "blanke-tmvr-2015",
+          "location": "Mitral annulus, p. 1193: anterior and posterior peaks, \"and the nadirs, which are located close to the fibrous trigones\"; 2D annular assessment, p. 1196: 2D measurements \"incompletely describe the complex 3D MA geometry, and yielded values are strongly dependent on their exact orientation\" (not that they underestimate)"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "unsourced",
       "management": false,
-      "fix": "Check the anatomy and the sizing preference against Blanke 2015 once read; until then the note can say only that the saddle is simplified to a D shape for sizing (CAR).",
+      "fix": "Use the lead's anatomy (peaks at the aortic continuity and at the posterior leaflet insertion, low points at the fibrous trigones, ESCR/NASCI p. 3) and add that the D-shaped simplification is preferred for sizing; keep area and perimeter as the usual sizing measures (area and mean diameter in valve-in-MAC), and drop \"2D diameters alone underestimate true dimensions\", which no source states.",
       "home": "TMVR planning CT › Background",
       "recheck": {
         "agrees": true,
-        "note": "CAR confirms only that the annulus is saddle-shaped. Where the high and low points lie, and that perimeter/area sizing is preferred because 2D diameters underestimate, are in no readable source. The page's own references (blanke-tmvr-2015, reid-neo-lvot-2021, pulerwitz-mv-tv-ct-2020) are not readable. The \"anteroseptal and posterolateral\" wording for the peaks should be checked against Blanke 2015. (car-cstr-cardiac-ct-2-2024, \"Transcatheter Mitral Valve Replacement (TMVR)\", pp. 507–508 (PDF 6–7))"
+        "note": "Two peaks and two low points is right, but the sources put the peaks anterior (at the aortic valve) and posterior (posterior leaflet insertion) and the low points at the fibrous trigones; the page's 'anteroseptal and posterolateral' and 'intercommissural' are its own labels (the commissures lie close to, but are not, the trigones). 'Perimeter- and area-derived sizing are preferred' overstates the lead's 'Area and perimeter are the most commonly used measurements for device sizing'; what the lead prefers is the D-shaped contour, which the note omits. '2D diameters alone underestimate true dimensions' is in no source: Blanke says 2D measurements 'incompletely describe the complex 3D MA geometry' and depend on orientation, not that they run small. Judgement call between unsourced and wrong (see reply). (escr-nasci-tmvr-2026, 'MV anatomy and diseases' (p. 3) and 'Annulus sizing' (p. 8); blanke-tmvr-2015, '2D annular assessment' (p. 1196)) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -1848,26 +1854,25 @@
       "says": "\"Critical Threshold: ≤1.7 cm² = High Risk\"; \"Neo-LVOT area is the single most important CT-derived parameter for TMVR feasibility. A predicted neo-LVOT area ≤1.7 cm² (170 mm²) carries high risk for dynamic LVOT obstruction and hemodynamic compromise.\"",
       "sources": [
         {
+          "source": "escr-nasci-tmvr-2026",
+          "location": "Neo-LVOT characterization and predictors of LVOT obstruction, p. 10: \"a predicted neo-LVOT area < 2 cm² identifies patients at risk of significant LVOTO; a neo-LVOT area < 1.7 cm² predicts LVOTO with 96.2% sensitivity and 92.3% specificity\"; \"Values near 1.5 cm² contraindicate TMVR or require adjunctive measures like septal reduction\"; \"< 1.5 cm² for the Tendyne and < 1.3 cm² for the Intrepid device\"; \"the LVOTO cutoff is still a matter of debate, and is considered device- and patient-specific\". p. 16: the 1.7 cm² threshold \"is less predictive in ViV due to the absence of the AML\""
+        },
+        {
           "source": "reid-neo-lvot-2021",
-          "location": "Not readable (publisher site behind a Cloudflare check; owner asked for a copy); CAR cites it for the neo-LVOT (reference 48, PDF p. 15, p. 516)"
+          "location": "p. 857: \"Thresholds of neo-LVOT area of 1.7 to 1.9 cm² have been demonstrated to predict LVOTO\", beside a \"conservative consensus threshold of a minimal neo-LVOT cross-sectional area of 2 cm² in mid-systole\"; Central Illustration, p. 856: \"LVOT Area <1.7-1.9 cm²\". p. 855: closed-cell devices create \"a fixed LVOTO\", the elongated native leaflet a \"dynamic LVOTO\"; p. 859: simulation software does \"not account for the residual AML\". Conclusion, p. 865: the neo-LVOT area \"remains one of the most important predictors for iatrogenic LVOTO\""
         },
         {
           "source": "car-cstr-cardiac-ct-2-2024",
           "location": "PDF p. 7 (p. 508): neo-LVOT size \"is essential in prediction of ... obstruction risk\"; no number"
-        },
-        {
-          "source": "eacvi-structural-2023",
-          "location": "p. e262: neo-LVOT prediction listed in pre-procedural planning; no number"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "correct",
       "management": false,
-      "fix": "Label 1.7 cm² as Reid 2021's figure, unverified, until the owner's copy is read; \"single most important parameter\" is stronger than CAR's \"key component\" and should follow the source's own wording.",
+      "fix": "Write \"< 1.7 cm²\" as the lead does, with its context: < 2 cm² already marks risk of significant obstruction, the cut-off is device-specific (Tendyne < 1.5, Intrepid < 1.3 cm²) and less predictive in valve-in-valve (ESCR/NASCI pp. 10, 16). Call the neo-LVOT \"one of the most important predictors\" (Reid p. 865).",
       "home": "TMVR planning CT › Categories",
       "recheck": {
-        "agrees": false,
-        "note": "Reviewer: source-not-readable (management). That the neo-LVOT is a key CT measure for obstruction risk is confirmed by CAR and EACVI (\"single most important\" is the page's wording; CAR says \"a key component\"). The ≤1.7 cm² threshold is stated by no readable source (CAR and EACVI give no number); Reid 2021, which the page cites for it, is not readable. Unit conversion 1.7 cm² = 170 mm² is arithmetically right. (car-cstr-cardiac-ct-2-2024, \"Transcatheter Mitral Valve Replacement (TMVR)\", pp. 507–508 (PDF 6–7); eacvi-structural-2023, \"Transcatheter mitral valve replacement: Patient selection and pre-procedural planning\", p. e262)",
-        "resolution": "Stands without management: nothing readable states it or shows it wrong; it is first to check when the owner's copies arrive (the policy for unread pieces since batch 2)."
+        "agrees": true,
+        "note": "1.7 cm² as the high-risk line matches the lead (which writes < 1.7, the page ≤ 1.7; immaterial). But the lead does not present it as one fixed 'critical threshold': it calls the cutoff debated and device- and patient-specific, gives < 1.5 cm² for Tendyne and < 1.3 cm² for Intrepid, says values near 1.5 cm² contraindicate TMVR or need septal reduction, and says 1.7 is less predictive in valve-in-valve. Reid gives 1.7–1.9 cm² and warns it is 'likely not as dichotomous and binary as proposed'. 'Single most important CT-derived parameter' is the page's phrase; Reid in fact says neo-LVOT area 'is not the sole determinant'. 'Dynamic' is imprecise: the predicted area concerns the fixed obstruction by the device and pinned leaflet; dynamic obstruction is systolic anterior motion of the leaflet, which the simulation does not model (Reid). (escr-nasci-tmvr-2026, 'Neo-LVOT characterization and predictors of LVOT obstruction' (p. 10) and 'ViV and ViR' (p. 16); reid-neo-lvot-2021, pp. 857–858 and Central Illustration) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -1884,26 +1889,30 @@
       "says": "\"1. Place a virtual device (cylinder matching prosthesis dimensions) at the annular plane on CT 2. Reformat at end-systole — the phase when the AMVL reaches maximal systolic anterior motion 3. Measure the residual triangular orifice bounded by: virtual device body, AMVL, and interventricular septum (IVS) 4. Report minimum neo-LVOT area\"",
       "sources": [
         {
+          "source": "escr-nasci-tmvr-2026",
+          "location": "p. 12: valve models range \"from simple cylinders (e.g., Sapien 3) to complex structures (e.g., Tendyne)\", aligned with the annular axis and \"advanced along this axis until the intended seating position within the annulus is reached\" (20% atrial offset for SAPIEN, Fig. 10, p. 16); p. 13: \"Multiple systolic phases need to be investigated, because the LVOT is a dynamic structure, with smaller size in end-systolic phase\"; the cross-sectional area is measured on MPR; frame, then skirt neo-LVOT (pp. 13–14). p. 10: the neo-LVOT is \"bordered by the displaced AML, prosthetic valve stent, and interventricular septum\". Table 3, p. 12: \"neo-LVOT area in systolic phase, when it is narrowest, should be reported\" and its phase (both Strong). No shape given"
+        },
+        {
           "source": "reid-neo-lvot-2021",
-          "location": "Not readable (publisher site behind a Cloudflare check; owner asked for a copy); the page's source for the method"
+          "location": "p. 856: \"a device-specific contour (using a stereolithographic file) or a generic cylindrical or D-shaped contour\"; \"The minimal cross-sectional area of the neo-LVOT at the site of the greatest encroachment\" planimetered on an MPR \"orthogonal to a centerline plotted through the LVOT\" (Figure 3, p. 859). p. 855: \"the TMVR pins the native AML open\" (\"'fixed' systolic anterior motion\"). p. 858: \"LVOT area as being smallest at end-systole\"; p. 859: software does not model the residual leaflet. Central Illustration, p. 856: \"Mid to End Systole Phase Reconstruction\""
+        },
+        {
+          "source": "blanke-tmvr-2015",
+          "location": "Device-related factors and simulation, p. 1201: \"embedding a cylindrical or device-specific contour\"; \"the appropriate cardiac phase for assessment is unknown\", end-systole looking worst while early or mid-systole may matter more; pp. 1201–1202: \"device simulation does not factor in AML behavior post-implantation\""
         },
         {
           "source": "car-cstr-cardiac-ct-2-2024",
           "location": "Figure 6 caption, PDF p. 7 (p. 508): \"model placement of a TMVR with the neo-LVOT depicted by the crescentic blue outline\""
-        },
-        {
-          "source": "eacvi-structural-2023",
-          "location": "p. e262: the prosthesis is implanted in the fully open native valve, so \"the native anterior leaflet becomes the posterior boundary of the new LVOT\"; Figure 53, p. e263 (software prediction)"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "wrong",
       "management": false,
-      "fix": "Check the phase and steps against Reid 2021 once read; meanwhile \"triangular\" conflicts with CAR's Figure 6 (\"crescentic\"), and in TMVR the device holds the anterior leaflet open (EACVI), so \"maximal systolic anterior motion\" needs the source's wording.",
+      "fix": "Place the device model (a cylinder or the device's own shape) at its intended seating depth, measure the smallest neo-LVOT cross-section on an MPR across an LVOT centreline over several systolic phases, and report the narrowest (usually end-systolic) value with its phase (ESCR/NASCI pp. 12–13, Table 3; Reid p. 856). Drop \"triangular\" and the leaflet-motion reason (the device holds the leaflet open, Reid p. 855), and add the skirt neo-LVOT when the frame neo-LVOT is small (ESCR/NASCI pp. 13–14).",
       "home": "TMVR planning CT › Measurement",
       "recheck": {
         "agrees": false,
-        "note": "Reviewer: source-not-readable (management). The readable sources confirm only the principle (a virtual valve is placed and the residual outflow area outlined, bounded behind by the displaced anterior leaflet). The stepwise method, the choice of end-systole and the wording of step 2 (\"when the AMVL reaches maximal systolic anterior motion\") are in no readable source. The page's own references (blanke-tmvr-2015, reid-neo-lvot-2021, pulerwitz-mv-tv-ct-2020) are not readable. (car-cstr-cardiac-ct-2-2024, \"Transcatheter Mitral Valve Replacement (TMVR)\", pp. 507–508 (PDF 6–7) and Figure 6; eacvi-structural-2023, \"Transcatheter mitral valve replacement: Patient selection and pre-procedural planning\", p. e262 and Figure 53)",
-        "resolution": "Stands without management: nothing readable states it or shows it wrong; it is first to check when the owner's copies arrive (the policy for unread pieces since batch 2)."
+        "note": "Reviewer: correct (management). The four steps follow the sources: a cylinder or device-specific model at the annulus, the neo-LVOT bounded by device, anterior leaflet and septum, the smallest area reported. Two things are not in any source: the reason given for end-systole ('the phase when the AMVL reaches maximal systolic anterior motion'; the sources say the LVOT is simply smallest then, and Reid notes the software does not model the leaflet at all) and 'triangular' (CAR/CSTR part 2 calls it crescentic). Missing from the lead: check several systolic phases rather than one, report the phase (Strong), measure perpendicular to an LVOT centreline (Reid), state the implant depth (20% atrial offset for a Sapien), and if the frame neo-LVOT is small go on to the skirt neo-LVOT. Blanke 2015 thought early or mid-systole might matter more; the lead and Reid settle on the narrowest systolic phase. (escr-nasci-tmvr-2026, pp. 11–13 and Table 3 (p. 12); reid-neo-lvot-2021, pp. 856, 858 and Figure 3; blanke-tmvr-2015, p. 1201) (re-check 2026-11-29, full text.)",
+        "resolution": "Wrong on its stated reason, not its method: the stent displaces the anterior leaflet (Reid p. 855), and the lead reads end-systole because the LVOT is smallest then (ESCR/NASCI p. 13). Not management: the phase it gives is right."
       },
       "ruling": {
         "decision": "keep",
@@ -1920,26 +1929,22 @@
       "says": "\">2.0 cm² | Lower risk | Proceed with standard planning\"; \"1.7–2.0 cm² | Intermediate | Careful assessment; consider multiphase analysis\"; \"≤1.7 cm² | High risk | Consider LAMPOON, alcohol septal ablation, or alternate therapy\"",
       "sources": [
         {
+          "source": "escr-nasci-tmvr-2026",
+          "location": "p. 10: \"a predicted neo-LVOT area < 2 cm² identifies patients at risk of significant LVOTO; a neo-LVOT area < 1.7 cm² predicts LVOTO\"; \"Values near 1.5 cm² contraindicate TMVR or require adjunctive measures like septal reduction\"; \"< 1.5 cm² for the Tendyne and < 1.3 cm² for the Intrepid\"; cut-off \"device- and patient-specific\". p. 13: \"Multiple systolic phases need to be investigated\". pp. 13–14: \"If the predicted frame neo-LVOT is smaller than the cut-off, the next step is to measure the skirt neo-LVOT. If the skirt neo-LVOT is then of normal size, then the patient is suitable for LAMPOON procedure. If the skirt neo-LVOT is also small, then the patient may benefit from septal reduction, including septal scoring\". p. 16: 1.7 cm² less predictive in ViV"
+        },
+        {
           "source": "reid-neo-lvot-2021",
-          "location": "Not readable (publisher site behind a Cloudflare check; owner asked for a copy)"
-        },
-        {
-          "source": "car-cstr-cardiac-ct-2-2024",
-          "location": "PDF p. 7 (p. 508): no neo-LVOT bands or mitigation"
-        },
-        {
-          "source": "eacvi-structural-2023",
-          "location": "pp. e262–e264: no neo-LVOT bands or mitigation"
+          "location": "p. 857: a conservative 2 cm² in mid-systole and thresholds of 1.7 to 1.9 cm²; no three-band table. Future directions, pp. 863–864: alcohol septal ablation (pacemaker risk, 2-week wait), LAMPOON with the \"skirt neo-LVOT\" modelled first (Figure 7, p. 864), and radiofrequency septal ablation"
         }
       ],
-      "verdict": "source-not-readable",
-      "management": false,
-      "fix": "Keep it labelled unverified until Reid 2021 is read; the 1.7–2.0 cm² band and the mitigation list both need it.",
+      "verdict": "wrong",
+      "management": true,
+      "fix": "Follow the lead (ESCR/NASCI p. 10): < 2 cm² marks risk of significant obstruction and < 1.7 cm² predicts it (so exactly 2.0 cm² is not at risk and exactly 1.7 cm² is not in the < 1.7 group), with device-specific cut-offs (Tendyne < 1.5, Intrepid < 1.3 cm²) and less weight in valve-in-valve; examine several systolic phases in every case (p. 13). Before LAMPOON is suggested, measure the skirt neo-LVOT: LAMPOON if it is adequate, septal reduction if it is also small (pp. 13–14).",
       "home": "TMVR planning CT › Management",
       "recheck": {
         "agrees": false,
-        "note": "Reviewer: source-not-readable (management). None of the three bands (>2.0, 1.7–2.0, ≤1.7 cm²) or the listed responses (LAMPOON, alcohol septal ablation) appears in a readable source. The page attributes them to Reid 2021, which is not readable; the 1.7–2.0 \"intermediate\" band and >2.0 \"proceed with standard planning\" especially need the original. (car-cstr-cardiac-ct-2-2024, \"Transcatheter Mitral Valve Replacement (TMVR)\", pp. 507–508 (PDF 6–7); eacvi-structural-2023, \"Transcatheter mitral valve replacement: Patient selection and pre-procedural planning\", p. e262)",
-        "resolution": "Stands without management: nothing readable states it or shows it wrong; it is first to check when the owner's copies arrive (the policy for unread pieces since batch 2)."
+        "note": "Reviewer: correct (management). Both cut points (2.0 and 1.7 cm²) are the lead's, and LAMPOON and septal reduction are the measures it and Reid name. The three tiers with the labels 'lower / intermediate / high' and the actions beside them are the page's own arrangement; no source prints such a table, and the lead says there is no agreed cutoff. Lead content the table lacks: device-specific cutoffs (< 1.5 cm² Tendyne, < 1.3 cm² Intrepid); the choice between LAMPOON and septal reduction rests on the skirt neo-LVOT (normal skirt area: LAMPOON; small: septal reduction); 1.7 is less predictive in valve-in-valve. 'Consider multiphase analysis' only for the middle tier is weaker than the lead, which wants multiple systolic phases in every case. Reid: 2.0 cm² was a conservative consensus figure from hypertrophic cardiomyopathy data that caused many screen failures; 1.7–1.9 cm² is what TMVR studies showed. (escr-nasci-tmvr-2026, p. 10 and pp. 13–14; reid-neo-lvot-2021, p. 857 and pp. 863–864) (re-check 2026-11-29, full text.)",
+        "resolution": "Wrong in its action column: below the cut-off the lead measures the skirt neo-LVOT to choose between LAMPOON and septal reduction (ESCR/NASCI pp. 13-14), and the cut-off is device-specific (p. 10); the bands' numbers are the lead's. Management, because the column suggests a mitigation."
       },
       "ruling": {
         "decision": "keep",
@@ -1957,20 +1962,21 @@
       "sources": [
         {
           "source": "reid-neo-lvot-2021",
-          "location": "Not readable (publisher site behind a Cloudflare check; owner asked for a copy); the page's source for risk by scenario"
+          "location": "LVOT obstruction risk in specific patient populations, p. 860: ViV obstruction in \"2.2% to 2.6% of cases\" (the sentence calls this risk \"higher than that compared with native TMVR\", against 7% to 9% of TMVR overall on p. 855); the failing leaflets \"extend at most to the tip of the original stent posts\", so prosthesis height matters; ViR \"relatively higher rates of LVOTO, occurring in 5% to 8%\", \"Longer AML length appears to be a particularly relevant anatomic risk factor\", and ViR \"displaces the AML toward the LVOT and septum\". Valve-in-MAC, p. 862: LVOTO is \"the most important and independent predictor of 30-day and 1-year mortality\", procedural mortality after LVOTO up to 45%; severe posterior MAC can \"push the mitral valve coaptation point atrial and anteriorly\""
         },
         {
-          "source": "car-cstr-cardiac-ct-2-2024",
-          "location": "PDF pp. 6–7 (pp. 507–508): no scenarios"
+          "source": "escr-nasci-tmvr-2026",
+          "location": "p. 10: CT risk factors for LVOTO (AML length > 25 mm, basal septal hypertrophy > 15 mm, LV mass index > 105 g/m², aortomitral angle < 90°, calcification protruding into the LVOT, small LV end-systolic volume or cavity, preserved ejection fraction); p. 15: 30-day mortality 11.1% (ViR) and 22.2% (ViMAC) against ViV; p. 16: pericardial more than porcine valves, tilt toward the septum, 1.7 cm² less predictive in ViV"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "unsourced",
       "management": false,
-      "fix": "Check against Reid 2021 once read.",
+      "fix": "Give the sources' figures rather than ranks: obstruction in 2.2–2.6% of valve-in-valve and 5–8% of valve-in-ring, and in valve-in-MAC obstruction is the strongest predictor of 30-day and 1-year death (Reid pp. 860, 862). Give valve-in-ring's reason as the preserved anterior leaflet pushed toward the septum, a long leaflet adding risk (not the ring limiting dilatation), and list the native risk factors from ESCR/NASCI p. 10.",
       "home": "TMVR planning CT › Background",
       "recheck": {
-        "agrees": true,
-        "note": "CAR and EACVI say nothing about risk by procedure type. The page attributes this to Reid 2021 (\"risk stratification across clinical scenarios\"), which is not readable. (car-cstr-cardiac-ct-2-2024, \"Transcatheter Mitral Valve Replacement (TMVR)\", pp. 507–508 (PDF 6–7); eacvi-structural-2023, \"Transcatheter mitral valve replacement: Patient selection and pre-procedural planning\", p. e262)"
+        "agrees": false,
+        "note": "Reviewer: correct. The ordering (valve-in-valve lowest, ring higher, MAC worst) fits Reid's figures and the lead (LVOTO 13.4% in a MAC series; 1.7 cm² 'less predictive in ViV due to the absence of the AML'). Source wording is ambiguous in one place: Reid's sentence says valve-in-valve risk 'is higher than that compared with native TMVR' while quoting 2.2–2.6%, the lowest rate in the paper (7–9% overall). The reasons in the table are only partly the sources': for valve-in-valve Reid says the old leaflets reach no further than the stent post tips, and both sources add that pericardial valves, taller prostheses and septal canting raise risk; for rings the mechanism is displacement of the anterior leaflet toward the septum and a long leaflet, not 'ring constrains annular dilatation'; for MAC Reid says the calcium pushes the coaptation point atrially and anteriorly, in small hypertrophied ventricles, not that it 'displaces the device anteriorly'. Native row: leaflet length > 25 mm and basal septum > 15 mm are the lead's figures, among other predictors. (reid-neo-lvot-2021, 'LVOT obstruction risk in specific patient populations' (pp. 860–862); escr-nasci-tmvr-2026, pp. 10, 15–16) (re-check 2026-11-29, full text.)",
+        "resolution": "Unsourced: Reid's rates support the order (valve-in-valve 2.2-2.6%, valve-in-ring 5-8%, valve-in-MAC highest; pp. 860, 862), but the mechanisms the table gives are in no source, and the fix replaces them."
       },
       "ruling": {
         "decision": "keep",
@@ -2009,21 +2015,25 @@
       "says": "\"Aortic valve | Aortomitral continuity angle; anterior displacement risk\"; \"Left atrial appendage | Relationship to device; LAA closure feasibility\"; \"Pulmonary veins | Proximity to device landing zone\"",
       "sources": [
         {
-          "source": "blanke-tmvr-2015",
-          "location": "Not readable (publisher site behind a Cloudflare check; owner asked for a copy)"
+          "source": "escr-nasci-tmvr-2026",
+          "location": "p. 11: the aortomitral angle is \"the angle between the mitral annulus trajectory line and the LVOT long axis\", \"measured on three-chamber views in end-systole\"; p. 10 and Fig. 9 (p. 15): an angle < 90° is a risk factor for LVOTO; Table 3, p. 12: the mitro-aortic angle is among the LVOTO predictors to report. p. 6: \"in case of a filling defect of the left atrial appendage (LAA), a delayed scan with a scan range covering the LAA could be useful to rule out thrombus\". No LAA-closure or pulmonary-vein assessment"
         },
         {
-          "source": "eacvi-structural-2023",
-          "location": "pp. e262–e264: none of the three listed for TMVR"
+          "source": "blanke-tmvr-2015",
+          "location": "Aortomitral angulation, pp. 1200–1201: the angle between the annular trajectory and the LVOT long axis, parallel giving minimal and perpendicular maximal risk. No LAA or pulmonary-vein assessment (a pulmonary vein appears only as where the guidewire is parked, p. 1204)"
+        },
+        {
+          "source": "reid-neo-lvot-2021",
+          "location": "p. 859: aortomitral angulation \"is typically measured in end-systole\" and is to be \"considered together with LVOT, septal, and LV geometry\""
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "unsourced",
       "management": false,
-      "fix": "Check against Blanke 2015 once read; if it does not list them, mark the rows local practice or drop them.",
+      "fix": "Keep the aortic row as the aortomitral angle (between the mitral annular trajectory and the LVOT long axis, on an end-systolic three-chamber view; < 90° adds obstruction risk; ESCR/NASCI pp. 10–11), replace the LAA row with the lead's check for appendage thrombus (a delayed scan if there is a filling defect, p. 6), and drop the pulmonary vein row, which no source supports.",
       "home": "TMVR planning CT › Measurement",
       "recheck": {
         "agrees": true,
-        "note": "No readable TMVR text lists the aortic valve/aortomitral angle, the left atrial appendage or the pulmonary veins as structures to assess. The aortomitral angle as an obstruction predictor has indirect support in EACVI (written about TAVI); the appendage and pulmonary vein rows have none. The page's own references (blanke-tmvr-2015, reid-neo-lvot-2021, pulerwitz-mv-tv-ct-2020) are not readable. (car-cstr-cardiac-ct-2-2024, \"Transcatheter Mitral Valve Replacement (TMVR)\", pp. 507–508 (PDF 6–7); eacvi-structural-2023, \"Transcatheter mitral valve replacement: Patient selection and pre-procedural planning\", p. e262; eacvi-structural-2023 p. e230 (aorto-mitral angle, in the TAVI complications text))"
+        "note": "Aortic valve row: supported in substance (aortomitral angle, < 90° a risk factor for LVOT obstruction in the lead), though the sources call it the aortomitral angle or angulation, not 'aortomitral continuity angle', and 'anterior displacement risk' is not their phrase. Left atrial appendage row: the only thing any source says about the appendage in TMVR planning is to exclude thrombus; 'relationship to device' and 'LAA closure feasibility' are in none. Pulmonary vein row: in no source (Blanke mentions the right pulmonary vein only as where the guidewire is parked). The neighbouring structures the lead does ask for are the circumflex artery, the coronary sinus, the subvalvular apparatus and, for atrial-anchored devices, left atrial size. (escr-nasci-tmvr-2026, pp. 6, 10–11, 14 and Table 3 (p. 12); blanke-tmvr-2015, 'Aortomitral angulation' (pp. 1200–1201)) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -2040,25 +2050,30 @@
       "says": "\"Fossa ovalis thickness | <4 mm for unobstructed transseptal puncture\"",
       "sources": [
         {
+          "source": "escr-nasci-tmvr-2026",
+          "location": "Accesses, p. 15: \"CT allows measurement of the potential distance from the puncture site to the MV, atrial septum thickness, and detects conditions like patent foramen ovale or floppy septum, which can complicate the procedure\" (no threshold); Table 3, p. 12: \"Anomalies of the interatrial septum should be reported for transseptal puncture\" (Strong)"
+        },
+        {
           "source": "blanke-tmvr-2015",
-          "location": "Not readable (publisher site behind a Cloudflare check; owner asked for a copy)"
+          "location": "No transseptal assessment: the devices then were transapical, transseptal access \"regarded as the major aim of efforts in innovation\" (p. 1192)"
         },
         {
           "source": "pulerwitz-mv-tv-ct-2020",
-          "location": "Not readable (publisher site behind a Cloudflare check; owner asked for a copy)"
+          "location": "Challenges in scan protocol development, pp. 838–839: some right-sided opacification \"is ideal for interatrial septum visualization\" if transseptal planning is possible; no thickness"
         },
         {
           "source": "eacvi-structural-2023",
           "location": "Transseptal puncture, pp. e210–e213 and Tables 1–2: fossa anatomy, site and steps; no thickness threshold"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "unsourced",
       "management": false,
-      "fix": "No readable document gives a fossa thickness; check Blanke 2015 and Pulerwitz 2020 once read, and if neither states <4 mm, drop it or mark it local practice.",
+      "fix": "Drop \"<4 mm\": no source gives a fossa thickness limit. Report the septal thickness and any anomaly such as a patent foramen ovale or floppy septum instead (ESCR/NASCI p. 15, Table 3).",
       "home": "TMVR planning CT › Measurement",
       "recheck": {
-        "agrees": true,
-        "note": "No readable source gives a fossa ovalis thickness limit for transseptal puncture. I cannot tell whether \"<4 mm\" is in one of the page's unreadable references or in none; if the owner's copies of Blanke 2015, Reid 2021 and Pulerwitz 2020 do not contain it, this becomes unsourced. (eacvi-structural-2023, \"Transseptal puncture\" anatomy, p. e210; car-cstr-cardiac-ct-2-2024, \"Transcatheter Mitral Valve Replacement (TMVR)\", pp. 507–508 (PDF 6–7))"
+        "agrees": false,
+        "note": "Reviewer: unsourced (management). No readable source gives a fossa ovalis thickness limit, 4 mm or any other. The lead asks for septal thickness to be measured and septal anomalies reported, with no number; Blanke, Reid and Pulerwitz say nothing on it; EACVI 2023 describes the septum and the puncture without a thickness threshold. (escr-nasci-tmvr-2026, 'Accesses' (p. 15) and Table 3 (p. 12); eacvi-structural-2023, 'Transseptal puncture' (pp. e210 ff.)) (re-check 2026-11-29, full text.)",
+        "resolution": "Not management: the thickness has no source and goes; how the septum is punctured is the operator's, under echo guidance."
       },
       "ruling": {
         "decision": "keep",
@@ -2075,22 +2090,26 @@
       "says": "\"Transseptal height above annular plane | 3.5–4.5 cm (device delivery trajectory)\"",
       "sources": [
         {
-          "source": "blanke-tmvr-2015",
-          "location": "Not readable (publisher site behind a Cloudflare check; owner asked for a copy)"
+          "source": "escr-nasci-tmvr-2026",
+          "location": "Accesses, p. 15: \"CT evaluates the interatrial septum to identify the best puncture site, typically infero-posterior or 3.5 to 4 cm above the MV annulus, to facilitate a coaxial valve position\"; CT measures \"the potential distance from the puncture site to the MV\""
         },
         {
           "source": "eacvi-structural-2023",
           "location": "Heights are given per device, none for TMVR: MitraClip ≥4.0 cm (4–5 cm in prolapse, 3.5–4.0 cm acceptable in secondary MR), p. e251; Cardioband no <3.5 cm, p. e245; Pascal ≥4.5 cm, p. e262"
+        },
+        {
+          "source": "blanke-tmvr-2015",
+          "location": "No transseptal guidance (transapical devices; p. 1192)"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "wrong",
       "management": false,
-      "fix": "Say the height is device-specific (EACVI gives it per device, none for TMVR) and keep 3.5–4.5 cm only if Blanke 2015 or the device's instructions state it.",
+      "fix": "Use the lead's 3.5–4 cm above the annulus, typically infero-posterior (ESCR/NASCI p. 15), and report the measured puncture-to-annulus distance; no TMVR source gives an upper limit of 4.5 cm.",
       "home": "TMVR planning CT › Measurement",
       "recheck": {
         "agrees": false,
-        "note": "Reviewer: source-not-readable (management). The only puncture heights in a readable source are for edge-to-edge repair (MitraClip ≥4.0 cm, 4–5 cm for prolapse/flail, 3.5–4.0 cm acceptable in secondary MR; PASCAL ≥4.5 cm). The page's 3.5–4.5 cm sits in that range but is given for TMVR, for which no readable source states a height. May be a repair figure carried over; needs the page's own references. (eacvi-structural-2023, mitral TEER \"MitraClip procedure: TSP\", p. e251, and PASCAL, p. e262)",
-        "resolution": "Stands without management: nothing readable states it or shows it wrong; it is first to check when the owner's copies arrive (the policy for unread pieces since batch 2)."
+        "note": "Reviewer: wrong (management). The lead gives 3.5 to 4 cm; the page's 3.5–4.5 cm has the right lower bound and an upper bound found in no source. The difference is small. Blanke, Reid and Pulerwitz give no height. EACVI 2023's heights are for edge-to-edge repair, not TMVR, and differ again (≥ 4.0 cm; 4–5 cm for prolapse or flail; 3.5–4.0 cm acceptable in secondary MR), so they do not support 3.5–4.5 either. The lead adds 'infero-posterior'. (escr-nasci-tmvr-2026, 'Accesses' (p. 15); eacvi-structural-2023, mitral edge-to-edge repair section (p. e251)) (re-check 2026-11-29, full text.)",
+        "resolution": "Not management: the lead's 3.5-4 cm against the page's 3.5-4.5 cm (ESCR/NASCI p. 15) is a 0.5 cm difference at the top of a target the operator sets under echo guidance."
       },
       "ruling": {
         "decision": "keep",
@@ -2107,21 +2126,25 @@
       "says": "\"Interatrial septum-to-annulus angle | Determines catheter trajectory and device alignment\"; \"Left atrial dimensions | Adequate chamber size for device delivery system\"",
       "sources": [
         {
+          "source": "escr-nasci-tmvr-2026",
+          "location": "Accesses, p. 15: CT gives the puncture site \"to facilitate a coaxial valve position\" and \"the potential distance from the puncture site to the MV\"; no septum-to-annulus angle. Annulus sizing, p. 9: \"AltaValve additionally requires left atrial sizing\"; no general left atrial size for the delivery system"
+        },
+        {
           "source": "blanke-tmvr-2015",
-          "location": "Not readable (publisher site behind a Cloudflare check; owner asked for a copy)"
+          "location": "No transseptal assessment (transapical devices; p. 1192)"
         },
         {
           "source": "eacvi-structural-2023",
           "location": "Transseptal puncture, pp. e210–e213: site-specific puncture by procedure (Table 1), no TMVR row"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "unsourced",
       "management": false,
-      "fix": "Check against Blanke 2015 once read.",
+      "fix": "Replace the angle row with the measured puncture-site-to-annulus distance (ESCR/NASCI p. 15) and say left atrial size matters for devices that anchor in the atrium, such as AltaValve (p. 9); no source asks for a septum-to-annulus angle or a chamber size for the delivery system.",
       "home": "TMVR planning CT › Measurement",
       "recheck": {
         "agrees": true,
-        "note": "Qualitative teaching rows with no numbers; nothing in CAR or EACVI contradicts them, but nothing states them either (EACVI notes the only CE-marked device at the time, Tendyne, is transapical). The page's own references (blanke-tmvr-2015, reid-neo-lvot-2021, pulerwitz-mv-tv-ct-2020) are not readable. (car-cstr-cardiac-ct-2-2024, \"Transcatheter Mitral Valve Replacement (TMVR)\", pp. 507–508 (PDF 6–7); eacvi-structural-2023, \"Transcatheter mitral valve replacement: Patient selection and pre-procedural planning\", p. e262)"
+        "note": "A 'septum-to-annulus angle' is not measured or named in any readable source; the lead speaks of the puncture height and the distance from puncture site to valve as what secures a coaxial position. Left atrial size appears in the lead only as a sizing input for one atrially anchored device (AltaValve), not as room for the delivery system in general. Both rows are reasonable teaching with no source behind them. (escr-nasci-tmvr-2026, 'Accesses' (p. 15) and 'Annulus sizing' (p. 9)) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -2138,21 +2161,25 @@
       "says": "\"CT-derived coplanar angle prediction: the plane perpendicular to the mitral annular plane defines the optimal fluoroscopic working view. Report LAO/RAO and cranial/caudal angulations.\"",
       "sources": [
         {
+          "source": "escr-nasci-tmvr-2026",
+          "location": "Fluoroscopic angle prediction, p. 14: \"CT-guided fluoroscopic angle prediction, using coronary sinus landmarks and simulated views, is critical for achieving coplanar mitral annulus projection\", simulating \"views such as SL and TT\"; p. 15: dedicated software predicts the angles"
+        },
+        {
           "source": "blanke-tmvr-2015",
-          "location": "Not readable (publisher site behind a Cloudflare check; owner asked for a copy); the page credits it with fluoroscopic angle prediction"
+          "location": "Pre-operative predictions of fluoroscopic angulations, p. 1202: \"coplanar fluoroscopic projections facilitate coaxial device deployment\"; CT gives \"an optimal viewing curve, displaying the corresponding cranial-caudal angulation for a given LAO/RAO angulation\"; \"In addition to being orthogonal to the MA\", the SL (A2-P2) view or a compromise view is chosen, the TT view usually being beyond practical C-arm angles; coronary sinus wire as landmark (pp. 1202–1204); Future directions, p. 1206: \"discrepant patient positioning\" limits CT-fluoroscopy fusion"
         },
         {
           "source": "eacvi-structural-2023",
-          "location": "Transapical puncture, p. e211 (TMVR is approached transapically): \"CT allows the optimal fluoroscopic working plane to be derived together with the angle of entry\"; Cardioband, p. e244: CT gives \"the expected fluoroscopic projections\""
+          "location": "Transapical puncture, p. e211: \"CT allows the optimal fluoroscopic working plane to be derived together with the angle of entry\""
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "correct",
       "management": false,
-      "fix": "The idea is supported (EACVI), but the mitral coplanar definition needs Blanke 2015; add the caveat SCCT gives for TAVI, that predicted angles hold only if the patient lay supine on the CT.",
+      "fix": "Optional: say the coplanar angles form a curve (a cranial/caudal angle for each LAO/RAO angle) on which the SL (A2–P2) or a compromise view is chosen, with the coronary sinus as a landmark (Blanke p. 1202; ESCR/NASCI p. 14), and that predicted angles assume the patient lies as on the CT (Blanke p. 1206).",
       "home": "TMVR planning CT › Reporting",
       "recheck": {
         "agrees": true,
-        "note": "CT prediction of a coplanar fluoroscopic angle is documented for the aortic annulus only; no readable source states it for the mitral annulus. The page cites Blanke 2015 for it (\"fluoroscopic angle prediction\"), which is not readable. The principle is plausible and the reporting format matches the aortic document. (car-cstr-cardiac-ct-2-2024, \"Transcatheter Mitral Valve Replacement (TMVR)\", pp. 507–508 (PDF 6–7); eacvi-structural-2023, \"Transcatheter mitral valve replacement: Patient selection and pre-procedural planning\", p. e262; by analogy scct-tavi-2019 (accepted manuscript, no page numbers), \"Optimal projection curve\")"
+        "note": "Right in substance: CT gives the projections that see the annular plane edge-on, reported as LAO/RAO with cranial/caudal. Simplified in one respect: there is not one such view but a curve of them, and the sources pick along it by anatomy (the septal–lateral view, the trigone-to-trigone view, or a compromise; Blanke notes the TT view is often outside the C-arm's range). The lead adds a coronary sinus landmark and simulated SL and TT views. The page's wording 'the plane perpendicular to the mitral annular plane' is loose but not wrong. (blanke-tmvr-2015, 'Pre-operative predictions of fluoroscopic angulations' (p. 1202) and Figure 13; escr-nasci-tmvr-2026, 'Fluoroscopic angle prediction' (pp. 14–15)) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -2169,43 +2196,38 @@
       "says": "Blanke P, et al. \"Multimodality Imaging in the Context of Transcatheter Mitral Valve Replacement: Establishing Consensus Among Modalities and Disciplines.\" JACC: Cardiovascular Imaging. 2015;8(10):1191–1208, DOI 10.1016/j.jcmg.2015.08.004, \"Foundational consensus\"; Reid A, et al. \"Neo-LVOT and Transcatheter Mitral Valve Replacement: Expert Recommendations.\" JACC: Cardiovascular Imaging. 2021;14(4):854–866, DOI 10.1016/j.jcmg.2020.09.027, \"Step-by-step CT neo-LVOT simulation methodology; ≤1.7 cm² threshold; risk stratification across clinical scenarios; mitigation strategies\"; Pulerwitz TC, et al. \"Optimizing Cardiac CT Protocols for Comprehensive Acquisition Prior to Percutaneous MV and TV Repair/Replacement.\" JACC: Cardiovascular Imaging. 2020;13(3):836–850, DOI 10.1016/j.jcmg.2019.01.041, \"Most detailed published CT protocol guide\". No CAR or EACVI document is cited.",
       "sources": [
         {
-          "source": "car-cstr-cardiac-ct-2-2024",
-          "location": "Reference 48, PDF p. 15 (p. 516): Reid A, ... JACC Cardiovasc Imaging. 2021;14(4):854-866, doi 10.1016/j.jcmg.2020.09.027 (matches); TMVR section pp. 507–508 (not cited by the page)"
-        },
-        {
-          "source": "hausleiter-ttvr-2025",
-          "location": "Reference 47, p. 290: Pulerwitz TC, Khalique OK, Leb J, et al. ... 2020;13:836–850 (matches)"
+          "source": "escr-nasci-tmvr-2026",
+          "location": "Not cited by the page; leads TMVR CT by the owner's ruling. Labelled \"GUIDELINE\" (p. 1), a consensus of ESCR and NASCI experts by Nominal Group Technique voting (p. 3), endorsed by both societies (Acknowledgements, p. 20); it cites Reid 2021 (ref. 8, p. 20), Pulerwitz 2020 (ref. 30) and Blanke 2015 (ref. 49) (p. 21)"
         },
         {
           "source": "blanke-tmvr-2015",
-          "location": "Not readable (publisher site behind a Cloudflare check; owner asked for a copy); the citation matches the DOI's record in sources.json, but no readable reference list cites it"
+          "location": "p. 1191: title, JACC Cardiovasc Imaging 2015;8(10):1191–208 and DOI match; labelled \"State-of-the-art papers\". It sets nomenclature and the D-shaped segmentation (Table 1, p. 1193; pp. 1196–1198), introduces the neo-LVOT (pp. 1200–1202) and fluoroscopic angle prediction (p. 1202), but gives no device sizing algorithm"
         },
         {
           "source": "reid-neo-lvot-2021",
-          "location": "Not readable (publisher site behind a Cloudflare check; owner asked for a copy); the roles the page gives it (1.7 cm², scenarios, mitigation) cannot be checked"
+          "location": "p. 854: title, JACC Cardiovasc Imaging 2021;14(4):854–66 and DOI match; labelled \"State-of-the-art review\". Step-by-step method (Figures 3–5, pp. 859–862), scenarios (pp. 860–862) and mitigation (pp. 863–864) as the page says, but its thresholds are 1.7 to 1.9 cm² beside a conservative 2 cm² (p. 857), not ≤ 1.7 cm²"
         },
         {
           "source": "pulerwitz-mv-tv-ct-2020",
-          "location": "Not readable (publisher site behind a Cloudflare check; owner asked for a copy)"
+          "location": "p. 836: title, JACC Cardiovasc Imaging 2020;13(3):836–50 and DOI match; labelled \"State-of-the-art review\". Scanner table (Table 1, p. 841), arrhythmia and renal troubleshooting (Table 5, p. 847); its triphasic injection is the tricuspid protocol (Table 3, p. 843), the mitral one being contrast with a saline chaser (Table 2, p. 843; p. 846)"
         },
         {
-          "source": "escr-nasci-tmvr-2026",
-          "location": "Not readable; newer (online 2026-11-06) and not cited"
+          "source": "car-cstr-cardiac-ct-2-2024",
+          "location": "Reference 48, PDF p. 15 (p. 516): cites Reid 2021 (matches); TMVR section pp. 507–508 (not cited by the page)"
         },
         {
           "source": "eacvi-structural-2023",
           "location": "TMVR, pp. e262–e264 (not cited by the page)"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "not-lead",
       "management": false,
-      "fix": "The three citations are accurate; add CAR/CSTR 2024 Part 2 (pp. 507–508) and EACVI 2023 (pp. e262–e264), and the ESCR/NASCI 2026 recommendations once they can be read.",
+      "fix": "Add ESCR/NASCI 2026 as the lead, keeping Blanke 2015 and Reid 2021 for what it does not cover, with CAR/CSTR 2024 Part 2 and EACVI 2023. Correct the notes: Reid gives 1.7–1.9 cm² (and 2 cm² conservatively), Blanke gives measurement definitions rather than sizing algorithms, Pulerwitz's triphasic injection is its tricuspid protocol, and drop \"most detailed\".",
       "question": "Which document should lead TMVR CT once readable: the ESCR/NASCI 2026 recommendations (newest, radiology societies) or the page's Blanke 2015 and Reid 2021? CAR 2024 gives no numbers.",
       "home": "TMVR planning CT › Applies to",
       "recheck": {
-        "agrees": false,
-        "note": "Reviewer: correct. All three citations (authors, journal, year, volume, pages, DOI) agree with the source records, and the titles match. What each paper is said to contain (\"≤1.7 cm² threshold\", \"triphasic contrast\", and so on) cannot be checked because none of the three is readable. Gaps: the lead Canadian document (CAR/CSTR part 2, 2024) and EACVI 2023 are not cited, and a newer society document exists (ESCR/NASCI 2026, also not readable). (docs/audit/sources.json entries blanke-tmvr-2015, reid-neo-lvot-2021, pulerwitz-mv-tv-ct-2020; car-cstr-cardiac-ct-2-2024 pp. 507–508; eacvi-structural-2023 p. e262)",
-        "resolution": "Stands as source-not-readable: the citations match their records, but the papers can't be read and the record allows no other verdict on unread sources; adding CAR/CSTR part 2 and EACVI 2023 stays the fix."
+        "agrees": true,
+        "note": "The three citations are accurate against the papers' own title pages (journal, year, volume, issue, pages, DOI). What is wrong is what the box leaves out and one role. It cites none of the lead (ESCR/NASCI 2026, Eur Radiol, doi 10.1007/s00330-026-12955-0), CAR/CSTR 2024 part 2 (a short TMVR section: D-shaped annulus, full-cycle gated acquisition, delayed venous imaging, neo-LVOT) or EACVI 2023. Reid's role says '≤1.7 cm² threshold': Reid gives 1.7–1.9 cm² and says the threshold is not binary. Blanke 'sizing algorithms': Blanke gives a segmentation method and measurements, not sizing algorithms. What each document is, by its own account: ESCR/NASCI 2026 is a society consensus with a formal voting process (the journal labels it 'Guideline'); Reid 2021 is labelled a state-of-the-art review by the journal and titles itself 'Expert Recommendations', authors from several centres, no society and no stated consensus process, so an expert statement; Blanke 2015 is a 'state-of-the-art paper' whose title claims consensus but which names no society or process ('we propose', 'we recommend'), so an expert statement at most (a judgement call); Pulerwitz 2020 is a single-centre review, good for protocol teaching, and 'most detailed published CT protocol guide' is the page's own opinion. (escr-nasci-tmvr-2026, title page and methods (pp. 1, 3); blanke-tmvr-2015, title page; reid-neo-lvot-2021, title page and p. 857; pulerwitz-mv-tv-ct-2020, title page; car-cstr-cardiac-ct-2-2024, 'Transcatheter Mitral Valve Replacement (TMVR)' (pp. 6–7)) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -2249,25 +2271,29 @@
       "says": "\"CT planning for transcatheter tricuspid valve interventions is the **least standardized** of the three transcatheter valve domains. The tricuspid annulus is larger, more dynamic, more non-planar, and more anatomically variable than the mitral annulus, and **right-heart contrast opacification** presents unique protocol challenges.\"",
       "sources": [
         {
+          "source": "hell-ttvi-ct-2021",
+          "location": "p. 601, Introduction: the tricuspid valve has \"an asymmetric saddle-shaped annulus\", and secondary TR \"results in an annular dilatation with a more circular and flattened shape\" (citing Fukuda 2006); p. 606, \"Orthotopic transcatheter TV prosthesis\": replacement is challenging because of \"the enlarged 3D-shaped annulus and the lack of calcifications\", \"the annulus is dynamic with considerable modification in its diameter over the cardiac cycle\", with \"high annular size variability\"; p. 609, Summary: right-heart opacification \"requires specific CT protocols with adjustment of contrast injection\" and \"Assessment of the complex non-planar geometry of the annulus is challenging\". It never compares the tricuspid annulus's motion or non-planarity with the mitral annulus's, and says nothing about TTVR being the least standardised domain. Hell 2021 calls itself a review (header \"REVIEW\" and abstract, p. 601; \"This review provides an overview\", p. 602), so it is used here for teaching"
+        },
+        {
           "source": "hausleiter-ttvr-2025",
           "location": "p. 266, \"TTVR systems\": distinctions between the mitral and tricuspid valve for transcatheter treatment are proximity to the atrioventricular node, lower closing pressure, a \"larger, noncalcified native TV annulus\" and the angulation between the IVC and the annulus (\"IVC offset\"); p. 278: 3 leaflets in about 60% of patients, 2, 4 or more in 40%. Nothing on the annulus being more dynamic or non-planar than the mitral, or on standardisation"
         },
         {
-          "source": "car-cstr-cardiac-ct-2-2024",
-          "location": "TTVR section, PDF p. 7 (p. 508): \"The acquisition technique requires different contrast timing to allow evaluation of the right atrium and right ventricle\""
+          "source": "pulerwitz-mv-tv-ct-2020",
+          "location": "pp. 837–838: TTVR challenges include the annulus's angulation to the IVC and SVC, \"the large TV annulus, which complicates device fixation\", slow right-sided flow, the close proximity of the RCA and coronary sinus, and the trabeculated, thin RV; p. 839: \"Optimal and smooth right-sided opacification is necessary in all cases\". A single-centre review (teaching); no comparison of annulus dynamics with the mitral"
         },
         {
-          "source": "hell-ttvi-ct-2021",
-          "location": "Not read: the page’s main reference; academic.oup.com answered 403 behind a Cloudflare bot check on 2026-11-27 and there is no open copy (owner asked for one)"
+          "source": "car-cstr-cardiac-ct-2-2024",
+          "location": "TTVR section, PDF p. 7 (p. 508): \"The acquisition technique requires different contrast timing to allow evaluation of the right atrium and right ventricle\""
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "unsourced",
       "management": false,
-      "fix": "Keep what the readable sources say (a larger annulus, variable leaflet anatomy, right-heart contrast timing); drop \"least standardized\" and the \"more dynamic, more non-planar\" comparison with the mitral annulus unless Hell 2021 (once read) or another readable source supports them.",
+      "fix": "Keep what the sources say: the tricuspid annulus is larger than the mitral (Hausleiter p. 266), saddle-shaped and non-planar and changes size over the cardiac cycle (Hell pp. 601, 606, 609), leaflet number varies (Hausleiter p. 278), and the right heart needs its own contrast timing (CAR p. 508; Hell p. 609). Drop \"least standardized\" and the claim that it is more dynamic and more non-planar than the mitral annulus, which no read source makes (Hell adds that in secondary TR the annulus becomes more circular and flatter, p. 601).",
       "home": "TTVR planning CT › Background",
       "recheck": {
         "agrees": true,
-        "note": "Quotation is faithful. The readable sources support a larger annulus than the mitral and the need for right-heart contrast timing; 'least standardized', 'more dynamic, more non-planar, more anatomically variable' are stated by no readable source (Hell 2021, the page's main reference, is not readable). (hausleiter-ttvr-2025, TTVR Systems, p. 266; car-cstr-cardiac-ct-2-2024, TTVR, p. 508 (PDF 7))"
+        "note": "Quotation is faithful. That the tricuspid annulus is larger than the mitral, dynamic, non-planar and needs a right-heart contrast protocol is supported. No readable source says tricuspid planning is the 'least standardized' of the three or that the annulus is 'more non-planar' than the mitral; Hell says it flattens in secondary TR. The comparisons are the page's own. (hell-ttvi-ct-2021, Introduction p. 601 (PDF 1) and Summary p. 609 (PDF 9); hausleiter-ttvr-2025, 'TTVR systems' p. 266 (PDF 2); pulerwitz-mv-tv-ct-2020, p. 837 (PDF 2)) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -2329,11 +2355,15 @@
         {
           "source": "car-cstr-cardiac-ct-1-2024",
           "location": "Table 1, PDF p. 3 (p. 490), row \"Ventricular function\": \"Biventricular contrast protocol required (triphasic injection)\"; split-bolus is not named for TTVR"
+        },
+        {
+          "source": "pulerwitz-mv-tv-ct-2020",
+          "location": "Tricuspid protocol p. 846 and Table 3: bolus tracking in the mid right ventricle, a triphasic mixed contrast/saline injection, 5 s added delay"
         }
       ],
       "verdict": "correct",
       "management": false,
-      "fix": "Add the coverage Hausleiter gives (p. 272): the jugular veins when jugular access is planned, and a delayed abdomen–pelvis phase for the IVC, iliac and femoral veins before transfemoral devices. \"Split-bolus\" is not named by CAR or Hausleiter (the protocol paper they cite, Pulerwitz 2020, is not readable).",
+      "fix": "Add the coverage Hausleiter gives (p. 272): the jugular veins when jugular access is planned, and a delayed abdomen–pelvis phase for the IVC, iliac and femoral veins before transfemoral devices. \"Split-bolus\" is not named by CAR or Hausleiter; the protocol paper they cite, Pulerwitz 2020, recommends a triphasic mixed contrast/saline injection with bolus tracking in the mid right ventricle (p. 846, Table 3).",
       "home": "TTVR planning CT › Technique",
       "ruling": {
         "decision": "keep",
@@ -2350,26 +2380,26 @@
       "says": "\"The tricuspid annulus is **non-planar and highly dynamic** — dimensions vary substantially across the cardiac cycle. Measure in **end-systole** for sizing.\" Table row: \"**Annular perimeter** | Primary sizing metric; trace full hinge-point ring in systole\".",
       "sources": [
         {
+          "source": "hell-ttvi-ct-2021",
+          "location": "p. 602, \"CT-based assessment of TV components\": area, perimeter and anteroposterior and septolateral diameters from a short-axis plane at the annular level; \"Given the dynamic change in annular size, measurements should be performed both in end-systole and mid-diastole\" (citing van Rosendael 2016, ref. 18); pp. 602–603: perimeter \"was identified as the most reliable annular parameter for inter-modality comparison\" between TOE and CT (Praz 2018, ref. 20), because area varies more over the cycle; p. 603: Praz suggested 3D-derived measurements for annuloplasty and \"2D-planar sizing\" for replacement; p. 605, Table 2: annular area, perimeter and AP and septolateral diameters reported in the short-axis view \"in end-systole and mid-diastole\"; p. 603, Figure 1 (whose legend names the phases the other way round, end-diastole D and mid-systole E): the diastolic values are the larger (area 1750 vs 1280 mm², perimeter 151 vs 129 mm, septolateral 49.0 vs 41.0 mm, AP 42.3 vs 37.6 mm); p. 606: \"Given the large variety in shape of the developed prosthesis, specific sizing measurements will be subject to the particular valve\". No sizing phase and no primary sizing metric. Hell 2021 calls itself a review (header \"REVIEW\" and abstract, p. 601; \"This review provides an overview\", p. 602); it is the page's own main reference"
+        },
+        {
           "source": "hausleiter-ttvr-2025",
           "location": "p. 277, Figure 6 (CT work-up before TTVR): the annulus (anteroposterior and septo-lateral diameters, minimum and maximum diameters, area), RV depth, RA height and the RV septo-lateral dimension are measured in both diastole (90% R-R) and systole (40%); in the example the diastolic values are larger (septo-lateral 48.0 vs 42.9 mm; maximum distance 52.1 vs 48.9 mm). No text names a sizing phase or a primary sizing metric. p. 270: imaging when volume-overloaded \"may lead to ... excessive valve oversizing\", volume depletion to undersizing"
         },
         {
           "source": "car-cstr-cardiac-ct-2-2024",
           "location": "TTVR section, PDF p. 7 (p. 508): \"For TTVR, CT can be used akin to TAVR and TMVR in determination of appropriate valve size\" (no phase or metric)"
-        },
-        {
-          "source": "hell-ttvi-ct-2021",
-          "location": "Not read: the page’s main reference; academic.oup.com answered 403 behind a Cloudflare bot check on 2026-11-27 and there is no open copy (owner asked for one)"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "wrong",
       "management": true,
-      "fix": "Until a source is read, say the annulus is measured in systole and diastole (as in Hausleiter's Figure 6) and that the sizing phase and metric are device-specific; do not state end-systolic perimeter as the rule.",
+      "fix": "As ruled: give both phases (Hell: end-systole and mid-diastole, p. 602 and Table 2; Hausleiter's work-up at 40% and 90% of the R-R interval, Figure 6), report area, perimeter and the AP and septolateral diameters (Hell Table 2), and say the sizing phase and metric are device-specific (Hell p. 606). Drop \"Measure in end-systole for sizing\" and \"Primary sizing metric\": perimeter is the most reliable parameter for comparing CT with TOE (Hell pp. 602–603, citing Praz 2018), not a sizing rule.",
       "question": "Do the implanters you report for ask for a particular phase or metric (for example end-systolic perimeter)? If so the page can state it as local practice; otherwise it should give both phases until Hell 2021 is read.",
       "home": "TTVR planning CT › Measurement",
       "recheck": {
         "agrees": true,
-        "note": "No readable source says to size in end-systole or that perimeter is the primary metric. The one readable document measures the annulus in both phases, and its example annulus is larger in diastole, so a systole-only sizing rule is not supported and may undersize; needs Hell 2021 or the device's sizing instructions. 'Dynamic' is consistent with Figure 6. (hausleiter-ttvr-2025, Figure 6, p. 277 (PDF 13) and p. 272; car-cstr-cardiac-ct-2-2024, TTVR, p. 508)"
+        "note": "The page's own cited source (Hell 2021) asks for the annulus in both end-systole and mid-diastole (text and Table 2), not end-systole alone, and calls perimeter the most reliable parameter for comparing CT with echo, not the primary sizing metric; sizing is device-specific (3D for annuloplasty, 2D planar for replacement). Hausleiter 2025 and CAR/CSTR part 2 name no phase or metric. 'Non-planar and highly dynamic' is supported. Hell's Figure 1 caption says 'end-diastole … mid-systole', which disagrees with its own text and table. (hell-ttvi-ct-2021, 'CT-based assessment of TV components' pp. 602–603 (PDF 2–3), Table 2 p. 605 (PDF 5), and 'Orthotopic transcatheter TV prosthesis: Role of CT imaging' p. 606 (PDF 6)) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -2386,21 +2416,21 @@
       "says": "\"**Anteroposterior (AP) diameter** | Typically 40–55 mm; largest anterior-posterior dimension\".",
       "sources": [
         {
-          "source": "hausleiter-ttvr-2025",
-          "location": "p. 277, Figure 6: one patient's systolic anteroposterior diameter, 43.5 mm (an example, not a range); p. 267, Table 1: TTVR valve sizes from 40 to 70 mm (device sizes, not annulus dimensions)"
+          "source": "hell-ttvi-ct-2021",
+          "location": "p. 602: gives no AP diameter range; it quotes CT means of perimeter 148 ± 16 mm and area 1612 ± 295 mm² in TR grade ≥3 vs 129 ± 13 mm and 1237 ± 257 mm² in grade ≤2 from van Rosendael 2017 (ref. 19, not read), adding that \"Current patient treatment populations at our valve treatment centre exceed these values for massive or torrential TR by far\"; p. 603, Figure 1: example AP diameters 42.3 mm (end-diastole), 37.6 mm (mid-systole) and 43.8 mm (panel J). Hell 2021 calls itself a review (header \"REVIEW\" and abstract, p. 601; \"This review provides an overview\", p. 602), so its numbers are traced to the studies it cites"
         },
         {
-          "source": "hell-ttvi-ct-2021",
-          "location": "Not read: the page’s main reference; academic.oup.com answered 403 behind a Cloudflare bot check on 2026-11-27 and there is no open copy (owner asked for one)"
+          "source": "hausleiter-ttvr-2025",
+          "location": "p. 277, Figure 6: one patient's systolic anteroposterior diameter, 43.5 mm (an example, not a range); p. 267, Table 1: TTVR valve sizes from 40 to 70 mm (device sizes, not annulus dimensions)"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "unsourced",
       "management": false,
-      "fix": "Remove the 40–55 mm range, or cite the study it comes from once read; no readable source gives a typical annulus diameter in TTVR candidates.",
+      "fix": "Remove the 40–55 mm range: no read source gives a typical AP diameter in TTVR candidates (Hell's own examples include 37.6 mm). If a reference figure is wanted, Hell's perimeter and area means come from van Rosendael 2017 (ref. 19), which would have to be read first; Hell notes that treated patients now exceed them.",
       "home": "TTVR planning CT › Measurement",
       "recheck": {
         "agrees": true,
-        "note": "The 40-55 mm 'typical' AP diameter is stated by no readable source; a single figure example does not verify a range. Hell 2021 not readable. (hausleiter-ttvr-2025, Figure 6, p. 277 (one patient only))"
+        "note": "No readable source gives a typical CT anteroposterior diameter of 40–55 mm. Hell reports CT perimeter and area only (and lists AP and septolateral diameters as things to report); Hausleiter gives no annulus values; the ACC pathway quotes one trial's mean annulus diameter (4.4 cm, not a CT AP range). The range is plausible but has no source. (hell-ttvi-ct-2021, 'CT-based assessment of TV components' p. 602 (PDF 2); acc-ecdp-tr-2025, section 4.7 (PDF 24)) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -2417,21 +2447,22 @@
       "says": "\"**Mediolateral (ML) diameter** | Intercommissural (septal-to-lateral) distance\"; \"**Annular area** | Planimetry in best-fit plane perpendicular to annular ring\"; \"**Annular height / non-planarity** | Saddle shape — measure deviation from flat plane\".",
       "sources": [
         {
-          "source": "hausleiter-ttvr-2025",
-          "location": "p. 277, Figure 6 and legend: measures the \"septo-lateral diameter\" and the annulus area, with the commissures (septo-anterior, septo-posterior, anteroposterior) marked as landmarks; no annular height or non-planarity measurement"
+          "source": "hell-ttvi-ct-2021",
+          "location": "p. 602: \"anteroposterior and septolateral diameters\" (with area and perimeter) from a short-axis plane at the annular level reconstructed from RV two- and four-chamber views; p. 603, Figure 1: diameters labelled \"sl\" and \"ap\", and in panel J the commissures (anteroseptal, anteroposterior, posteroseptal) are marked separately, with the annulus traced semi-automatically through the hinge points in 2D and 3D views; p. 602: the 2D approach \"does not accurately address the complex annular geometry\", with 2D underestimating 3D measurements (Hinzpeter 2017, ref. 17); p. 603: 3D-derived measurements may suit annuloplasty planning and 2D planar sizing replacement (Praz 2018, ref. 20); p. 605, Table 2: area, perimeter, AP and septolateral diameters, and no annular height. Neither \"intercommissural\" nor an annular height or deviation-from-plane measurement appears. Hell 2021 calls itself a review (header \"REVIEW\" and abstract, p. 601; \"This review provides an overview\", p. 602)"
         },
         {
-          "source": "hell-ttvi-ct-2021",
-          "location": "Not read: the page’s main reference; academic.oup.com answered 403 behind a Cloudflare bot check on 2026-11-27 and there is no open copy (owner asked for one)"
+          "source": "hausleiter-ttvr-2025",
+          "location": "p. 277, Figure 6 and legend: measures the \"septo-lateral diameter\" and the annulus area, with the commissures (septo-anterior, septo-posterior, anteroposterior) marked as separate landmarks; no annular height or non-planarity measurement"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "unsourced",
       "management": false,
-      "fix": "Use Hausleiter's terms (septo-lateral diameter; the commissures are landmarks, so \"intercommissural\" does not describe the septal-to-lateral line) and keep the area; source the annular height row before keeping it.",
+      "fix": "Call it the septolateral diameter (Hell p. 602 and Table 2; Hausleiter Figure 6) and drop \"intercommissural\", which neither source uses (both mark the commissures separately). Describe the area as measured in the short-axis plane at the annular level, or by 3D hinge-point tracing (Hell pp. 602–603), rather than \"perpendicular to annular ring\". Drop the annular height row, which no read source measures, or replace it with Hell's point that 2D measurements underestimate the 3D annulus (p. 602).",
       "home": "TTVR planning CT › Measurement",
       "recheck": {
-        "agrees": true,
-        "note": "Hausleiter shows septolateral and anteroposterior diameters and annular area being measured, but describes no method (best-fit plane, non-planarity/height). Wording point: the page glosses the septal-to-lateral diameter as 'intercommissural'; in Hausleiter's figure the commissures (SA, SP, AP) are separate landmarks and SL is a septum-to-free-wall diameter, so 'intercommissural' looks like a mislabel. (hausleiter-ttvr-2025, Figure 6 and legend, p. 277)"
+        "agrees": false,
+        "note": "Reviewer: correct. The septal-to-lateral diameter and the area in a short-axis plane at annular level are what Hell lists. Two labels are the page's own: Hell calls the diameter 'septolateral', never 'mediolateral' or 'intercommissural' (it is not a distance between commissures), and no readable source lists annular height as a measurement to report (Hell only says 2D measures miss the non-planar geometry and 3D may suit annuloplasty). Judgement call between correct and unsourced for those two labels. (hell-ttvi-ct-2021, 'CT-based assessment of TV components' pp. 602–603 (PDF 2–3) and Table 2 p. 605 (PDF 5)) (re-check 2026-11-29, full text.)",
+        "resolution": "Unsourced: \"mediolateral\", \"intercommissural\" and an annular height are in no read source; Hell gives the septolateral diameter, area and perimeter (p. 605), and the fix keeps those."
       },
       "ruling": {
         "decision": "keep",
@@ -2471,22 +2502,26 @@
       "says": "Rows: \"**Right coronary artery (RCA)** | Distance from annular plane — … compression risk with annuloplasty devices and replacement prostheses\"; \"**Papillary muscles** | Position and number … relevant for device anchoring and chordal preservation\"; \"**Right atrium** | Dimensions and morphology; large RA common in severe TR\"; \"**Right ventricle** | RV volume (RVEDVi), wall thickness, systolic function; severely dilated RV may impair device anchoring\"; \"**Coronary sinus** | Position relative to annulus; relevant for annuloplasty ring and some replacement systems\"; \"**Atrioventricular node** | Septal location — conduction risk with device implantation near the septum\".",
       "sources": [
         {
-          "source": "hausleiter-ttvr-2025",
-          "location": "p. 266: proximity to the atrioventricular node and conduction system; p. 272: CT images the RCA, subvalvular apparatus, papillary muscle position, caval veins and CIED leads, and right-heart function and dimensions; p. 273 summary: CT measures \"the TV apparatus, RV anatomy and function, as well as the venous access route and CIED lead position\"; p. 280: the distance of the papillary muscles or moderator band from the annulus matters (cut-offs are device-specific), and a small RA height and RV length can prohibit implantation; p. 282: about one-third of TTVI patients have CIED leads (jailing, lead-related TR); new conduction disturbances 2–25%. Nothing on RCA compression, the coronary sinus or a dilated RV impairing anchoring"
+          "source": "hell-ttvi-ct-2021",
+          "location": "p. 605, Annuloplasty, \"Role of CT imaging\": \"A major concern with annuloplasty devices is the risk of RCA spasm or injury as it runs closely to the tricuspid annulus\", so its course and distance to the annulus are \"routinely\" assessed (its distances and course frequencies are quoted from van Rosendael 2017 and Hinzpeter 2019, refs 19 and 28, not read); p. 605, Table 2: RCA course (sub-, trans- or supra-annular) and minimal distance to the annulus, RA area and diameter, distance between the RV apex and the annulus, and the location of the moderator band and prominent trabeculae; p. 605: the Cardioband runs \"along the lateral annulus to the distal coronary sinus\"; p. 606: \"The AV node in the triangle of Koch is another TV specific vulnerable area\", with bradycardia and pacemaker dependency in \"a relevant single-digit percentage of patients\"; p. 609: RV apex–annulus distance, moderator band and trabeculae matter for protrusion of the prosthesis into the RV; p. 602: CT gives RV dimensions and function and biventricular volumes. Nothing on RCA compression by replacement prostheses, the number of papillary muscles, chordal preservation, RV wall thickness, or a dilated RV impairing anchoring. Hell 2021 calls itself a review (header \"REVIEW\" and abstract, p. 601; \"This review provides an overview\", p. 602)"
         },
         {
-          "source": "hell-ttvi-ct-2021",
-          "location": "Not read: the page’s main reference; academic.oup.com answered 403 behind a Cloudflare bot check on 2026-11-27 and there is no open copy (owner asked for one)"
+          "source": "hausleiter-ttvr-2025",
+          "location": "p. 266: proximity to the atrioventricular node and conduction system; p. 272: CT images the RCA, subvalvular apparatus, papillary muscle position, caval veins and CIED leads, and right-heart function and dimensions; p. 273 summary: CT measures \"the TV apparatus, RV anatomy and function, as well as the venous access route and CIED lead position\"; p. 280: the distance of the papillary muscles or moderator band from the annulus matters (cut-offs are device-specific), larger RV dimensions are linked to worse outcomes after edge-to-edge repair, and a small RA height and RV length can prohibit implantation; p. 282: about one-third of TTVI patients have CIED leads (jailing, lead-related TR); new conduction disturbances 2–25%; a coronary sinus lead is a preferred valve-sparing option for permanent pacing after TTVR, though placement \"may be challenging\" in remodelled anatomy"
+        },
+        {
+          "source": "pulerwitz-mv-tv-ct-2020",
+          "location": "pp. 837–838: TTVR challenges include \"close proximity of the right coronary artery and coronary sinus and the trabeculated and thin architecture of the right ventricle\"; p. 839: RCA opacification may be needed \"to assess potential tricuspid device interaction with the right coronary artery\". A single-centre review (teaching)"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "unsourced",
       "management": false,
-      "fix": "Add CIED leads (position and leaflet interaction; Hausleiter pp. 272–273, 282) and the moderator band, RA height and RV length (p. 280); the RCA \"compression risk\", the coronary sinus row and \"severely dilated RV may impair device anchoring\" need a readable source.",
+      "fix": "Word the rows as the sources do: RCA course and minimal distance to the annulus (Hell Table 2), with a risk of RCA spasm or injury from annuloplasty (Hell p. 605) and possible device interaction for other devices (Pulerwitz p. 839), not \"compression\"; papillary muscle and moderator band distance from the annulus, cut-offs device-specific (Hausleiter p. 280; Hell p. 609); RA dimensions and height, RV function and RV length (Hausleiter p. 280); the coronary sinus as close to the annulus (Pulerwitz p. 837) and the pacing-lead route after TTVR (Hausleiter p. 282); and add CIED leads (Hausleiter pp. 272, 282). Drop papillary muscle number, chordal preservation, RV wall thickness and \"severely dilated RV may impair device anchoring\", which no read source gives, and do not add Hell's RCA distances until the studies they come from are read.",
       "home": "TTVR planning CT › Measurement",
       "recheck": {
         "agrees": false,
-        "note": "Reviewer: correct. The structures to assess (RCA, papillary muscles, RA, RV, conduction system) are supported. Not in any readable source: the coronary sinus row, RCA 'compression risk with annuloplasty devices', and 'severely dilated RV may impair device anchoring' (Hausleiter instead says small RA height and RV length can be prohibitive). The page omits CIED leads and the moderator band, which Hausleiter lists. (hausleiter-ttvr-2025, Cardiac Computed Tomography p. 272; TTVR Systems p. 266; Right heart anatomy p. 280)",
-        "resolution": "Stands as source-not-readable: the core structures are supported (Hausleiter), but the coronary sinus row, RCA compression with annuloplasty and the dilated-RV anchoring line are in no readable source and wait for Hell 2021; the supported part and the omissions are in the fix."
+        "note": "Reviewer: correct. Each row names a structure the sources ask to be assessed (RCA course and distance, papillary muscles and subvalvular apparatus, right atrial size, RV size and function, coronary sinus, AV node). Details no readable source states: RV wall thickness, RVEDVi by name, and that a severely dilated RV may impair anchoring (Hell asks for RV apex-to-annulus distance, moderator band and trabeculae instead). Hell documents the RCA risk for annuloplasty; for replacement prostheses only Pulerwitz's general 'device interaction' wording supports it. (hell-ttvi-ct-2021, 'Annuloplasty devices: Role of CT imaging' p. 605 (PDF 5), Table 2, and p. 606 (PDF 6); hausleiter-ttvr-2025, 'Cardiac computed tomography' p. 272 (PDF 8) and p. 266 (PDF 2); pulerwitz-mv-tv-ct-2020, p. 837 (PDF 2)) (re-check 2026-11-29, full text.)",
+        "resolution": "Unsourced: RV wall thickness, papillary muscle number, chordal preservation and \"a dilated RV may impair anchoring\" are in no read source, and the fix drops them."
       },
       "ruling": {
         "decision": "keep",
@@ -2503,22 +2538,26 @@
       "says": "Rows: \"**Transfemoral (venous)** | IVC diameter; IVC-to-annulus distance; IVC angulation | Most common …\"; \"**Transjugular** | Jugular-to-annulus distance; SVC-to-RA-to-annulus angle | Used for some annuloplasty and replacement systems\"; \"**Subclavian / axillary (venous)** | Vessel diameter; angulation to RA | Alternative venous access\"; \"**Transatrial / direct RA** | Surgical hybrid approach | Less common\". Note: \"Measure IVC diameter at multiple levels; assess for IVC filter (may preclude femoral access); evaluate hepatic vein anatomy (relevant for caval valve implantation).\"",
       "sources": [
         {
+          "source": "hell-ttvi-ct-2021",
+          "location": "p. 602: a delayed non-gated scan about 70 s after the first scan \"from the base of the skull to the groin for assessment of vascular access routes may be considered\"; p. 605: for leaflet repair, \"a very anterior or shallow entry\" of the IVC challenges the distance between the delivery system and the leaflets; p. 605: annuloplasty devices are delivered \"by a transfemoral ring- or suture-based approach\", and for the TriCinch CT assesses the IVC diameter for stent sizing (p. 606); p. 606 and Figure 6 (p. 608): for caval valves, IVC dimensions at the junction with the RA and at the first hepatic vein in mid-systole, and the distance between them \"to ensure for optimal valve positioning without hepatic vein obstruction\"; p. 605, Table 2: IVC and SVC maximal and minimal diameters at the IVC–atrial junction, the first hepatic vein and the SVC; p. 606: the Gate valve via \"a 42-Fr large transjugular or transatrial access\", the Evoque via a 28-Fr transfemoral access. Nothing on subclavian or axillary access or IVC filters. Hell 2021 calls itself a review (header \"REVIEW\" and abstract, p. 601; \"This review provides an overview\", p. 602)"
+        },
+        {
           "source": "hausleiter-ttvr-2025",
           "location": "p. 266: TTVR is delivered by transfemoral or transjugular venous access; the transjugular route has less offset between the superior caval vein and the annulus; the angulation between the IVC and the annulus is the \"IVC offset\"; p. 267, Table 1: access per device (five transfemoral, three transjugular, Lux-Valve Plus also transatrial); p. 272: a delayed abdomen–pelvis phase for the inferior caval, iliac and femoral veins \"may improve the prediction of device approach angles and height\"; p. 280: the left femoral vein may increase the approach height. No subclavian or axillary route, IVC filter or hepatic vein line"
         },
         {
-          "source": "hell-ttvi-ct-2021",
-          "location": "Not read: the page’s main reference; academic.oup.com answered 403 behind a Cloudflare bot check on 2026-11-27 and there is no open copy (owner asked for one)"
+          "source": "pulerwitz-mv-tv-ct-2020",
+          "location": "p. 847: \"A venogram is needed as part of the tricuspid protocol, because vascular access possibilities include internal jugular, subclavian, and femoral veins\" (non-gated scan from the external auditory canal to the lesser trochanter, 80 s after the cardiac scan); p. 842: the tricuspid scout includes the internal jugular veins. A single-centre review (teaching); no axillary route or IVC filter"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "unsourced",
       "management": false,
-      "fix": "Keep transfemoral and transjugular (and transatrial for some devices) and add IVC offset and approach height with the delayed venous phase (Hausleiter pp. 266, 272, 280); the subclavian/axillary route, the IVC filter line and the hepatic veins for caval valves need a readable source.",
+      "fix": "Keep transfemoral, transjugular and transatrial (Hausleiter Table 1; Hell p. 606), add IVC offset and approach height with the delayed venous phase (Hausleiter pp. 266, 272, 280; Hell p. 602), and keep \"IVC diameter at multiple levels\" and the hepatic veins for caval valve implantation (Hell p. 606, Figure 6, Table 2). Subclavian access is named only in Pulerwitz's review (p. 847): keep it as \"subclavian\" if wanted and drop \"axillary\"; transjugular annuloplasty and the IVC filter line have no read source.",
       "home": "TTVR planning CT › Measurement",
       "recheck": {
         "agrees": false,
-        "note": "Reviewer: correct. Transfemoral, transjugular and transatrial rows agree with Hausleiter (which adds jugular vein opacification and iliac/femoral veins). Not in any readable source: the subclavian/axillary venous row, transjugular access for annuloplasty systems, the IVC filter caution and hepatic vein anatomy for caval valve implantation. (hausleiter-ttvr-2025, TTVR Systems p. 266, Table 1 p. 267, Cardiac Computed Tomography p. 272)",
-        "resolution": "Stands as source-not-readable, as for B3-ttvr-ct-08: the transfemoral, transjugular and transatrial rows are supported; the subclavian/axillary row, IVC filter and hepatic-vein lines wait for Hell 2021."
+        "note": "Reviewer: correct. Routes and measurements match the sources (IVC size and IVC-to-annulus offset for femoral, SVC offset and jugular veins for jugular, transatrial for early devices, IVC at two levels and hepatic veins for caval valves). Not stated in any readable source: axillary venous access, and that an IVC filter may preclude femoral access. The sheath sizes in the first row are judged in B3-ttvr-ct-10. (hausleiter-ttvr-2025, 'TTVR systems' p. 266 and Table 1 p. 267 (PDF 2–3), 'Cardiac computed tomography' p. 272 (PDF 8); hell-ttvi-ct-2021, 'Heterotopic caval valve implantation: Role of CT imaging' p. 606 (PDF 6) and Table 2; pulerwitz-mv-tv-ct-2020, 'Tricuspid protocol' (PDF 12); acc-ecdp-tr-2025, section 4.4 (PDF 10)) (re-check 2026-11-29, full text.)",
+        "resolution": "Unsourced: axillary access, transjugular annuloplasty and the IVC-filter line are in no read source, and the fix drops them."
       },
       "ruling": {
         "decision": "keep",
@@ -2540,16 +2579,16 @@
         },
         {
           "source": "hell-ttvi-ct-2021",
-          "location": "Not read: the page’s main reference; academic.oup.com answered 403 behind a Cloudflare bot check on 2026-11-27 and there is no open copy (owner asked for one)"
+          "location": "p. 606: the Evoque is \"delivered through a 28-Fr transfemoral access\"; the Gate valve is \"implanted via a 42-Fr large transjugular or transatrial access\". No other sheath sizes"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "unsourced",
       "management": false,
-      "fix": "For replacement devices give Hausleiter's range (28–35 F delivery systems, Table 1); the 24 F and 36 F ends need a readable source.",
+      "fix": "For transfemoral replacement devices give 28–35 F (Hausleiter Table 1; the Evoque's 28 F, Hell p. 606). The 24 F and 36 F ends have no read source (Hell's 42 F is transjugular or transatrial).",
       "home": "TTVR planning CT › Measurement",
       "recheck": {
         "agrees": true,
-        "note": "Hausleiter's transfemoral replacement systems run 28 to 35 F; no readable source gives 24 or 36 Fr. The page's range may be meant to include repair systems, which no readable source sizes. Not contradicted, not verified. (hausleiter-ttvr-2025, Table 1, p. 267 (PDF 3))"
+        "note": "No readable source gives 24–36 Fr. Hausleiter's transfemoral replacement systems are 28-F to 35-F (transjugular 29-F to 33-F); Hell adds 28 Fr and a 42 Fr transjugular/transatrial device. The page's range is close but neither end is in a source; 28–35 F (Hausleiter Table 1, replacement systems) is what can be cited. (hausleiter-ttvr-2025, Table 1 p. 267 (PDF 3); hell-ttvi-ct-2021, p. 606 (PDF 6)) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -2571,17 +2610,16 @@
         },
         {
           "source": "hell-ttvi-ct-2021",
-          "location": "Not read: the page’s main reference; academic.oup.com answered 403 behind a Cloudflare bot check on 2026-11-27 and there is no open copy (owner asked for one)"
+          "location": "p. 604, Figure 3: devices by class (coaptation: TriClip, PASCAL; annuloplasty: Cardioband, TriCinch; heterotopic: Sapien, TricValve, TriCento; orthotopic: NaviGate, Evoque); pp. 604–605: TriClip and PASCAL, with TRILUMINATE a TriClip study (ref. 23); p. 605: \"Pre-procedural CT imaging is not routinely performed for leaflet repair device implantation. However, if CT data are available, the dimensions of the coaptation defect and annulus should be assessed\", with the IVC entry; p. 605: for annuloplasty, RCA course and distance and leaflet tethering; p. 606: TriCinch anchor site and IVC diameter for its stent; p. 606: \"The customized Tricento device (NVT AG, Muri, Switzerland)\" is a caval device, and caval valves need IVC dimensions at the RA junction and first hepatic vein (Figure 6), with the RA for the Tricento; pp. 606–609: orthotopic valves need valvular and subvalvular morphology for sizing, the access route, fluoroscopic angulation, RV apex distance, moderator band and trabeculae. Nothing on leaflet length or RV geometry for edge-to-edge repair, or on the coronary sinus as a CT measurement. Hell 2021 calls itself a review (header \"REVIEW\" and abstract, p. 601; \"This review provides an overview\", p. 602)"
         }
       ],
       "verdict": "wrong",
       "management": false,
-      "fix": "Name devices rather than trials or procedures (TriClip and PASCAL for edge-to-edge repair, TRILUMINATE and CLASP being their trials; CAVI is the procedure, TricValve a device, Hausleiter Table 4); the replacement row is supported (Hausleiter pp. 272, 280), the repair, annuloplasty and caval rows need a readable source.",
+      "fix": "Name devices, not trials or procedures: TriClip and PASCAL for edge-to-edge repair (TRILUMINATE and CLASP are their trials), TricValve and Tricento for caval valve implantation (CAVI is the procedure; Hell p. 606, Hausleiter Table 4). The replacement and caval rows are supported (Hell pp. 606–609, Figure 6; Hausleiter pp. 272, 280). For edge-to-edge repair say CT is not routine and, if done, gives the coaptation gap and annulus (Hell p. 605), dropping \"leaflet length\" and \"RV geometry\"; for annuloplasty give the RCA course and distance and leaflet tethering (Hell p. 605) in place of the coronary sinus position, which no read source gives as a CT measurement.",
       "home": "TTVR planning CT › Measurement",
       "recheck": {
-        "agrees": false,
-        "note": "Reviewer: wrong. The examples are mislabelled: TRILUMINATE and CLASP are trials (of the TriClip and PASCAL systems), not edge-to-edge devices, and CAVI is the abbreviation for the device class itself, not an example of it. The parameters are reasonable: coaptation gap for edge-to-edge and annulus, subvalvular anatomy, RV and access for replacement are in Hausleiter; the annuloplasty and caval rows (and TRICENTO) are in no readable source. (hausleiter-ttvr-2025, trials table and footnote, p. 288; Figure 9, p. 280; Cardiac Computed Tomography p. 272)",
-        "resolution": "Changed to wrong, as the reviewer has it: Hausleiter Table 4 shows TRILUMINATE and CLASP are trials and CAVI is the class itself, so the examples contradict a readable source; no management (the parameters, not the example names, guide the scan)."
+        "agrees": true,
+        "note": "The CT parameters per class agree with Hell (coaptation defect and annulus for leaflet repair; RCA course and distance for annuloplasty; annulus, subvalvular anatomy, RV and access for replacement; caval diameters and hepatic vein for caval valves). The examples are mislabelled: TRILUMINATE and CLASP are trials, not devices (the devices are TriClip and PASCAL), and CAVI is the abbreviation for caval valve implantation itself, not a device (TricValve and Tricento are). The page also omits that CT is not routine before leaflet repair. Leaflet length and 'RV geometry' for edge-to-edge, and coronary sinus position for annuloplasty, are not listed by Hell (it mentions the coronary sinus only as where the Cardioband ends). (hell-ttvi-ct-2021, device sections pp. 604–606 (PDF 4–6), Table 2 p. 605, references 23 and 30–32 p. 610; hausleiter-ttvr-2025, abbreviation lists under the figure on PDF 15 and the trials table on PDF 24) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -2598,21 +2636,21 @@
       "says": "\"CT can predict the optimal coplanar fluoroscopic working angle perpendicular to the tricuspid annular plane. Report LAO/RAO and cranial/caudal angulations; the tricuspid annulus is typically viewed in a right anterior oblique projection.\"",
       "sources": [
         {
-          "source": "hausleiter-ttvr-2025",
-          "location": "p. 272: the only angle statement is that a delayed venous phase \"may improve the prediction of device approach angles and height\"; no fluoroscopic working angle is given"
+          "source": "hell-ttvi-ct-2021",
+          "location": "p. 601, abstract: CT \"can also be used to identify optimal fluoroscopic projection planes\"; p. 602: \"prediction of an optimal fluoroscopic projections for device implantation\"; p. 603: prediction of an optimal projection angle is part of software-based assessment; p. 606: \"prediction of an orthogonal fluoroscopic angulation\" for orthotopic valves; p. 608, Figure 7C: \"CT-derived simulated view for prediction of an optimal fluoroscopic projection angle\"; p. 605, Table 2: \"Prediction of optimal projection angle\" under additional reporting that \"May require dedicated software solutions\". No typical projection (RAO or any other) is given. Hell 2021 calls itself a review (header \"REVIEW\" and abstract, p. 601; \"This review provides an overview\", p. 602)"
         },
         {
-          "source": "hell-ttvi-ct-2021",
-          "location": "Not read: the page’s main reference; academic.oup.com answered 403 behind a Cloudflare bot check on 2026-11-27 and there is no open copy (owner asked for one)"
+          "source": "hausleiter-ttvr-2025",
+          "location": "p. 272: the only angle statement is that a delayed venous phase \"may improve the prediction of device approach angles and height\"; no fluoroscopic working angle is given"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "unsourced",
       "management": false,
-      "fix": "Keep it marked unverified until Hell 2021 is read, or drop \"typically viewed in a right anterior oblique projection\".",
+      "fix": "Keep the first two sentences (Hell pp. 601, 606, Figure 7C) and say it is additional reporting that may need dedicated software (Hell Table 2); drop \"the tricuspid annulus is typically viewed in a right anterior oblique projection\", which no read source gives.",
       "home": "TTVR planning CT › Reporting",
       "recheck": {
         "agrees": true,
-        "note": "Hausleiter mentions CT prediction of device approach angles only; no readable source states that CT predicts the coplanar fluoroscopic angle for the tricuspid annulus or that it is typically viewed in RAO. Hell 2021 not readable. (hausleiter-ttvr-2025, Cardiac Computed Tomography, p. 272)"
+        "note": "The first sentence is supported by Hell (CT predicts the fluoroscopic projection; Hell lists it as additional reporting that may need dedicated software). No readable source says the tricuspid annulus is 'typically viewed in a right anterior oblique projection' or gives any typical angle (Hell, Hausleiter, Pulerwitz, ACC 2025 and CAR/CSTR part 2 searched): that clause is unsourced. (hell-ttvi-ct-2021, abstract p. 601, Table 2 p. 605 (PDF 5), p. 606 and Figure 7 p. 608 (PDF 6, 8)) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -2630,16 +2668,16 @@
       "sources": [
         {
           "source": "hell-ttvi-ct-2021",
-          "location": "Citation matches the publisher's record (Eur Heart J Cardiovasc Imaging 2021;22(6):601–610, doi 10.1093/ehjci/jeaa308, online 2020-11-28); the paper itself was not read (bot check), so the description and \"most widely cited\" cannot be checked"
+          "location": "p. 601: citation as given (Eur Heart J Cardiovasc Imaging 2021;22:601–610, doi 10.1093/ehjci/jeaa308; online 28 November 2020), header \"REVIEW\"; the abstract and p. 602 call it a review that sketches devices \"without any claim to completeness\". The description matches: right-heart contrast protocol (p. 602; Table 1, p. 603), annular measurements (pp. 602–603, Figure 1; Table 2, p. 605), RCA course and distance (p. 605, Figure 4), access routes (p. 602 delayed scan; pp. 605–606), fluoroscopic projection (p. 606, Figure 7C), and sections by device class (pp. 603–609). Nothing in it, or in any read source, supports \"most widely cited\""
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "correct",
       "management": false,
-      "fix": "Keep the citation; check its description against a copy once the owner supplies one, and drop \"most widely cited\" (unverifiable).",
+      "fix": "Keep the citation and the description, and call it a review, as it calls itself; drop \"most widely cited\", which no read source supports. Its device overview is from 2020 (received August 2020, p. 601) and claims no completeness (p. 602), so name Hausleiter 2025 for current devices.",
       "home": "TTVR planning CT › Background",
       "recheck": {
         "agrees": true,
-        "note": "The citation on the page matches the record. The paper is not readable, so the description of its contents cannot be checked, and 'most widely cited dedicated review' is a claim no source supports. (docs/audit/sources.json, hell-ttvi-ct-2021 (citation record); paper itself not in audit-sources)"
+        "note": "Authors, title, journal, year, volume, pages and DOI all match the paper, and the description of its contents is fair (right-heart contrast protocol, annular measurements, RCA distance, caval/access assessment, projection angle, organised by device class). 'Most widely cited' cannot be checked from the paper. I treat it as a review for teaching: the journal labels it REVIEW, it calls itself a review, the authors are from two institutions, and no society or consensus process is claimed. (hell-ttvi-ct-2021, title page p. 601 (PDF 1), Table 1 p. 603, Table 2 p. 605) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -2764,7 +2802,15 @@
         },
         {
           "source": "scai-hrs-laac-2023",
-          "location": "Section \"Preprocedural imaging\", recommendation 3 and Figure 2 (CT technique, landing zone, depth, delayed scan, CT vs TEE); \"Technical aspects\", recommendation 5, \"Deployment of LAAC device\": operators should follow each device's instructions for use. Endorsed by the ACC and SCCT"
+          "location": "Section \"Preprocedural imaging\", recommendation 3 and Figure 2 (CT technique, landing zone at the circumflex in mid-to-late systole, depth, delayed scan, CT 2–3 mm larger than TEE); \"Technical aspects\", recommendation 5, \"Deployment of LAAC device\": operators should follow each device's instructions for use. Endorsed by the ACC and SCCT"
+        },
+        {
+          "source": "korsholm-laao-ct-2020",
+          "location": "Read: expert recommendations on CT before LAAO. Korsholm 2020 is labelled \"State-of-the-Art Review\" by the journal but calls itself \"This consensus document\" of expert European and American LAAO operators and CT imagers (p. 279; abstract p. 278). Patient preparation (p. 281), technical protocol (Table 1, p. 280; pp. 284–285), vendor examples (Table 2, pp. 282–284), delayed scan for thrombus (pp. 287–288), MPR analysis and device-specific landing zones (pp. 289–290, Figures 3–4), and a reporting template (Table 4, p. 285)"
+        },
+        {
+          "source": "korsholm-laao-post-ct-2024",
+          "location": "Read: position statement on CT after LAA occlusion, \"based on a comprehensive review of the literature and expert consensus\" (abstract, p. 1747): follow-up protocol (pp. 1748–1750), required reporting (Table 1, p. 1750), device position, peri-device leak and device-related thrombus (pp. 1752–1760)"
         },
         {
           "source": "scai-hrs-laao-2025",
@@ -2776,21 +2822,17 @@
         },
         {
           "source": "watchman-flx-ssed-2025",
-          "location": "Table 1, p. 4: Watchman FLX and FLX Pro device sizing"
-        },
-        {
-          "source": "korsholm-laao-ct-2020",
-          "location": "Not read: the expert CT recommendations for LAAO planning (morphology, ostium and landing-zone measurement, sizing by device); jacc.org and sciencedirect.com answered 403 behind a Cloudflare bot check on 2026-11-27 (owner asked for a copy)"
+          "location": "p. 3: device choice by CT or TEE before the procedure; Table 1, p. 4: Watchman FLX and FLX Pro device sizing (for the instructions the page points to, B3-laao-ct-13)"
         }
       ],
       "verdict": "unsourced",
       "management": false,
-      "fix": "Name the sources section by section: CAR/CSTR 2024 Part 2 (p. 509) as the lead, the SCAI/HRS 2023 consensus and EACVI 2025 for measurement and thrombus imaging, and the Watchman FLX/FLX Pro instructions for use for device sizing.",
+      "fix": "Name the sources section by section: CAR/CSTR 2024 Part 2 (p. 509) as the lead; the SCAI/HRS 2023 consensus for measurement and thrombus imaging, with EACVI 2025 and Korsholm 2020 noted where they differ (as ruled); Korsholm 2020 for CT technique and the reporting items where SCAI/HRS 2023 is silent (Tables 1 and 4, pp. 280, 285); Korsholm 2024 if CT after occlusion is covered; and each device's instructions for use for device choice, which the page leaves to the implanters (B3-laao-ct-13).",
       "question": "CAR's LAA section gives no measurements or sizing. On the rebuilt page, should the SCAI/HRS 2023 expert consensus (endorsed by SCCT) carry the measurement and thrombus guidance, with EACVI 2025 noted where it differs, or should it wait for Korsholm 2020 (the CT expert recommendations; a copy has been requested)?",
       "home": "LAAO planning CT › Applies to",
       "recheck": {
         "agrees": true,
-        "note": "Faithful: the page names no source at all, although it gives device sizing numbers. Readable documents that bear on it: CAR/CSTR 2024 part 2 (brief, no numbers), the EACVI/EHRA 2025 LA/LAA consensus, SCAI/HRS 2023, and the Watchman FLX instructions for use; Korsholm 2020 (the CT planning document) is not readable. (laao.md (whole page); for comparison car-cstr-cardiac-ct-2-2024, LAA closure, p. 509; eacvi-la-laa-2025; watchman-flx-ifu-2020)"
+        "note": "Confirmed: the page cites nothing, with no version or date. Sources that now cover it: SCAI/HRS 2023 (a society expert consensus statement, endorsed by ACC and SCCT; the lead by the owner's ruling), EACVI/EHRA 2025 (society clinical consensus), CAR/CSTR 2024 part 2 (brief, no numbers) and Korsholm 2020. Korsholm is labelled a state-of-the-art review by the journal but calls itself expert recommendations and a consensus document of operators, with no society behind it: I treat it as expert consensus below the society statements (a judgement call). Where they differ: Korsholm scans at 30–60% R-R and sizes on the maximum landing-zone diameter, with perimeter- and area-derived diameters also measured and a fixed 60 s delayed scan; SCAI/HRS measures the landing zone at the circumflex level in mid-to-late systole, warns CT reads 2–3 mm larger than TEE, and asks for a 'late-pass delayed scan' without a time. (Old page laao.md at 84b6118 (whole page); scai-hrs-laac-2023, 'Baseline preprocedural imaging' section (.txt lines 139–143); korsholm-laao-ct-2020, p. 279 (PDF 3) and pp. 289–290 (PDF 13–14); eacvi-la-laa-2025, 'LAA closure' (PDF 23); car-cstr-cardiac-ct-2-2024, 'Left Atrial Appendage (LAA) Closure' (PDF 8)) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -2830,25 +2872,25 @@
       "says": "\"Cactus | … | Complex — larger device may be needed\"; \"Windsock | … | Common\"; \"Cauliflower | … | … most challenging\".",
       "sources": [
         {
+          "source": "korsholm-laao-ct-2020",
+          "location": "p. 285, Table 4: \"Describe the morphology (chicken wing, cactus, cauliflower, windsock) and presence of additional proximal lobes. In chicken wing morphologies, the distance from the ostium to the bend should be reported\"; p. 279: the LAA is \"extensively trabeculated, often multi-lobed and thin-walled\", and its complexity \"makes transcatheter LAAO challenging\". No frequency and no device implication for any morphology"
+        },
+        {
           "source": "eacvi-la-laa-2025",
-          "location": "p. 386: gives the four types with no frequencies and no device implications"
+          "location": "p. 386: gives the four types \"with possible overlaps\", with no frequencies and no device implications; p. 394: CT \"clearly differentiates\" the four patterns"
         },
         {
           "source": "scai-hrs-laac-2023",
           "location": "Figure 2 legend: measure to the main lobe, not accessory lobes; no morphology classes or device implications"
-        },
-        {
-          "source": "korsholm-laao-ct-2020",
-          "location": "Not read: the expert CT recommendations for LAAO planning (morphology, ostium and landing-zone measurement, sizing by device); jacc.org and sciencedirect.com answered 403 behind a Cloudflare bot check on 2026-11-27 (owner asked for a copy)"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "unsourced",
       "management": false,
-      "fix": "Drop the three notes or source them once Korsholm 2020 is read.",
+      "fix": "Drop the three notes (\"larger device may be needed\", \"Common\", \"most challenging\"), which no read source gives. Instead say to report the morphology and any additional proximal lobes, and in a chicken wing the distance from the ostium to the bend (Korsholm 2020 Table 4, p. 285), to measure to the main lobe (SCAI/HRS 2023 Figure 2), and that the types overlap (EACVI p. 386).",
       "home": "LAAO planning CT › Background",
       "recheck": {
         "agrees": true,
-        "note": "The four types and their descriptions match EACVI. The notes in this piece (windsock 'common', cactus 'larger device may be needed', cauliflower 'most challenging' to close) are in no readable source; Korsholm 2020 is not readable. No readable source gives morphology frequencies. (eacvi-la-laa-2025, LAA anatomy p. 386; thrombus risk p. 404)"
+        "note": "The four names are the sources' classification, but no readable source says windsock is 'common', that cactus is 'complex' or needs a larger device, or that cauliflower is the 'most challenging' to close; none gives frequencies or ranks closure difficulty by type. The only closure caution tied to a morphology is Korsholm's for chicken wing (report the distance from ostium to bend), which the page does not carry. SCAI/HRS 2023 speaks only of 'technical challenges secondary to LAA size/morphology'. (korsholm-laao-ct-2020, Table 4 p. 286 (PDF 9); eacvi-la-laa-2025, 'Anatomy' (PDF 3) and thrombus risk factors (PDF 21); scai-hrs-laac-2023 (no morphology classification)) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -2896,25 +2938,34 @@
       "says": "\"LAA ostium min D | Narrowest diameter | Elliptical — both dimensions needed\"; \"LAA ostium area | Planimetry | Alternative to diameters\"; \"LAA to LSPV | Relationship — avoid impinging PV\".",
       "sources": [
         {
+          "source": "korsholm-laao-ct-2020",
+          "location": "p. 290: in the en face view of the landing zone \"the maximum and minimum diameter can be obtained, along with perimeter- and area-derived diameters (Figure 4)\"; \"currently the device sizing is based on the maximum diameter of the landing zone, with 3- to 6-mm device oversizing. However, studies are warranted to investigate the optimal use of maximum perimeter- or area-derived diameters in different anatomies and with different devices\"; p. 285, Table 4: \"Report the device-specific ostial and landing zone dimensions. Shape of the ostium and landing zone may be reported\", and pulmonary vein anatomy, number, diameter and stenosis; p. 289 and Figure 3 legend (p. 287): the ostium plane is aligned with the left upper pulmonary vein ridge and the circumflex artery; p. 288, Figure 4: the Amulet orifice is a line from the LUPV ridge to the circumflex artery, and the Watchman landing zone is measured from the LUPV ridge tip. Korsholm 2020 is labelled \"State-of-the-Art Review\" by the journal but calls itself \"This consensus document\" of expert European and American LAAO operators and CT imagers (p. 279; abstract p. 278)"
+        },
+        {
+          "source": "korsholm-laao-post-ct-2024",
+          "location": "pp. 1753–1754, \"Spatial relationship\": \"Although rare, devices have been described to cause interference with the mitral valve, LUPV, pulmonary artery, or circumflex coronary artery\", mainly with disc-lobe devices, so the distance from the device to adjacent structures is measured; p. 1750, Table 1: report \"Impingement or interference with LUPV, mitral valve, pulmonary artery, or circumflex coronary artery\" at follow-up; p. 1752: landing zones are defined by the LUPV ridge and/or the circumflex artery"
+        },
+        {
+          "source": "scai-hrs-laac-2023",
+          "location": "Section \"Preprocedural imaging\", recommendation 3 text: TEE views \"to identify the maximal width of the LAA landing zone\", and CT landing-zone measurements \"at the level of the circumflex artery in the mid-to-late systolic phase\"; no minimum diameter, area or pulmonary vein line"
+        },
+        {
           "source": "eacvi-la-laa-2025",
-          "location": "p. 386: the LAA has a \"well-defined, usually oval orifice (the ostium)\""
+          "location": "p. 386: the LAA has a \"well-defined, usually oval orifice (the ostium)\"; p. 406: \"Device sizing aims to determine the maximum landing zone diameter at the level of the left circumflex artery\""
         },
         {
           "source": "watchman-flx-ifu-2020",
           "location": "Watchman FLX instructions, pp. 56–57: device choice is by the maximum ostium width only (no minimum diameter or area)"
-        },
-        {
-          "source": "korsholm-laao-ct-2020",
-          "location": "Not read: the expert CT recommendations for LAAO planning (morphology, ostium and landing-zone measurement, sizing by device); jacc.org and sciencedirect.com answered 403 behind a Cloudflare bot check on 2026-11-27 (owner asked for a copy)"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "wrong",
       "management": false,
-      "fix": "Keep \"oval\" (EACVI p. 386); the use of the minimum diameter and area and the LSPV line need a readable source (Korsholm 2020).",
+      "fix": "Keep the minimum diameter (Korsholm 2020 p. 290; an oval ostium, EACVI p. 386), but say the area, with the perimeter- and area-derived diameters, is reported alongside the maximum and minimum diameters, not as an alternative to them: sizing currently uses the maximum diameter (Korsholm p. 290; SCAI/HRS 2023; EACVI p. 406). Reword the LSPV row: the LUPV ridge marks the ostium and landing-zone planes (Korsholm 2020 p. 289, Figure 4), and a device rarely interferes with the LUPV, mainly a disc-and-lobe device (Korsholm 2024 pp. 1753–1754).",
       "home": "LAAO planning CT › Measurement",
       "recheck": {
-        "agrees": true,
-        "note": "An oval ostium is supported, so a minimum as well as a maximum diameter is reasonable; ostial area as an alternative sizing measure and the LAA-to-LSPV relationship are not stated by any readable source (Korsholm 2020 not readable). Nothing contradicts these rows. (eacvi-la-laa-2025, LAA anatomy p. 386 and LAA closure p. 406; car-cstr-cardiac-ct-2-2024, LAA closure, p. 509)"
+        "agrees": false,
+        "note": "Reviewer: correct. Measuring the minimum as well as the maximum diameter of an oval ostium, and noting the relation to the left upper pulmonary vein, agree with Korsholm 2020 and EACVI 2025. One caveat: 'area … alternative to diameters' overstates it. Korsholm measures an area-derived diameter but says sizing rests on the maximum diameter and that the area- and perimeter-derived values still need study; SCAI/HRS 2023 and the Watchman FLX IFU size on maximal width and depth only and do not mention minimum diameter, area or the pulmonary vein (the lead is silent, so Korsholm carries these rows). (korsholm-laao-ct-2020, 'Pre-LAAO cardiac computed tomographic analysis' pp. 289–290 (PDF 13–14) and Table 4 p. 286 (PDF 9); eacvi-la-laa-2025, 'Anatomy' (PDF 3); korsholm-laao-post-ct-2024 (PDF 15); scai-hrs-laac-2023, preprocedural imaging section; watchman-flx-ifu-2020, device selection step (PDF 57)) (re-check 2026-11-29, full text.)",
+        "resolution": "Wrong: \"alternative to diameters\" contradicts Korsholm 2020, for which sizing rests on the maximum diameter and area-derived diameters are still to be studied (p. 290). Not management: the page keeps the maximum-diameter row."
       },
       "ruling": {
         "decision": "keep",
@@ -2941,11 +2992,15 @@
         {
           "source": "watchman-flx-ifu-2020",
           "location": "Watchman FLX instructions, p. 58, release criteria \"Position\": the plane of maximum device diameter \"should be at, or just distal to, the LAA ostium\""
+        },
+        {
+          "source": "korsholm-laao-post-ct-2024",
+          "location": "p. 1753: plug-based devices cover the ostium 'defined by a line connecting the circumflex coronary artery and a point about 10 to 20 mm inside the LAA (measured from the tip of the LUPV ridge)'"
         }
       ],
       "verdict": "wrong",
       "management": true,
-      "fix": "Define the landing zone as the readable sources do: the maximum diameter at the level of the circumflex artery, measured in mid-to-late systole (SCAI/HRS 2023; EACVI p. 406). If the row was meant for lobe-and-disc devices (Amulet), say so and take that device's definition from its instructions for use (not read).",
+      "fix": "Define the landing zone as the readable sources do: the maximum diameter at the level of the circumflex artery, measured in mid-to-late systole (SCAI/HRS 2023; EACVI p. 406). If the row was meant for lobe-and-disc devices (Amulet), say so and take that device's definition from its instructions for use (not read). The page's \"1–2 cm from ostium\" garbles Korsholm 2024's plug-device plane (circumflex to a point about 10–20 mm inside the LAA from the ridge tip, p. 1753); give that under \"Other guidelines differ\" if kept.",
       "home": "LAAO planning CT › Measurement",
       "recheck": {
         "agrees": true,
@@ -3046,11 +3101,15 @@
         {
           "source": "scai-hrs-laac-2023",
           "location": "\"Preprocedural imaging\", recommendation 3: the late-pass delayed scan is there \"to avoid overinterpretation of the thrombus in the LAA\""
+        },
+        {
+          "source": "korsholm-laao-ct-2020",
+          "location": "p. 288: prone-position scans 'suggest increased diagnostic accuracy' for persistent filling defects, but such protocol modifications 'are not generally recommended' on limited evidence"
         }
       ],
       "verdict": "wrong",
       "management": true,
-      "fix": "Say: complete filling on the delayed phase excludes thrombus; a defect that persists on the delayed phase is consistent with thrombus (positive predictive value about 92%, EACVI p. 394), and in a severely dilated LA consider prone imaging before calling it (CAR p. 509). Replace \"residual enhancement\" with \"complete filling\".",
+      "fix": "Say: complete filling on the delayed phase excludes thrombus; a defect that persists on the delayed phase is consistent with thrombus (positive predictive value about 92%, EACVI p. 394), and in a severely dilated LA consider prone imaging before calling it (CAR p. 509). Replace \"residual enhancement\" with \"complete filling\". Korsholm 2020 does not generally recommend prone imaging (p. 288): note that under \"Other guidelines differ\".",
       "question": "When a filling defect persists on the delayed phase, should the report call it thrombus, or \"consistent with thrombus\" with TOE (or prone imaging) suggested to confirm? That is a reporting choice for your practice.",
       "home": "LAAO planning CT › Reporting",
       "recheck": {
@@ -3188,11 +3247,15 @@
         {
           "source": "scai-hrs-laac-2023",
           "location": "\"Preprocedural imaging\", recommendation 3: device sizing \"should take into account that LAA measurements on cardiac CT tend to be 2- to 3-mm larger than TEE measurements\""
+        },
+        {
+          "source": "korsholm-laao-ct-2020",
+          "location": "p. 290: device sizing 'is based on the maximum diameter of the landing zone, with 3- to 6-mm device oversizing'; each manufacturer has its own sizing guidance"
         }
       ],
       "verdict": "wrong",
       "management": true,
-      "fix": "Replace the rule with the Watchman FLX/FLX Pro table (choose by maximum ostium width; the deployed device about 10–30% compressed), say the table is TEE-based and CT measures 2–3 mm larger, and drop \"ostium + 3–6 mm\", which neither set of instructions gives. The 8–20% target is the older Watchman's.",
+      "fix": "Replace the rule with the Watchman FLX/FLX Pro table (choose by maximum ostium width; the deployed device about 10–30% compressed), say the table is TEE-based and CT measures 2–3 mm larger, and drop \"ostium + 3–6 mm\", which neither set of instructions gives (Korsholm 2020 p. 290 gives 3–6 mm oversizing of the landing-zone diameter, not the ostium). The 8–20% target is the older Watchman's.",
       "question": "Should the page give device sizing at all, or only the measurements, leaving device choice to the implanters and the instructions for use (SCAI/HRS 2023 refers operators to the instructions)?",
       "home": "LAAO planning CT › Management",
       "recheck": {
@@ -3597,30 +3660,37 @@
       "says": "RF \"≥32–35%\": \"Predicts symptom progression, need for AVR, and adverse outcomes\" (cited to Ranard 2023 and Pawar 2026).",
       "sources": [
         {
+          "source": "hashimoto-ar-cmr-2022",
+          "location": "Results p. 929 (PDF p. 6): ROC cut-off for aortic RF 32% (sensitivity 73%, specificity 68%, AUC 0.70) for the composite of all-cause death, HF hospitalisation or worsening NYHA class under medical management, follow-up censored at AVR (Methods 'Outcomes' p. 926); Table 3 p. 931: ARF ≥32% HR 3.32 (1.67–6.59), 3.18 adjusted for LVESVi ≥45; 158 patients with chronic moderate or severe AR by TTE and no or minimal symptoms (p. 927). AVR is not part of this endpoint."
+        },
+        {
           "source": "ranard-ar-imaging-2023",
-          "location": "Not read (jacc.org bot check); the page's cited source"
+          "location": "CMR section p. 1957 (PDF p. 5): Hashimoto (ref 21) and Faber 2021 (ref 22) found a CMR-RF threshold of 32% 'associated with symptom progression and/or need for aortic valve replacement'; 'Vejpongsa et al (ref 23) also supports a lower CMR-RF threshold (35%) for identification of severe AR'. A review: the 'need for AVR' at 32% traces to Faber 2021 and the 35% to Vejpongsa 2022, neither in audit-sources."
         },
         {
           "source": "pawar-ar-review-2026",
-          "location": "Not read (closed access, bot check); the page's cited source"
+          "location": "Table 2 p. 392 (PDF p. 8), CMR row: 'RF ≥32–35% predicts events', cited to Myerson 2012 (ref 61), Hashimoto 2022 (ref 38) and ESC/EACTS 2025; text p. 394 (PDF p. 10): 'adverse outcomes once regurgitant fraction surpasses 32% to 35%' (refs 40 Ranard, 43 Yang 2021) and 'Prognosis worsens further beyond 33%'. A narrative review. None of the readable papers it cites gives 35% (Myerson 33%, Hashimoto 32%, ESC 2025 none: its CMR criterion is RF >40%, Figure 4 p. 26); Yang 2021 (JAMA Cardiol 6:189–198) is not in audit-sources. It does not tie these values to need for AVR."
         },
         {
-          "source": "hashimoto-ar-cmr-2022",
-          "location": "Abstract only (PubMed 35857306): aortic RF ≥32% independently associated with death, HF hospitalisation or NYHA progression in 178 patients with chronic moderate or severe AR and no or minimal symptoms"
+          "source": "myerson-ar-cmr-2012",
+          "location": "Abstract p. 1452 and Table 1 p. 1454: RF >33% ROC cut-off for progression to symptoms or other surgical indications (85% vs 8% went to surgery)"
         },
         {
-          "source": "hashimoto-ar-cmr-2022-abstract",
-          "location": "Results, PMID 35857306: 'aortic regurgitant fraction of 32% or greater'"
+          "source": "faber-ar-cmr-2021",
+          "location": "Abstract p. 2993, Results p. 2997, Figure 2 p. 2998, Discussion p. 2999: single centre, 50 people followed a median 5.1 years (the 66 enrolled included 13 healthy volunteers), endpoint aortic valve surgery (11 replacements, 5 repairs, p. 2996); CMR RF was the best predictor (HR 12.2) and surgery-free survival is split at RF >32% vs ≤32% (Figure 2); CMR added most beyond echo 'with an echo grade II out of III and a regurgitation fraction of 32% in CMR'. 32% is a plotted split, not a reported ROC optimum."
+        },
+        {
+          "source": "vejpongsa-ar-remodelling-2022",
+          "location": "Abstract p. 1730, Results p. 1734–1735, Table 2 p. 1736: single centre, 390 patients with isolated chronic AR and LVEF ≥50%, followed for AVR (replacement or repair) as the primary operation; 73 had AVR, median 35 days after CMR. ROC-optimal cut-offs for AVR: RF >35% (AUC 0.94, sensitivity 86%, specificity 88%) and RVol >38 mL (AUC 0.95, sensitivity 89%, specificity 89%). RF 50% and RVol 60 mL were 99.1% and 98.1% specific but 24.7% and 53.4% sensitive 'for identifying a clinical indication for AVR' (p. 1735)."
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "correct",
       "management": false,
-      "fix": "Cite Hashimoto 2022 for ≥32% and its composite endpoint; the 35% end has no readable source until the reviews (or the paper they cite) are supplied.",
+      "fix": "Optional: name the studies and their endpoints: Hashimoto 2022 RF ≥32% (death, HF hospitalisation or NYHA progression), Faber 2021 RF >32% and Myerson 2012 >33% (valve surgery), Vejpongsa 2022 RF >35% (AVR, mostly within weeks of the scan).",
       "home": "Valvular heart disease › Background",
       "recheck": {
-        "agrees": false,
-        "note": "Reviewer: source-not-readable (management). The lower end is verified from abstracts: RF >=32% (Hashimoto: death/HF/symptom progression) and RF >33% (Myerson: progression to surgery). No readable source states 35%, and the cited reviews are not readable, so the range as written cannot be confirmed. Safer wording: 'RF >=32–33%' with the two studies named. (hashimoto-ar-cmr-2022-abstract (abstract only); myerson-ar-cmr-2012-abstract (abstract only); Ranard 2023 and Pawar 2026 not in audit-sources)",
-        "resolution": "Stands without management: the 35% end can't be checked and nothing readable shows it wrong."
+        "agrees": true,
+        "note": "Every figure in the range now traces to a primary paper I could read: 32% in Hashimoto 2022 (RF >=32% independently associated with death, heart failure admission or NYHA progression on medical management) and in Faber 2021 (66 patients, 16 operated; aortic valve surgery as the endpoint), 33% in Myerson 2012 (progression to symptoms or other indications for surgery) and 35% in Vejpongsa 2022 (ROC threshold for patients who went on to AVR; AUC 0.94). Between them they cover the three outcomes the page names. 'Predicts' is fair for Myerson and Vejpongsa and generous for Hashimoto (AUC 0.70). None of this is a severity grade in a guideline: severe AR by CMR stays RF >=50% under the owner's ruling, though Vejpongsa argues for 35%. (ranard-ar-imaging-2023, 'Cardiac magnetic resonance' under AR severity, p. 1957 (and Table 2, p. 1959); hashimoto-ar-cmr-2022, abstract and Results p. 929; myerson-ar-cmr-2012, abstract and Table 2; pawar-ar-review-2026, 'CMR' p. 394 and imaging table p. 393; faber-ar-cmr-2021, abstract and Results (Fig. 2); vejpongsa-ar-remodelling-2022, abstract and Table 2 p. 1736) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -3638,28 +3708,24 @@
       "sources": [
         {
           "source": "myerson-ar-cmr-2012",
-          "location": "Abstract only (PubMed 22879371): 113 patients with echo moderate or severe AR; 85% of 39 with RF >33% progressed to surgery vs 8% of 74 with RF ≤33%; AUC 0.93"
-        },
-        {
-          "source": "myerson-ar-cmr-2012-abstract",
-          "location": "Methods and Results, PMID 22879371"
+          "location": "Abstract p. 1452: 113 asymptomatic patients with echo moderate or severe AR, mean follow-up 2.6 years; '85% of the 39 subjects with regurgitant fraction >33% progressed to surgery ... in comparison with 8% of 74 subjects with regurgitant fraction ≤33%'; Table 1 p. 1454: RF >33%, AUC 0.93, sensitivity 85%, specificity 92%; endpoint = symptoms or other established surgical indications (LV dilation, LVEF <50%), Methods p. 1453 and Results p. 1454; Figure 3 and Table 3 p. 1456"
         },
         {
           "source": "ase-scmr-regurgitation-2017",
-          "location": "p. 317 (PDF p. 15): progression to symptoms and surgery seen with RF >33% for AR"
+          "location": "p. 317 (PDF p. 15): progression to symptoms and need for valve surgery seen with RF >33% for AR"
         },
         {
-          "source": "myerson-mr-cmr-2016",
-          "location": "Discussion, PDF p. 14: the earlier AR study's optimal thresholds were RF 33% or volume 42 mL"
+          "source": "ranard-ar-imaging-2023",
+          "location": "p. 1957 (PDF p. 5): restates Myerson's 85% vs 8% (ref 20)"
         }
       ],
       "verdict": "correct",
       "management": false,
-      "fix": "Optional: give the citation (Myerson 2012, Circulation 126:1452-60) and say the endpoint was progression to symptoms or other surgical indication.",
+      "fix": "Optional: cite Myerson 2012 (Circulation 126:1452–60) and name its population and endpoint (asymptomatic patients with echo moderate or severe AR; progression to symptoms or other surgical indications).",
       "home": "Valvular heart disease › Background",
       "recheck": {
         "agrees": true,
-        "note": "Matches the abstract exactly (113 patients with echo moderate or severe AR; AUC 0.93). The page gives no full citation: Myerson et al., Circulation 2012;126:1452-60. (myerson-ar-cmr-2012-abstract (abstract only); also quoted in ase-scmr-regurgitation-2017 p. 317)"
+        "note": "Matches the paper exactly (113 patients with moderate or severe AR on echo, followed up to 9 years; 'surgery' means development of symptoms or other indications for surgery). Table 2 gives RF >33% as the best ROC threshold, AUC 0.93, sensitivity 85%, specificity 92%. (myerson-ar-cmr-2012, abstract p. 1452 and Table 2 (ROC analysis)) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -3703,30 +3769,33 @@
       "says": "RVol \">38–47 mL\": \"ROC-optimal range for predicting AVR\" (cited to Ranard 2023 and Pawar 2026).",
       "sources": [
         {
+          "source": "vejpongsa-ar-remodelling-2022",
+          "location": "Abstract p. 1730, Results p. 1734–1735, Table 2 p. 1736: single centre, 390 patients with isolated chronic AR and LVEF ≥50%, followed for AVR (replacement or repair) as the primary operation; 73 had AVR, median 35 days after CMR. ROC-optimal cut-offs for AVR: RF >35% (AUC 0.94, sensitivity 86%, specificity 88%) and RVol >38 mL (AUC 0.95, sensitivity 89%, specificity 89%). RF 50% and RVol 60 mL were 99.1% and 98.1% specific but 24.7% and 53.4% sensitive 'for identifying a clinical indication for AVR' (p. 1735)."
+        },
+        {
+          "source": "myerson-ar-cmr-2012",
+          "location": "Table 1 p. 1454: ROC-optimal regurgitant volume >42 mL (AUC 0.96, sensitivity 92%, specificity 85%) and >23 mL/m² indexed, for developing symptoms or other indications for surgery"
+        },
+        {
           "source": "malahfji-ar-cmr-2023",
-          "location": "Table 2 p. 1890: optimal RVol 47 mL for the primary composite outcome (symptoms, LVEF <50%, guideline LV-dilation referral for AVR, or death; p. 1887), not AVR alone; secondary-outcome cut-off 55 mL (Supplemental Table 1); no 38 mL"
+          "location": "Table 2 p. 1890 and Results p. 1892: optimal RVol 47 mL (AUC 0.64) for the primary composite (symptoms, LVEF <50%, guideline LV-dilation referral for AVR, or death; p. 1887), not AVR alone; 55 mL for the secondary composite that leaves out remodelling referrals (p. 1892, Supplemental Table 1)"
         },
         {
           "source": "ranard-ar-imaging-2023",
-          "location": "Not read (jacc.org bot check)"
+          "location": "Table 2 p. 1959 (PDF p. 7): the CMR regurgitant-volume cell is blank; no CMR RVol cut-off anywhere in the review, so it does not support this row"
         },
         {
           "source": "pawar-ar-review-2026",
-          "location": "Not read (closed access)"
-        },
-        {
-          "source": "myerson-mr-cmr-2016",
-          "location": "Discussion, PDF p. 14: Myerson's 2012 AR study found an optimal volume of 42 mL"
+          "location": "Table 2 p. 392 (PDF p. 8), CMR row, under 'Established Severe AR Thresholds': 'RV >38 mL', cited to Myerson 2012, Hashimoto 2022 and ESC/EACTS 2025, none of which gives 38 mL (Myerson >42 mL; Hashimoto's main text none; ESC 2025 none for CMR). The 38 mL is Vejpongsa 2022's (Table 2 p. 1736), so Pawar misattributes it. Pawar has no 47 mL."
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "correct",
       "management": false,
-      "fix": "Cite Malahfji for 47 mL and name its outcome (a composite, not AVR alone); the 38 mL end and 'predicting AVR' need the reviews or the paper they cite.",
+      "fix": "Optional: name the three ROC cut-offs and their endpoints: Vejpongsa 2022 >38 mL (AVR), Myerson 2012 >42 mL (symptoms or other surgical indications), Malahfji 2023 47 mL (a composite that includes death); cite them, not the reviews.",
       "home": "Valvular heart disease › Background",
       "recheck": {
-        "agrees": false,
-        "note": "Reviewer: source-not-readable (management). Only 47 mL can be checked: Malahfji's optimal cut-off for the composite outcome including death, not AVR (Table 2 p. 1890; unadjusted HR 2.83, Table 3 p. 1893); the secondary-outcome cut-off is 55 mL (Supplemental Table 1). No readable source gives 38 mL; Ranard and Pawar are still unread. (re-check 2026-11-28, full text.)",
-        "resolution": "Stands without management, as for B3-valve-grading-11."
+        "agrees": true,
+        "note": "Changed from wrong now that Vejpongsa 2022 can be read: 38 mL is its ROC-optimal regurgitant volume for patients who went on to AVR (sensitivity 89%, specificity 89%), and Myerson's >42 mL (indications for surgery) sits inside the range. Two things remain off. The 47 mL end is Malahfji's Youden threshold for a composite (symptoms, LVEF fall, guideline indication for surgery or death on medical management), not for AVR alone, as already recorded. And the citations do not carry the row: Ranard gives no CMR regurgitant-volume threshold, and Pawar gives 38 mL but cites Myerson and Hashimoto for it, neither of which reports that figure; the row should cite Vejpongsa 2022, Myerson 2012 and Malahfji 2023. (vejpongsa-ar-remodelling-2022, Results and Table 2 p. 1736; myerson-ar-cmr-2012, Table 2; malahfji-ar-cmr-2023, abstract, Table 2 and Figure 2; pawar-ar-review-2026, imaging table p. 393; ranard-ar-imaging-2023, Table 2 p. 1959) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -3774,29 +3843,37 @@
       "says": "\"CMR-RF ≥32–35% predicts adverse outcomes — substantially lower than the echo-derived severe threshold (RF ≥50%). RF ≥50% has high specificity but poor sensitivity for identifying early LV remodeling by CMR. Among patients within guideline thresholds by echo (LVESDi <25 mm/m²), >1/3 had LVESVi ≥45 mL/m² on CMR, placing them at elevated risk.\"",
       "sources": [
         {
+          "source": "hashimoto-ar-cmr-2022",
+          "location": "p. 929 (PDF p. 6): RF ≥32% ROC cut-off for the composite outcome; 'Of the 143 patients with LVESDi less than 25 mm/m2, 115 patients had NYHA class I HF ... A total of 43 of 115 (37.4%) had CMR LVESVi of 45 mL/m2 or greater, which remained associated with adverse outcomes in this subset'; restated in the Discussion p. 930–931"
+        },
+        {
           "source": "ranard-ar-imaging-2023",
-          "location": "Not read; the passage paraphrases the reviews"
-        },
-        {
-          "source": "pawar-ar-review-2026",
-          "location": "Not read"
-        },
-        {
-          "source": "hashimoto-ar-cmr-2022-abstract",
-          "location": "PMID 35857306: RF ≥32% and LVESVi ≥45 mL/m² associated with outcome; the abstract does not give the '>1/3' proportion or a sensitivity/specificity for RF ≥50%"
+          "location": "p. 1957 (PDF p. 5): 'Although an RF >50% is highly specific for significant AR, it may lack the needed sensitivity for earlier identification of LV remodeling and adverse outcomes' (the review's own words, next to its Vejpongsa 2022 citation, ref 23); 35% attributed to Vejpongsa 2022 as a threshold for identifying severe AR"
         },
         {
           "source": "ase-scmr-regurgitation-2017",
-          "location": "Table 11, p. 340 (PDF p. 38): RF ≥50% severe"
+          "location": "Table 11, p. 340 (PDF p. 38): AR RF ≥50% severe"
+        },
+        {
+          "source": "pawar-ar-review-2026",
+          "location": "p. 394 (PDF p. 10): 'adverse outcomes once regurgitant fraction surpasses 32% to 35%, lower than conventional echocardiographic measures of AR severity' (refs 40 Ranard, 43 Yang 2021), the source of the box's first sentence. Pawar has neither the sensitivity/specificity sentence (Ranard p. 1957) nor the '>1/3' (Hashimoto p. 929)."
+        },
+        {
+          "source": "vejpongsa-ar-remodelling-2022",
+          "location": "Abstract p. 1730, Results p. 1734–1735, Table 2 p. 1736: single centre, 390 patients with isolated chronic AR and LVEF ≥50%, followed for AVR (replacement or repair) as the primary operation; 73 had AVR, median 35 days after CMR. ROC-optimal cut-offs for AVR: RF >35% (AUC 0.94, sensitivity 86%, specificity 88%) and RVol >38 mL (AUC 0.95, sensitivity 89%, specificity 89%). RF 50% and RVol 60 mL were 99.1% and 98.1% specific but 24.7% and 53.4% sensitive 'for identifying a clinical indication for AVR' (p. 1735)."
+        },
+        {
+          "source": "faber-ar-cmr-2021",
+          "location": "Figure 2 p. 2998 and Discussion p. 2999: surgery-free survival split at CMR RF >32%"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "correct",
       "management": false,
-      "fix": "Trace the '>1/3' figure and the sensitivity/specificity claim to their paper, or drop them; the 32% and 50% figures stand.",
+      "fix": "Optional: say what Vejpongsa measured: RF ≥50% is 99% specific but 25% sensitive for identifying patients who went on to need AVR for symptoms or LV remodelling (the page's 'for identifying early LV remodeling' is Ranard's paraphrase); and that Hashimoto's 37% is of asymptomatic (NYHA class I) patients.",
       "home": "Valvular heart disease › Background",
       "recheck": {
         "agrees": true,
-        "note": "Only 'CMR RF >=32% predicts adverse outcomes, lower than echo's severe RF >=50%' is verifiable (Hashimoto abstract; ASE Table 11 for the 50%); '35%' is not. The claims that RF >=50% has 'high specificity but poor sensitivity' for early remodelling, and that '>1/3' of patients with LVESDi <25 mm/m2 had CMR LVESVi >=45 mL/m2, appear in no readable abstract or guideline; they need the full papers (probably Hashimoto 2022 or the reviews). (hashimoto-ar-cmr-2022-abstract (abstract only) for the first sentence; no readable source for the rest)"
+        "note": "All three sentences match their sources, and the second now has measured figures behind it: in Vejpongsa 2022, RF 50% was 99.1% specific and 24.7% sensitive. What that sensitivity is for is patients who came to AVR (for symptoms or LV remodelling), not 'early LV remodeling by CMR' as such; the page's phrase follows Ranard's looser wording. Hashimoto's 37.4% is of asymptomatic (NYHA class I) patients with echo LVESDi <25 mm/m2. The 32-35% range is fully traced (B3-valve-grading-11). The box does not call RF 32-35% severe, so it does not conflict with the ruling that severe AR by CMR is RF >=50%. Pawar 2026 agrees and does not give the 'more than a third' figure, which is Hashimoto's. (ranard-ar-imaging-2023, p. 1957; hashimoto-ar-cmr-2022, Results p. 929 and Discussion p. 931; vejpongsa-ar-remodelling-2022, Results p. 1735-1736) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -3843,17 +3920,17 @@
       "says": "\"LVESVi | ≥45 mL/m² | Independent predictor of death/HF with preserved EF; ESC/EACTS 2025 Class IIb trigger\" (cited to Pawar 2026).",
       "sources": [
         {
-          "source": "hashimoto-ar-cmr-2022-abstract",
-          "location": "PMID 35857306: LVESVi ≥45 mL/m² independently associated with death, HF hospitalisation or NYHA progression in patients with no or minimal symptoms (ejection fraction not stated in the abstract)"
-        },
-        {
           "source": "esc-eacts-vhd-2025",
           "location": "Recommendation Table 3, p. 28: AV surgery may be considered (IIb) in asymptomatic severe AR with LVESDi >22 mm/m² or LVESVi >45 mL/m² or resting LVEF ≤55%, if surgical risk is low; text p. 26 '>45 mL/m²'"
+        },
+        {
+          "source": "hashimoto-ar-cmr-2022",
+          "location": "Methods p. 925: consecutive patients with at least moderate chronic native AR; the exclusions (acute AR, poor images, prior AVR, infiltrative or hypertrophic cardiomyopathy) set no ejection fraction criterion; LVESVi ≥45 mL/m² independently associated with the composite end point"
         }
       ],
       "verdict": "wrong",
       "management": false,
-      "fix": "ESC 2025's IIb trigger is LVESVi >45 mL/m² (low surgical risk); cite Hashimoto 2022 for ≥45 and say its population was patients with no or minimal symptoms.",
+      "fix": "ESC 2025's IIb trigger is LVESVi >45 mL/m² (low surgical risk); cite Hashimoto 2022 for ≥45 and say its population was patients with no or minimal symptoms. Drop \"with preserved EF\": Hashimoto set no ejection fraction criterion (p. 925).",
       "home": "Valvular heart disease › Background",
       "recheck": {
         "agrees": false,
@@ -3901,18 +3978,25 @@
       "says": "\"LVEDVi | >155 mL/m² | Predicts poor reverse remodeling post-AVR\" (cited to Pawar 2026).",
       "sources": [
         {
+          "source": "seldrum-lv-remodelling-2019",
+          "location": "Abstract p. 1901 and Results p. 1905: in 29 patients after repair surgery for severe AR (20 valve-sparing root operations with valve repair, 5 subcommissural and 2 external annuloplasties, 2 Ross; p. 1903), preoperative CMR LVEDVi >155 mL/m² predicted incomplete reverse remodelling (LVEDVi still >106 mL/m², the controls' upper limit, 6–12 months after surgery; 7 of 29) with AUC 0.90, sensitivity 100%, specificity 68%. Patients needing a prosthetic valve were excluded (p. 1902); single centre, NYHA I–II only."
+        },
+        {
+          "source": "ranard-ar-imaging-2023",
+          "location": "CMR section p. 1961 (PDF p. 9): restates Seldrum (ref 56) as 'patients undergoing surgical aortic valve replacement with an LVEDVi >155 mL/m2', which misdescribes Seldrum's repair cohort."
+        },
+        {
           "source": "pawar-ar-review-2026",
-          "location": "Not read (closed access; jacc.org bot check)"
+          "location": "Not in Pawar, the row's only cited source: the review has no LVEDVi >155 mL/m² and no post-AVR reverse-remodelling cut-off (its LVEDVi figure is ≥109 mL/m² for adverse outcomes, Table 2 p. 392 and p. 394). The claim is Ranard's (p. 1961), from Seldrum 2019."
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "correct",
       "management": false,
-      "fix": "Trace to the paper Pawar cites, or drop the row until it can be checked.",
+      "fix": "Cite Seldrum 2019, not Pawar (which does not contain it), and say 'after aortic valve repair' (Seldrum's 29 patients had repair or valve-sparing surgery; prosthetic replacement was excluded).",
       "home": "Valvular heart disease › Background",
       "recheck": {
-        "agrees": false,
-        "note": "Reviewer: source-not-readable (management). No readable guideline or abstract states LVEDVi >155 mL/m2 or links it to poor reverse remodelling after AVR. It needs the original study behind the review; until traced it cannot be verified. (no readable source; Pawar 2026 (the page's citation) is not in audit-sources)",
-        "resolution": "Stands without management, as for B3-valve-grading-11."
+        "agrees": true,
+        "note": "Changed from source-not-readable: the primary paper confirms the threshold (CMR LVEDVi >155 mL/m2 before surgery, AUC 0.90, for persistent LV dilatation, LVEDVi >106 mL/m2, about 7 months after surgery). Three corrections to how the page presents it. None of Seldrum's 29 AR patients had a valve replacement: all had valve repair, valve-sparing root surgery or a Ross procedure, so 'post-AVR' (Ranard's wording too) should read 'after aortic valve repair surgery'. It is a single-centre study with 7 patients not remodelling. And the citation is wrong: Pawar 2026 does not contain this figure; it is Ranard's, from Seldrum 2019. (seldrum-lv-remodelling-2019, abstract p. 1901, 'Valve Surgery' p. 1903 and Results p. 1906; ranard-ar-imaging-2023, p. 1961; pawar-ar-review-2026 (absent)) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -3929,18 +4013,26 @@
       "says": "\"CMR-GLS | Worse than −16% to −19% | Abnormal strain; associated with adverse outcomes\" (cited to Ranard 2023).",
       "sources": [
         {
+          "source": "fernandez-golfin-ar-strain-2021",
+          "location": "Results p. 5109: in 55 asymptomatic patients with echo moderate–severe or severe AR and LVEF >50% (single centre, median follow-up 22 months, 16 events, 14 of them aortic valve surgery), the ROC-optimal CMR feature-tracking GLS cut-off was −16% (sensitivity 68.8%, specificity 70.6%); GLS > −16% HR 3.11 univariate (Table 4 p. 5111) but not independent after adjustment (HR 2.29, p = 0.15, Table 5 p. 5112); GCS > −17% and GRS <32% were the independent predictors. Healthy controls' mean GLS was −19.1 ± 2.9% (Table 1 p. 5110)."
+        },
+        {
           "source": "ranard-ar-imaging-2023",
-          "location": "Not read (jacc.org bot check)"
+          "location": "Table 3 p. 1963 (PDF p. 11): GLS, echocardiography 'Worse than −15 to −19' (refs 46–49: Olsen 2011, Alashi 2018 and 2020, Yang 2022, the echo strain studies discussed under Echocardiography, p. 1960); CMR 'Worse than 16' (ref 59 only); Central Illustration p. 1964: 'GLS worse than −15% to −19% by echo and 16% by CMR'; text p. 1961: Fernández-Golfín 2021 (ref 59, Eur Radiol 31:5106–5115, not in audit-sources) found more clinical events with CMR GLS worse than 16%"
+        },
+        {
+          "source": "pawar-ar-review-2026",
+          "location": "Table 2 p. 392: CMR GLS 'Abnormal GLS (≈ −16%)' from Fernández-Golfín 2021; echo GLS worse than −19% and <15% from Alashi 2020"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "wrong",
       "management": false,
-      "fix": "Trace to the paper Ranard cites, or drop the row until it can be checked.",
+      "fix": "Make it 'worse than −16%' (Fernández-Golfín 2021; associated with the combined endpoint on univariate analysis only, with circumferential and radial strain the independent predictors). −19% is the echo range's end and close to the healthy controls' CMR mean (−19.1%), so it is not an abnormal CMR value.",
       "home": "Valvular heart disease › Background",
       "recheck": {
         "agrees": false,
-        "note": "Reviewer: source-not-readable (management). No readable source gives a CMR-GLS cut-off of −16% to −19% in AR. The range reads like a pooling of several studies (some probably echo strain rather than CMR feature tracking); each number needs its own paper. (no readable source; Ranard 2023 (the page's citation) is not in audit-sources)",
-        "resolution": "Stands without management, as for B3-valve-grading-11."
+        "note": "Reviewer: wrong (management). Still wrong, now checked against the primary paper. Fernandez-Golfin 2021 (55 patients, 16 events, 14 of them valve surgery) gives one CMR feature-tracking cut-off for GLS, -16%; patients worse than that had more events on Kaplan-Meier, but GLS was not an independent predictor (circumferential and radial strain were). The -19% end of the page's range is not a CMR threshold: in Ranard it is the echo range (-15% to -19%), and in the primary paper -19.1% is the mean GLS of healthy controls. The row should read 'worse than -16%', with 'associated with adverse outcomes' softened to say it marks AR severity and was not independently predictive. (ranard-ar-imaging-2023, Table 3 p. 1963 and text p. 1961; fernandez-golfin-ar-strain-2021, abstract, Results p. 5110 and Tables 1 and 3) (re-check 2026-11-29, full text.)",
+        "resolution": "Not management: no guideline uses CMR GLS as a trigger for surgery; the range's echo end goes."
       },
       "ruling": {
         "decision": "keep",
@@ -3988,25 +4080,30 @@
       "says": "\"LVESDi >25 mm/m² (current guideline threshold) misses >1/3 of patients with CMR LVESVi ≥45 mL/m². Measure true volumetric indices — diameter is a surrogate. ESC/EACTS 2025 now formally incorporates LVESVi alongside linear triggers.\"",
       "sources": [
         {
+          "source": "hashimoto-ar-cmr-2022",
+          "location": "p. 929 (PDF p. 6): 43 of 115 (37.4%) NYHA class I patients with TTE LVESDi <25 mm/m² had CMR LVESVi ≥45 mL/m² (Discussion p. 930: '37% of asymptomatic patients who did not meet guideline linear-dimension thresholds'). Figure 2 p. 930 (numbers at risk, 158 patients with no or minimal symptoms): 68 had CMR LVESVi ≥45 and only 15 had LVESDi ≥25, so LVESDi ≥25 caught at most 15 of the 68."
+        },
+        {
           "source": "esc-eacts-vhd-2025",
-          "location": "Recommendation Table 3, p. 28: LVESDi >25 mm/m² class I; LVESVi >45 mL/m² IIb; p. 26: CMR LVESVi ≥43 'appears to have better predictive value than LV diameter'"
+          "location": "Recommendation Table 3, p. 28: LVESD >50 mm or LVESDi >25 mm/m² or LVEF ≤50% class I; LVESDi >22 mm/m² or LVESVi >45 mL/m² (echo or CMR) or LVEF ≤55% at low surgical risk IIb; section 7.4 p. 26: CMR LVESVi ≥43 'appears to have better predictive value than LV diameter'"
         },
         {
           "source": "acc-aha-vhd-2020",
-          "location": "AR timing recommendation 4, e107 (PDF p. 36): LVESDi >25 mm/m² (2a)"
+          "location": "AR timing recommendation 4, e107 (PDF p. 36): LVESD >50 mm or indexed LVESD >25 mm/m² with LVEF >55% (2a)"
         },
         {
           "source": "pawar-ar-review-2026",
-          "location": "Not read; the '>1/3' figure is from the reviews"
+          "location": "p. 393 (PDF p. 9): volumetric indices 'can identify high-risk patients who might be missed by traditional linear thresholds'; p. 394: 'ESC 2025 guidelines emphasize volumetric indices alongside conventional triggers'. Supports the tip's message; gives no '>1/3' figure."
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "wrong",
       "management": false,
-      "fix": "The LVESDi and ESC statements stand; trace '>1/3' to its paper or drop it.",
+      "fix": "Say it as Hashimoto found it: over a third (37%) of asymptomatic patients with echo LVESDi <25 mm/m² already had CMR LVESVi ≥45 mL/m². As written the denominator is inverted: of the patients with LVESVi ≥45, LVESDi missed most (at least 53 of 68). The LVESDi and ESC statements stand.",
       "home": "Valvular heart disease › Background",
       "recheck": {
-        "agrees": true,
-        "note": "Two parts verify: LVESDi >25 mm/m2 is the current threshold in both guidelines, and ESC/EACTS 2025 does include LVESVi (>45 mL/m2, class IIb) alongside diameters. The statistic that LVESDi >25 'misses >1/3 of patients with CMR LVESVi >=45' is in no readable abstract or guideline (same unverified figure as piece 16), and is worded here the other way round from the warning box. (acc-aha-vhd-2020 rec 4.3.3 no. 4 e107 and esc-eacts-vhd-2025 Recommendation Table 3 p. 28 for the guideline statements; no readable source for '>1/3')"
+        "agrees": false,
+        "note": "Reviewer: wrong (management). The first sentence turns the statistic round. Hashimoto found that 37% of asymptomatic patients below the 25 mm/m2 threshold had CMR LVESVi >=45 mL/m2; the page says the threshold misses more than a third of the patients who have LVESVi >=45, a different proportion that the paper does not report (the warning box higher up, B3-valve-grading-16, has it the right way round). The rest stands: LVESDi >25 mm/m2 is the threshold in ACC/AHA 2020 (the lead, which has no volume criterion) and ESC/EACTS 2025, and ESC/EACTS 2025 does add LVESVi >45 mL/m2 for low-risk asymptomatic patients, which under the owner's ruling belongs under 'Other guidelines differ'. Pawar 2026 (now read) supports the last sentence in nearly the page's words but does not give the 'more than a third' figure, so the first sentence still rests on Hashimoto alone. (hashimoto-ar-cmr-2022, Results p. 929 and Discussion p. 931; acc-aha-vhd-2020, Table 15 (stage C2) and section 4.3; esc-eacts-vhd-2025, section 7.4 p. 26 and Figure 5; pawar-ar-review-2026, 'CMR' p. 394) (re-check 2026-11-29, full text.)",
+        "resolution": "Not management: the tip's advice (volumes over linear dimensions) is supported (ACC/AHA 2020, ESC/EACTS 2025); only its proportion is turned round."
       },
       "ruling": {
         "decision": "keep",
@@ -4143,21 +4240,20 @@
       "sources": [
         {
           "source": "ranard-ar-imaging-2023",
-          "location": "Not read (jacc.org bot check); Crossref metadata for doi 10.1016/j.jacc.2023.08.051 matches the citation (JACC 82(20):1953-1966, Nov 2023)"
+          "location": "Title page p. 1953: authors, title, J Am Coll Cardiol 2023;82(20):1953–1966 match the citation. A JACC State-of-the-Art Review summarising a Heart Valve Collaboratory workshop (abstract and Methods p. 1953–1954); its thresholds trace to the papers it cites."
         },
         {
           "source": "pawar-ar-review-2026",
-          "location": "Not read (closed access); Crossref metadata for doi 10.1016/j.jacc.2025.10.026 matches the citation (JACC 87(4):385-413, Feb 2026)"
+          "location": "Title page p. 385 (PDF p. 1): authors, title and J Am Coll Cardiol 2026;87(4):385–413 match the citation. It calls itself 'a targeted narrative review' (Methods p. 388); its thresholds trace to the papers it cites."
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "correct",
       "management": false,
-      "fix": "Keep the reviews as further reading but cite the primary papers for the numbers (Myerson 2012, Hashimoto 2022, Malahfji 2023, Kammerlander 2019, Senapati 2021).",
+      "fix": "Both citations are right. Keep them as further reading but cite the primaries for numbers: Myerson 2012, Hashimoto 2022, Faber 2021, Vejpongsa 2022, Malahfji 2023, Seldrum 2019, Fernández-Golfín 2021, Kammerlander 2019, Senapati 2021. Two row superscripts point at the wrong review: LVEDVi >155 is in Ranard, not Pawar (-20), and RVol 38 mL is in Pawar (misattributed there; it is Vejpongsa's), not Ranard (-14).",
       "home": "Valvular heart disease › Background",
       "recheck": {
-        "agrees": false,
-        "note": "Reviewer: correct. Both citations exist as written (authors, journal, volume, issue, pages). Neither review is readable in audit-sources, so this confirms the references only, not any number taken from them; both are reviews, not guidelines. (docs/audit/sources.json entries ranard-ar-imaging-2023 and pawar-ar-review-2026; Crossref records for doi 10.1016/j.jacc.2023.08.051 and 10.1016/j.jacc.2025.10.026 (bibliographic check only))",
-        "resolution": "Stands as source-not-readable: the reviewer confirmed both references exist as cited (Crossref by DOI), but the reviews themselves can't be read, and the record allows no other verdict on unread sources; citing the primary papers stays the fix."
+        "agrees": true,
+        "note": "Both references are right in authors, title, journal, year, volume, issue and pages (Pawar checked against the publisher's copy now supplied). Several rows cited to these two reviews actually rest on primary papers (Myerson 2012, Hashimoto 2022, Malahfji 2023), which the list does not name, and the LVEDVi >155 row is cited to Pawar although only Ranard states it (B3-valve-grading-20). (ranard-ar-imaging-2023, title page (p. 1953); pawar-ar-review-2026, title page (p. 385) and running heads) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -4550,11 +4646,19 @@
         {
           "source": "go-tr-grading-2018",
           "location": "Table 1: 3D EROA severe 75–94, massive 95–114, torrential ≥115 mm²"
+        },
+        {
+          "source": "acc-ecdp-tr-2025",
+          "location": "Table 2 p. 457: 3D VCA severe 75–94.9 mm², massive 95–114.9, torrential ≥115 (credited to TVARC 2023)"
+        },
+        {
+          "source": "tvarc-tr-2023",
+          "location": "Table 4 p. 4514: 3D VCA severe 75–94.9 mm², massive 95–114.9, torrential ≥115; for trials, 'not a guideline intended to influence clinical practice' (p. 4509)"
         }
       ],
       "verdict": "wrong",
       "management": true,
-      "fix": "Drop the column or give one scheme with its source: ASE 2017 (VCA >0.4 cm² severe) and ESC 2025 (≥0.75 cm²) disagree, and Benzoni 2026's five grades (severe 0.68–0.88 cm², secondary TR) are the only source for the massive/torrential cut-offs; the mild/moderate values match nothing. No 'Adamo et al EHJ 2025' study was found.",
+      "fix": "Drop the column or give one scheme with its source: ASE 2017 (VCA >0.4 cm² severe) and ESC 2025 (≥0.75 cm²) disagree, and Benzoni 2026's five grades (severe 0.68–0.88 cm², secondary TR) are the only source for the massive/torrential cut-offs; the mild/moderate values match nothing. No 'Adamo et al EHJ 2025' study was found. Read 2026-11-29: ACC's 2025 TR pathway (Table 2, p. 457) and TVARC 2023 (Table 4, p. 4514) give severe as 75–94.9 mm² (≥0.75 cm², as ESC 2025), massive 95–114.9 and torrential ≥115 mm².",
       "question": "Which 3D VCA cut-off for severe TR should the page use: ASE 2017's >0.4 cm², ESC 2025's ≥0.75 cm², or Benzoni 2026's five grades (secondary TR only)?",
       "home": "Valvular heart disease › Categories",
       "recheck": {
@@ -4576,33 +4680,37 @@
       "says": "\"2D VC width and EROA from Hahn et al / Go et al 2018 — endorsed by ESC/EACTS 2025 and 2025 ACC Expert Consensus Decision Pathway on TR. VCA (3DE vena contracta area) thresholds from Adamo et al EHJ 2025 secondary TR outcomes study.\"",
       "sources": [
         {
-          "source": "hahn-tr-grading-2017",
-          "location": "Not read; Hahn and Zamorano's proposal is Eur Heart J Cardiovasc Imaging 2017;18:1342-3 (2017, not 2018)"
-        },
-        {
-          "source": "go-tr-grading-2018",
-          "location": "Table 1 and Table 2: restates the proposal (Front Cardiovasc Med 2018)"
-        },
-        {
-          "source": "esc-eacts-vhd-2025",
-          "location": "Section 11.2, p. 49: the five-grade scheme 'has been proposed'; the guideline does not adopt it and keeps intervention at 'severe'"
+          "source": "tvarc-tr-2023",
+          "location": "Table 4 p. 4514: the five-tier grades: VCW <3, 3–6.9, 7–13.9, 14–20.9, ≥21 mm; PISA EROA <20, 20–39, 40–59, 60–79, ≥80 mm²; PISA RVol <30, 30–44, 45–59, 60–74, ≥75 mL; 3D VCA severe 75–94.9, massive 95–114.9, torrential ≥115 mm² (none for mild or moderate). p. 4510: TVARC 'supports the use of the 5-grade scheme' for patients entering transcatheter trials; p. 4511: the scheme 'may be used for clinical trials'; p. 4509: 'TVARC is not a guideline intended to influence clinical practice'. Co-published in JACC (the ACC pathway's ref 17)."
         },
         {
           "source": "acc-ecdp-tr-2025",
-          "location": "Not read (jacc.org bot check)"
+          "location": "Section 4.3.1 p. 454 (PDF p. 8): TTVI trials enrolled TR more than double the severe criteria and 'highlighted the need for an extended grading scheme' (ref 48, Hahn and Zamorano 2017); massive and torrential 'have been shown to be prognostically relevant'. Table 2 'Expanded TR Severity Grading Scale' p. 457 (PDF p. 11), 'Reprinted with permission from Hahn et al.' (ref 17: the TVARC definitions, J Am Coll Cardiol 2023;82:1711–1735, not in audit-sources): VC <3, 3–6.9, 7–13.9, 14–20.9, ≥21 mm; PISA EROA <20, 20–39, 40–59, 60–79, ≥80 mm²; 3D VCA severe 75–94.9, massive 95–114.9, torrential ≥115 mm² (none for mild or moderate). Yet its echo grading (Figure 4 p. 455) and pathway (Figure 1 p. 450) stop at ≥severe."
+        },
+        {
+          "source": "esc-eacts-vhd-2025",
+          "location": "Section 11.2, p. 49: a grading scheme with 'massive' and 'torrential' grades 'has been proposed' and used in studies; intervention 'as soon as TR is severe'. Mentioned, not adopted."
+        },
+        {
+          "source": "go-tr-grading-2018",
+          "location": "Table 1: restates Hahn and Zamorano's proposed grades (Front Cardiovasc Med 2018)"
+        },
+        {
+          "source": "hahn-tr-grading-2017",
+          "location": "Not read; Hahn and Zamorano's proposal is Eur Heart J Cardiovasc Imaging 2017;18:1342-3 (2017, not 2018), as the ACC pathway also cites it (ref 48, p. 477)"
         },
         {
           "source": "benzoni-tr-vca-2026-abstract",
-          "location": "PMID 41177341: the 5-grade VCA outcome study for secondary TR (JASE 2026), not Adamo/EHJ"
+          "location": "PMID 41177341: the five-grade VCA outcome study for secondary TR (JASE 2026), not Adamo/EHJ; no 'Adamo et al EHJ 2025' found"
         }
       ],
       "verdict": "wrong",
       "management": false,
-      "fix": "Credit the grades to Hahn and Zamorano 2017 (restated by Go 2018); ESC 2025 mentions them as proposed, not endorsed; replace 'Adamo et al EHJ 2025' with the real VCA source (or drop the column); the ACC 2025 pathway is unchecked.",
+      "fix": "Credit the grades to Hahn and Zamorano's 2017 proposal and the TVARC definitions (Hahn et al. 2023, Table 4), a trial document that the 2025 ACC pathway reprints; ESC 2025 mentions them as proposed, so not 'endorsed'. Drop 'Adamo et al EHJ 2025' per the ruling on B3-valve-grading-40, noting TVARC's and ACC's 3D VCA (severe 75–94.9 mm²) with ESC's and Benzoni's.",
       "home": "Valvular heart disease › Background",
       "recheck": {
         "agrees": true,
-        "note": "Go et al 2018 is right for the VC, EROA and RVol columns (the caption omits RVol); Hahn's proposal is 2017, not 2018. 'Endorsed by ESC/EACTS 2025' overstates it: ESC describes the scheme as proposed and used in studies and gives none of its cut-offs. The ACC 2025 pathway is not readable, so its endorsement cannot be checked. The 'Adamo et al EHJ 2025' attribution for VCA matches no source (the five-grade VCA study is Benzoni, JASE 2026). (go-tr-grading-2018, Table 1 and reference 12; esc-eacts-vhd-2025, section 11.2 p. 50; acc-ecdp-tr-2025 not readable)"
+        "note": "Still half right. The VC width, EROA and RVol columns match Go 2018 Table 1 and Hahn's 2023 consortium paper (Table 4), which the 2025 ACC decision pathway reprints, so 'Hahn et al / Go et al 2018' and 'ACC 2025' hold. 'Endorsed by ESC/EACTS 2025' overstates it: the guideline only says the scheme 'has been proposed' and its Figure 15 gives criteria for severe TR alone (3D VCA >=75 mm2). The VCA attribution is wrong: no 'Adamo et al EHJ 2025' VCA study is among the sources; Hahn 2023 and the ACC pathway give 3D VCA only from severe upward (75-94.9, 95-114.9, >=115 mm2), the table's 0.88 and 1.26 cm2 cut-offs match the Benzoni 2026 abstract (secondary TR), and its mild and moderate values (<0.20, 0.20-0.40) match none of them. The owner has already ruled the Adamo caption goes (B3-valve-grading-40). (go-tr-grading-2018, Table 1; tvarc-tr-2023, Table 4 p. 4514; acc-ecdp-tr-2025, section 4.3.1 and Table 2 (p. 458); esc-eacts-vhd-2025, section 11.2 p. 49 and Figure 15 p. 50; benzoni-tr-vca-2026-abstract) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",
@@ -4670,17 +4778,16 @@
       "sources": [
         {
           "source": "acc-ecdp-tr-2025",
-          "location": "Not read (jacc.org bot check; no open copy)"
+          "location": "Section 4.9 Conclusions, point 5, p. 476 (PDF p. 30): 'consider referral to an advanced heart disease specialist for patients with moderate or greater TR, especially when HF symptoms are progressing and/or diuretic therapy has been escalated'; section 4.6.9 'Referral to Advanced HF Team' p. 466 (PDF p. 20): significant TR with early cardiorenal or cardiohepatic disease, PH, worsening arrhythmias or >2 hospitalisations in the past year 'may benefit from a consultation with an advanced HF cardiologist' (I NEED HELP, Table 4)"
         }
       ],
-      "verdict": "source-not-readable",
+      "verdict": "correct",
       "management": false,
-      "fix": "Check against the ACC 2025 TR pathway once a copy is supplied; until then label it unchecked.",
+      "fix": "Optional: use the pathway's own words, 'consider referral ... for moderate or greater TR, especially when HF symptoms are progressing and/or diuretics have been escalated'.",
       "home": "Valvular heart disease › Management",
       "recheck": {
-        "agrees": false,
-        "note": "Reviewer: source-not-readable (management). The ACC 2025 Expert Consensus Decision Pathway is not readable, so the referral statement cannot be checked. ESC 2025 recommends Heart Team evaluation before intervention but does not word it as the page does. (acc-ecdp-tr-2025 (not readable); esc-eacts-vhd-2025, section 11 p. 51 for comparison)",
-        "resolution": "Stands without management: the ACC 2025 pathway can't be read and nothing readable shows the line wrong."
+        "agrees": true,
+        "note": "Supported by the pathway now that it can be read. The pathway's wording is softer than the page's: 'consider referral ... especially when' symptoms are progressing or diuretics have been escalated, not a flat recommendation limited to progressive symptoms; the page also leaves out the diuretic-escalation trigger. The pathway is dated 2025 by the ACC and was published in J Am Coll Cardiol 2026;87:447-486. (acc-ecdp-tr-2025, section 6 '10 Issues for the Clinician', item 5 (p. 476); section 4.6.9 'Referral to Advanced HF Team' (p. 466)) (re-check 2026-11-29, full text.)"
       },
       "ruling": {
         "decision": "keep",

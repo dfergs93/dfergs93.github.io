@@ -143,3 +143,14 @@ Batch 3 (2026-11-27):
   unsourced only for the oxygen, the shorter breath-hold and the faster table speed. The Malahfji 2023 full text confirms the
   RF, LVESVi and LVEDVi rows (B3-valve-grading-13, -17, -19), until then checked against its
   abstract. Its 47 mL is for a composite outcome, not AVR alone (B3-valve-grading-14).
+- Read after sign-off (2026-11-29), each re-checked independently: the owner's copies of the
+  last 17 papers, so no batch 3 finding is `source-not-readable` now. TMVR follows ESCR/NASCI
+  2026: its annulus sizing (diastole, D-shaped contour) and its neo-LVOT risk table
+  (device-specific cut-offs, the skirt neo-LVOT before LAMPOON) were wrong and could change
+  management (B3-tmvr-ct-04, -05, -09), as was TTVR's end-systolic sizing rule by the page's own
+  reference, Hell 2021 (B3-ttvr-ct-04); both pages now carry dated notices. The aortic
+  regurgitation CMR thresholds trace to their primary papers (Faber 2021, Vejpongsa 2022,
+  Seldrum 2019, Hashimoto 2022, Myerson 2012, Malahfji 2023), except the CMR strain range and
+  the volumes tip (B3-valve-grading-21, -23). Hell 2021, Pulerwitz 2020, Ranard 2023 and Pawar
+  2026 are reviews, so their thresholds are traced to the papers they cite; Blanke 2015, Reid
+  2021 and Korsholm 2020 and 2024 are treated as expert statements, as Hausleiter 2025 is.
