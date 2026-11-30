@@ -267,8 +267,9 @@ Batch 6, the gap list (2026-11-30):
   IPMN, on one page.
 - Renal angiomyolipoma under 4 cm: no local rule; the page states CAR 2019's wording.
 - LI-RADS may add US surveillance (v2024). CEUS LI-RADS is out of scope.
-- Obstetric ultrasound: Perinatal Services BC leads, but its guidance hub refuses automated
-  reading, so the gap links the hub until the owner names the document.
+- Obstetric ultrasound: Perinatal Services BC leads. Its guidance hub refuses automated reading,
+  so the owner supplied the document on 2026-11-30: *Obstetrical Ultrasound Standards for
+  Radiologists and Sonographers* (November 2025, v.2), `psbc-ob-us-2025`, restated and linked.
 - Lead calls made by the auditor, each with its reason in the gap, open to the owner: congenital
   "which test" follows the CAR/CSTR 2024 cardiac CT guideline (CAR's document covers it);
   PI-QUAL stays CAR-led, with PI-QUAL v2 (2024) noted as newer; TAVR valve sizing is "no", as

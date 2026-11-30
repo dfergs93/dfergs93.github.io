@@ -216,7 +216,7 @@ Area: GU & pelvis · Lead: SOGC 2024 (European documents differ) · Front-page i
 
 #### Obstetric ultrasound findings · `/guidelines/obstetric-ultrasound/`
 
-Area: Obstetrics · Lead: Perinatal Services BC (document to be named) · Front-page ids: obstetric-ultrasound · New address
+Area: Obstetrics · Lead: PSBC Obstetrical Ultrasound Standards (November 2025, v.2) · Front-page ids: obstetric-ultrasound · New address
 
 | Section | Written from |
 |---|---|

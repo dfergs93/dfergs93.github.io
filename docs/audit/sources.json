@@ -1908,5 +1908,16 @@
     "access": "open",
     "reuse": "unknown",
     "note": "Bibliographic metadata only, not a clinical source: saved to audit-sources/crossref-cctga-refs-10.1186_s13244-020-00934-y.json, -10.1136_hrt.74.1.57.json and -10.1016_b978-0-7020-3064-2.00073-4.json. Used only to show that cctga.md's 'Fathallah A, Felfli M, Albabtain A … Insights Imaging 2020;11(1):122' does not exist (article 122 of that volume is a spinal osteoblastoma paper; no ccTGA review in the journal), that its Presbitero 1995 is in Br Heart J, not Am J Cardiol, and that Macartney is not an editor of the 3rd edition of Paediatric Cardiology."
+  },
+  {
+    "id": "psbc-ob-us-2025",
+    "title": "Obstetrical Ultrasound Standards for Radiologists and Sonographers",
+    "citation": "Perinatal Services BC. Obstetrical Ultrasound Standards for Radiologists and Sonographers. November 2025, v.2. Vancouver, BC.",
+    "version": "November 2025, v.2",
+    "year": 2025,
+    "url": "https://www.psbchealthhub.ca/clinical-guidance",
+    "access": "owner-supplied",
+    "reuse": "restate-and-link",
+    "note": "The owner's copy (68 pages), supplied 2026-11-30; it replaces the 2015 standards. All rights reserved (no reproduction for commercial purposes without permission), so its tables are restated and linked. The link is PSBC's guidance hub, where it is published (the hub refuses automated access). Read so far: the cover, citation page, contents and introduction; stage 3 reads it in full."
   }
 ]
