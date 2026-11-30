@@ -894,5 +894,385 @@
     "car": "no",
     "today": "Messroghli Table 1 (p. 3) defines it and p. 9 calls the data preliminary; SCMR post-processing 2020 p. 12 (k) offers it when no same-day hematocrit is available. It needs a scanner- and sequence-specific calibration, so neither form can do it; the rebuilt page could say when it is acceptable.",
     "home": "ECV"
+  },
+  {
+    "id": "which-test-in-adult-congenital-heart-disease-echo-cmr-ct",
+    "topic": "Which test in adult congenital heart disease (echo, CMR, CT)",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "The overview gives MRI tips only. CAR leads the modality line: its referral guideline (CV06C, PDF pp. 21-22: TTE first, CMR for ventricular size and function, CT when MRI can't be done) and the CAR/CSTR cardiac CT guideline part 2 (congenital subsection, PDF p. 8: MRI primary, CT when MRI is contraindicated and for coronaries, collaterals and before transcatheter pulmonary valves).",
+    "home": "Congenital heart disease CMR"
+  },
+  {
+    "id": "reporting-templates-for-pda-anomalous-pulmonary-veins-papvc",
+    "topic": "Reporting templates for PDA, anomalous pulmonary veins (PAPVC, scimitar) and heterotaxy",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "Grosse-Wortmann 2024 has report elements for each (PDA; pulmonary vein pathologies; heterotaxy with Table 5's segmental patterns), and the template's tabs cover none of them; heterotaxy appears only as '[or heterotaxy]' in two tabs.",
+    "home": "Congenital heart disease CMR"
+  },
+  {
+    "id": "pah-assessment-and-pvr-tiers-before-asd-closure",
+    "topic": "PAH assessment and PVR tiers before ASD closure",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "The page never mentions PAH or PVR, which decide closure in ACC/AHA 2025 §4.1.1 recs 2-3, 5, 8-9, 12-13 (PVR ≤2, >2 to <5, 5-8 WU; Eisenmenger harm), with ESC 2020 (3 and 5 WU) and CCS 2022 (fractions of systemic pressure and resistance) differing.",
+    "home": "Atrial septal defect"
+  },
+  {
+    "id": "paradoxical-embolism-as-a-closure-indication",
+    "topic": "Paradoxical embolism as a closure indication",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA rec 7 (class 1) closes for paradoxical embolism whatever the size or Qp:Qs; ESC IIa, CCS weak; the page omits it.",
+    "home": "Atrial septal defect"
+  },
+  {
+    "id": "anomalous-pulmonary-venous-connections",
+    "topic": "Anomalous pulmonary venous connections",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA §4.1.4 recommends CMR (rec 1, class 1) and gives repair thresholds (recs 5, 7, 8 at Qp:Qs ≥1.5 with RV volume overload); the page only mentions the association.",
+    "home": "Atrial septal defect"
+  },
+  {
+    "id": "follow-up-intervals",
+    "topic": "Follow-up intervals",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA Table 12 (TTE and ECG by physiological stage) and ASE 2015's post-device schedule are not on the page.",
+    "home": "Atrial septal defect"
+  },
+  {
+    "id": "rvot-obstruction-double-chambered-rv-before-perimembranous-r",
+    "topic": "RVOT obstruction / double-chambered RV before perimembranous repair",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA §4.1.2 rec 2 (class 1) asks for it; the page doesn't mention double-chambered RV.",
+    "home": "Ventricular septal defect"
+  },
+  {
+    "id": "endocarditis-and-ar-as-closure-indications",
+    "topic": "Endocarditis and AR as closure indications",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA recs 6 (2a) and 7 (2b), ESC IIa, CCS recs 4 and 6; the closure list omits both.",
+    "home": "Ventricular septal defect"
+  },
+  {
+    "id": "pah-assessment-and-specialist-care",
+    "topic": "PAH assessment and specialist care",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA recs 1 and 3 (class 1) and the PVR tiers (recs 4, 5, 8, 10) are what decide closure; the page has no PVR value.",
+    "home": "Ventricular septal defect"
+  },
+  {
+    "id": "left-av-valve-surgery-thresholds",
+    "topic": "Left AV valve surgery thresholds",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA §4.1.3 rec 4 (class 1): severe regurgitation with symptoms, LVESD ≥40 mm or LVEF <60%; ESC 2020 LVESD ≥45 mm and/or LVEF ≤60% (I), AF or sPAP >50 mmHg (IIa); CCS 2022 as mitral guidelines. The page has none.",
+    "home": "Atrioventricular septal defect"
+  },
+  {
+    "id": "lvot-obstruction-thresholds",
+    "topic": "LVOT obstruction thresholds",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA rec 3 (symptoms or LVEF <50%, class 1), rec 7 (2b) and supportive text 3 (peak ≥50 / mean ≥40 mm Hg as severe); CCS 2022 rec 3 (mean ≥40 mm Hg). The page lists LVOT narrowing without criteria.",
+    "home": "Atrioventricular septal defect"
+  },
+  {
+    "id": "pvr-tiers-and-eisenmenger",
+    "topic": "PVR tiers and Eisenmenger",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA recs 1-2, 5-6, 8 (PVR ≤2, >2 to <5, >10 WU) decide repair; the page has no PVR value.",
+    "home": "Atrioventricular septal defect"
+  },
+  {
+    "id": "balanced-versus-unbalanced-avsd-and-the-conduction-system",
+    "topic": "Balanced versus unbalanced AVSD and the conduction system",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "Textbook ch. 31 (AV valve index, RV:LV inflow angle, displaced AV node) and ACC/AHA synopsis cover them; the page doesn't.",
+    "home": "Atrioventricular septal defect"
+  },
+  {
+    "id": "cmr-surveillance-intervals-after-tof-repair",
+    "topic": "CMR surveillance intervals after TOF repair",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA 2025 (§4.3.5 supportive text 2, PDF p. 71): CMR every 3–5 years with normal ventricular function and no more than mild PR, every 2–3 years with dysfunction or moderate or greater PR; ASE 2014 Table 6 has its own schedule. The page gives none.",
+    "home": "Tetralogy of Fallot"
+  },
+  {
+    "id": "scd-risk-factors-and-scores",
+    "topic": "SCD risk factors and scores",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA Tables 32–33 (PDF p. 69) and recs 5, 8, 11: the page names only QRS.",
+    "home": "Tetralogy of Fallot"
+  },
+  {
+    "id": "ct-before-transcatheter-pvr-and-coronary-compression",
+    "topic": "CT before transcatheter PVR and coronary compression",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA recs 3–4 (1, B-NR, PDF p. 68) and the SCCT/CHSS/SCAI 2023 RVOT CT paper (scct-rvot-ct-2023); CAR/CSTR 2024 part 2 names coronary proximity to the PA before transcatheter PV intervention.",
+    "home": "Tetralogy of Fallot"
+  },
+  {
+    "id": "which-test-after-echo",
+    "topic": "Which test after echo",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "CAR 2024 CV06C leads: TTE first, then CMR for ventricular size and function in TOF, CT if MRI is not possible. The page assumes CMR.",
+    "home": "Tetralogy of Fallot"
+  },
+  {
+    "id": "lge-residual-vsd-collaterals-and-the-lvot-on-cmr",
+    "topic": "LGE, residual VSD, collaterals and the LVOT on CMR",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA rec 2 (1, B-NR) lists them; the page omits them.",
+    "home": "Tetralogy of Fallot"
+  },
+  {
+    "id": "cmr-intervals-after-atrial-and-arterial-switch",
+    "topic": "CMR intervals after atrial and arterial switch",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA 2025: atrial switch every 3–5 years or 1–3 years (PDF p. 78); arterial switch every 3–5 years if the neoaorta is <5 cm with unobstructed or mildly obstructed PAs, every 1–2 years if >5 cm or moderate or greater branch PA stenosis (PDF pp. 81–82). The page gives none.",
+    "home": "Transposition of the great arteries"
+  },
+  {
+    "id": "imaging-before-pacemaker-or-icd-after-atrial-switch",
+    "topic": "Imaging before pacemaker or ICD after atrial switch",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA rec 4 (1, C-LD), PDF p. 77: image for baffle stenosis and leaks before leads; not on the page.",
+    "home": "Transposition of the great arteries"
+  },
+  {
+    "id": "rastelli-repair",
+    "topic": "Rastelli repair",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA §4.4.1.3 (PDF p. 83) and ASE 2016 Table 7 cover conduit, residual VSD and LVOT obstruction; the page covers only the two switch operations.",
+    "home": "Transposition of the great arteries"
+  },
+  {
+    "id": "branch-pa-stenosis-and-differential-flow-after-arterial-swit",
+    "topic": "Branch PA stenosis and differential flow after arterial switch",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA recs 5–6 and SCMR 2024 reporting; the page mentions only the anastomosis.",
+    "home": "Transposition of the great arteries"
+  },
+  {
+    "id": "cctga-follow-up-and-cmr-intervals",
+    "topic": "ccTGA follow-up and CMR intervals",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA 2025 §4.4.2 supportive text 2 (PDF p. 85): CMR every 3–5 years with less than moderate RV dysfunction or TR, every 1–3 years otherwise; Table 39 for clinic, ECG and echo. The page gives none.",
+    "home": "Congenitally corrected TGA"
+  },
+  {
+    "id": "systemic-tricuspid-valve-replacement-criteria",
+    "topic": "Systemic tricuspid valve replacement criteria",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "The key adult intervention (ACC/AHA recs 4–5, RVEF 40–50% as mildly impaired) is missing from the page.",
+    "home": "Congenitally corrected TGA"
+  },
+  {
+    "id": "av-block-surveillance-and-pacing",
+    "topic": "AV block surveillance and pacing",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA rec 3 (ambulatory monitoring, every 5 years without conduction disease) and rec 6 (physiological pacing; CRT upgrade if paced >40%).",
+    "home": "Congenitally corrected TGA"
+  },
+  {
+    "id": "endocarditis-prophylaxis-source-for-the-acc-aha-side",
+    "topic": "Endocarditis prophylaxis source for the ACC/AHA side",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA 2025 defers to the endocarditis guidelines; the AHA 2021 statement on prevention of viridans group streptococcal endocarditis was not read (doi:10.1161/CIR.0000000000000969).",
+    "home": "Congenitally corrected TGA"
+  },
+  {
+    "id": "the-lead-s-rule-for-dorv",
+    "topic": "The lead's rule for DORV",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA 2025 §4.4.4 (PDF p. 86) has no DORV recommendations and sends readers to TOF, conduit, arterial switch, Rastelli and Fontan sections; the page should say so and link those topics rather than carry its own thresholds.",
+    "home": "Double-outlet right ventricle"
+  },
+  {
+    "id": "reporting-of-tetralogy-type-dorv",
+    "topic": "Reporting of tetralogy-type DORV",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "SCMR 2024 (Grosse-Wortmann) reports tetralogy-type DORV with repaired TOF; the page does not cite it.",
+    "home": "Double-outlet right ventricle"
+  },
+  {
+    "id": "complex-dorv-anatomy",
+    "topic": "Complex DORV anatomy",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA §4.4.4 names atrial isomerism, AVSD, multiple VSDs, hypoplastic ventricles, straddling valves and PA anomalies as dictating biventricular vs univentricular repair.",
+    "home": "Double-outlet right ventricle"
+  },
+  {
+    "id": "fontan-ct-angiography-technique-pathway-thrombus",
+    "topic": "Fontan CT angiography technique (pathway thrombus)",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA 2025 rec 7 (1, C-EO, PDF p. 87) requires CT protocols that avoid false-positive and false-negative thrombus (dual upper- and lower-limb injection and/or multiple phases, supportive text 7, p. 89), and CAR/CSTR 2024 part 2 (Fig. 8, p. 8) shows delayed imaging to avoid mixing artefact; the page has no CT guidance.",
+    "home": "Fontan circulation"
+  },
+  {
+    "id": "fontan-liver-surveillance-fald-hepatocellular-carcinoma",
+    "topic": "Fontan liver surveillance (FALD, hepatocellular carcinoma)",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA 2025 rec 2 (1, C-LD) asks for liver imaging and laboratory tests at least annually; the page names cirrhosis but no surveillance.",
+    "home": "Fontan circulation"
+  },
+  {
+    "id": "fontan-pathway-stenosis-and-collateral-closure-criteria",
+    "topic": "Fontan pathway stenosis and collateral closure criteria",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA 2025 recs 20-21 (2a, C-EO) and supportive text 20 (PDF p. 92: 25% internal narrowing or ≥ 1 mm Hg pullback gradient has been used) give the catheter criteria a CMR report feeds; the page has none.",
+    "home": "Fontan circulation"
+  },
+  {
+    "id": "coarctation-intervention-criteria",
+    "topic": "Coarctation intervention criteria",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "The page never says when coarctation is significant or needs repair: ACC/AHA 2025 rec 8 (1, B-NR) with Table 25 (PDF p. 57), ESC 2020 (p. 604: peak-to-peak ≥ 20 mmHg, ≥ 50% narrowing) and CCS 2022 Table 8 (p. 876) all give criteria a CMR report feeds (isthmus ratio, narrowing against the diaphragmatic aorta, collaterals).",
+    "home": "Coarctation of the aorta"
+  },
+  {
+    "id": "intracranial-aneurysm-screening-in-coarctation",
+    "topic": "Intracranial aneurysm screening in coarctation",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "Not on the page; ACC/AHA 2025 rec 7 (2b, B-NR, PDF p. 57) says brain MR or CT angiography may be considered, while ESC 2020 (p. 605) does not recommend routine screening in asymptomatic patients: a 'guidelines differ' item for the rebuilt page.",
+    "home": "Coarctation of the aorta"
+  },
+  {
+    "id": "pseudocoarctation",
+    "topic": "Pseudocoarctation",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "EACVI 2023 (PDF p. 17) gives the imaging signs that separate it from true coarctation (high elongated arch, kinking without narrowing, no collaterals); useful on a coarctation page, absent here.",
+    "home": "Coarctation of the aorta"
+  },
+  {
+    "id": "ebstein-cmr-surveillance-intervals",
+    "topic": "Ebstein CMR surveillance intervals",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "ACC/AHA 2025 supportive text 2 (PDF p. 61) gives baseline CMR at transfer, then every 36–60 months if stable or 12–24 months with moderate/severe TR or RV dysfunction; the page has no interval.",
+    "home": "Ebstein anomaly"
+  },
+  {
+    "id": "ebstein-cmr-severity-measures",
+    "topic": "Ebstein CMR severity measures",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "Grosse-Wortmann 2024 asks for atrialized and functional RV volumes and the total right heart volume index; the page names only the functional RV.",
+    "home": "Ebstein anomaly"
+  },
+  {
+    "id": "aats-2025-ebstein-consensus",
+    "topic": "AATS 2025 Ebstein consensus",
+    "raisedBy": "candidate",
+    "lead": "to find",
+    "alternatives": [],
+    "car": "no",
+    "today": "The only lesion-specific society document (doi:10.1016/j.jtcvs.2025.03.014) is not readable; once read it may add surgical timing or imaging criteria. No finding on this page rests on it alone.",
+    "home": "Ebstein anomaly"
   }
 ]

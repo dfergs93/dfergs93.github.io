@@ -1687,7 +1687,7 @@
     "url": "https://www.sciencedirect.com/book/9780702069291/diagnosis-and-management-of-adult-congenital-heart-disease",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "Textbook, so it verifies teaching only, never a threshold. The old site's congenital lesion pages were generated from its chapters (the cardiac repo's generator script, commit 13dec0a). Read 2026-11-30 from the owner's chapter PDFs, saved as audit-sources/gatzoulis-achd-2018-chNN.txt (chapter number NN). Copyright, all rights reserved: nothing is reproduced, and the rebuilt pages must not closely paraphrase it."
+    "note": "Textbook, so it verifies teaching only, never a threshold. The owner's account is that the old site's congenital pages were generated from its chapters; the cardiac repo's history shows the generator script (commit 13dec0a, 2026-03-07) came after most of them (created 2026-02-25, def86c6, unchanged since), and only the ccTGA and DORV pages changed later, so each page's provenance finding says what its content matches. Read 2026-11-30 from the owner's chapter PDFs, saved as audit-sources/gatzoulis-achd-2018-chNN.txt (chapter number NN). Copyright, all rights reserved: nothing is reproduced, and the rebuilt pages must not closely paraphrase it."
   },
   {
     "id": "ase-tof-imaging-2014",
@@ -1886,5 +1886,16 @@
     "access": "not-readable",
     "reuse": "unknown",
     "note": "Nomenclature report (ISNPCHD) defining the VSD types used in ICD-11 (perimembranous, muscular, inlet, outlet, doubly committed juxta-arterial). No open copy: Newcastle University's repository record (doi:10.25405/ncl.34366578) has no file, and the publisher's version is closed. franklin-ipccc-icd11-2017 has the same terms as codes without definitions. The owner can open https://doi.org/10.1016/j.athoracsur.2018.06.020 in their own browser. Needed for the VSD page's classification."
+  },
+  {
+    "id": "crossref-cctga-references",
+    "title": "Crossref records for the ccTGA page's references: Insights Imaging 2020;11:122, Presbitero 1995 and Paediatric Cardiology 3rd edition",
+    "citation": "Crossref REST API, works 10.1186/s13244-020-00934-y (Liu J, Han S, Li J, et al. Spinal osteoblastoma: a retrospective study of 35 patients' imaging findings with an emphasis on MRI. Insights Imaging. 2020;11:122), 10.1136/hrt.74.1.57 (Presbitero P, Somerville J, Rabajoli F, Stone S, Conte MR. Corrected transposition of the great arteries without associated defects in adult patients: clinical profile and follow up. Br Heart J. 1995;74(1):57-59) and 10.1016/b978-0-7020-3064-2.00073-4 (Preface to the third edition, Paediatric Cardiology, eds. Anderson RH, Baker EJ, Penny DJ, Redington AN, Rigby ML, Wernovsky G; Elsevier 2010), retrieved 2026-11-30; plus a Crossref search of Insights Imaging (ISSN 1869-4101) for 2020 and for 'congenitally corrected transposition'",
+    "version": "Retrieved 2026-11-30",
+    "year": 2026,
+    "url": "https://api.crossref.org/works/10.1186/s13244-020-00934-y",
+    "access": "open",
+    "reuse": "unknown",
+    "note": "Bibliographic metadata only, not a clinical source: saved to audit-sources/crossref-cctga-refs-10.1186_s13244-020-00934-y.json, -10.1136_hrt.74.1.57.json and -10.1016_b978-0-7020-3064-2.00073-4.json. Used only to show that cctga.md's 'Fathallah A, Felfli M, Albabtain A … Insights Imaging 2020;11(1):122' does not exist (article 122 of that volume is a spinal osteoblastoma paper; no ccTGA review in the journal), that its Presbitero 1995 is in Br Heart J, not Am J Cardiol, and that Macartney is not an editor of the 3rd edition of Paediatric Cardiology."
   }
 ]
