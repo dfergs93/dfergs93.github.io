@@ -161,7 +161,7 @@ export function layoutContext(dir: URL): LayoutContext {
   return {
     findings: batches.flatMap((name) => parseBatch(readJson(dir, name), sources).findings.map((f) => ({ id: f.id, home: f.home, management: f.management }))),
     gaps: parseGaps(readJson(dir, 'gaps.json')).map((g) => ({ id: g.id, priority: g.priority })),
-    registryIds: RESOURCES.map((r) => r.id),
+    registry: RESOURCES.map((r) => ({ id: r.id, title: r.title })),
   };
 }
 

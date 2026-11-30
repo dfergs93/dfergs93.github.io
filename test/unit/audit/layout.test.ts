@@ -9,11 +9,10 @@ type RawPage = {
   title: string;
   area: string;
   lead: string;
-  shared?: true;
   registry: string[];
   replaces: string[];
   homes: string[];
-  sections: { id: string; linksTo?: string; note?: string }[];
+  sections: { id: string; linksTo?: string[]; note?: string }[];
   round: number;
   batch: string;
 };
@@ -42,7 +41,7 @@ const LAYOUT: Raw = {
       registry: ['asd'],
       replaces: [`${C}congenital/asd/`],
       homes: ['Atrial septal defect'],
-      sections: [{ id: 'management', linksTo: 'shunt-closure#management' }, { id: 'measurement' }, { id: 'sources' }],
+      sections: [{ id: 'management', linksTo: ['shunt-closure#management'] }, { id: 'measurement' }, { id: 'sources' }],
       round: 1,
       batch: 'Congenital',
     },
@@ -63,7 +62,6 @@ const LAYOUT: Raw = {
       title: 'Shunt closure and pulmonary hypertension',
       area: 'congenital',
       lead: 'ACC/AHA 2025',
-      shared: true,
       registry: ['shunt-closure'],
       replaces: [],
       homes: [],
@@ -87,7 +85,11 @@ const CTX: LayoutContext = {
     { id: 'shunt-pah', priority: 'soon' },
     { id: 'cut', priority: 'no' },
   ],
-  registryIds: ['asd', 'valve-grading', 'bernoulli'],
+  registry: [
+    { id: 'asd', title: 'Atrial septal defect' },
+    { id: 'valve-grading', title: 'Valve grading' },
+    { id: 'bernoulli', title: 'Simplified Bernoulli' },
+  ],
 };
 
 const page = (raw: Raw, id: string): RawPage => raw.pages.find((p) => p.id === id)!;
@@ -111,8 +113,8 @@ describe('sectionFromHome', () => {
 describe('parseLayout', () => {
   it('rejects a section outside the template and a link that is not page#section', () => {
     const raw = structuredClone(LAYOUT) as Raw;
-    page(raw, 'asd').sections = [{ id: 'miscellany' }, { id: 'management', linksTo: 'shunt-closure' }, { id: 'sources' }];
-    expect(() => parseLayout(raw)).toThrow(/sections\.0\.id[\s\S]*sections\.1\.linksTo/);
+    page(raw, 'asd').sections = [{ id: 'miscellany' }, { id: 'management', linksTo: ['shunt-closure'] }, { id: 'sources' }];
+    expect(() => parseLayout(raw)).toThrow(/sections\.0\.id[\s\S]*sections\.1\.linksTo\.0/);
   });
 });
 
@@ -138,10 +140,17 @@ describe('layoutProblems', () => {
     });
 
     it('reports a link to a section that does not exist, and a link to its own page', () => {
-      expect(check((r) => void Object.assign(page(r, 'valve-grading').sections[0]!, { linksTo: 'bernoulli#calculator' }))).toEqual([
+      expect(check((r) => void Object.assign(page(r, 'valve-grading').sections[0]!, { linksTo: ['bernoulli#calculator'] }))).toEqual([
         'valve-grading#calculator links to bernoulli#calculator, which does not exist',
       ]);
-      expect(check((r) => void Object.assign(page(r, 'asd').sections[0]!, { linksTo: 'asd#measurement' }))).toEqual(['asd#management links to its own page']);
+      expect(check((r) => void Object.assign(page(r, 'asd').sections[0]!, { linksTo: ['asd#measurement'] }))).toEqual(['asd#management links to its own page']);
+    });
+
+    it('checks every link in a section, and accepts several', () => {
+      expect(check((r) => void (page(r, 'asd').sections[0]!.linksTo = ['shunt-closure#management', 'valve-grading#categories']))).toEqual([]);
+      expect(check((r) => void (page(r, 'asd').sections[0]!.linksTo = ['shunt-closure#management', 'valve-grading#reporting']))).toEqual([
+        'asd#management links to valve-grading#reporting, which does not exist',
+      ]);
     });
 
     it('reports a page whose first registry id is not its slug', () => {
@@ -195,12 +204,16 @@ describe('layoutProblems', () => {
 
   describe('registry ids', () => {
     it('reports a current id on no page, and an id on two pages', () => {
-      expect(check((_r, c) => void c.registryIds.push('ecv'))).toEqual(['registry id ecv is on no page']);
+      expect(check((_r, c) => void c.registry.push({ id: 'ecv', title: 'Extracellular volume (ECV)' }))).toEqual(['registry id ecv is on no page']);
       expect(check((r) => void page(r, 'asd').registry.push('bernoulli'))).toEqual(['registry id bernoulli is on 2 pages: asd, valve-grading']);
     });
   });
 
   describe('old pages', () => {
+    it('reports an old page listed twice', () => {
+      expect(check((r) => void r.oldPages.push(`${C}valves/`))).toEqual([`old page ${C}valves/ is listed twice`]);
+    });
+
     it('reports an old page with no new home, and one replaced twice', () => {
       expect(check((r) => void r.oldPages.push(`${C}congenital/coa/`))).toEqual([`old page ${C}congenital/coa/ has no new home`]);
       expect(check((r) => void r.frontPage.replaces.push(`${C}valves/`))).toEqual([`old page ${C}valves/ is replaced by 2: front page, valve-grading`]);
@@ -237,7 +250,7 @@ describe('renderContentPlan', () => {
 
   it('lists each section with its management findings first, then gaps, and links as addresses', () => {
     expect(md).toContain('| Measurement | **M** B5-asd-02, B5-asd-01 |');
-    expect(md).toContain('| Management | → /cardiac/shunt-closure/#management |');
+    expect(md).toContain('| Management | → /cardiac/shunt-closure/#management (round 2) |');
     expect(md).toContain('| Management | shunt-pah (soon) |');
   });
 
@@ -247,8 +260,23 @@ describe('renderContentPlan', () => {
     expect(md).toContain(`| ${C} | / |`);
   });
 
+  it("marks a page's own front-page row retitled when its title changes, and keeps a calculator row's title", () => {
+    expect(md).toContain('| valve-grading | Valve disease | /cardiac/valve-grading/ | current, retitled from "Valve grading" |');
+    expect(md).toContain('| asd | Atrial septal defect | /cardiac/asd/ | current |');
+  });
+
+  it('lists every link of a section', () => {
+    const raw = structuredClone(LAYOUT);
+    page(raw, 'asd').sections[0]!.linksTo = ['shunt-closure#management', 'valve-grading#categories'];
+    expect(renderContentPlan(parseLayout(raw), CTX)).toContain('| Management | → /cardiac/shunt-closure/#management (round 2); → /cardiac/valve-grading/#categories |');
+  });
+
+  it("says a gap's home text decides how it divides across sections", () => {
+    expect(md).toContain("A gap sits at its main section; its `home` in gaps.json says what else it adds and where.");
+  });
+
   it('points a second registry id at its section', () => {
-    expect(md).toContain('| bernoulli | Valve disease | /cardiac/valve-grading/#calculator | current |');
+    expect(md).toContain('| bernoulli | Simplified Bernoulli | /cardiac/valve-grading/#calculator | current |');
     expect(md).toContain('| shunt-closure | Shunt closure and pulmonary hypertension | /cardiac/shunt-closure/ | new |');
   });
 
@@ -262,6 +290,6 @@ describe('renderContentPlan', () => {
   });
 
   it('says a page that replaces no old page has a new address, since its content may come from one', () => {
-    expect(md).toContain('Front-page ids: shunt-closure · New address · Shared, linked from asd');
+    expect(md).toContain('Front-page ids: shunt-closure · New address · Linked from asd');
   });
 });

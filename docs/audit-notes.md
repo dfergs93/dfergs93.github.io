@@ -23,7 +23,9 @@ stage 1: the registry's version labels describe the linked pages as they are.
 These guideline pages exist on the old site but hold no content (`draft: true` in
 the source; the live page shows only "Under Development" or a bare title, checked
 2026-11-24). They are not listed on the front page until they have content. Each
-is a gap for stage 2 to fill, merge or drop. The ids are reserved.
+is a gap for stage 2 to fill, merge or drop. The ids were reserved; step 7 of the audit
+keeps the six without a version in them and releases the rest for topic slugs
+(`docs/audit/README.md`, "Step 7").
 
 | id | area | url (under https://dfergs93.github.io/) | title |
 |---|---|---|---|

@@ -39,8 +39,8 @@ const ref = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*#[a-z]+(-[a-z]+)*$/, 'expec
 
 const sectionSchema = z.strictObject({
   id: z.enum(SECTION_IDS),
-  /** A shared page's section this one links to instead of repeating it. */
-  linksTo: ref.optional(),
+  /** Shared pages' sections this one links to instead of repeating them. */
+  linksTo: z.array(ref).min(1).optional(),
   /** What fills the section beyond the findings and gaps placed in it. */
   note: text.optional(),
 });
@@ -51,8 +51,6 @@ const pageSchema = z.strictObject({
   title: text,
   area: slug,
   lead: text,
-  /** Other pages link to its sections. */
-  shared: z.literal(true).optional(),
   /** Front-page ids on this page: the first is the page; a calculator id points at its Calculator section. */
   registry: z.array(slug).min(1),
   /** Old pages that redirect here. */
@@ -84,8 +82,8 @@ type Priority = 'now' | 'soon' | 'later' | 'no';
 export type LayoutContext = {
   findings: { id: string; home: string; management: boolean }[];
   gaps: { id: string; priority?: Priority | undefined }[];
-  /** The ids in the current registry (shared/data/resources.ts). */
-  registryIds: string[];
+  /** The current registry's rows (shared/data/resources.ts). */
+  registry: { id: string; title: string }[];
 };
 
 export function parseLayout(raw: unknown): Layout {
@@ -224,13 +222,13 @@ export function layoutProblems(layout: Layout, ctx: LayoutContext): string[] {
       if (at <= last) problems.push(`${p.id}: section ${s.id} is out of order or repeated`);
       else last = at;
       const here = `${p.id}#${s.id}`;
-      if (s.linksTo) {
-        const [target, section] = s.linksTo.split('#') as [string, string];
+      for (const link of s.linksTo ?? []) {
+        const [target, section] = link.split('#') as [string, string];
         if (target === p.id) problems.push(`${here} links to its own page`);
-        else if (!sectionsOf.get(target)?.has(section)) problems.push(`${here} links to ${s.linksTo}, which does not exist`);
+        else if (!sectionsOf.get(target)?.has(section)) problems.push(`${here} links to ${link}, which does not exist`);
       }
       const filled = placed.bySection.get(here);
-      if (s.id !== 'sources' && !s.linksTo && !s.note && !filled?.findings.length && !filled?.gaps.length) problems.push(`${here} has nothing in it`);
+      if (s.id !== 'sources' && !s.linksTo?.length && !s.note && !filled?.findings.length && !filled?.gaps.length) problems.push(`${here} has nothing in it`);
     }
     if (!p.sections.some((s) => s.id === 'sources')) problems.push(`${p.id}: has no sources section`);
 
@@ -247,7 +245,7 @@ export function layoutProblems(layout: Layout, ctx: LayoutContext): string[] {
   for (const [home, pages] of homeClaims) if (pages.length > 1) problems.push(`home "${home}" is claimed by ${pages.length} pages: ${pages.join(', ')}`);
   for (const [batch, rounds] of batchRounds) if (rounds.size > 1) problems.push(`batch "${batch}" spans rounds ${[...rounds].sort().join(', ')}`);
   for (const [id, pages] of registryOn) if (pages.length > 1) problems.push(`registry id ${id} is on ${pages.length} pages: ${sortedList(pages)}`);
-  for (const id of ctx.registryIds) if (!registryOn.has(id)) problems.push(`registry id ${id} is on no page`);
+  for (const { id } of ctx.registry) if (!registryOn.has(id)) problems.push(`registry id ${id} is on no page`);
 
   const old = new Set(layout.oldPages);
   const replacedBy = new Map<string, string[]>();
@@ -259,7 +257,13 @@ export function layoutProblems(layout: Layout, ctx: LayoutContext): string[] {
   };
   claim('front page', layout.frontPage.replaces);
   for (const p of layout.pages) claim(p.id, p.replaces);
+  const listed = new Set<string>();
   for (const u of layout.oldPages) {
+    if (listed.has(u)) {
+      problems.push(`old page ${u} is listed twice`);
+      continue;
+    }
+    listed.add(u);
     if (!u.startsWith(OLD_GUIDELINES_URL) && !u.startsWith(OLD_CARDIAC_URL)) {
       problems.push(`old page ${u} is not on either old site`);
       continue;
@@ -279,10 +283,11 @@ function sectionRow(layout: Layout, p: Page, s: Page['sections'][number], placed
   const parts: string[] = [];
   if (findings.length) parts.push(findings.map((f) => (f.management ? `**M** ${f.id}` : f.id)).join(', '));
   if (filled?.gaps.length) parts.push(filled.gaps.map((g) => `${g.id} (${g.priority})`).join(', '));
-  if (s.linksTo) {
-    const [target, section] = s.linksTo.split('#') as [string, string];
+  for (const link of s.linksTo ?? []) {
+    const [target, section] = link.split('#') as [string, string];
     const page = layout.pages.find((x) => x.id === target);
-    parts.push(`→ ${page ? pageUrl(page) : `/${target}/`}#${section}`);
+    const later = page && page.round > p.round ? ` (round ${page.round})` : '';
+    parts.push(`→ ${page ? pageUrl(page) : `/${target}/`}#${section}${later}`);
   }
   if (s.note) parts.push(cell(s.note));
   if (!parts.length && s.id === 'sources') parts.push("the page's sources, with its sign-off date");
@@ -293,12 +298,14 @@ function sectionRow(layout: Layout, p: Page, s: Page['sections'][number], placed
 export function renderContentPlan(layout: Layout, ctx: LayoutContext): string {
   const placed = place(layout, ctx);
   const areaLabel = new Map(layout.areas.map((a) => [a.id, a.label]));
-  const current = new Set(ctx.registryIds);
+  const current = new Map(ctx.registry.map((r) => [r.id, r.title]));
   const linkedFrom = new Map<string, string[]>();
-  for (const p of layout.pages) for (const s of p.sections) if (s.linksTo) {
-    const target = s.linksTo.split('#')[0]!;
-    if (!linkedFrom.get(target)?.includes(p.id)) linkedFrom.set(target, [...(linkedFrom.get(target) ?? []), p.id]);
-  }
+  for (const p of layout.pages)
+    for (const s of p.sections)
+      for (const link of s.linksTo ?? []) {
+        const target = link.split('#')[0]!;
+        if (!linkedFrom.get(target)?.includes(p.id)) linkedFrom.set(target, [...(linkedFrom.get(target) ?? []), p.id]);
+      }
 
   const lines = [
     '# Content plan and layout',
@@ -307,7 +314,9 @@ export function renderContentPlan(layout: Layout, ctx: LayoutContext): string {
     'How the layout was decided, and the owner\'s approval, are in `README.md` under "Step 7".',
     '',
     'Each section lists what stage 3 writes it from: finding ids (**M**: could change management),',
-    'gap ids with their priority, and → a shared page\'s section it links to instead of repeating it.',
+    'gap ids with their priority, and → a shared page\'s section it links to instead of repeating it',
+    '(marked with its round when that page is written later).',
+    'A gap sits at its main section; its `home` in gaps.json says what else it adds and where.',
     '',
     '## Page template',
     '',
@@ -343,7 +352,7 @@ export function renderContentPlan(layout: Layout, ctx: LayoutContext): string {
           `Front-page ids: ${p.registry.join(', ')}`,
           p.replaces.length ? `Replaces ${p.replaces.length} old page${p.replaces.length > 1 ? 's' : ''}` : 'New address',
         ];
-        if (p.shared) meta.push(`Shared${linkedFrom.has(p.id) ? `, linked from ${linkedFrom.get(p.id)!.join(', ')}` : ''}`);
+        if (linkedFrom.has(p.id)) meta.push(`Linked from ${linkedFrom.get(p.id)!.join(', ')}`);
         lines.push(`#### ${cell(p.title)} · \`${pageUrl(p)}\``, '', meta.join(' · '), '', '| Section | Written from |', '|---|---|');
         for (const s of p.sections) lines.push(sectionRow(layout, p, s, placed));
         lines.push('');
@@ -358,7 +367,11 @@ export function renderContentPlan(layout: Layout, ctx: LayoutContext): string {
   for (const p of layout.pages) {
     p.registry.forEach((id, i) => {
       const toCalc = i > 0 && p.sections.some((s) => s.id === 'calculator');
-      lines.push(`| ${id} | ${cell(p.title)} | ${pageUrl(p)}${toCalc ? '#calculator' : ''} | ${current.has(id) ? 'current' : 'new'} |`);
+      // A page's own row takes the page's title; a calculator row keeps its own.
+      const was = current.get(id);
+      const title = i > 0 && was ? was : p.title;
+      const status = was === undefined ? 'new' : was === title ? 'current' : `current, retitled from "${cell(was)}"`;
+      lines.push(`| ${id} | ${cell(title)} | ${pageUrl(p)}${toCalc ? '#calculator' : ''} | ${status} |`);
     });
   }
   lines.push('');

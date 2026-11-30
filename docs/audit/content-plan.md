@@ -4,7 +4,9 @@ Generated from `layout.json` by `npm run audit:render`: edit the JSON, not this 
 How the layout was decided, and the owner's approval, are in `README.md` under "Step 7".
 
 Each section lists what stage 3 writes it from: finding ids (**M**: could change management),
-gap ids with their priority, and → a shared page's section it links to instead of repeating it.
+gap ids with their priority, and → a shared page's section it links to instead of repeating it
+(marked with its round when that page is written later).
+A gap sits at its main section; its `home` in gaps.json says what else it adds and where.
 
 ## Page template
 
@@ -65,7 +67,7 @@ Area: Chest · Lead: Fleischner Society 2017 · Front-page ids: fleischner · Re
 
 #### Lung cancer screening · `/guidelines/lung-rads/`
 
-Area: Chest · Lead: BC Lung Screening Protocol v2.0 (Lung-RADS v2026 differs) · Front-page ids: lung-rads · Replaces 1 old page
+Area: Chest · Lead: BC Lung Screening Protocol v2.0 (Lung-RADS v2026 differs) · Front-page ids: lung-rads · Replaces 1 old page · Linked from fleischner
 
 | Section | Written from |
 |---|---|
@@ -110,7 +112,7 @@ Area: Abdomen · Lead: ACR 2017 white paper (CUA 2023 differs) · Front-page ids
 
 #### Cystic renal masses · `/guidelines/bosniak/`
 
-Area: GU & pelvis · Lead: Bosniak classification v2019 (CAR 2019 differs) · Front-page ids: bosniak · Replaces 1 old page
+Area: GU & pelvis · Lead: Bosniak classification v2019 (CAR 2019 differs) · Front-page ids: bosniak · Replaces 1 old page · Linked from renal-mass
 
 | Section | Written from |
 |---|---|
@@ -157,7 +159,7 @@ Area: Head & neck · Neuro · Lead: ACR TI-RADS 2017 (adults) · Front-page ids:
 
 | Section | Written from |
 |---|---|
-| Applies to | **M** B2-ti-rads-24, **M** B2-ti-rads-25, B2-ti-rads-26, B2-ti-rads-27, B2-ti-rads-29; → /guidelines/thyroid-nodules-children/#management |
+| Applies to | **M** B2-ti-rads-24, **M** B2-ti-rads-25, B2-ti-rads-26, B2-ti-rads-27, B2-ti-rads-29; → /guidelines/thyroid-nodules-children/#management (round 3) |
 | Calculator | **M** B2-ti-rads-04, **M** B2-ti-rads-05, **M** B2-ti-rads-06, **M** B2-ti-rads-07, B2-ti-rads-02, B2-ti-rads-03 |
 | Categories | **M** B2-ti-rads-12, **M** B2-ti-rads-16, **M** B2-ti-rads-18, **M** B2-ti-rads-20, B2-ti-rads-11, B2-ti-rads-17, B2-ti-rads-19 |
 | Management | **M** B2-ti-rads-09, **M** B2-ti-rads-15, **M** B2-ti-rads-23, **M** B2-ti-rads-28, B2-ti-rads-08, B2-ti-rads-13, B2-ti-rads-14, B2-ti-rads-34; incidental-thyroid-nodules-on-ct-mri-and-pet-ct (soon) |
@@ -247,14 +249,14 @@ Area: Contrast · Lead: ACR Manual on Contrast Media 2026 (treatment) · Front-p
 
 | Section | Written from |
 |---|---|
-| Applies to | B2-contrast-safety-01 |
+| Applies to | B2-contrast-safety-01; → /guidelines/prior-contrast-reaction/#management; → /guidelines/contrast-aki/#management; → /guidelines/gadolinium/#management; → /guidelines/contrast-extravasation/#management; → /guidelines/contrast-pregnancy/#management; → /guidelines/contrast-thyroid/#management; The old Contrast safety page's id and address land here, so this section points to the other six contrast pages. |
 | Categories | **M** B2-contrast-safety-02, B2-contrast-safety-04, B2-contrast-safety-05 |
 | Management | **M** B2-contrast-safety-03, **M** B2-contrast-safety-06, **M** B2-contrast-safety-07, **M** B2-contrast-safety-09, B2-contrast-safety-08, B2-contrast-safety-10, B2-contrast-safety-35, B2-contrast-safety-38, B2-contrast-safety-39; delayed-and-severe-reactions-premedication-aller (soon), other-acute-reactions-in-acr-table-3-and-childre (now), fasting-before-intravascular-contrast (soon) |
 | Sources | the page's sources, with its sign-off date |
 
 #### Prior contrast reaction · `/guidelines/prior-contrast-reaction/`
 
-Area: Contrast · Lead: CAR/CSACI 2025 hypersensitivity guidance · Front-page ids: prior-contrast-reaction · New address
+Area: Contrast · Lead: CAR/CSACI 2025 hypersensitivity guidance · Front-page ids: prior-contrast-reaction · New address · Linked from contrast-safety
 
 | Section | Written from |
 |---|---|
@@ -266,7 +268,7 @@ Area: Contrast · Lead: CAR/CSACI 2025 hypersensitivity guidance · Front-page i
 
 #### Contrast-associated AKI and metformin · `/guidelines/contrast-aki/`
 
-Area: Contrast · Lead: CAR 2022 contrast-associated AKI guidance · Front-page ids: contrast-aki · New address
+Area: Contrast · Lead: CAR 2022 contrast-associated AKI guidance · Front-page ids: contrast-aki · New address · Linked from contrast-safety
 
 | Section | Written from |
 |---|---|
@@ -275,7 +277,7 @@ Area: Contrast · Lead: CAR 2022 contrast-associated AKI guidance · Front-page 
 
 #### Gadolinium in kidney disease · `/guidelines/gadolinium/`
 
-Area: Contrast · Lead: CAR 2018/2019 gadolinium guidance · Front-page ids: gadolinium · New address
+Area: Contrast · Lead: CAR 2018/2019 gadolinium guidance · Front-page ids: gadolinium · New address · Linked from contrast-safety
 
 | Section | Written from |
 |---|---|
@@ -286,7 +288,7 @@ Area: Contrast · Lead: CAR 2018/2019 gadolinium guidance · Front-page ids: gad
 
 #### Contrast extravasation · `/guidelines/contrast-extravasation/`
 
-Area: Contrast · Lead: ACR Manual on Contrast Media 2026 · Front-page ids: contrast-extravasation · New address
+Area: Contrast · Lead: ACR Manual on Contrast Media 2026 · Front-page ids: contrast-extravasation · New address · Linked from contrast-safety
 
 | Section | Written from |
 |---|---|
@@ -295,7 +297,7 @@ Area: Contrast · Lead: ACR Manual on Contrast Media 2026 · Front-page ids: con
 
 #### Contrast in pregnancy and breast-feeding · `/guidelines/contrast-pregnancy/`
 
-Area: Contrast · Lead: ACR Manual on Contrast Media 2026 · Front-page ids: contrast-pregnancy · New address
+Area: Contrast · Lead: ACR Manual on Contrast Media 2026 · Front-page ids: contrast-pregnancy · New address · Linked from contrast-safety
 
 | Section | Written from |
 |---|---|
@@ -304,7 +306,7 @@ Area: Contrast · Lead: ACR Manual on Contrast Media 2026 · Front-page ids: con
 
 #### Iodinated contrast and the thyroid · `/guidelines/contrast-thyroid/`
 
-Area: Contrast · Lead: ACR Manual on Contrast Media 2026 · Front-page ids: contrast-thyroid · New address
+Area: Contrast · Lead: ACR Manual on Contrast Media 2026 · Front-page ids: contrast-thyroid · New address · Linked from contrast-safety
 
 | Section | Written from |
 |---|---|
@@ -319,8 +321,8 @@ Area: Cardiac · Lead: CAR/CSTR 2024 part 1, with CAD-RADS 2.0 · Front-page ids
 
 | Section | Written from |
 |---|---|
-| Categories | **M** B3-cardiac-ct-ccta-02, **M** B3-cardiac-ct-ccta-03, **M** B3-cardiac-ct-ccta-07, **M** B3-cardiac-ct-ccta-09, **M** B3-cardiac-ct-ccta-11, B3-cardiac-ct-ccta-04; cad-rads-2-0-for-acute-chest-pain-table (now), ct-ffr-and-ct-perfusion-the-i-modifier (soon), stents-and-bypass-grafts-on-ccta (soon) |
-| Management | **M** B3-cardiac-ct-ccta-05, **M** B3-cardiac-ct-ccta-06, B3-cardiac-ct-ccta-08 |
+| Categories | **M** B3-cardiac-ct-ccta-02, **M** B3-cardiac-ct-ccta-03, **M** B3-cardiac-ct-ccta-07, **M** B3-cardiac-ct-ccta-09, **M** B3-cardiac-ct-ccta-11, B3-cardiac-ct-ccta-04; ct-ffr-and-ct-perfusion-the-i-modifier (soon), stents-and-bypass-grafts-on-ccta (soon) |
+| Management | **M** B3-cardiac-ct-ccta-05, **M** B3-cardiac-ct-ccta-06, B3-cardiac-ct-ccta-08; cad-rads-2-0-for-acute-chest-pain-table (now) |
 | Measurement | coronary-calcium-score-and-cac-drs (soon) |
 | Reporting | B3-cardiac-ct-ccta-10, B3-cardiac-ct-ccta-23 |
 | Technique | B3-cardiac-ct-ccta-12, B3-cardiac-ct-ccta-13, B3-cardiac-ct-ccta-14, B3-cardiac-ct-ccta-15, B3-cardiac-ct-ccta-17, B3-cardiac-ct-ccta-20, B3-cardiac-ct-ccta-21, B3-cardiac-ct-ccta-22, B3-cardiac-site-01; ccta-patient-preparation-and-acquisition (now) |
@@ -337,7 +339,7 @@ Area: Cardiac · Lead: SCCT 2019, with CAR/CSTR 2024 part 2 where it gives a num
 | Management | **M** B3-tavr-ct-13; → /cardiac/ct-after-transcatheter-valves/#categories |
 | Measurement | **M** B3-tavr-ct-03, **M** B3-tavr-ct-05, **M** B3-tavr-ct-08, **M** B3-tavr-ct-17, **M** B3-tavr-ct-20, B3-tavr-ct-02, B3-tavr-ct-04, B3-tavr-ct-06, B3-tavr-ct-07, B3-tavr-ct-09, B3-tavr-ct-10, B3-tavr-ct-11, B3-tavr-ct-12, B3-tavr-ct-14, B3-tavr-ct-15, B3-tavr-ct-16, B3-tavr-ct-18, B3-tavr-ct-19, B3-tavr-ct-23; landing-zone-and-sub-annular-calcium (now) |
 | Reporting | B3-cardiac-ct-ccta-24, B3-tavr-ct-21; structured-pre-tavr-report (soon) |
-| Technique | B3-cardiac-ct-ccta-16, B3-tavr-ct-22; tavr-ct-acquisition (now) |
+| Technique | tavr-ct-acquisition (now) |
 | Background | B3-tavr-ct-01 |
 | Sources | the page's sources, with its sign-off date |
 
@@ -365,7 +367,7 @@ Area: Cardiac · Lead: Hausleiter 2025 expert consensus · Front-page ids: ttvr-
 | Management | → /cardiac/ct-after-transcatheter-valves/#categories |
 | Measurement | **M** B3-ttvr-ct-04, B3-ttvr-ct-05, B3-ttvr-ct-06, B3-ttvr-ct-07, B3-ttvr-ct-08, B3-ttvr-ct-09, B3-ttvr-ct-10, B3-ttvr-ct-11 |
 | Reporting | B3-ttvr-ct-12 |
-| Technique | B3-ttvr-ct-02, B3-ttvr-ct-03 |
+| Technique | B3-cardiac-ct-ccta-16, B3-ttvr-ct-02, B3-ttvr-ct-03 |
 | Background | B3-ttvr-ct-01, B3-ttvr-ct-13, B3-ttvr-ct-14, B3-ttvr-ct-15 |
 | Sources | the page's sources, with its sign-off date |
 
@@ -376,7 +378,7 @@ Area: Cardiac · Lead: Korsholm 2020 (SCAI/HRS 2023 differs) · Front-page ids: 
 | Section | Written from |
 |---|---|
 | Applies to | B3-laao-ct-01 |
-| Management | **M** B3-laao-ct-11, **M** B3-laao-ct-13, B3-laao-ct-10, B3-laao-ct-12; → /cardiac/laao-follow-up-ct/#categories |
+| Management | **M** B3-laao-ct-11, **M** B3-laao-ct-13, B3-laao-ct-10, B3-laao-ct-12; → /cardiac/laao-follow-up-ct/#categories (round 2) |
 | Measurement | **M** B3-laao-ct-06, **M** B3-laao-ct-07, B3-laao-ct-04, B3-laao-ct-05 |
 | Reporting | **M** B3-laao-ct-09 |
 | Technique | B3-laao-ct-08; laao-ct-acquisition-and-the-sizing-phase (now) |
@@ -392,16 +394,25 @@ Area: Cardiac · Lead: ACC/AHA 2020 stages; ASE/EACVI echo grading (ESC/EACTS 20
 | Calculator | **M** B3-bernoulli-03, B3-bernoulli-02, B3-bernoulli-15; rvsp-from-the-tricuspid-regurgitant-jet (later) |
 | Categories | **M** B3-valve-grading-02, **M** B3-valve-grading-04, **M** B3-valve-grading-09, **M** B3-valve-grading-10, **M** B3-valve-grading-29, **M** B3-valve-grading-32, **M** B3-valve-grading-34, **M** B3-valve-grading-40, **M** B3-valve-grading-48, **M** B3-bernoulli-05, **M** B3-bernoulli-06, **M** B3-bernoulli-08, **M** B3-bernoulli-09, **M** B3-bernoulli-10, **M** B3-bernoulli-14, **M** B4-flow-4d-09, B3-valve-grading-03, B3-valve-grading-05, B3-valve-grading-08, B3-valve-grading-31, B3-valve-grading-38, B3-valve-grading-39, B3-valve-grading-47, B3-valve-grading-50, B3-bernoulli-04, B3-bernoulli-07, B3-bernoulli-11, B3-bernoulli-12, B3-bernoulli-13, B4-flow-4d-10, B4-flow-4d-11; tricuspid-stenosis-grading (later) |
 | Management | **M** B3-valve-grading-27, **M** B3-valve-grading-30, **M** B3-valve-grading-33, B3-valve-grading-24, B3-valve-grading-25, B3-valve-grading-44 |
-| Measurement | **M** B3-valve-grading-35, B3-valve-grading-07, B3-valve-grading-26, B3-valve-grading-45, B3-valve-grading-46; → /guidelines/thoracic-aortic-aneurysm/#management |
+| Measurement | **M** B3-valve-grading-35, B3-valve-grading-07, B3-valve-grading-26, B3-valve-grading-45, B3-valve-grading-46; → /guidelines/thoracic-aortic-aneurysm/#management (round 2); The aortic root thresholds (B3-valve-grading-26, -27) move to Thoracic aorta when it is written in round 2. |
 | Technique | **M** B3-valve-grading-06, B3-valve-grading-49 |
 | Background | B3-valve-grading-01, B3-valve-grading-11, B3-valve-grading-12, B3-valve-grading-13, B3-valve-grading-14, B3-valve-grading-15, B3-valve-grading-16, B3-valve-grading-17, B3-valve-grading-18, B3-valve-grading-19, B3-valve-grading-20, B3-valve-grading-21, B3-valve-grading-22, B3-valve-grading-23, B3-valve-grading-28, B3-valve-grading-36, B3-valve-grading-37, B3-valve-grading-41, B3-valve-grading-42, B3-valve-grading-43, B3-bernoulli-01 |
+| Sources | the page's sources, with its sign-off date |
+
+#### CT after transcatheter valve replacement · `/cardiac/ct-after-transcatheter-valves/`
+
+Area: Cardiac · Lead: SCCT 2019/2025 (TAVR), ESCR/NASCI 2026 (TMVR), Hausleiter 2025 (TTVR) · Front-page ids: ct-after-transcatheter-valves · New address · Linked from tavr-ct, tmvr-ct, ttvr-ct
+
+| Section | Written from |
+|---|---|
+| Categories | B3-tavr-ct-22; follow-up-after-tmvr (later), post-ttvr-ct-device-position-leaflet-thi (later) |
 | Sources | the page's sources, with its sign-off date |
 
 ### 1f · Cardiac MRI
 
 #### Cardiac MRI technique and normal values · `/cardiac/cardiac-mri-sequences/`
 
-Area: Cardiac · Lead: SCMR (Kawel-Boehm 2025 reference values) · Front-page ids: cardiac-mri-sequences · Replaces 2 old pages · Shared, linked from ecv
+Area: Cardiac · Lead: SCMR (Kawel-Boehm 2025 reference values) · Front-page ids: cardiac-mri-sequences · Replaces 2 old pages · Linked from ecv, tof, dorv
 
 | Section | Written from |
 |---|---|
@@ -439,7 +450,7 @@ Area: Cardiac · Lead: SCMR 2020 protocols and 2022 reporting guideline · Front
 
 #### Flow quantification (phase contrast and 4D flow) · `/cardiac/flow-4d/`
 
-Area: Cardiac · Lead: 4D flow CMR consensus 2023; SCMR 2024 congenital reporting · Front-page ids: flow-4d · Replaces 1 old page · Shared, linked from fontan
+Area: Cardiac · Lead: 4D flow CMR consensus 2023; SCMR 2024 congenital reporting · Front-page ids: flow-4d · Replaces 1 old page · Linked from shunt-closure, fontan
 
 | Section | Written from |
 |---|---|
@@ -469,7 +480,7 @@ Area: Cardiac · Lead: SCMR/EACVI 2017 mapping consensus (bands: local practice)
 
 #### Cardiomyopathy CMR protocol · `/cardiac/cmr-cardiomyopathy/`
 
-Area: Cardiac · Lead: SCMR 2020 protocols · Front-page ids: cmr-cardiomyopathy · Replaces 1 old page · Shared, linked from myocarditis, hypertrophic-cardiomyopathy, cardiac-amyloidosis, cardiac-iron-overload, arvc, cardiac-sarcoidosis
+Area: Cardiac · Lead: SCMR 2020 protocols · Front-page ids: cmr-cardiomyopathy · Replaces 1 old page · Linked from myocarditis, hypertrophic-cardiomyopathy, cardiac-amyloidosis, cardiac-iron-overload, arvc, cardiac-sarcoidosis
 
 | Section | Written from |
 |---|---|
@@ -484,7 +495,7 @@ Area: Cardiac · Lead: Lake Louise 2018 CMR criteria · Front-page ids: myocardi
 
 | Section | Written from |
 |---|---|
-| Categories | myocarditis-by-cmr (now) |
+| Categories | myocarditis-by-cmr (now); → /cardiac/cmr-cardiomyopathy/#categories |
 | Technique | → /cardiac/cmr-cardiomyopathy/#technique |
 | Sources | the page's sources, with its sign-off date |
 
@@ -494,7 +505,7 @@ Area: Cardiac · Lead: AHA/ACC 2024 HCM guideline · Front-page ids: hypertrophi
 
 | Section | Written from |
 |---|---|
-| Categories | hypertrophic-cardiomyopathy-by-cmr (now) |
+| Categories | hypertrophic-cardiomyopathy-by-cmr (now); → /cardiac/cmr-cardiomyopathy/#categories |
 | Technique | → /cardiac/cmr-cardiomyopathy/#technique |
 | Sources | the page's sources, with its sign-off date |
 
@@ -504,7 +515,7 @@ Area: Cardiac · Lead: 2021 multisociety amyloidosis imaging consensus · Front-
 
 | Section | Written from |
 |---|---|
-| Categories | B4-cmr-cardiomyopathy-25; cardiac-amyloidosis (now) |
+| Categories | B4-cmr-cardiomyopathy-25; cardiac-amyloidosis (now); → /cardiac/cmr-cardiomyopathy/#categories |
 | Technique | → /cardiac/cmr-cardiomyopathy/#technique |
 | Sources | the page's sources, with its sign-off date |
 
@@ -520,35 +531,25 @@ Area: Cardiac · Lead: SCMR (T2* at 1.5 T) · Front-page ids: cardiac-iron-overl
 
 ### 1h · Congenital: overview, CMR and shunt closure
 
-#### Adult congenital heart disease: overview · `/cardiac/chd-overview/`
-
-Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline (CCS 2022 and ESC 2020 differ) · Front-page ids: chd-overview · Replaces 1 old page
-
-| Section | Written from |
-|---|---|
-| Technique | which-test-in-adult-congenital-heart-disease-echo-cmr-ct (soon), which-test-after-echo (soon) |
-| Background | B5-cardiac-site-01 |
-| Sources | the page's sources, with its sign-off date |
-
 #### Congenital heart disease CMR · `/cardiac/cmr-congenital-4d-flow/`
 
-Area: Congenital heart · Lead: SCMR (Fratz 2013 protocols, Grosse-Wortmann 2024 reporting) · Front-page ids: cmr-congenital-4d-flow · Replaces 1 old page · Shared, linked from asd, vsd, avsd, tof, tga, cctga, dorv, fontan, coarctation, ebstein, anomalous-pulmonary-veins
+Area: Congenital heart · Lead: SCMR (Fratz 2013 protocols, Grosse-Wortmann 2024 reporting) · Front-page ids: cmr-congenital-4d-flow · Replaces 1 old page · Linked from asd, vsd, avsd, tof, tga, cctga, dorv, fontan, coarctation, ebstein, anomalous-pulmonary-veins
 
 | Section | Written from |
 |---|---|
 | Applies to | B4-cmr-congenital-4d-flow-02 |
-| Reporting | B4-cmr-congenital-4d-flow-12, B4-cmr-congenital-4d-flow-14, B5-chd-overview-02, B5-chd-overview-03; reporting-templates-for-pda-anomalous-pulmonary-veins-papvc (soon) |
+| Reporting | B4-cmr-congenital-4d-flow-12, B4-cmr-congenital-4d-flow-14, B5-chd-overview-02, B5-chd-overview-03; reporting-templates-for-pda-anomalous-pulmonary-veins-papvc (soon); → /cardiac/anomalous-pulmonary-veins/#categories (round 2) |
 | Technique | B4-cmr-congenital-4d-flow-03, B4-cmr-congenital-4d-flow-04, B4-cmr-congenital-4d-flow-05, B5-chd-overview-19, B5-chd-overview-20, B5-chd-overview-21, B5-chd-overview-22 |
 | Background | B4-cmr-congenital-4d-flow-01, B5-chd-overview-01 |
 | Sources | the page's sources, with its sign-off date |
 
 #### Shunt closure and pulmonary hypertension · `/cardiac/shunt-closure/`
 
-Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: shunt-closure · New address · Shared, linked from asd, vsd, avsd
+Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: shunt-closure · New address · Linked from asd, vsd, avsd
 
 | Section | Written from |
 |---|---|
-| Management | pah-assessment-and-pvr-tiers-before-asd-closure (now), pah-assessment-and-specialist-care (now), pvr-tiers-and-eisenmenger (now) |
+| Management | **M** B5-vsd-16, B5-vsd-08, B5-vsd-17; pah-assessment-and-pvr-tiers-before-asd-closure (now), pah-assessment-and-specialist-care (now), pvr-tiers-and-eisenmenger (now); → /cardiac/flow-4d/#categories |
 | Sources | the page's sources, with its sign-off date |
 
 #### Atrial septal defect · `/cardiac/asd/`
@@ -557,11 +558,11 @@ Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: a
 
 | Section | Written from |
 |---|---|
-| Categories | B5-asd-02, B5-asd-03 |
-| Management | **M** B5-asd-05, **M** B5-asd-06, **M** B5-asd-15, B5-asd-04, B5-asd-14; → /cardiac/shunt-closure/#management |
+| Categories | B5-asd-02, B5-asd-03; → /cardiac/anomalous-pulmonary-veins/#categories (round 2) |
+| Management | **M** B5-asd-05, **M** B5-asd-06, **M** B5-asd-15, B5-asd-04, B5-asd-14; → /cardiac/shunt-closure/#management; Keeps ASD's own closure trigger (Qp:Qs ≥ 1.5 with RV dilation); the PVR tiers and the Eisenmenger rule are written once on Shunt closure. |
 | Measurement | B5-asd-07, B5-asd-11, B5-asd-13 |
 | Reporting | **M** B5-chd-overview-09, B5-asd-10 |
-| Technique | B5-asd-08, B5-asd-09, B5-asd-12; → /cardiac/cmr-congenital-4d-flow/#technique |
+| Technique | B5-asd-08, B5-asd-09, B5-asd-12; → /cardiac/cmr-congenital-4d-flow/#technique; → /cardiac/chd-overview/#technique (round 2) |
 | Background | B5-asd-01 |
 | Sources | the page's sources, with its sign-off date |
 
@@ -572,10 +573,10 @@ Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: v
 | Section | Written from |
 |---|---|
 | Categories | B5-vsd-02, B5-vsd-03, B5-vsd-04 |
-| Management | **M** B5-chd-overview-12, **M** B5-vsd-06, **M** B5-vsd-07, **M** B5-vsd-14, **M** B5-vsd-15, **M** B5-vsd-16, B5-vsd-05, B5-vsd-08, B5-vsd-17; → /cardiac/shunt-closure/#management |
+| Management | **M** B5-chd-overview-12, **M** B5-vsd-06, **M** B5-vsd-07, **M** B5-vsd-14, **M** B5-vsd-15, B5-vsd-05; → /cardiac/shunt-closure/#management; Keeps VSD's own closure trigger (Qp:Qs ≥ 1.5 with LV dilation); the PVR tiers and the Eisenmenger rule are written once on Shunt closure. |
 | Measurement | B5-vsd-13 |
 | Reporting | **M** B5-chd-overview-11, B5-vsd-09 |
-| Technique | B5-vsd-11, B5-vsd-12; → /cardiac/cmr-congenital-4d-flow/#technique |
+| Technique | B5-vsd-11, B5-vsd-12; → /cardiac/cmr-congenital-4d-flow/#technique; → /cardiac/chd-overview/#technique (round 2) |
 | Background | B5-vsd-01, B5-vsd-10 |
 | Sources | the page's sources, with its sign-off date |
 
@@ -586,10 +587,10 @@ Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: a
 | Section | Written from |
 |---|---|
 | Categories | B5-avsd-05, B5-avsd-06, B5-avsd-07 |
-| Management | **M** B5-avsd-22, B5-avsd-23, B5-avsd-28; lvot-obstruction-thresholds (soon); → /cardiac/shunt-closure/#management |
+| Management | **M** B5-avsd-22, B5-avsd-23, B5-avsd-28; lvot-obstruction-thresholds (soon); → /cardiac/shunt-closure/#management; Keeps AVSD's own closure trigger (Qp:Qs ≥ 1.5 or chamber dilation); the PVR tiers and the Eisenmenger rule are written once on Shunt closure. |
 | Measurement | B5-avsd-14, B5-avsd-15, B5-avsd-16, B5-avsd-17 |
 | Reporting | **M** B5-chd-overview-18, B5-avsd-12, B5-avsd-18 |
-| Technique | B5-avsd-11, B5-avsd-13, B5-avsd-19; → /cardiac/cmr-congenital-4d-flow/#technique |
+| Technique | B5-avsd-11, B5-avsd-13, B5-avsd-19; → /cardiac/cmr-congenital-4d-flow/#technique; → /cardiac/chd-overview/#technique (round 2) |
 | Background | B5-avsd-01, B5-avsd-02, B5-avsd-03, B5-avsd-04, B5-avsd-08, B5-avsd-09, B5-avsd-10, B5-avsd-20, B5-avsd-21, B5-avsd-24, B5-avsd-25, B5-avsd-26, B5-avsd-27 |
 | Sources | the page's sources, with its sign-off date |
 
@@ -597,28 +598,28 @@ Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: a
 
 #### Tetralogy of Fallot · `/cardiac/tof/`
 
-Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: tof · Replaces 1 old page
+Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: tof · Replaces 1 old page · Linked from dorv
 
 | Section | Written from |
 |---|---|
 | Categories | B5-tof-07 |
-| Management | **M** B5-tof-05, **M** B5-tof-06, **M** B5-tof-14, B5-tof-09, B5-tof-15; cmr-surveillance-intervals-after-tof-repair (now), scd-risk-factors-and-scores (soon) |
+| Management | **M** B5-tof-05, **M** B5-tof-06, **M** B5-tof-14, B5-tof-09, B5-tof-15; cmr-surveillance-intervals-after-tof-repair (now), scd-risk-factors-and-scores (soon); → /cardiac/tpvr-ct/#measurement (round 3); → /cardiac/cardiac-mri-sequences/#measurement |
 | Measurement | B5-tof-04, B5-tof-08, B5-tof-13 |
 | Reporting | **M** B5-chd-overview-04, B5-chd-overview-05; lge-residual-vsd-collaterals-and-the-lvot-on-cmr (now) |
-| Technique | **M** B5-tof-11, B5-tof-10, B5-tof-12; → /cardiac/cmr-congenital-4d-flow/#technique |
+| Technique | **M** B5-tof-11, B5-tof-10, B5-tof-12; → /cardiac/cmr-congenital-4d-flow/#technique; → /cardiac/chd-overview/#technique (round 2) |
 | Background | B5-tof-01, B5-tof-02, B5-tof-03, B5-tof-16, B5-tof-17 |
 | Sources | the page's sources, with its sign-off date |
 
 #### Transposition of the great arteries · `/cardiac/tga/`
 
-Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: tga · Replaces 1 old page
+Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: tga · Replaces 1 old page · Linked from dorv
 
 | Section | Written from |
 |---|---|
 | Categories | B5-tga-09; rastelli-repair (soon) |
 | Management | B5-tga-03; cmr-intervals-after-atrial-and-arterial-switch (now), imaging-before-pacemaker-or-icd-after-atrial-switch (soon), branch-pa-stenosis-and-differential-flow-after-arterial-swit (soon) |
 | Reporting | **M** B5-chd-overview-06 |
-| Technique | **M** B5-tga-05, B5-tga-06, B5-tga-13; → /cardiac/cmr-congenital-4d-flow/#technique |
+| Technique | **M** B5-tga-05, B5-tga-06, B5-tga-13; → /cardiac/cmr-congenital-4d-flow/#technique; → /cardiac/chd-overview/#technique (round 2) |
 | Background | **M** B5-tga-10, B5-tga-01, B5-tga-02, B5-tga-04, B5-tga-07, B5-tga-08, B5-tga-11, B5-tga-12, B5-tga-14 |
 | Sources | the page's sources, with its sign-off date |
 
@@ -630,7 +631,7 @@ Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: c
 |---|---|
 | Management | **M** B5-cctga-29, **M** B5-cctga-30, **M** B5-cctga-31; cctga-follow-up-and-cmr-intervals (now) |
 | Reporting | **M** B5-chd-overview-07 |
-| Technique | **M** B5-cctga-21, B5-cctga-18, B5-cctga-19, B5-cctga-20, B5-cctga-22, B5-cctga-23; → /cardiac/cmr-congenital-4d-flow/#technique |
+| Technique | **M** B5-cctga-21, B5-cctga-18, B5-cctga-19, B5-cctga-20, B5-cctga-22, B5-cctga-23; → /cardiac/cmr-congenital-4d-flow/#technique; → /cardiac/chd-overview/#technique (round 2) |
 | Background | B5-cctga-01, B5-cctga-02, B5-cctga-03, B5-cctga-04, B5-cctga-05, B5-cctga-06, B5-cctga-07, B5-cctga-08, B5-cctga-09, B5-cctga-10, B5-cctga-11, B5-cctga-12, B5-cctga-13, B5-cctga-14, B5-cctga-15, B5-cctga-16, B5-cctga-17, B5-cctga-24, B5-cctga-25, B5-cctga-26, B5-cctga-27, B5-cctga-28, B5-cctga-32, B5-cctga-33 |
 | Sources | the page's sources, with its sign-off date |
 
@@ -640,17 +641,17 @@ Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: d
 
 | Section | Written from |
 |---|---|
-| Categories | B5-dorv-03, B5-dorv-11; complex-dorv-anatomy (later) |
-| Management | **M** B5-dorv-08, **M** B5-dorv-09, **M** B5-dorv-15, **M** B5-dorv-23, **M** B5-dorv-26, **M** B5-dorv-29, **M** B5-dorv-30, **M** B5-dorv-31, **M** B5-dorv-32, **M** B5-dorv-33, **M** B5-dorv-34, B5-dorv-13, B5-dorv-22, B5-dorv-24, B5-dorv-25, B5-dorv-35 |
+| Categories | B5-dorv-03, B5-dorv-11; complex-dorv-anatomy (later); → /cardiac/tga/#categories |
+| Management | **M** B5-dorv-08, **M** B5-dorv-09, **M** B5-dorv-15, **M** B5-dorv-23, **M** B5-dorv-26, **M** B5-dorv-29, **M** B5-dorv-30, **M** B5-dorv-31, **M** B5-dorv-32, **M** B5-dorv-33, **M** B5-dorv-34, B5-dorv-13, B5-dorv-22, B5-dorv-24, B5-dorv-25, B5-dorv-35; → /cardiac/tof/#management; → /cardiac/tga/#management; → /cardiac/fontan/#management; → /cardiac/cardiac-mri-sequences/#measurement; States which repair-type criteria apply and links to them instead of restating them (B5-dorv-15, -30, -33, -34). |
 | Measurement | B5-dorv-07 |
 | Reporting | B5-chd-overview-08 |
-| Technique | **M** B5-dorv-10, B5-dorv-06, B5-dorv-14, B5-dorv-16, B5-dorv-17, B5-dorv-19, B5-dorv-20, B5-dorv-21; → /cardiac/cmr-congenital-4d-flow/#technique |
-| Background | B5-dorv-01, B5-dorv-02, B5-dorv-04, B5-dorv-05, B5-dorv-12, B5-dorv-18, B5-dorv-27, B5-dorv-28, B5-dorv-36 |
+| Technique | **M** B5-dorv-10, B5-dorv-06, B5-dorv-14, B5-dorv-16, B5-dorv-17, B5-dorv-19, B5-dorv-20, B5-dorv-21; → /cardiac/cmr-congenital-4d-flow/#technique; → /cardiac/chd-overview/#technique (round 2) |
+| Background | B5-dorv-01, B5-dorv-02, B5-dorv-04, B5-dorv-05, B5-dorv-12, B5-dorv-18, B5-dorv-27, B5-dorv-28, B5-dorv-36, B5-cardiac-site-01 |
 | Sources | the page's sources, with its sign-off date |
 
 #### Fontan circulation · `/cardiac/fontan/`
 
-Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: fontan · Replaces 1 old page
+Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: fontan · Replaces 1 old page · Linked from dorv, liver-lesions
 
 | Section | Written from |
 |---|---|
@@ -658,7 +659,7 @@ Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: f
 | Management | **M** B5-fontan-19, **M** B5-fontan-20; fontan-liver-surveillance-fald-hepatocellular-carcinoma (soon), fontan-pathway-stenosis-and-collateral-closure-criteria (soon) |
 | Measurement | **M** B4-cmr-congenital-4d-flow-18, **M** B4-cmr-congenital-4d-flow-19, **M** B5-chd-overview-14, **M** B5-fontan-05, **M** B5-fontan-06, **M** B5-fontan-07, **M** B5-fontan-09, B5-fontan-04, B5-fontan-11, B5-fontan-12, B5-fontan-13, B5-fontan-16 |
 | Reporting | **M** B5-chd-overview-13 |
-| Technique | B5-fontan-10; fontan-ct-angiography-technique-pathway-thrombus (now); → /cardiac/cmr-congenital-4d-flow/#technique |
+| Technique | B5-fontan-10; fontan-ct-angiography-technique-pathway-thrombus (now); → /cardiac/cmr-congenital-4d-flow/#technique; → /cardiac/chd-overview/#technique (round 2) |
 | Background | B5-fontan-01, B5-fontan-02, B5-fontan-03, B5-fontan-08, B5-fontan-14, B5-fontan-15, B5-fontan-17, B5-fontan-18 |
 | Sources | the page's sources, with its sign-off date |
 
@@ -672,7 +673,7 @@ Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: c
 | Management | B5-coarctation-15, B5-coarctation-16, B5-coarctation-17; coarctation-intervention-criteria (now), intracranial-aneurysm-screening-in-coarctation (soon) |
 | Measurement | **M** B5-coarctation-05, B5-coarctation-09, B5-coarctation-10 |
 | Reporting | **M** B5-chd-overview-15 |
-| Technique | B5-coarctation-06; → /cardiac/cmr-congenital-4d-flow/#technique |
+| Technique | B5-coarctation-06; → /cardiac/cmr-congenital-4d-flow/#technique; → /cardiac/chd-overview/#technique (round 2) |
 | Background | B5-chd-overview-16, B5-coarctation-01, B5-coarctation-02, B5-coarctation-03, B5-coarctation-04, B5-coarctation-07, B5-coarctation-11, B5-coarctation-12, B5-coarctation-13, B5-coarctation-14; pseudocoarctation (later) |
 | Sources | the page's sources, with its sign-off date |
 
@@ -685,14 +686,64 @@ Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: e
 | Management | **M** B5-ebstein-16, **M** B5-ebstein-18, **M** B5-ebstein-19, **M** B5-ebstein-20, B5-ebstein-13, B5-ebstein-21, B5-ebstein-22, B5-ebstein-23 |
 | Measurement | B5-ebstein-03, B5-ebstein-10, B5-ebstein-11; ebstein-cmr-severity-measures (soon) |
 | Reporting | **M** B5-chd-overview-17, B5-ebstein-12 |
-| Technique | → /cardiac/cmr-congenital-4d-flow/#technique |
+| Technique | → /cardiac/cmr-congenital-4d-flow/#technique; → /cardiac/chd-overview/#technique (round 2) |
 | Other guidelines differ | **M** B5-ebstein-17 |
 | Background | B5-ebstein-01, B5-ebstein-02, B5-ebstein-04, B5-ebstein-05, B5-ebstein-06, B5-ebstein-07, B5-ebstein-08, B5-ebstein-09, B5-ebstein-14, B5-ebstein-15 |
 | Sources | the page's sources, with its sign-off date |
 
 ## Round 2
 
-Also in this round, on pages written earlier: fleischner (ct-technique-for-nodules-thin-sections-reformats); lung-rads (pancan-brock-mcwilliams-nodule-malignancy-risk-c); bosniak (ultrasound-for-cystic-renal-masses-car-2019-flow, reporting-phrases-for-each-bosniak-class-bosniak); pi-rads (prostate-mri-in-active-surveillance, prostate-mri-image-quality-pi-qual); ti-rads (incidental-thyroid-nodules-on-ct-mri-and-pet-ct); contrast-safety (delayed-and-severe-reactions-premedication-aller, fasting-before-intravascular-contrast); cardiac-ct-ccta (ct-ffr-and-ct-perfusion-the-i-modifier, stents-and-bypass-grafts-on-ccta, coronary-calcium-score-and-cac-drs); tavr-ct (structured-pre-tavr-report); cmr-masses (criteria-for-malignancy, histology-when-a-neoplasm-is-suspected); flow-4d (phase-contrast-and-4d-flow-quality-checks-internal-consisten); chd-overview (which-test-in-adult-congenital-heart-disease-echo-cmr-ct, which-test-after-echo); cmr-congenital-4d-flow (reporting-templates-for-pda-anomalous-pulmonary-veins-papvc); avsd (lvot-obstruction-thresholds); tof (scd-risk-factors-and-scores); tga (rastelli-repair, imaging-before-pacemaker-or-icd-after-atrial-switch, branch-pa-stenosis-and-differential-flow-after-arterial-swit); fontan (fontan-liver-surveillance-fald-hepatocellular-carcinoma, fontan-pathway-stenosis-and-collateral-closure-criteria); coarctation (intracranial-aneurysm-screening-in-coarctation); ebstein (ebstein-cmr-severity-measures).
+Also in this round, on pages written earlier: fleischner (ct-technique-for-nodules-thin-sections-reformats); lung-rads (pancan-brock-mcwilliams-nodule-malignancy-risk-c); bosniak (ultrasound-for-cystic-renal-masses-car-2019-flow, reporting-phrases-for-each-bosniak-class-bosniak); pi-rads (prostate-mri-in-active-surveillance, prostate-mri-image-quality-pi-qual); ti-rads (incidental-thyroid-nodules-on-ct-mri-and-pet-ct); contrast-safety (delayed-and-severe-reactions-premedication-aller, fasting-before-intravascular-contrast); cardiac-ct-ccta (ct-ffr-and-ct-perfusion-the-i-modifier, stents-and-bypass-grafts-on-ccta, coronary-calcium-score-and-cac-drs); tavr-ct (structured-pre-tavr-report); cmr-masses (criteria-for-malignancy, histology-when-a-neoplasm-is-suspected); flow-4d (phase-contrast-and-4d-flow-quality-checks-internal-consisten); cmr-congenital-4d-flow (reporting-templates-for-pda-anomalous-pulmonary-veins-papvc); avsd (lvot-obstruction-thresholds); tof (scd-risk-factors-and-scores); tga (rastelli-repair, imaging-before-pacemaker-or-icd-after-atrial-switch, branch-pa-stenosis-and-differential-flow-after-arterial-swit); fontan (fontan-liver-surveillance-fald-hepatocellular-carcinoma, fontan-pathway-stenosis-and-collateral-closure-criteria); coarctation (intracranial-aneurysm-screening-in-coarctation); ebstein (ebstein-cmr-severity-measures).
+
+### 2c · Cardiac
+
+#### Adult congenital heart disease: overview · `/cardiac/chd-overview/`
+
+Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline (CCS 2022 and ESC 2020 differ) · Front-page ids: chd-overview · Replaces 1 old page · Linked from asd, vsd, avsd, tof, tga, cctga, dorv, fontan, coarctation, ebstein, anomalous-pulmonary-veins
+
+| Section | Written from |
+|---|---|
+| Technique | which-test-in-adult-congenital-heart-disease-echo-cmr-ct (soon), which-test-after-echo (soon) |
+| Sources | the page's sources, with its sign-off date |
+
+#### Arrhythmogenic cardiomyopathy (ARVC) · `/cardiac/arvc/`
+
+Area: Cardiac · Lead: HRS 2019 expert consensus (2024 European criteria differ) · Front-page ids: arvc · Replaces 1 old page
+
+| Section | Written from |
+|---|---|
+| Categories | arvc (soon); → /cardiac/cmr-cardiomyopathy/#categories |
+| Technique | → /cardiac/cmr-cardiomyopathy/#technique |
+| Sources | the page's sources, with its sign-off date |
+
+#### Cardiac sarcoidosis · `/cardiac/cardiac-sarcoidosis/`
+
+Area: Cardiac · Lead: AHA 2024 scientific statement · Front-page ids: cardiac-sarcoidosis · New address
+
+| Section | Written from |
+|---|---|
+| Categories | cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet (soon); → /cardiac/cmr-cardiomyopathy/#categories |
+| Technique | → /cardiac/cmr-cardiomyopathy/#technique |
+| Sources | the page's sources, with its sign-off date |
+
+#### CT after LAAO · `/cardiac/laao-follow-up-ct/`
+
+Area: Cardiac · Lead: Korsholm 2024 position statement · Front-page ids: laao-follow-up-ct · New address · Linked from laao-ct
+
+| Section | Written from |
+|---|---|
+| Categories | post-laao-ct-peri-device-leak-device-rel (soon) |
+| Sources | the page's sources, with its sign-off date |
+
+#### Anomalous pulmonary venous connections · `/cardiac/anomalous-pulmonary-veins/`
+
+Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: anomalous-pulmonary-veins · New address · Linked from cmr-congenital-4d-flow, asd
+
+| Section | Written from |
+|---|---|
+| Categories | anomalous-pulmonary-venous-connections (soon) |
+| Technique | → /cardiac/cmr-congenital-4d-flow/#technique; → /cardiac/chd-overview/#technique |
+| Sources | the page's sources, with its sign-off date |
 
 ### 2a · Abdominal incidental findings
 
@@ -754,7 +805,7 @@ Area: Oncology · Lead: IASLC TNM 9th edition (2024) · Front-page ids: lung-can
 
 #### Thoracic aorta · `/guidelines/thoracic-aortic-aneurysm/`
 
-Area: Vascular · Lead: ACC/AHA 2022 aortic disease guideline · Front-page ids: thoracic-aortic-aneurysm · Replaces 1 old page
+Area: Vascular · Lead: ACC/AHA 2022 aortic disease guideline · Front-page ids: thoracic-aortic-aneurysm · Replaces 1 old page · Linked from valve-grading
 
 | Section | Written from |
 |---|---|
@@ -770,50 +821,9 @@ Area: MSK · Lead: CAR 2023 incidental MSK findings · Front-page ids: msk-incid
 | Management | msk-car-2023 (soon) |
 | Sources | the page's sources, with its sign-off date |
 
-### 2c · Cardiac
-
-#### Arrhythmogenic cardiomyopathy (ARVC) · `/cardiac/arvc/`
-
-Area: Cardiac · Lead: HRS 2019 expert consensus (2024 European criteria differ) · Front-page ids: arvc · Replaces 1 old page
-
-| Section | Written from |
-|---|---|
-| Categories | arvc (soon) |
-| Technique | → /cardiac/cmr-cardiomyopathy/#technique |
-| Sources | the page's sources, with its sign-off date |
-
-#### Cardiac sarcoidosis · `/cardiac/cardiac-sarcoidosis/`
-
-Area: Cardiac · Lead: AHA 2024 scientific statement · Front-page ids: cardiac-sarcoidosis · New address
-
-| Section | Written from |
-|---|---|
-| Categories | cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet (soon) |
-| Technique | → /cardiac/cmr-cardiomyopathy/#technique |
-| Sources | the page's sources, with its sign-off date |
-
-#### CT after LAAO · `/cardiac/laao-follow-up-ct/`
-
-Area: Cardiac · Lead: Korsholm 2024 position statement · Front-page ids: laao-follow-up-ct · New address
-
-| Section | Written from |
-|---|---|
-| Categories | post-laao-ct-peri-device-leak-device-rel (soon) |
-| Sources | the page's sources, with its sign-off date |
-
-#### Anomalous pulmonary venous connections · `/cardiac/anomalous-pulmonary-veins/`
-
-Area: Congenital heart · Lead: ACC/AHA 2025 ACHD guideline · Front-page ids: anomalous-pulmonary-veins · New address
-
-| Section | Written from |
-|---|---|
-| Categories | anomalous-pulmonary-venous-connections (soon) |
-| Technique | → /cardiac/cmr-congenital-4d-flow/#technique |
-| Sources | the page's sources, with its sign-off date |
-
 ## Round 3
 
-Also in this round, on pages written earlier: li-rads (us-and-ceus-li-rads); pi-rads (prostate-mri-after-treatment-suspected-local-rec); bi-rads (contrast-enhanced-mammography-cem); gadolinium (gadolinium-retention-and-gbca-hypersensitivity); tmvr-ct (transapical-access-planning-for-tmvr); valve-grading (rvsp-from-the-tricuspid-regurgitant-jet, tricuspid-stenosis-grading); cardiac-mri-sequences (paediatric-cmr-reference-values, feature-tracking-strain-reference-values); cmr-stress-perfusion (quantitative-perfusion-mbf-and-mpr); flow-4d (lesion-specific-shunt-calculator-pda-avsd-mapcas-single-vent); ecv (synthetic-ecv-hematocrit-estimated-from-blood-pool-t1); dorv (complex-dorv-anatomy); coarctation (pseudocoarctation).
+Also in this round, on pages written earlier: li-rads (us-and-ceus-li-rads); pi-rads (prostate-mri-after-treatment-suspected-local-rec); bi-rads (contrast-enhanced-mammography-cem); gadolinium (gadolinium-retention-and-gbca-hypersensitivity); tmvr-ct (transapical-access-planning-for-tmvr); valve-grading (rvsp-from-the-tricuspid-regurgitant-jet, tricuspid-stenosis-grading); cardiac-mri-sequences (paediatric-cmr-reference-values, feature-tracking-strain-reference-values); cmr-stress-perfusion (quantitative-perfusion-mbf-and-mpr); flow-4d (lesion-specific-shunt-calculator-pda-avsd-mapcas-single-vent); ecv (synthetic-ecv-hematocrit-estimated-from-blood-pool-t1); dorv (complex-dorv-anatomy); coarctation (pseudocoarctation); ct-after-transcatheter-valves (follow-up-after-tmvr, post-ttvr-ct-device-position-leaflet-thi).
 
 ### 3a · Later
 
@@ -837,25 +847,16 @@ Area: Oncology · Lead: SAR primary-staging report guide (ESGAR 2026 differs) ·
 
 #### Thyroid nodules in children · `/guidelines/thyroid-nodules-children/`
 
-Area: Head & neck · Neuro · Lead: ATA 2015 paediatric guidelines · Front-page ids: thyroid-nodules-children · New address
+Area: Head & neck · Neuro · Lead: ATA 2015 paediatric guidelines · Front-page ids: thyroid-nodules-children · New address · Linked from ti-rads
 
 | Section | Written from |
 |---|---|
 | Management | thyroid-nodules-in-children-and-adolescents (later) |
 | Sources | the page's sources, with its sign-off date |
 
-#### CT after transcatheter valve replacement · `/cardiac/ct-after-transcatheter-valves/`
-
-Area: Cardiac · Lead: ESCR/NASCI 2026 and Hausleiter 2025 · Front-page ids: ct-after-transcatheter-valves · New address · Shared, linked from tavr-ct, tmvr-ct, ttvr-ct
-
-| Section | Written from |
-|---|---|
-| Categories | follow-up-after-tmvr (later), post-ttvr-ct-device-position-leaflet-thi (later) |
-| Sources | the page's sources, with its sign-off date |
-
 #### Transcatheter pulmonary valve planning CT · `/cardiac/tpvr-ct/`
 
-Area: Cardiac · Lead: SCCT/CHSS/SCAI 2023 white paper · Front-page ids: tpvr-ct · New address
+Area: Cardiac · Lead: SCCT/CHSS/SCAI 2023 white paper · Front-page ids: tpvr-ct · New address · Linked from tof
 
 | Section | Written from |
 |---|---|
@@ -874,47 +875,47 @@ Findings recorded as not carried into any page: B1-lung-rads-39, B1-guidelines-s
 
 | Id | Page | Address | |
 |---|---|---|---|
-| fleischner | Incidental pulmonary nodules | /guidelines/fleischner/ | current |
-| lung-rads | Lung cancer screening | /guidelines/lung-rads/ | current |
+| fleischner | Incidental pulmonary nodules | /guidelines/fleischner/ | current, retitled from "Fleischner Society" |
+| lung-rads | Lung cancer screening | /guidelines/lung-rads/ | current, retitled from "Lung-RADS" |
 | li-rads | LI-RADS | /guidelines/li-rads/ | current |
-| adrenal | Incidental adrenal mass | /guidelines/adrenal/ | current |
-| bosniak | Cystic renal masses | /guidelines/bosniak/ | current |
+| adrenal | Incidental adrenal mass | /guidelines/adrenal/ | current, retitled from "Adrenal nodule" |
+| bosniak | Cystic renal masses | /guidelines/bosniak/ | current, retitled from "Bosniak" |
 | renal-mass | Incidental renal mass | /guidelines/renal-mass/ | new |
-| pi-rads | Prostate MRI | /guidelines/pi-rads/ | current |
-| ti-rads | Thyroid nodules | /guidelines/ti-rads/ | current |
-| bi-rads | Breast imaging (BI-RADS) | /guidelines/bi-rads/ | current |
+| pi-rads | Prostate MRI | /guidelines/pi-rads/ | current, retitled from "PI-RADS" |
+| ti-rads | Thyroid nodules | /guidelines/ti-rads/ | current, retitled from "TI-RADS" |
+| bi-rads | Breast imaging (BI-RADS) | /guidelines/bi-rads/ | current, retitled from "BI-RADS" |
 | breast-biopsy | Breast biopsy: rad-path correlation and follow-up | /guidelines/breast-biopsy/ | new |
 | o-rads | Ovaries and adnexa | /guidelines/o-rads/ | new |
 | uterus | Uterus, endometrium and cervix | /guidelines/uterus/ | new |
 | obstetric-ultrasound | Obstetric ultrasound findings | /guidelines/obstetric-ultrasound/ | new |
 | soft-tissue-us | Superficial soft-tissue lesions on ultrasound | /guidelines/soft-tissue-us/ | new |
 | venous-thrombosis | Venous thrombosis: DVT and superficial vein thrombosis | /guidelines/venous-thrombosis/ | new |
-| contrast-safety | Contrast reactions | /guidelines/contrast-safety/ | current |
+| contrast-safety | Contrast reactions | /guidelines/contrast-safety/ | current, retitled from "Contrast safety" |
 | prior-contrast-reaction | Prior contrast reaction | /guidelines/prior-contrast-reaction/ | new |
 | contrast-aki | Contrast-associated AKI and metformin | /guidelines/contrast-aki/ | new |
 | gadolinium | Gadolinium in kidney disease | /guidelines/gadolinium/ | new |
 | contrast-extravasation | Contrast extravasation | /guidelines/contrast-extravasation/ | new |
 | contrast-pregnancy | Contrast in pregnancy and breast-feeding | /guidelines/contrast-pregnancy/ | new |
 | contrast-thyroid | Iodinated contrast and the thyroid | /guidelines/contrast-thyroid/ | new |
-| cardiac-ct-ccta | Coronary CT angiography | /cardiac/cardiac-ct-ccta/ | current |
+| cardiac-ct-ccta | Coronary CT angiography | /cardiac/cardiac-ct-ccta/ | current, retitled from "Coronary CT angiography and CAD-RADS" |
 | tavr-ct | TAVR planning CT | /cardiac/tavr-ct/ | current |
 | tmvr-ct | TMVR planning CT | /cardiac/tmvr-ct/ | current |
 | ttvr-ct | TTVR planning CT | /cardiac/ttvr-ct/ | current |
 | laao-ct | LAAO planning CT | /cardiac/laao-ct/ | current |
-| valve-grading | Valve disease | /cardiac/valve-grading/ | current |
-| bernoulli | Valve disease | /cardiac/valve-grading/#calculator | current |
-| cardiac-mri-sequences | Cardiac MRI technique and normal values | /cardiac/cardiac-mri-sequences/ | current |
-| cmr-stress-perfusion | Stress perfusion CMR | /cardiac/cmr-stress-perfusion/ | current |
-| cmr-masses | Cardiac masses | /cardiac/cmr-masses/ | current |
-| flow-4d | Flow quantification (phase contrast and 4D flow) | /cardiac/flow-4d/ | current |
+| valve-grading | Valve disease | /cardiac/valve-grading/ | current, retitled from "Valve grading" |
+| bernoulli | Simplified Bernoulli | /cardiac/valve-grading/#calculator | current |
+| cardiac-mri-sequences | Cardiac MRI technique and normal values | /cardiac/cardiac-mri-sequences/ | current, retitled from "Cardiac MRI sequences and normal values" |
+| cmr-stress-perfusion | Stress perfusion CMR | /cardiac/cmr-stress-perfusion/ | current, retitled from "Stress perfusion protocol" |
+| cmr-masses | Cardiac masses | /cardiac/cmr-masses/ | current, retitled from "Cardiac masses protocol" |
+| flow-4d | Flow quantification (phase contrast and 4D flow) | /cardiac/flow-4d/ | current, retitled from "4D flow" |
 | ecv | Extracellular volume (ECV) | /cardiac/ecv/ | current |
-| cmr-cardiomyopathy | Cardiomyopathy CMR protocol | /cardiac/cmr-cardiomyopathy/ | current |
+| cmr-cardiomyopathy | Cardiomyopathy CMR protocol | /cardiac/cmr-cardiomyopathy/ | current, retitled from "Cardiomyopathy protocol" |
 | myocarditis | Myocarditis | /cardiac/myocarditis/ | new |
 | hypertrophic-cardiomyopathy | Hypertrophic cardiomyopathy | /cardiac/hypertrophic-cardiomyopathy/ | new |
 | cardiac-amyloidosis | Cardiac amyloidosis | /cardiac/cardiac-amyloidosis/ | new |
 | cardiac-iron-overload | Cardiac iron overload | /cardiac/cardiac-iron-overload/ | new |
-| chd-overview | Adult congenital heart disease: overview | /cardiac/chd-overview/ | current |
-| cmr-congenital-4d-flow | Congenital heart disease CMR | /cardiac/cmr-congenital-4d-flow/ | current |
+| chd-overview | Adult congenital heart disease: overview | /cardiac/chd-overview/ | current, retitled from "Congenital heart disease: overview and MRI tips" |
+| cmr-congenital-4d-flow | Congenital heart disease CMR | /cardiac/cmr-congenital-4d-flow/ | current, retitled from "Congenital / 4D flow protocol" |
 | shunt-closure | Shunt closure and pulmonary hypertension | /cardiac/shunt-closure/ | new |
 | asd | Atrial septal defect | /cardiac/asd/ | current |
 | vsd | Ventricular septal defect | /cardiac/vsd/ | current |

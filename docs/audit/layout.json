@@ -150,7 +150,9 @@
         },
         {
           "id": "differs",
-          "linksTo": "lung-rads#calculator"
+          "linksTo": [
+            "lung-rads#calculator"
+          ]
         },
         {
           "id": "background"
@@ -350,7 +352,9 @@
       "sections": [
         {
           "id": "categories",
-          "linksTo": "bosniak#categories"
+          "linksTo": [
+            "bosniak#categories"
+          ]
         },
         {
           "id": "management"
@@ -425,7 +429,9 @@
       "sections": [
         {
           "id": "applies-to",
-          "linksTo": "thyroid-nodules-children#management"
+          "linksTo": [
+            "thyroid-nodules-children#management"
+          ]
         },
         {
           "id": "calculator"
@@ -646,7 +652,16 @@
       ],
       "sections": [
         {
-          "id": "applies-to"
+          "id": "applies-to",
+          "linksTo": [
+            "prior-contrast-reaction#management",
+            "contrast-aki#management",
+            "gadolinium#management",
+            "contrast-extravasation#management",
+            "contrast-pregnancy#management",
+            "contrast-thyroid#management"
+          ],
+          "note": "The old Contrast safety page's id and address land here, so this section points to the other six contrast pages."
         },
         {
           "id": "categories"
@@ -877,7 +892,9 @@
         },
         {
           "id": "management",
-          "linksTo": "ct-after-transcatheter-valves#categories"
+          "linksTo": [
+            "ct-after-transcatheter-valves#categories"
+          ]
         },
         {
           "id": "measurement"
@@ -921,7 +938,9 @@
         },
         {
           "id": "management",
-          "linksTo": "ct-after-transcatheter-valves#categories"
+          "linksTo": [
+            "ct-after-transcatheter-valves#categories"
+          ]
         },
         {
           "id": "measurement"
@@ -959,7 +978,9 @@
       "sections": [
         {
           "id": "management",
-          "linksTo": "ct-after-transcatheter-valves#categories"
+          "linksTo": [
+            "ct-after-transcatheter-valves#categories"
+          ]
         },
         {
           "id": "measurement"
@@ -1000,7 +1021,9 @@
         },
         {
           "id": "management",
-          "linksTo": "laao-follow-up-ct#categories"
+          "linksTo": [
+            "laao-follow-up-ct#categories"
+          ]
         },
         {
           "id": "measurement"
@@ -1054,7 +1077,10 @@
         },
         {
           "id": "measurement",
-          "linksTo": "thoracic-aortic-aneurysm#management"
+          "linksTo": [
+            "thoracic-aortic-aneurysm#management"
+          ],
+          "note": "The aortic root thresholds (B3-valve-grading-26, -27) move to Thoracic aorta when it is written in round 2."
         },
         {
           "id": "technique"
@@ -1074,7 +1100,6 @@
       "title": "Cardiac MRI technique and normal values",
       "area": "cardiac",
       "lead": "SCMR (Kawel-Boehm 2025 reference values)",
-      "shared": true,
       "registry": [
         "cardiac-mri-sequences"
       ],
@@ -1188,7 +1213,6 @@
       "title": "Flow quantification (phase contrast and 4D flow)",
       "area": "cardiac",
       "lead": "4D flow CMR consensus 2023; SCMR 2024 congenital reporting",
-      "shared": true,
       "registry": [
         "flow-4d"
       ],
@@ -1257,7 +1281,9 @@
         },
         {
           "id": "technique",
-          "linksTo": "cardiac-mri-sequences#technique"
+          "linksTo": [
+            "cardiac-mri-sequences#technique"
+          ]
         },
         {
           "id": "background"
@@ -1274,7 +1300,6 @@
       "title": "Cardiomyopathy CMR protocol",
       "area": "cardiac",
       "lead": "SCMR 2020 protocols",
-      "shared": true,
       "registry": [
         "cmr-cardiomyopathy"
       ],
@@ -1314,11 +1339,16 @@
       "homes": [],
       "sections": [
         {
-          "id": "categories"
+          "id": "categories",
+          "linksTo": [
+            "cmr-cardiomyopathy#categories"
+          ]
         },
         {
           "id": "technique",
-          "linksTo": "cmr-cardiomyopathy#technique"
+          "linksTo": [
+            "cmr-cardiomyopathy#technique"
+          ]
         },
         {
           "id": "sources"
@@ -1339,11 +1369,16 @@
       "homes": [],
       "sections": [
         {
-          "id": "categories"
+          "id": "categories",
+          "linksTo": [
+            "cmr-cardiomyopathy#categories"
+          ]
         },
         {
           "id": "technique",
-          "linksTo": "cmr-cardiomyopathy#technique"
+          "linksTo": [
+            "cmr-cardiomyopathy#technique"
+          ]
         },
         {
           "id": "sources"
@@ -1366,11 +1401,16 @@
       ],
       "sections": [
         {
-          "id": "categories"
+          "id": "categories",
+          "linksTo": [
+            "cmr-cardiomyopathy#categories"
+          ]
         },
         {
           "id": "technique",
-          "linksTo": "cmr-cardiomyopathy#technique"
+          "linksTo": [
+            "cmr-cardiomyopathy#technique"
+          ]
         },
         {
           "id": "sources"
@@ -1397,7 +1437,9 @@
         },
         {
           "id": "technique",
-          "linksTo": "cmr-cardiomyopathy#technique"
+          "linksTo": [
+            "cmr-cardiomyopathy#technique"
+          ]
         },
         {
           "id": "sources"
@@ -1425,21 +1467,17 @@
           "id": "technique"
         },
         {
-          "id": "background"
-        },
-        {
           "id": "sources"
         }
       ],
-      "round": 1,
-      "batch": "1h · Congenital: overview, CMR and shunt closure"
+      "round": 2,
+      "batch": "2c · Cardiac"
     },
     {
       "id": "cmr-congenital-4d-flow",
       "title": "Congenital heart disease CMR",
       "area": "congenital",
       "lead": "SCMR (Fratz 2013 protocols, Grosse-Wortmann 2024 reporting)",
-      "shared": true,
       "registry": [
         "cmr-congenital-4d-flow"
       ],
@@ -1454,7 +1492,10 @@
           "id": "applies-to"
         },
         {
-          "id": "reporting"
+          "id": "reporting",
+          "linksTo": [
+            "anomalous-pulmonary-veins#categories"
+          ]
         },
         {
           "id": "technique"
@@ -1474,7 +1515,6 @@
       "title": "Shunt closure and pulmonary hypertension",
       "area": "congenital",
       "lead": "ACC/AHA 2025 ACHD guideline",
-      "shared": true,
       "registry": [
         "shunt-closure"
       ],
@@ -1482,7 +1522,10 @@
       "homes": [],
       "sections": [
         {
-          "id": "management"
+          "id": "management",
+          "linksTo": [
+            "flow-4d#categories"
+          ]
         },
         {
           "id": "sources"
@@ -1507,11 +1550,17 @@
       ],
       "sections": [
         {
-          "id": "categories"
+          "id": "categories",
+          "linksTo": [
+            "anomalous-pulmonary-veins#categories"
+          ]
         },
         {
           "id": "management",
-          "linksTo": "shunt-closure#management"
+          "linksTo": [
+            "shunt-closure#management"
+          ],
+          "note": "Keeps ASD's own closure trigger (Qp:Qs ≥ 1.5 with RV dilation); the PVR tiers and the Eisenmenger rule are written once on Shunt closure."
         },
         {
           "id": "measurement"
@@ -1521,7 +1570,10 @@
         },
         {
           "id": "technique",
-          "linksTo": "cmr-congenital-4d-flow#technique"
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
         },
         {
           "id": "background"
@@ -1553,7 +1605,10 @@
         },
         {
           "id": "management",
-          "linksTo": "shunt-closure#management"
+          "linksTo": [
+            "shunt-closure#management"
+          ],
+          "note": "Keeps VSD's own closure trigger (Qp:Qs ≥ 1.5 with LV dilation); the PVR tiers and the Eisenmenger rule are written once on Shunt closure."
         },
         {
           "id": "measurement"
@@ -1563,7 +1618,10 @@
         },
         {
           "id": "technique",
-          "linksTo": "cmr-congenital-4d-flow#technique"
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
         },
         {
           "id": "background"
@@ -1595,7 +1653,10 @@
         },
         {
           "id": "management",
-          "linksTo": "shunt-closure#management"
+          "linksTo": [
+            "shunt-closure#management"
+          ],
+          "note": "Keeps AVSD's own closure trigger (Qp:Qs ≥ 1.5 or chamber dilation); the PVR tiers and the Eisenmenger rule are written once on Shunt closure."
         },
         {
           "id": "measurement"
@@ -1605,7 +1666,10 @@
         },
         {
           "id": "technique",
-          "linksTo": "cmr-congenital-4d-flow#technique"
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
         },
         {
           "id": "background"
@@ -1636,7 +1700,11 @@
           "id": "categories"
         },
         {
-          "id": "management"
+          "id": "management",
+          "linksTo": [
+            "tpvr-ct#measurement",
+            "cardiac-mri-sequences#measurement"
+          ]
         },
         {
           "id": "measurement"
@@ -1646,7 +1714,10 @@
         },
         {
           "id": "technique",
-          "linksTo": "cmr-congenital-4d-flow#technique"
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
         },
         {
           "id": "background"
@@ -1684,7 +1755,10 @@
         },
         {
           "id": "technique",
-          "linksTo": "cmr-congenital-4d-flow#technique"
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
         },
         {
           "id": "background"
@@ -1720,7 +1794,10 @@
         },
         {
           "id": "technique",
-          "linksTo": "cmr-congenital-4d-flow#technique"
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
         },
         {
           "id": "background"
@@ -1749,10 +1826,20 @@
       ],
       "sections": [
         {
-          "id": "categories"
+          "id": "categories",
+          "linksTo": [
+            "tga#categories"
+          ]
         },
         {
-          "id": "management"
+          "id": "management",
+          "linksTo": [
+            "tof#management",
+            "tga#management",
+            "fontan#management",
+            "cardiac-mri-sequences#measurement"
+          ],
+          "note": "States which repair-type criteria apply and links to them instead of restating them (B5-dorv-15, -30, -33, -34)."
         },
         {
           "id": "measurement"
@@ -1762,7 +1849,10 @@
         },
         {
           "id": "technique",
-          "linksTo": "cmr-congenital-4d-flow#technique"
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
         },
         {
           "id": "background"
@@ -1791,7 +1881,9 @@
       "sections": [
         {
           "id": "calculator",
-          "linksTo": "flow-4d#calculator"
+          "linksTo": [
+            "flow-4d#calculator"
+          ]
         },
         {
           "id": "management"
@@ -1804,7 +1896,10 @@
         },
         {
           "id": "technique",
-          "linksTo": "cmr-congenital-4d-flow#technique"
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
         },
         {
           "id": "background"
@@ -1845,7 +1940,10 @@
         },
         {
           "id": "technique",
-          "linksTo": "cmr-congenital-4d-flow#technique"
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
         },
         {
           "id": "background"
@@ -1883,7 +1981,10 @@
         },
         {
           "id": "technique",
-          "linksTo": "cmr-congenital-4d-flow#technique"
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
         },
         {
           "id": "differs"
@@ -1913,7 +2014,9 @@
       "sections": [
         {
           "id": "management",
-          "linksTo": "fontan#management"
+          "linksTo": [
+            "fontan#management"
+          ]
         },
         {
           "id": "sources"
@@ -2098,11 +2201,16 @@
       "homes": [],
       "sections": [
         {
-          "id": "categories"
+          "id": "categories",
+          "linksTo": [
+            "cmr-cardiomyopathy#categories"
+          ]
         },
         {
           "id": "technique",
-          "linksTo": "cmr-cardiomyopathy#technique"
+          "linksTo": [
+            "cmr-cardiomyopathy#technique"
+          ]
         },
         {
           "id": "sources"
@@ -2123,11 +2231,16 @@
       "homes": [],
       "sections": [
         {
-          "id": "categories"
+          "id": "categories",
+          "linksTo": [
+            "cmr-cardiomyopathy#categories"
+          ]
         },
         {
           "id": "technique",
-          "linksTo": "cmr-cardiomyopathy#technique"
+          "linksTo": [
+            "cmr-cardiomyopathy#technique"
+          ]
         },
         {
           "id": "sources"
@@ -2173,7 +2286,10 @@
         },
         {
           "id": "technique",
-          "linksTo": "cmr-congenital-4d-flow#technique"
+          "linksTo": [
+            "cmr-congenital-4d-flow#technique",
+            "chd-overview#technique"
+          ]
         },
         {
           "id": "sources"
@@ -2253,8 +2369,7 @@
       "id": "ct-after-transcatheter-valves",
       "title": "CT after transcatheter valve replacement",
       "area": "cardiac",
-      "lead": "ESCR/NASCI 2026 and Hausleiter 2025",
-      "shared": true,
+      "lead": "SCCT 2019/2025 (TAVR), ESCR/NASCI 2026 (TMVR), Hausleiter 2025 (TTVR)",
       "registry": [
         "ct-after-transcatheter-valves"
       ],
@@ -2268,8 +2383,8 @@
           "id": "sources"
         }
       ],
-      "round": 3,
-      "batch": "3a · Later"
+      "round": 1,
+      "batch": "1e · Cardiac CT and valves"
     },
     {
       "id": "tpvr-ct",
@@ -2299,7 +2414,13 @@
     "B4-flow-4d-16": "flow-4d#calculator",
     "B4-flow-4d-17": "flow-4d#calculator",
     "B4-flow-4d-18": "flow-4d#calculator",
-    "B4-flow-4d-19": "flow-4d#calculator"
+    "B4-flow-4d-19": "flow-4d#calculator",
+    "B5-vsd-08": "shunt-closure#management",
+    "B5-vsd-16": "shunt-closure#management",
+    "B5-vsd-17": "shunt-closure#management",
+    "B3-tavr-ct-22": "ct-after-transcatheter-valves#categories",
+    "B3-cardiac-ct-ccta-16": "ttvr-ct#technique",
+    "B5-cardiac-site-01": "dorv#background"
   },
   "gapHomes": {
     "ob-us-findings": "obstetric-ultrasound#management",
@@ -2353,7 +2474,7 @@
     "gadolinium-retention-and-gbca-hypersensitivity": "gadolinium#background",
     "contrast-enhanced-mammography-cem": "bi-rads#technique",
     "breast-screening-risk-density": "breast-screening#management",
-    "cad-rads-2-0-for-acute-chest-pain-table": "cardiac-ct-ccta#categories",
+    "cad-rads-2-0-for-acute-chest-pain-table": "cardiac-ct-ccta#management",
     "ct-ffr-and-ct-perfusion-the-i-modifier": "cardiac-ct-ccta#categories",
     "coronary-calcium-score-and-cac-drs": "cardiac-ct-ccta#measurement",
     "ccta-patient-preparation-and-acquisition": "cardiac-ct-ccta#technique",

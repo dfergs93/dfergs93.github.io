@@ -310,15 +310,20 @@ Sources is on every page, with the page's sign-off date. Stage 3's page design m
 calculator inside its categories table ("the algorithm is the interface", spec), but the order
 of the record stays.
 
-**Shared material is kept once and linked.** A section on one page links to a shared page's
-section instead of repeating it. The shared pages:
+**Shared material is kept once and linked.** A section links to other pages' sections (any
+number) instead of repeating them, and a page that others link to is marked "Linked from". The
+main shared pages:
 - the cardiac MRI technique and normal values;
-- the cardiomyopathy and congenital CMR protocols;
+- the cardiomyopathy and congenital CMR protocols, and the congenital "which test" section;
 - flow quantification, with the 4D flow calculator and its Fontan tab;
-- shunt closure and pulmonary hypertension (ASD, VSD, AVSD);
-- CT after transcatheter valve replacement (TAVR, TMVR, TTVR).
+- shunt closure and pulmonary hypertension: the PVR tiers and the Eisenmenger rule. ASD, VSD
+  and AVSD keep only their own closure trigger;
+- CT after transcatheter valve replacement (HALT and leaflet motion, for TAVR, TMVR and TTVR);
+- the TOF, switch and Fontan criteria, which DORV links to for each repair type.
 
-A link to a page in a later round is written when that page exists.
+A link to a page in a later round is marked with that round, and is written when that page
+exists. A gap sits at its main section. Its `home` in `gaps.json` says what else it adds and
+where (a report line, a calculator exit, a "differs" note).
 
 **Addresses and front-page ids.** As the site design has it:
 - cardiac and congenital pages are at `/cardiac/<slug>/`, and the rest at `/guidelines/<slug>/`;
@@ -332,6 +337,8 @@ A link to a page in a later round is written when that page exists.
 - every old page redirects to its new page, and the old home pages and the cardiac calculators
   index to the front page. The Bernoulli page's redirect should land on the valve page's
   Calculator section.
+- stage 3 adds the two new areas (Obstetrics, Vascular) to `shared/areas.ts`, and the owner
+  signs off each retitled row ("Front-page rows" in `content-plan.md`).
 
 **Rounds.** Round 1 rebuilds every existing page with its kept fixes, and writes the "now"
 gaps, each on its page. Round 2 writes the "soon" gaps and round 3 the "later" ones, adding
@@ -341,7 +348,8 @@ sitting.
 **My calls in the layout** (ledgered, for the owner's review):
 - Each cardiomyopathy is its own topic page, linking to the shared protocol: myocarditis, HCM,
   amyloidosis, iron overload, ARVC, sarcoidosis.
-- Contrast becomes seven topic pages, with `contrast-safety` carrying "Contrast reactions".
+- Contrast becomes seven topic pages. `contrast-safety` carries "Contrast reactions" and points to
+  the other six, since its old address and favorites land there.
 - Two new areas: Obstetrics, and Vascular (DVT/SVT, thoracic aorta).
 - Post-procedure CT has its own pages.
 - The cardiac MRI overview stays one page.
