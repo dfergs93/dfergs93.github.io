@@ -3,123 +3,231 @@
     "id": "ob-us-findings",
     "topic": "Obstetric ultrasound findings",
     "raisedBy": "owner",
-    "lead": "Perinatal Services BC (its obstetric ultrasound guidance; the document is named in batch 6)",
+    "lead": "Perinatal Services BC obstetric ultrasound guidance (the document is not yet named: PSBC's guidance hub refused automated access)",
     "leadUrl": "https://www.psbchealthhub.ca/clinical-guidance",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Nothing on the site.",
-    "home": "New obstetric topic(s)"
+    "alternatives": [
+      "SOGC Guideline No. 375, first trimester ultrasound (2019)",
+      "SOGC Guideline No. 388, gestational age by ultrasound (2019)",
+      "SOGC Guideline No. 456, prenatal screening for fetal chromosomal anomalies (2024)",
+      "CAR obstetrics and gynecology referral guideline (2023), pregnancy assessment"
+    ],
+    "car": "yes",
+    "today": "Nothing on the site: no obstetric page on the old guidelines or cardiac sites, and no registry entry or calculator on this site.",
+    "home": "Obstetric ultrasound (new topic)",
+    "proposed": {
+      "priority": "now",
+      "why": "Owner's gap; the owner names the PSBC document (its hub refused automated access), and it leads."
+    }
   },
   {
     "id": "adnexal-nonspecific",
     "topic": "Nonspecific ovarian and adnexal lesions",
     "raisedBy": "owner",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "The O-RADS page is an empty placeholder.",
-    "home": "Ovaries and adnexa"
+    "lead": "ACR O-RADS US v2022 (Radiology 2023), with ACR's 2020 white paper for incidental adnexal findings on CT and MRI",
+    "leadUrl": "https://doi.org/10.1148/radiol.230685",
+    "alternatives": [
+      "SRU 2019 consensus update on simple adnexal cysts",
+      "ESGO/ISUOG/IOTA/ESGE 2021 consensus on preoperative diagnosis of ovarian tumours",
+      "CAR obstetrics and gynecology referral guideline (2023), adnexal mass"
+    ],
+    "car": "yes",
+    "today": "Nothing on the site: the old O-RADS page (gap o-rads, the same page) is an empty placeholder, and this site has no adnexal entry.",
+    "home": "Ovaries and adnexa › Incidental and nonspecific lesions (US, CT, MRI)",
+    "proposed": {
+      "priority": "now",
+      "why": "Owner's gap; written with o-rads as one O-RADS-led Ovaries and adnexa page."
+    }
   },
   {
     "id": "uterine-endometrial-cervical",
     "topic": "Nonspecific uterine, endometrial and cervical findings (myometrial cysts, endometrial thickness, endometrial polyps)",
     "raisedBy": "owner",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Nothing on the site.",
-    "home": "Uterus, endometrium and cervix"
+    "lead": "SOGC Guideline No. 451, asymptomatic endometrial thickening in postmenopausal women (2024), with SOGC No. 447 on endometrial polyps (2024)",
+    "leadUrl": "https://doi.org/10.1016/j.jogc.2024.102591",
+    "alternatives": [
+      "ACOG 2026 clinical practice update on transvaginal US of the endometrium in postmenopausal bleeding",
+      "MUSA consensus terms for the myometrium (2015; adenomyosis features revised 2022)",
+      "IETA consensus terms for the endometrium (2010)",
+      "CAR obstetrics and gynecology referral guideline (2023) and CAR cancer referral guideline (2025, CA25)"
+    ],
+    "car": "yes",
+    "today": "Nothing on the site: no uterine, endometrial or cervical page on the old sites or this one.",
+    "home": "Uterus, endometrium and cervix",
+    "proposed": {
+      "priority": "now",
+      "why": "Owner's gap; no CAR practice guidance or ACR system covers it, so recommend SOGC 2024, the Canadian body's newest, with MUSA and IETA terms."
+    },
+    "question": "Where neither CAR nor an ACR system covers a topic, may the North American or Canadian document lead, with the European one under 'Other guidelines differ', as you ruled for ACC/AHA over ESC? That is SOGC 2024 for the endometrium, SAR for rectal MRI staging and HRS 2019 for ARVC (against ESGAR 2026 and the 2024 European Task Force criteria)."
   },
   {
     "id": "breast-rad-path",
     "topic": "Breast rad-path correlation and follow-up after biopsy",
     "raisedBy": "owner",
-    "lead": "CAR 2026 breast guidelines, part V",
+    "lead": "CAR 2026 breast intervention and biopsy guideline (part V)",
     "leadSource": "car-breast-5-2026",
-    "alternatives": [],
+    "alternatives": [
+      "Third International Consensus Conference on B3 lesions (Elfgen et al., 2023)"
+    ],
     "car": "yes",
-    "today": "Only the BI-RADS page.",
-    "home": "Breast"
+    "today": "Not on the site. The BI-RADS page's 26 November notice cites CAR part V only for biopsy in place of category 3 follow-up, and its \"Breast Biopsy Technique (planned)\" link goes nowhere (B2-bi-rads-49 removes it); nothing on concordance, the post-biopsy addendum, or follow-up after a benign, high-risk or discordant result, all of which CAR part V gives.",
+    "home": "Breast biopsy (new topic page) › Management (rad-path concordance and follow-up by result), with the concordance addendum under Reporting",
+    "proposed": {
+      "priority": "now",
+      "why": "The owner's gap; every breast biopsy needs a concordance call and a follow-up plan, and CAR 2026 part V gives both."
+    }
   },
   {
     "id": "renal-aml-follow-up",
     "topic": "Renal angiomyolipoma (AML) follow-up",
     "raisedBy": "owner",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Nothing on the site.",
-    "home": "A section of the incidental renal mass page"
+    "lead": "CAR 2019 incidental renal mass recommendations (Flowchart 6: masses containing fat)",
+    "leadSource": "car-renal-2019",
+    "alternatives": [
+      "ACR 2017 incidental renal mass white paper (fat-containing masses)"
+    ],
+    "car": "yes",
+    "today": "Nothing on the site: the renal mass placeholders (renal-mass-car-2019, renal-lesion-acr-2017) are empty, and the Bosniak page covers cystic masses only.",
+    "home": "Incidental renal mass › Masses containing fat (angiomyolipoma)",
+    "proposed": {
+      "priority": "now",
+      "why": "Owner's gap; a section of the renal mass page (renal-mass-car-2019) from CAR 2019 Flowchart 6; recommend CAR's wording unless a local rule exists."
+    },
+    "question": "CAR 2019 leaves follow-up of an asymptomatic AML under 4 cm to local urology: state CAR's wording (follow-up not mandatory, discuss with urology), or add a local rule?"
   },
   {
     "id": "superficial-soft-tissue-us",
     "topic": "Lipomas, ganglion cysts and indeterminate superficial soft-tissue lesions on ultrasound",
     "raisedBy": "owner",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Nothing on the site (MSK area empty).",
-    "home": "One MSK page on superficial soft-tissue lesions on ultrasound"
+    "lead": "SRU 2022 consensus statement on ultrasonography of superficial soft-tissue masses (Radiology 2022)",
+    "leadUrl": "https://doi.org/10.1148/radiol.211101",
+    "alternatives": [
+      "CAR musculoskeletal referral guideline (2023, soft tissue mass)",
+      "CAR 2023 incidental MSK findings on MRI and CT"
+    ],
+    "car": "yes",
+    "today": "Nothing on the site: the MSK area is empty, and the old MSK page (msk-car-2023) is an empty placeholder.",
+    "home": "Superficial soft-tissue lesions on ultrasound (MSK)",
+    "proposed": {
+      "priority": "now",
+      "why": "Owner's gap; CAR's documents only say whom to image or cover CT and MRI, so SRU's ultrasound consensus leads."
+    }
   },
   {
     "id": "dvt-svt",
     "topic": "DVT and superficial vein thrombosis",
     "raisedBy": "owner",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Nothing on the site.",
-    "home": "A new vascular topic (no vascular area exists yet)"
+    "lead": "SRU 2018 consensus on ultrasound for lower extremity DVT (Circulation 2018)",
+    "leadUrl": "https://doi.org/10.1161/circulationaha.117.030687",
+    "alternatives": [
+      "CAR cardiovascular referral guideline (2024, CV09 venous thrombosis)",
+      "AIUM practice parameter for peripheral venous ultrasound (2024 revision)",
+      "CHEST 2021 antithrombotic therapy for VTE guideline (superficial vein thrombosis treatment)"
+    ],
+    "car": "yes",
+    "today": "Nothing on the site: no vascular area and no venous page on the old sites or this one.",
+    "home": "Venous thrombosis: DVT and superficial vein thrombosis (new vascular topic)",
+    "proposed": {
+      "priority": "now",
+      "why": "Owner's gap; CAR's referral guideline only names Doppler US, so SRU's consensus leads technique and reporting."
+    }
   },
   {
     "id": "arvc",
     "topic": "ARVC (2019)",
     "raisedBy": "placeholder",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Empty placeholder on the old guidelines site (https://dfergs93.github.io/guidelines_manager/cardiovascular/arvc_2019/).",
-    "home": "Cardiomyopathy topic (cardiac)"
+    "lead": "HRS 2019 expert consensus statement on arrhythmogenic cardiomyopathy",
+    "leadUrl": "https://doi.org/10.1016/j.hrthm.2019.05.007",
+    "alternatives": [
+      "2010 Task Force criteria for ARVC (Marcus, Circulation 2010)",
+      "European Task Force 2024 criteria for arrhythmogenic cardiomyopathy (Corrado, Int J Cardiol)",
+      "Padua criteria 2020",
+      "ESC 2023 cardiomyopathy guideline",
+      "EACVI 2017 arrhythmogenic cardiomyopathy imaging consensus",
+      "CAR cardiovascular referral guideline 2024 (CV07D: TTE, then CMR)"
+    ],
+    "car": "yes",
+    "today": "An empty placeholder on the old guidelines site (cardiovascular/arvc_2019.md, 'Under Development'), with no row on the new site. The only ARVC line on the cardiac site is 'Can do as a stack for ARVC' in the cardiomyopathy protocol's 4-chamber cine row.",
+    "home": "Cardiomyopathy CMR protocol: ARVC (acquisition, imaging criteria, report)",
+    "proposed": {
+      "priority": "soon",
+      "why": "Merge into the cardiomyopathy CMR page (a frequent CMR referral); I'd lead with HRS 2019, the newest North American document, and put the European criteria under 'differ'."
+    },
+    "question": "Where neither CAR nor an ACR system covers a topic, may the North American or Canadian document lead, with the European one under 'Other guidelines differ', as you ruled for ACC/AHA over ESC? That is SOGC 2024 for the endometrium, SAR for rectal MRI staging and HRS 2019 for ARVC (against ESGAR 2026 and the 2024 European Task Force criteria)."
   },
   {
     "id": "thoracic-aortic-aneurysm",
     "topic": "Thoracic aortic aneurysm",
     "raisedBy": "placeholder",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Empty placeholder on the old guidelines site (https://dfergs93.github.io/guidelines_manager/cardiovascular/thoracic_aortic_aneurysm/).",
-    "home": "Thoracic aorta topic"
+    "lead": "ACC/AHA 2022 aortic disease guideline",
+    "leadUrl": "https://doi.org/10.1161/CIR.0000000000001106",
+    "alternatives": [
+      "ESC 2024 peripheral arterial and aortic diseases guideline",
+      "EACVI 2023 thoracic aortic disease imaging consensus",
+      "ACR 2018 white paper on incidental mediastinal and cardiovascular findings on thoracic CT",
+      "CAR cardiovascular referral guideline 2024 (CV08A: gated chest CTA for baseline and surveillance)",
+      "CAR/CSTR 2024 cardiac CT part 2 (gating for the aortic root)"
+    ],
+    "car": "yes",
+    "today": "An empty placeholder on the old guidelines site (cardiovascular/thoracic_aortic_aneurysm.md), with no row on the new site. Since batch 3 the valve page's notice gives ACC/AHA's surgery thresholds for the root and ascending aorta and marks its 'Aortic Root Dilation by CT/CMR' table out of date; the TAVR page still says '≥45 mm = surgical threshold (bicuspid)'.",
+    "home": "Thoracic aorta (new topic page: measurement, thresholds, surveillance), taking the valve page's root and ascending aorta thresholds",
+    "proposed": {
+      "priority": "soon",
+      "why": "Fill: a dilated ascending aorta on chest CT is an everyday finding; ACC/AHA 2022 leads, with ESC 2024 under 'differ'."
+    }
   },
   {
     "id": "hepatobiliary-car-2020",
     "topic": "Incidental hepatobiliary lesions (CAR 2020)",
     "raisedBy": "placeholder",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Empty placeholder on the old guidelines site (https://dfergs93.github.io/guidelines_manager/hepatobiliary/hepatobiliary_lesions_car_2020/).",
-    "home": "Incidental liver lesions page"
+    "lead": "CAR 2020 recommendations for incidental hepatobiliary findings (adapts ACR 2017 and 2013)",
+    "leadUrl": "https://doi.org/10.1177/0846537120928349",
+    "alternatives": [
+      "ACR 2017 incidental liver lesions on CT white paper",
+      "CAR cancer referral guideline (2025, CA14 incidental liver mass)"
+    ],
+    "car": "yes",
+    "today": "Empty placeholder on the old guidelines site (hepatobiliary/hepatobiliary_lesions_car_2020/: a heading and an 'Under Development' box); not in this site's registry.",
+    "home": "Incidental liver lesions",
+    "proposed": {
+      "priority": "soon",
+      "why": "Fill: incidental liver lesions are met often and CAR 2020 leads; its gallbladder part is replaced by CAR 2025 (gallbladder-car-2025)."
+    }
   },
   {
     "id": "gallbladder-car-2025",
     "topic": "Incidental gallbladder lesions (CAR 2025)",
     "raisedBy": "placeholder",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Empty placeholder on the old guidelines site (https://dfergs93.github.io/guidelines_manager/hepatobiliary/gallbladder_lesions_car_2025/).",
-    "home": "One gallbladder page (with gallbladder-acr-2017)"
+    "lead": "CAR 2025 gallbladder polyp recommendations, updating CAR 2020 (CARJ 2026;77:30-32)",
+    "leadUrl": "https://doi.org/10.1177/08465371251346728",
+    "alternatives": [
+      "SRU 2022 gallbladder polyp consensus",
+      "ESGAR/EAES/EFISDS/ESGE 2022 gallbladder polyp guideline"
+    ],
+    "car": "yes",
+    "today": "Empty placeholder on the old guidelines site (hepatobiliary/gallbladder_lesions_car_2025/: a heading and an 'Under Development' box); the same page as gallbladder-acr-2017.",
+    "home": "Gallbladder and bile ducts",
+    "proposed": {
+      "priority": "soon",
+      "why": "Fill: one gallbladder page, CAR 2025 for polyps and CAR 2020 for the rest; it absorbs gallbladder-acr-2017."
+    }
   },
   {
     "id": "gallbladder-acr-2017",
-    "topic": "Gallbladder and biliary tract (ACR 2017)",
+    "topic": "Gallbladder and biliary tract (ACR; its gallbladder and biliary white paper is 2013, not 2017)",
     "raisedBy": "placeholder",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Empty placeholder on the old guidelines site (https://dfergs93.github.io/guidelines_manager/hepatobiliary/gallbladder_polyp_acr_2017/).",
-    "home": "One gallbladder page (with gallbladder-car-2025)"
+    "lead": "CAR 2025 gallbladder polyp recommendations, updating CAR 2020 (CARJ 2026;77:30-32), with CAR 2020 for the other gallbladder and bile duct findings",
+    "leadUrl": "https://doi.org/10.1177/08465371251346728",
+    "alternatives": [
+      "ACR 2013 gallbladder and biliary findings white paper",
+      "SRU 2022 gallbladder polyp consensus"
+    ],
+    "car": "yes",
+    "today": "Empty placeholder on the old guidelines site (hepatobiliary/gallbladder_polyp_acr_2017/: a heading only); the same page as gallbladder-car-2025. ACR's gallbladder and biliary white paper is 2013; its 2017 paper is on the liver.",
+    "home": "Gallbladder and bile ducts",
+    "proposed": {
+      "priority": "no",
+      "why": "Merge into the gallbladder page (gallbladder-car-2025); ACR 2013 becomes a differs note."
+    }
   },
   {
     "id": "pancreatic-cyst-car-2021",
@@ -128,12 +236,18 @@
     "lead": "International evidence-based Kyoto guidelines for IPMN (Pancreatology 2024, from the 2023 Kyoto meeting)",
     "leadUrl": "https://doi.org/10.1016/j.pan.2023.12.009",
     "alternatives": [
-      "CAR 2021",
-      "ACR 2017"
+      "CAR 2021 incidental pancreatic findings",
+      "ACR 2017 incidental pancreatic cyst white paper",
+      "European evidence-based guidelines on pancreatic cystic neoplasms (2018)"
     ],
-    "car": "unknown",
-    "today": "Empty placeholder on the old guidelines site (https://dfergs93.github.io/guidelines_manager/pancreatic/pancreatic_cysts_car_2021/).",
-    "home": "One Kyoto-led pancreatic cyst page"
+    "car": "yes",
+    "today": "Empty placeholder on the old guidelines site (pancreatic/pancreatic_cysts_car_2021/: a heading and an 'Under Development' box); the same page as pancreatic-cyst-acr-2017.",
+    "home": "Pancreatic cysts (one Kyoto-led page)",
+    "proposed": {
+      "priority": "soon",
+      "why": "Fill: incidental pancreatic cysts are met often; one Kyoto-led page that absorbs pancreatic-cyst-acr-2017. Recommend CAR 2021 for cysts Kyoto does not cover."
+    },
+    "question": "Kyoto covers IPMN only: for cysts not presumed to be IPMN, should CAR 2021 apply, yes or no?"
   },
   {
     "id": "pancreatic-cyst-acr-2017",
@@ -142,232 +256,393 @@
     "lead": "International evidence-based Kyoto guidelines for IPMN (Pancreatology 2024, from the 2023 Kyoto meeting)",
     "leadUrl": "https://doi.org/10.1016/j.pan.2023.12.009",
     "alternatives": [
-      "CAR 2021",
-      "ACR 2017"
+      "CAR 2021 incidental pancreatic findings",
+      "ACR 2017 incidental pancreatic cyst white paper"
     ],
-    "car": "unknown",
-    "today": "Empty placeholder on the old guidelines site (https://dfergs93.github.io/guidelines_manager/pancreatic/pancreatic_cyst_acr_2017/).",
-    "home": "One Kyoto-led pancreatic cyst page"
+    "car": "yes",
+    "today": "Empty placeholder on the old guidelines site (pancreatic/pancreatic_cyst_acr_2017/: a heading only); the same page as pancreatic-cyst-car-2021.",
+    "home": "Pancreatic cysts (one Kyoto-led page)",
+    "proposed": {
+      "priority": "no",
+      "why": "Merge into the Kyoto-led pancreatic cyst page (pancreatic-cyst-car-2021); ACR 2017 becomes a differs note."
+    }
   },
   {
     "id": "splenic-car-2025",
     "topic": "Incidental splenic lesions (CAR 2025)",
     "raisedBy": "placeholder",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Empty placeholder on the old guidelines site (https://dfergs93.github.io/guidelines_manager/spleen/splenic_lesions_car_2025/).",
-    "home": "Incidental splenic lesions page"
+    "lead": "CAR 2025 recommendations for incidental findings of the spleen and nodes (CARJ 2026;77:40-49)",
+    "leadUrl": "https://doi.org/10.1177/08465371251346732",
+    "alternatives": [
+      "ACR 2013 splenic and nodal findings white paper"
+    ],
+    "car": "yes",
+    "today": "Empty placeholder on the old guidelines site (spleen/splenic_lesions_car_2025/: a heading and an 'Under Development' box); not in this site's registry.",
+    "home": "Incidental splenic and nodal findings",
+    "proposed": {
+      "priority": "soon",
+      "why": "Fill: CAR 2025 covers incidental splenic lesions and lymph nodes, both met often on body CT."
+    }
   },
   {
     "id": "renal-lesion-acr-2017",
     "topic": "Incidental renal lesion (ACR 2017)",
     "raisedBy": "placeholder",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Empty placeholder on the old guidelines site (https://dfergs93.github.io/guidelines_manager/genitourinary/renal_lesion_acr_2017/).",
-    "home": "One incidental renal mass page (with renal-mass-car-2019)"
+    "lead": "CAR 2019 incidental renal mass recommendations (adapts ACR 2017)",
+    "leadSource": "car-renal-2019",
+    "alternatives": [
+      "ACR 2017 incidental renal mass white paper"
+    ],
+    "car": "yes",
+    "today": "Empty placeholder on the old guidelines site (genitourinary/renal_lesion_acr_2017/: a heading only); the same page as renal-mass-car-2019.",
+    "home": "Incidental renal mass",
+    "proposed": {
+      "priority": "no",
+      "why": "Merge into the renal mass page (renal-mass-car-2019); ACR 2017, which CAR adapts, becomes a differs note."
+    }
   },
   {
     "id": "renal-mass-car-2019",
     "topic": "Incidental renal mass (CAR 2019)",
     "raisedBy": "placeholder",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Empty placeholder on the old guidelines site (https://dfergs93.github.io/guidelines_manager/genitourinary/renal_mass_car_2019/).",
-    "home": "One incidental renal mass page (with renal-lesion-acr-2017)"
+    "lead": "CAR 2019 incidental renal mass recommendations (adapts ACR 2017)",
+    "leadSource": "car-renal-2019",
+    "alternatives": [
+      "ACR 2017 incidental renal mass white paper",
+      "CAR genitourinary referral guideline (2024, GU06 renal lesion)"
+    ],
+    "car": "yes",
+    "today": "Empty placeholder on the old guidelines site (genitourinary/renal_mass_car_2019/: a heading and an 'Under Development' box); the same page as renal-lesion-acr-2017, with the owner's renal-aml-follow-up as a section. Cystic masses stay on the Bosniak page, under its 25 November 2026 notice.",
+    "home": "Incidental renal mass",
+    "proposed": {
+      "priority": "now",
+      "why": "Fill: the page that holds the owner's AML section (renal-aml-follow-up); solid and too-small-to-characterize masses are routine."
+    }
   },
   {
     "id": "o-rads",
     "topic": "O-RADS",
     "raisedBy": "placeholder",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Empty placeholder on the old guidelines site (https://dfergs93.github.io/guidelines_manager/gynecologic/o_rads/).",
-    "home": "Ovaries and adnexa (with adnexal-nonspecific)"
+    "lead": "ACR O-RADS: US v2022 (Radiology 2023) and the O-RADS MRI risk score (Radiology 2022)",
+    "leadUrl": "https://doi.org/10.1148/radiol.230685",
+    "alternatives": [
+      "ESGO/ISUOG/IOTA/ESGE 2021 consensus on preoperative diagnosis of ovarian tumours",
+      "CAR obstetrics and gynecology referral guideline (2023), adnexal mass"
+    ],
+    "car": "yes",
+    "today": "Empty placeholder on the old guidelines site (gynecologic/o_rads/: an 'Under Development' box only); the same page as adnexal-nonspecific.",
+    "home": "Ovaries and adnexa › O-RADS US and MRI risk stratification",
+    "proposed": {
+      "priority": "now",
+      "why": "Fill: the O-RADS-led Ovaries and adnexa page, written with the owner's gap adnexal-nonspecific."
+    }
   },
   {
     "id": "pituitary",
     "topic": "Pituitary",
     "raisedBy": "placeholder",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Empty placeholder on the old guidelines site (https://dfergs93.github.io/guidelines_manager/neuro/pituitary/).",
-    "home": "Pituitary topic"
+    "lead": "ACR 2018 white paper on incidental pituitary findings on CT, MRI and FDG PET",
+    "leadUrl": "https://doi.org/10.1016/j.jacr.2018.03.037",
+    "alternatives": [
+      "Pituitary Society 2025 international consensus on pituitary incidentaloma",
+      "Endocrine Society 2011 pituitary incidentaloma guideline",
+      "CAR central nervous system referral guideline (2025, CN06: MRI first)"
+    ],
+    "car": "yes",
+    "today": "Empty placeholder on the old guidelines site (neuro/pituitary/: a heading only); not in this site's registry.",
+    "home": "Pituitary: incidental findings",
+    "proposed": {
+      "priority": "later",
+      "why": "Fill, after the abdominal incidental pages; ACR leads as for adrenal, with Pituitary Society 2025 as the differs note."
+    }
   },
   {
     "id": "msk-car-2023",
     "topic": "Incidental MSK findings (CAR 2023)",
     "raisedBy": "placeholder",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Empty placeholder on the old guidelines site (https://dfergs93.github.io/guidelines_manager/musculoskeletal/msk_findings_car_2023/).",
-    "home": "Incidental MSK findings page"
+    "lead": "CAR 2023 recommendations for incidental MSK findings on MRI and CT",
+    "leadUrl": "https://doi.org/10.1177/08465371231152151",
+    "alternatives": [
+      "SSR 2022 Bone-RADS white paper on incidental solitary bone lesions (since adopted as ACR Bone-RADS)",
+      "CAR musculoskeletal referral guideline (2023)"
+    ],
+    "car": "yes",
+    "today": "Empty placeholder on the old guidelines site (musculoskeletal/msk_findings_car_2023/: a heading and an 'Under Development' box); this site's MSK area has no entries.",
+    "home": "Incidental MSK findings on CT and MRI",
+    "proposed": {
+      "priority": "soon",
+      "why": "Fill: incidental bone and soft-tissue findings on body CT are met often; CAR 2023 leads."
+    }
   },
   {
     "id": "lung-cancer-staging",
     "topic": "Lung cancer staging",
     "raisedBy": "placeholder",
-    "lead": "to find",
+    "lead": "IASLC 2024 proposals for the 9th edition TNM stage groups (J Thorac Oncol), the basis of UICC TNM 9th edition (2025)",
+    "leadUrl": "https://doi.org/10.1016/j.jtho.2024.02.011",
     "alternatives": [],
-    "car": "unknown",
-    "today": "Empty placeholder on the old guidelines site (https://dfergs93.github.io/guidelines_manager/oncology/lung_cancer_staging/).",
-    "home": "Lung cancer staging topic"
+    "car": "no",
+    "today": "Empty placeholder on the old guidelines site: front matter (draft: true) and the heading only, yet it answers 200 at https://dfergs93.github.io/guidelines_manager/oncology/lung_cancer_staging/; left out of the new site's registry (docs/audit-notes.md).",
+    "home": "Lung cancer staging (new topic page) › Categories (TNM 9th edition descriptors and stage groups)",
+    "proposed": {
+      "priority": "soon",
+      "why": "Fill: every new lung cancer CT or PET/CT is staged with TNM, and the 9th edition has been in use since January 2026."
+    }
   },
   {
     "id": "rectal-cancer-staging",
     "topic": "Rectal cancer staging",
     "raisedBy": "placeholder",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Empty placeholder on the old guidelines site (https://dfergs93.github.io/guidelines_manager/oncology/rectal_cancer_staging/).",
-    "home": "Rectal cancer staging topic"
+    "lead": "SAR rectal MRI primary-staging synoptic report user guide (Abdominal Radiology 2022), with SAR's 2023 rectal cancer lexicon",
+    "leadUrl": "https://doi.org/10.1007/s00261-022-03578-2",
+    "alternatives": [
+      "ESGAR 2026 updated consensus on MRI in rectal cancer, parts I (primary staging) and II (restaging)",
+      "SAR restaging synoptic report user guide (RadioGraphics 2025)",
+      "SAR rectal cancer lexicon (2023)",
+      "UICC TNM 9th edition (2025) and AJCC 8th edition for the TNM categories"
+    ],
+    "car": "no",
+    "today": "Empty placeholder on the old guidelines site (oncology/rectal_cancer_staging/: the heading 'Rectal CA' only); not in this site's registry.",
+    "home": "Rectal cancer MRI staging",
+    "proposed": {
+      "priority": "later",
+      "why": "Fill: specialist MRI staging; I'd lead with SAR (2022 primary-staging and 2025 restaging report guides, 2023 lexicon), with ESGAR's 2026 consensus under 'differ' (see question)."
+    },
+    "question": "Where neither CAR nor an ACR system covers a topic, may the North American or Canadian document lead, with the European one under 'Other guidelines differ', as you ruled for ACC/AHA over ESC? That is SOGC 2024 for the endometrium, SAR for rectal MRI staging and HRS 2019 for ARVC (against ESGAR 2026 and the 2024 European Task Force criteria)."
   },
   {
     "id": "bc-cancer-lung-screening-program-reporting-bc-lu",
     "topic": "BC Cancer Lung Screening Program reporting (BC Lung Screening Protocol v2.0, January 2026)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. Program LDCTs in BC are reported with the PanCan risk score at baseline, volumetry and VDT at follow-up and categories 1–5 with different intervals (1: 2 years, 2: 1 year, 3: 3 months, 4–5: referral); the site has nothing on it. Its place depends on the lead choice (B1-lung-rads-01).",
-    "home": "Lung cancer screening"
+    "lead": "BC Lung Screening Protocol v2.0 (BC Cancer Lung Screening Program Standards and Protocols, April 2026)",
+    "leadSource": "bc-lung-screening-2026",
+    "alternatives": [
+      "Lung-RADS v2026 (ACR, November 2026; replaces v2022)",
+      "CAR/CSTR 2025 practice guideline on CT screening for lung cancer"
+    ],
+    "car": "yes",
+    "today": "Not on the site. The old Lung-RADS page (v1.1, calculator off) carries the 25 November notice that program LDCTs are reported with the BC protocol and that the page will be rewritten from it (B1-lung-rads-01); the front-page row still says v1.1. The protocol uses the PanCan score at baseline, volumetry and VDT at follow-up, and categories 1–5 (1: 2 years; 2: 1 year; 3: 3 months; 4–5: referral).",
+    "home": "Lung cancer screening › Categories and Management (the page's main tables under its lead, B1-lung-rads-01)",
+    "proposed": {
+      "priority": "now",
+      "why": "The lung screening page's core under the owner's lead ruling (B1-lung-rads-01); program LDCTs are reported with it."
+    }
   },
   {
     "id": "pancan-brock-mcwilliams-nodule-malignancy-risk-c",
     "topic": "PanCan (Brock / McWilliams) nodule malignancy risk calculator",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. Sets the BC program's baseline category (p15) and Lung-RADS v2022 note 13 encourages it for 4B; no calculator on the site.",
-    "home": "Lung cancer screening"
+    "lead": "McWilliams et al. 2013 PanCan nodule malignancy model (N Engl J Med)",
+    "leadUrl": "https://doi.org/10.1056/NEJMoa1214726",
+    "alternatives": [
+      "BC Lung Screening Protocol v2.0 (sets the baseline category by the PanCan score)",
+      "Lung-RADS v2026 note 13 (McWilliams tool for category 4B)",
+      "CAR/CSTR 2025 lung screening guideline (PanCan nodule management protocol)"
+    ],
+    "car": "yes",
+    "today": "Not on the site. The old Fleischner page lists \"Brock Model - Nodule malignancy risk calculator\" with no link (B1-fleischner-22: link it or drop it), and the front page has no such calculator; the BC protocol sets its baseline category by the PanCan score (p15, computed by program CAD software) and Lung-RADS v2026 note 13, like v2022's, encourages the McWilliams tool for 4B.",
+    "home": "Lung cancer screening › Calculator (linked from Incidental pulmonary nodules › Other guidelines differ, per B1-fleischner-22)",
+    "proposed": {
+      "priority": "soon",
+      "why": "Sets the BC baseline category and guides Lung-RADS 4B, but program software already gives the score, so no routine case waits on a site calculator."
+    }
   },
   {
     "id": "incidental-findings-on-screening-ct",
     "topic": "Incidental findings on screening CT",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. Lung-RADS v2022 note 15 points to the ACR incidental-findings guidance and LCS quick guide; the BC program has its own table with thresholds (pp16–17). The page has only four unsourced S examples.",
-    "home": "Lung cancer screening"
+    "lead": "BC Lung Screening Program Standards and Protocols (April 2026), §5.3 management of incidental findings",
+    "leadSource": "bc-lung-screening-2026",
+    "alternatives": [
+      "Lung-RADS v2026 note 15 (ACR incidental findings guidance and LCS quick reference guide)",
+      "CAR/CSTR 2025 lung screening guideline (recommendation 7)"
+    ],
+    "car": "yes",
+    "today": "Not on the site. The old Lung-RADS page has only Lung-RADS's four S-modifier examples (B1-lung-rads-27); the BC protocol's §5.3 has a table of incidental findings with recommendations (pp16–17), and Lung-RADS v2026 note 15 points to the ACR incidental-findings guidance.",
+    "home": "Lung cancer screening › Management (incidental findings), with the report line under Reporting",
+    "proposed": {
+      "priority": "now",
+      "why": "Every program report must give follow-up for actionable incidental findings (BC §5.3), and the rebuilt screening page would have no table for it."
+    }
   },
   {
     "id": "adrenal-ct-washout-protocol",
     "topic": "Adrenal CT (washout) protocol",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. ACR (in-press PDF p5) gives the protocol its thresholds depend on: reduced-dose unenhanced CT over the adrenals at 120 kVp read in real time, contrast-enhanced at 60–90 s, 15-minute delay, 3 mm axial and coronal. The page has only a \"10–15 min delay\" label.",
-    "home": "Incidental adrenal mass"
+    "lead": "ACR 2017 incidental adrenal mass white paper (its adrenal CT protocol)",
+    "leadSource": "acr-adrenal-2017",
+    "alternatives": [
+      "CUA 2023 adrenal mass guideline",
+      "ESE/ENSAT 2023 adrenal incidentaloma guideline",
+      "CAR genitourinary referral guideline (2024, GU10: adrenal washout CT as the next test)"
+    ],
+    "car": "yes",
+    "today": "Not on the site. The adrenal page (notice of 25 November 2026, calculators off) names 'Adrenal Washout CT' with no protocol; the '10–15 min delay' label left with the calculator, and B1-adrenal-07's fix labels the phases 60–90 s and 15 min.",
+    "home": "Incidental adrenal mass › Technique",
+    "proposed": {
+      "priority": "now",
+      "why": "The washout thresholds hold only for ACR's protocol (15-minute delay, B1-adrenal-07); a short Technique section the rebuilt page needs."
+    }
   },
   {
     "id": "bosniak-2019-mri-criteria-and-term-definitions-t",
     "topic": "Bosniak 2019 MRI criteria and term definitions (Table 3: septum, thin, minimally thickened, thick, irregular thickening, nodule, homogeneous, simple fluid; cystic = <25% enhancing tissue)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. The page claims CT and MRI but has no MRI criteria and none of the definitions that decide II vs IIF vs III vs IV.",
-    "home": "Cystic renal masses"
+    "lead": "Bosniak classification v2019 (Radiology 2019), Tables 2 and 3",
+    "leadSource": "bosniak-2019",
+    "alternatives": [
+      "CAR 2019 incidental renal mass recommendations",
+      "CUA 2023 cystic renal lesion guideline"
+    ],
+    "car": "yes",
+    "today": "Not on the site. The Bosniak page (notice of 25 November 2026, calculator off) claims CT and MRI but calls MRI enhancement qualitative and has no 2019 definitions; B1-bosniak-09 and -27 ask for the MRI criteria.",
+    "home": "Cystic renal masses › Criteria and definitions",
+    "proposed": {
+      "priority": "now",
+      "why": "The definitions decide II, IIF, III or IV, and the rebuilt page claims MRI (B1-bosniak-27); it is incomplete without them."
+    }
   },
   {
     "id": "reporting-phrases-for-each-bosniak-class-bosniak",
     "topic": "Reporting phrases for each Bosniak class (Bosniak 2019 Table 4)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. Ready wording for reports, including the IIF schedule and the urology advice for III/IV; nothing on the page covers reporting.",
-    "home": "Cystic renal masses"
+    "lead": "Bosniak classification v2019 (Radiology 2019), Table 4",
+    "leadSource": "bosniak-2019",
+    "alternatives": [
+      "CAR 2019 incidental renal mass recommendations (urology referral for III and IV)"
+    ],
+    "car": "yes",
+    "today": "Not on the site: the Bosniak page has no reporting section; B1-bosniak-17's fix already brings in Table 4's wording for III and IV.",
+    "home": "Cystic renal masses › Reporting",
+    "proposed": {
+      "priority": "soon",
+      "why": "Ready report wording for each class; useful, but the class table and management carry the decisions."
+    }
   },
   {
     "id": "ultrasound-for-cystic-renal-masses-car-2019-flow",
     "topic": "Ultrasound for cystic renal masses (CAR 2019 Flowchart 3 and ultrasound follow-up of IIF)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. CAR leads by the rule and adds ultrasound pathways the page lacks; part of the existing gap renal-mass-car-2019.",
-    "home": "Cystic renal masses"
+    "lead": "CAR 2019 incidental renal mass recommendations (Flowchart 3, ultrasound; ultrasound follow-up of IIF)",
+    "leadSource": "car-renal-2019",
+    "alternatives": [
+      "ACR 2017 incidental renal mass white paper",
+      "CUA 2023 cystic renal lesion guideline",
+      "CAR genitourinary referral guideline (2024, GU06: US first for a cystic lesion)"
+    ],
+    "car": "yes",
+    "today": "Not on the site: Bosniak 2019 is for CT and MRI and the page has no ultrasound pathway; B1-bosniak-15's fix adds ultrasound for IIF follow-up. Part of renal-mass-car-2019 (CAR 2019's flowcharts).",
+    "home": "Cystic renal masses › Ultrasound (linked from the incidental renal mass page)",
+    "proposed": {
+      "priority": "soon",
+      "why": "Cysts are often found on ultrasound and Bosniak 2019 does not cover it; CAR 2019 gives the pathway."
+    }
   },
   {
     "id": "lr-nc-noncategorizable",
     "topic": "LR-NC (noncategorizable)",
     "raisedBy": "candidate",
-    "lead": "to find",
+    "lead": "LI-RADS CT/MRI v2018 core (still ACR's current diagnostic version)",
+    "leadSource": "li-rads-2018-core",
     "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. In the v2018 algorithm and management (core p.8, p.14: repeat or alternative imaging in ≤3 months; ch8 p.8-7) but absent from the page and the calculator.",
-    "home": "LI-RADS (liver in patients at risk)"
+    "car": "no",
+    "today": "Not on the site. The LI-RADS page (notice of 25 November 2026, calculator off) has no LR-NC; B1-li-rads-05's fix adds it to the calculator, not to the category text.",
+    "home": "LI-RADS › Categories",
+    "proposed": {
+      "priority": "now",
+      "why": "A v2018 category with its own management (repeat or alternative imaging in ≤3 months); the rebuilt table is incomplete without it."
+    }
   },
   {
     "id": "treatment-response-lr-tr-categories",
     "topic": "Treatment response (LR-TR categories)",
     "raisedBy": "candidate",
-    "lead": "to find",
+    "lead": "LI-RADS CT/MRI treatment response v2024, nonradiation and radiation algorithms (Radiology 2024 update)",
+    "leadUrl": "https://doi.org/10.1148/radiol.232408",
     "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. The page has no treated-observation pathway and wrongly files complete response under LR-1 (core p.11-12, p.14). The current CT/MRI treatment response version is 2024 per the coordinator; not read here.",
-    "home": "LI-RADS (liver in patients at risk)"
+    "car": "no",
+    "today": "Not on the site: the page files post-treatment complete response under LR-1; B1-li-rads-13's fix removes it and points to the treatment response algorithm, which the page lacks.",
+    "home": "LI-RADS › Treatment response",
+    "proposed": {
+      "priority": "now",
+      "why": "Treated observations are routine in at-risk patients and the rebuilt page sends them to LR-TR (B1-li-rads-13); v2024 is current."
+    }
   },
   {
     "id": "tiebreaking-rules-and-if-unsure-characterize-a-m",
     "topic": "Tiebreaking rules and \"if unsure, characterize a major feature as absent\"",
     "raisedBy": "candidate",
-    "lead": "to find",
+    "lead": "LI-RADS CT/MRI v2018 core (still ACR's current diagnostic version)",
+    "leadSource": "li-rads-2018-core",
     "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. Core p.8 and p.10 (and ch8 \"If unsure\" rows) decide many borderline cases; not on the page.",
-    "home": "LI-RADS (liver in patients at risk)"
+    "car": "no",
+    "today": "Not on the site: the LI-RADS page gives no tiebreaking or 'if unsure' rule.",
+    "home": "LI-RADS › Rules",
+    "proposed": {
+      "priority": "now",
+      "why": "They settle borderline categories on routine cases; a few lines in the rebuilt page."
+    }
   },
   {
     "id": "how-to-measure-size-and-when-threshold-growth-ap",
     "topic": "How to measure size and when threshold growth applies",
     "raisedBy": "candidate",
-    "lead": "to find",
+    "lead": "LI-RADS CT/MRI v2018 core (still ACR's current diagnostic version)",
+    "leadSource": "li-rads-2018-core",
     "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. Core p.20: outer edge to outer edge including capsule, not on arterial phase or DWI if margins are clear elsewhere; threshold growth only for a definite mass against prior CT/MRI. Not on the page.",
-    "home": "LI-RADS (liver in patients at risk)"
+    "car": "no",
+    "today": "Not on the site: the page has no measurement rules and its threshold-growth row is wrong; B1-li-rads-10's fix corrects threshold growth (definite mass, prior CT or MRI, ≤6 months).",
+    "home": "LI-RADS › Measurement",
+    "proposed": {
+      "priority": "now",
+      "why": "Size sets the category; how to measure goes with B1-li-rads-10's threshold-growth fix in the rebuild."
+    }
   },
   {
     "id": "path-proven-observations",
     "topic": "Path-proven observations",
     "raisedBy": "candidate",
-    "lead": "to find",
+    "lead": "LI-RADS CT/MRI v2018 core (still ACR's current diagnostic version)",
+    "leadSource": "li-rads-2018-core",
     "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. Core p.6 and p.16, ch8 p.8-6: report the path diagnosis instead of a category (except regenerative or dysplastic nodules). Not on the page.",
-    "home": "LI-RADS (liver in patients at risk)"
+    "car": "no",
+    "today": "Not on the site; B1-li-rads-03's fix adds path-proven lesions to the exclusions, but not what to report instead or the regenerative and dysplastic nodule exception.",
+    "home": "LI-RADS › Applies to",
+    "proposed": {
+      "priority": "now",
+      "why": "One line beside B1-li-rads-03's exclusion, so a biopsied lesion is reported correctly."
+    }
   },
   {
     "id": "distinctive-nodules-20-mm-lr-2-vs-lr-3",
     "topic": "Distinctive nodules <20 mm (LR-2 vs LR-3)",
     "raisedBy": "candidate",
-    "lead": "to find",
+    "lead": "LI-RADS CT/MRI v2018 core (still ACR's current diagnostic version)",
+    "leadSource": "li-rads-2018-core",
     "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. Core p.41 and ch8 p.8-20 define them; the page replaces this with an unsupported \"<10 mm indeterminate = LR-2\".",
-    "home": "LI-RADS (liver in patients at risk)"
+    "car": "no",
+    "today": "Not on the site: the page's LR-2 is '<10 mm indeterminate'; B1-li-rads-14's fix redefines LR-2 with distinctive nodules <20 mm, but nothing defines one.",
+    "home": "LI-RADS › Categories",
+    "proposed": {
+      "priority": "now",
+      "why": "The rebuilt LR-2 row (B1-li-rads-14) uses the term, and its definition decides LR-2 against LR-3."
+    }
   },
   {
     "id": "us-and-ceus-li-rads",
     "topic": "US and CEUS LI-RADS",
     "raisedBy": "candidate",
-    "lead": "to find",
+    "lead": "ACR LI-RADS US Surveillance v2024 (Radiology 2024), with CEUS LI-RADS v2027 core (ACR, posted November 2026; it replaces CEUS v2017)",
+    "leadUrl": "https://doi.org/10.1148/radiol.240169",
     "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. Core p.3 lists surveillance US and CEUS algorithms beside CT/MRI; the site covers only CT/MRI. Owner to decide whether they belong.",
-    "home": "LI-RADS (liver in patients at risk)"
+    "car": "no",
+    "today": "Not on the site: the LI-RADS page covers CT/MRI only; ACR's US surveillance (v2024) and CEUS (v2017, with a 2024 CEUS treatment response algorithm) are separate algorithms.",
+    "home": "LI-RADS › Ultrasound surveillance and CEUS",
+    "proposed": {
+      "priority": "later",
+      "why": "Separate algorithms with their own documents; recommend US surveillance as a short section, CEUS only if it is local practice."
+    },
+    "question": "Should the LI-RADS page add US surveillance (v2024) and CEUS LI-RADS, or stay CT/MRI only?"
   },
   {
     "id": "ct-technique-for-nodules-thin-sections-reformats",
@@ -375,10 +650,16 @@
     "raisedBy": "candidate",
     "lead": "Fleischner 2017",
     "leadSource": "fleischner-2017",
-    "alternatives": [],
-    "car": "no",
-    "today": "Fleischner 2017 gives graded recommendations (≤ 1.5 mm contiguous sections, typically 1 mm, with coronal and sagittal series; low-dose follow-up, CTDIvol ≤ 3 mGy in a standard-size patient; review priors including the earliest; journal pp230–232); the page has none.",
-    "home": "Incidental pulmonary nodules"
+    "alternatives": [
+      "CAR thoracic referral guideline 2023 (TH19: points to Fleischner 2017)"
+    ],
+    "car": "yes",
+    "today": "Not on the site: the old Fleischner page's \"How to Measure\" box covers measurement only, and nothing covers section thickness, reformats or low-dose follow-up, which Fleischner 2017 gives (pp230–232). The earliest-prior comparison overlaps reporting-incidental-nodules-always-give-a-recom and is written once, under Reporting.",
+    "home": "Incidental pulmonary nodules › Technique (the earliest-prior comparison under Reporting)",
+    "proposed": {
+      "priority": "soon",
+      "why": "Thin contiguous sections and reformats make the measurements valid, but it is a protocol matter more than a reading one."
+    }
   },
   {
     "id": "nodules-that-need-no-follow-up-benign-calcificat",
@@ -386,10 +667,17 @@
     "raisedBy": "candidate",
     "lead": "Fleischner 2017",
     "leadSource": "fleischner-2017",
-    "alternatives": [],
-    "car": "no",
-    "today": "Fleischner Figs 1, 2 and 5 (journal pp231, 233), stopping follow-up of benign-looking solid nodules stable at 12–18 months (p233), apical scarring (p240); the Choosing Wisely Canada 2026 recommendation 1 (abstract) says the same. The page has only the perifissural line and the calculator has no benign exit.",
-    "home": "Incidental pulmonary nodules"
+    "alternatives": [
+      "Choosing Wisely Canada 2026 incidental pulmonary nodule recommendations (recommendation 1)",
+      "CAR thoracic referral guideline 2023 (TH19: points to Fleischner 2017)"
+    ],
+    "car": "yes",
+    "today": "Only the perifissural note: on the old Fleischner page (line 41) and in the front-page calculator from 6 mm. The calculator has no exit for benign calcification, fat, apical scarring or a solid nodule stable over time, so it returns CT follow-up for them; Fleischner 2017 covers each (Figs 1, 2 and 5, journal pp231 and 233; stability, p233; apical scarring, p240).",
+    "home": "Incidental pulmonary nodules › Management (no follow-up needed), with a benign exit in the Calculator",
+    "proposed": {
+      "priority": "now",
+      "why": "Calcified, fat-containing and stable nodules are daily findings, and the rebuilt calculator otherwise recommends CT for them."
+    }
   },
   {
     "id": "nodules-on-incomplete-thoracic-ct-neck-cardiac-a",
@@ -397,889 +685,1612 @@
     "raisedBy": "candidate",
     "lead": "Fleischner 2017",
     "leadSource": "fleischner-2017",
-    "alternatives": [],
-    "car": "no",
-    "today": "Fleischner journal p240: < 6 mm, nothing further; 6–8 mm, complete chest CT at 3–12 months; large or very suspicious, complete chest CT now; partial thoracic scans not recommended for follow-up. Common on call; not on the page.",
-    "home": "Incidental pulmonary nodules"
+    "alternatives": [
+      "CAR thoracic referral guideline 2023 (TH19: points to Fleischner 2017)"
+    ],
+    "car": "yes",
+    "today": "Not on the site: neither the old Fleischner page nor the front-page calculator says what to do with a nodule seen on neck, cardiac or abdominal CT. Fleischner 2017 does (\"Incomplete Thoracic CT Scans\" and \"Partial Thoracic CT Scans for Nodule Follow-up\", p240).",
+    "home": "Incidental pulmonary nodules › Management (a nodule on an incomplete chest CT)",
+    "proposed": {
+      "priority": "now",
+      "why": "Lung bases are on every abdominal CT: a routine on-call question that neither the page nor the calculator answers."
+    }
   },
   {
     "id": "reporting-incidental-nodules-always-give-a-recom",
     "topic": "Reporting incidental nodules (always give a recommendation, compare with the earliest scan)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "no",
-    "today": "Choosing Wisely Canada 2026 recommendations 2 and 4 (abstract only) and the Canadian expert-panel consensus (Digby 2024, CARJ; abstract only) call for standardized reports with follow-up advice for every size band; the page has no reporting guidance.",
-    "home": "Incidental pulmonary nodules"
+    "lead": "Fleischner 2017",
+    "leadSource": "fleischner-2017",
+    "alternatives": [
+      "Choosing Wisely Canada 2026 incidental pulmonary nodule recommendations (2: always give a recommendation; 4: compare beyond the latest CT)",
+      "Canadian expert panel consensus on incidental pulmonary nodules (Digby et al., 2024; not a CAR document)",
+      "CAR thoracic referral guideline 2023 (TH19: points to Fleischner 2017)"
+    ],
+    "car": "yes",
+    "today": "Not on the site: the old Fleischner page has no reporting guidance and the front-page calculator gives one report sentence (fleischner.ts line 221). Fleischner 2017 says to compare with the earliest available study (journal p232); the always-recommend rule is Choosing Wisely Canada's (abstract only). The earliest-prior point is also in ct-technique-for-nodules-thin-sections-reformats and is written once, here.",
+    "home": "Incidental pulmonary nodules › Reporting",
+    "proposed": {
+      "priority": "now",
+      "why": "Every nodule report: compare with the earliest scan and state the follow-up, even when none is needed."
+    }
   },
   {
     "id": "prostate-mri-after-treatment-suspected-local-rec",
     "topic": "Prostate MRI after treatment (suspected local recurrence)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "PI-RADS v2.1 does not apply after treatment (pp. 3, 24) and the page only says prior treatment \"may alter assessment\" (B2-pi-rads-34); nothing on the site covers recurrence reporting (CAR cites PI-RR, ref 23).",
-    "home": "Prostate MRI"
+    "lead": "PI-RR consensus guidelines for MRI of local recurrence after prostate cancer treatment (Eur Urol Oncol 2021)",
+    "leadUrl": "https://doi.org/10.1016/j.euo.2021.01.003",
+    "alternatives": [
+      "CAR prostate MRI white paper (2022, reaffirmed 2026): names the indication and cites PI-RR"
+    ],
+    "car": "yes",
+    "today": "Not on the site. The PI-RADS page (notice of 26 November 2026, calculators off) says only that prior treatment 'may alter assessment'; B2-pi-rads-34's fix says v2.1 does not apply after treatment and points here.",
+    "home": "Prostate MRI › After treatment (suspected recurrence)",
+    "proposed": {
+      "priority": "later",
+      "why": "Specialist reading after prostatectomy or radiation; PI-RR is the only published system and has no update."
+    }
   },
   {
     "id": "prostate-mri-in-active-surveillance",
     "topic": "Prostate MRI in active surveillance",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "PI-RADS v2.1 does not address progression during surveillance (p. 3); CAR cites the PRECISE recommendations (ref 31); no page covers it.",
-    "home": "Prostate MRI"
+    "lead": "PRECISE version 2 recommendations (Eur Urol 2024)",
+    "leadUrl": "https://doi.org/10.1016/j.eururo.2024.03.014",
+    "alternatives": [
+      "CAR prostate MRI white paper (2022, reaffirmed 2026): names the indication and cites PRECISE (2017)"
+    ],
+    "car": "yes",
+    "today": "Not on the site: the PI-RADS page has nothing on active surveillance, and PI-RADS v2.1 does not address progression (p. 3).",
+    "home": "Prostate MRI › Active surveillance",
+    "proposed": {
+      "priority": "soon",
+      "why": "Surveillance MRI is a large share of prostate MRI; PRECISE v2 (2024) replaces the 2017 version CAR cites."
+    }
   },
   {
     "id": "prostate-mri-image-quality-pi-qual",
     "topic": "Prostate MRI image quality (PI-QUAL)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "CAR recommends reporting image quality and auditing 10 cases every 6 months (Table 1, recommendations 1–2; Appendix G adapted from PI-QUAL); the page has no image-quality item.",
-    "home": "Prostate MRI"
+    "lead": "CAR prostate MRI white paper (2022, reaffirmed 2026): recommendations 1–2 and Appendix G",
+    "leadSource": "car-prostate-mri-2022",
+    "alternatives": [
+      "PI-QUAL version 2 (Eur Radiol 2024): newer than the v1 form in CAR's Appendix G"
+    ],
+    "car": "yes",
+    "today": "Not on the site: the page's report elements have no image-quality item; B2-pi-rads-30's fix adds an image-quality statement, but not CAR's scoring form or its 6-monthly audit.",
+    "home": "Prostate MRI › Technique and image quality",
+    "proposed": {
+      "priority": "soon",
+      "why": "CAR recommends it; stage 3 checks whether CAR's 2026 supplement takes up PI-QUAL v2 (2024), which postdates Appendix G."
+    }
   },
   {
     "id": "incidental-thyroid-nodules-on-ct-mri-and-pet-ct",
     "topic": "Incidental thyroid nodules on CT, MRI and PET/CT",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "TI-RADS covers nodules on ultrasound; whether an incidental nodule on other imaging needs an ultrasound is a separate ACR white paper (Hoang et al., JACR 2015;12:143-50, the white paper's ref 9), and the site has no page for it.",
-    "home": "Thyroid nodules"
+    "lead": "ACR 2015 white paper on incidental thyroid nodules detected on imaging (Hoang et al.)",
+    "leadUrl": "https://doi.org/10.1016/j.jacr.2014.09.038",
+    "alternatives": [
+      "ATA 2015 adult thyroid nodule and differentiated thyroid cancer guideline"
+    ],
+    "car": "no",
+    "today": "Not on the site. The TI-RADS page is for nodules on ultrasound; its only mention of other imaging is \"PET-avid nodules\" under \"Clinical correlation required for\" (line 194).",
+    "home": "Thyroid nodules › Management (an incidental nodule on CT, MRI or PET/CT: when to get ultrasound)",
+    "proposed": {
+      "priority": "soon",
+      "why": "Thyroid nodules on chest and neck CT are everyday findings; a short section with its own ACR algorithm, apart from TI-RADS."
+    }
   },
   {
     "id": "thyroid-nodules-in-children-and-adolescents",
     "topic": "Thyroid nodules in children and adolescents",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "ACR TI-RADS is for adults (white paper p2); the page sets its line at 14 years and nothing on the site covers younger patients.",
-    "home": "Thyroid nodules"
+    "lead": "ATA 2015 guidelines for children with thyroid nodules and differentiated thyroid cancer (Francis et al.)",
+    "leadUrl": "https://doi.org/10.1089/thy.2014.0460",
+    "alternatives": [
+      "ACR TI-RADS 2017 (adults only)"
+    ],
+    "car": "no",
+    "today": "Not on the site. The TI-RADS page's 26 November notice says TI-RADS is for adults (line 15), though its body still says \"<14 years\" (line 182; B2-ti-rads-24 ruled adults only and kept children on this list); nothing covers children and adolescents.",
+    "home": "Thyroid nodules in children (new topic page), linked from Thyroid nodules › Applies to",
+    "proposed": {
+      "priority": "later",
+      "why": "Rare and specialist; the adult page will say it does not apply to children, and the owner kept this on the list (B2-ti-rads-24)."
+    }
   },
   {
     "id": "contrast-switching-after-a-hypersensitivity-reac",
     "topic": "Contrast switching after a hypersensitivity reaction",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "CAR/CSACI 2025 (Rec 3, Figure 1) make switching to a chemically different agent the single best protective measure for ICM and GBCA; the ACR also describes changing agents within a class (p10, PDF p13). The page never mentions it.",
-    "home": "Contrast safety"
+    "lead": "CAR/CSACI 2025 contrast media hypersensitivity guidance",
+    "leadSource": "car-csaci-hypersensitivity-2025",
+    "alternatives": [
+      "ACR Manual on Contrast Media 2026 (premedication; changing agent within a class)"
+    ],
+    "car": "yes",
+    "today": "Only the contrast page's 26 November notice (line 10): switch to a different agent, no steroid premedication; the body still gives the ACR steroid regimens (lines 104–144). B2-contrast-safety-11's kept fix states the switch rule for the rebuild, but not Figure 1's steps (a third agent after a breakthrough reaction, two agents on hand). It also covers the GBCA hypersensitivity half of gadolinium-retention-and-gbca-hypersensitivity.",
+    "home": "Prior contrast reaction › Management",
+    "proposed": {
+      "priority": "now",
+      "why": "The core of the rebuilt prior-reaction page under its CAR/CSACI lead; a patient with a past reaction is a daily case."
+    }
   },
   {
     "id": "prior-reaction-to-an-unknown-iodinated-agent",
     "topic": "Prior reaction to an unknown iodinated agent",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "CAR/CSACI 2025 Rec 4 and Figure 2 (before 2000: give LOCM without premedication; from 2000: by severity), updated by the 2025 CAR/CSACI unknown-agent paper, which is not readable yet.",
-    "home": "Contrast safety"
+    "lead": "CAR/CSACI 2025 update for unknown contrast agents",
+    "leadUrl": "https://doi.org/10.1177/08465371251401551",
+    "alternatives": [
+      "ACR Manual on Contrast Media 2026 (premedication)"
+    ],
+    "car": "yes",
+    "today": "Not on the site. The read CAR/CSACI guidance manages an unknown prior agent by the reaction's date (Rec 4, Figure 2: before 2000, LOCM without premedication; from 2000, by severity); its December 2025 update for unknown agents (car-csaci-unknown-2025) is still unread (SAGE answers 403).",
+    "home": "Prior contrast reaction › Management (beside contrast-switching-after-a-hypersensitivity-reac)",
+    "proposed": {
+      "priority": "now",
+      "why": "\"Allergic to contrast, agent unknown\" is a common history; written with the prior-reaction rebuild once the update is read."
+    }
   },
   {
     "id": "delayed-and-severe-reactions-premedication-aller",
     "topic": "Delayed and severe reactions: premedication, allergy referral, tryptase",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "CAR/CSACI: no premedication for delayed reactions (p6); allergy referral after severe reactions including SJS/TEN or DRESS (p9); serum tryptase 30–120 minutes after anaphylaxis onset (Rec 11).",
-    "home": "Contrast safety"
+    "lead": "CAR/CSACI 2025 contrast media hypersensitivity guidance",
+    "leadSource": "car-csaci-hypersensitivity-2025",
+    "alternatives": [
+      "ACR Manual on Contrast Media 2026 (delayed reactions)"
+    ],
+    "car": "yes",
+    "today": "The contrast page's delayed tab (lines 45–49) has the skin reactions and their treatment; B2-contrast-safety-04's kept fix adds that premedication for delayed reactions is not recommended (CAR/CSACI p6). Nothing on allergy referral after severe reactions, including SJS/TEN or DRESS (p9), or serum tryptase 30–120 minutes after anaphylaxis onset (Rec 11).",
+    "home": "Contrast reactions › Management (after a severe reaction: tryptase and allergy referral), with delayed reactions under Contrast reactions › Categories",
+    "proposed": {
+      "priority": "soon",
+      "why": "Tryptase and allergy referral follow every severe reaction, which is rare; the delayed-reaction premedication line is already in B2-contrast-safety-04's fix."
+    }
   },
   {
     "id": "other-acute-reactions-in-acr-table-3-and-childre",
     "topic": "Other acute reactions in ACR Table 3, and children (Table 2)",
     "raisedBy": "candidate",
-    "lead": "to find",
+    "lead": "ACR Manual on Contrast Media 2026 (treatment tables for adults and children)",
+    "leadSource": "acr-contrast-2026",
     "alternatives": [],
-    "car": "unknown",
-    "today": "The page lacks diffuse erythema, hypertensive crisis, pulmonary edema, seizures, hypoglycemia, anxiety and reaction-rebound prevention, and gives adult doses without saying so; children have weight-based doses in ACR Table 2.",
-    "home": "Contrast safety"
+    "car": "no",
+    "today": "The contrast page's treatment section (lines 58–100), corrected 26 November, gives the ACR's adult doses for urticaria, bronchospasm, laryngeal edema, anaphylaxis and vasovagal reactions, says they are adult doses, and points children to ACR Table 2 without its doses (line 61). Diffuse erythema, hypertensive crisis, pulmonary edema, seizures, hypoglycemia, anxiety and reaction-rebound prevention are missing.",
+    "home": "Contrast reactions › Management",
+    "proposed": {
+      "priority": "now",
+      "why": "The emergency section is rebuilt from the ACR tables anyway; a reader mid-reaction needs every reaction and the children's doses on the page."
+    }
   },
   {
     "id": "fasting-before-intravascular-contrast",
     "topic": "Fasting before intravascular contrast",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "CAR/CSACI Rec 13: patients should not be told to fast unless the examination requires it; the ACR has a fasting chapter (p13, PDF p16).",
-    "home": "Contrast safety"
+    "lead": "CAR/CSACI 2025 contrast media hypersensitivity guidance (Rec 13)",
+    "leadSource": "car-csaci-hypersensitivity-2025",
+    "alternatives": [
+      "ACR Manual on Contrast Media 2026 (fasting chapter)"
+    ],
+    "car": "yes",
+    "today": "Not on the site: the contrast page never mentions fasting. CAR/CSACI Rec 13 says patients should not be told to fast unless the examination requires it; the ACR has a fasting chapter.",
+    "home": "Contrast safety › Management (before contrast)",
+    "proposed": {
+      "priority": "soon",
+      "why": "One line that settles a common booking question; useful, not urgent."
+    }
   },
   {
     "id": "ca-aki-screening-repeat-contrast-and-follow-up-c",
     "topic": "CA-AKI screening, repeat contrast and follow-up creatinine",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "CAR 2022 Rec 1–2 (screening questions; inpatient eGFR within 7 days; no delay for emergent studies), Rec 7 (repeat contrast within 48 hours only restricted for elective studies in higher-risk patients), Rec 20 (creatinine at 48–72 hours only after IA contrast with eGFR ≤30).",
-    "home": "Contrast safety"
+    "lead": "CAR 2022 guidance on contrast-associated acute kidney injury",
+    "leadSource": "car-ca-aki-2022",
+    "alternatives": [
+      "ACR Manual on Contrast Media 2026 (CI-AKI chapter, revised November 2026)"
+    ],
+    "car": "yes",
+    "today": "The contrast page's kidney section is marked out of date (lines 148–173); its notice gives CAR 2022's hydration and metformin rules (lines 11–12), and B2-contrast-safety-37's kept fix brings CAR's screening (inpatient eGFR within 7 days, screening questions, no delay for emergent studies) to the rebuild. Repeat contrast within 48 hours (Rec 7) and follow-up creatinine after intra-arterial contrast at eGFR ≤ 30 (Rec 20) are nowhere.",
+    "home": "Contrast-associated AKI › Management",
+    "proposed": {
+      "priority": "now",
+      "why": "Who needs an eGFR and whether contrast can be repeated within 48 hours are daily questions the rebuilt CA-AKI page must answer."
+    }
   },
   {
     "id": "gadolinium-retention-and-gbca-hypersensitivity",
     "topic": "Gadolinium retention and GBCA hypersensitivity",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "ACR–ASNR position statement on gadolinium deposition (p70, PDF p73) and CAR/CSACI Rec 6 and 9 (prior GBCA reaction: no steroids, switch agent); the page covers neither. Whether CAR 2018/2019 cover retention is unknown until they are read.",
-    "home": "Contrast safety"
+    "lead": "CAR 2018 policy statement on gadolinium deposition in the brain",
+    "leadUrl": "https://doi.org/10.1016/j.carj.2018.04.002",
+    "alternatives": [
+      "ACR–ASNR position statement on gadolinium contrast agents (ACR Manual on Contrast Media 2026)"
+    ],
+    "car": "yes",
+    "today": "Not on the site: the contrast page says nothing on retention, and CAR 2019 (read) sends readers to CAR's 2018 deposition statement for it. The GBCA hypersensitivity half (CAR/CSACI Rec 6 and 9: no steroids, switch agent) is the same topic as contrast-switching-after-a-hypersensitivity-reac and is written there.",
+    "home": "Contrast safety › Background (gadolinium retention); GBCA hypersensitivity under Prior contrast reaction › Management, with contrast-switching-after-a-hypersensitivity-reac",
+    "proposed": {
+      "priority": "later",
+      "why": "Retention is background for patients' and referrers' questions, with no management decision; the hypersensitivity half comes now with the switching section."
+    }
   },
   {
     "id": "contrast-enhanced-mammography-cem",
     "topic": "Contrast-enhanced mammography (CEM)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "CAR 2026 contrast-enhanced mammography guideline (part II)",
+    "leadUrl": "https://doi.org/10.1177/08465371261451253",
+    "alternatives": [
+      "ACR BI-RADS v2025 CEM section (manual not readable)"
+    ],
     "car": "yes",
-    "today": "Not on the site. BI-RADS v2025 makes CEM an intrinsic section with its own lexicon (what’s-new p. 1 and p. 8) and CAR published a 2026 CEM guideline (part II, cited as ref 1 in car-breast-1-2026, not downloaded); the site has nothing on CEM.",
-    "home": "Breast"
+    "today": "Not on the site: the BI-RADS page never mentions CEM. BI-RADS v2025 makes CEM an intrinsic section with its own lexicon (ACR summary of changes, p1 and p8), and CAR's 2026 CEM guideline (part II) has not been read.",
+    "home": "Breast imaging (BI-RADS) › Technique (CEM), with its lexicon under Categories",
+    "proposed": {
+      "priority": "later",
+      "why": "A specialist technique; worth a section once the core breast pages are rebuilt."
+    }
   },
   {
     "id": "breast-screening-risk-density",
     "topic": "Breast cancer screening by risk and density (who, from what age, how often; supplemental and high-risk MRI screening)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "CAR 2023 breast disease imaging referral guideline (B01–B02)",
+    "leadSource": "car-breast-referral-2024",
+    "alternatives": [
+      "BC Cancer Screening Guidelines (May 2026), breast",
+      "CSBI 2026 position statement on breast density and supplemental screening"
+    ],
     "car": "yes",
-    "today": "Not on the site. The page’s \"Breast MRI Screening Indications (planned)\" link is a placeholder (B2-bi-rads-49) and it only touches density; CAR’s referral guideline (car-breast-referral-2024, B01–B02) gives ages, intervals, density-based supplemental imaging and high-risk screening.",
-    "home": "Breast"
+    "today": "Not on the site. The BI-RADS page touches density only (a density table and a note on US state notification laws, lines 271–281), and its \"Breast MRI Screening Indications (planned)\" link goes nowhere (line 308; B2-bi-rads-49 removes it).",
+    "home": "Breast cancer screening (new topic page) › Applies to and Management",
+    "proposed": {
+      "priority": "soon",
+      "why": "Comes up on every breast rotation. I'd follow your lung screening ruling (the program leads, CAR differs); CAR's guideline leads otherwise, by the site's rule."
+    },
+    "question": "Breast screening (who, from what age, how often, when to add MRI or ultrasound): should the BC Cancer program lead, as the BC Lung Screening Protocol does for lung, with CAR's referral guideline under 'Other guidelines differ'?"
   },
   {
     "id": "cad-rads-2-0-for-acute-chest-pain-table",
     "topic": "CAD-RADS 2.0 for acute chest pain (Table 5)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. CCTA is a first-line test for acute chest pain at low-to-intermediate pretest probability (CAR Part 1 p. 494); CAD-RADS gives different investigations there (admission, expedited ICA), and the page gives one undifferentiated set.",
-    "home": "Coronary CT angiography"
+    "lead": "CAD-RADS 2.0 (2022), Table 5",
+    "leadSource": "cad-rads-2-0",
+    "alternatives": [
+      "CAR/CSTR 2024 cardiac CT part 1 (CCTA)",
+      "AHA/ACC 2021 chest pain guideline",
+      "SCCT 2026 CCTA interpretation and reporting",
+      "CAR cardiovascular referral guideline 2024 (CV01)"
+    ],
+    "car": "yes",
+    "today": "Not on the site. The CCTA page's recommendations are for stable chest pain, and its notice (27 November 2026) says acute chest pain has its own (CAD-RADS 2.0 Table 5) without giving them; B3-cardiac-ct-ccta-02's kept fix allows either Table 5's entries or a note that they differ.",
+    "home": "Coronary CT angiography: CAD-RADS management, stable and acute chest pain side by side",
+    "proposed": {
+      "priority": "now",
+      "why": "Emergency CCTA is routine and acute chest pain has different next steps; give Table 5, not only a note (B3-cardiac-ct-ccta-02)."
+    }
   },
   {
     "id": "ct-ffr-and-ct-perfusion-the-i-modifier",
     "topic": "CT-FFR and CT perfusion (the I modifier)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. The page lists \"+I\" with no cut-offs; CAR Part 1 pp. 495-497 and CAD-RADS Tables 6-7 give CT-FFR >0.80 negative, 0.76-0.80 borderline, ≤0.75 positive, measured 1-2 cm distal to the stenosis.",
-    "home": "Coronary CT angiography"
+    "lead": "CAR/CSTR 2024 cardiac CT practice guideline, part 1 (CCTA)",
+    "leadSource": "car-cstr-cardiac-ct-1-2024",
+    "alternatives": [
+      "CAD-RADS 2.0 (2022), Tables 6–7",
+      "SCCT 2026 CCTA interpretation and reporting",
+      "CAR cardiovascular referral guideline 2024 (CV02A: CT-FFR)"
+    ],
+    "car": "yes",
+    "today": "Not on the site. The CCTA page lists the '+I' modifier with no definition or cut-offs; its notice and table name CT-FFR and CT perfusion only as options for categories 3 and 4A.",
+    "home": "Coronary CT angiography: functional assessment (CT-FFR, CT perfusion, the I modifier)",
+    "proposed": {
+      "priority": "soon",
+      "why": "Needed to code I+, I– and I± and to read a CT-FFR result; CAR gives the cut-offs and where to measure."
+    }
   },
   {
     "id": "coronary-calcium-score-and-cac-drs",
     "topic": "Coronary calcium score and CAC-DRS",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. CAR Part 1 pp. 492-494 (Agatston bands 0, 1-100, 101-400, >400; CAC-DRS; repeat intervals after a zero score); a front-page search for 'coronary' finds nothing on it.",
-    "home": "Coronary CT angiography"
+    "lead": "CAR/CSTR 2024 cardiac CT practice guideline, part 1 (CCTA)",
+    "leadSource": "car-cstr-cardiac-ct-1-2024",
+    "alternatives": [
+      "CAC-DRS (SCCT 2018)",
+      "SCCT/STR 2016 guideline on calcium scoring of non-gated chest CT",
+      "CAR cardiovascular referral guideline 2024 (CV03, CV02A)"
+    ],
+    "car": "yes",
+    "today": "Not on the site: no page on either old site gives Agatston bands, CAC-DRS or repeat intervals after a zero score; the only 'calcium' on the CCTA page is blooming in the troubleshooting table.",
+    "home": "Coronary CT angiography: coronary calcium score",
+    "proposed": {
+      "priority": "soon",
+      "why": "Calcium scans and coronary calcium on chest CT are common; CAR gives the bands, CAC-DRS and repeat intervals."
+    }
   },
   {
     "id": "ccta-patient-preparation-and-acquisition",
     "topic": "CCTA patient preparation and acquisition",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. Removed from the page in April 2026 (now pointed at the Protocol Manager); CAR Part 1 leads: beta-blocker and nitroglycerin doses and contraindications (Table 2 p. 492), 250-300 HU target and 5-7 mL/s injection, z-coverage (from the apices after CABG), dose 3-5 mSv (p. 491).",
-    "home": "Coronary CT angiography"
+    "lead": "CAR/CSTR 2024 cardiac CT practice guideline, part 1 (CCTA)",
+    "leadSource": "car-cstr-cardiac-ct-1-2024",
+    "alternatives": [
+      "SCCT 2016 CCTA performance and acquisition guideline",
+      "SCCT 2026 CCTA interpretation and reporting (technique and medication in the report)"
+    ],
+    "car": "yes",
+    "today": "Not on the site: the CCTA page's acquisition sections moved to the old protocols site in April 2026 and the page links there, keeping only its troubleshooting tables. B3-cardiac-site-01 (ruled 2026-11-27) has the rebuilt cardiac CT pages carry the guideline acquisition points instead of that link.",
+    "home": "Coronary CT angiography: technique (preparation, medication, contrast, coverage, dose)",
+    "proposed": {
+      "priority": "now",
+      "why": "Ruled in by B3-cardiac-site-01: without it the rebuilt CCTA page has no technique, including beta-blocker and nitroglycerin contraindications."
+    }
   },
   {
     "id": "stents-and-bypass-grafts-on-ccta",
     "topic": "Stents and bypass grafts on CCTA",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. CAR Part 1 p. 495 (stents >3 mm assessable; CABG coverage) and SCCT 2026 pp. 468-470 (in-stent restenosis grading, graft reporting) have no home on the site.",
-    "home": "Coronary CT angiography"
+    "lead": "CAR/CSTR 2024 cardiac CT practice guideline, part 1 (CCTA)",
+    "leadSource": "car-cstr-cardiac-ct-1-2024",
+    "alternatives": [
+      "CAD-RADS 2.0 (2022) S and G modifiers",
+      "SCCT 2026 CCTA interpretation and reporting (in-stent restenosis and grafts)",
+      "CAR cardiovascular referral guideline 2024 (CV02A: stents over 3 mm, graft patency)"
+    ],
+    "car": "yes",
+    "today": "Not on the site: the CCTA page has only the +S and +G modifiers and a blooming row in troubleshooting. B3-cardiac-ct-ccta-23's kept fix adds stents and grafts to the report items, not how to assess them.",
+    "home": "Coronary CT angiography: stents and bypass grafts",
+    "proposed": {
+      "priority": "soon",
+      "why": "CCTA after PCI or CABG is a regular referral: which stents are assessable and how to report restenosis and grafts."
+    }
   },
   {
     "id": "tavr-valve-oversizing",
     "topic": "TAVR valve oversizing",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. CAR gives 5–15% oversizing as generally preferred (p. 506; EACVI e218: 8–14%, rarely >20%); the page says nothing about oversizing or annular rupture risk (SCCT 2019: >20% oversizing and calcium within 2 mm below the annulus, under the non-coronary cusp).",
-    "home": "TAVR planning"
+    "lead": "CAR/CSTR 2024 cardiac CT practice guideline, part 2 (non-coronary)",
+    "leadSource": "car-cstr-cardiac-ct-2-2024",
+    "alternatives": [
+      "SCCT 2019 TAVI/TAVR CT consensus (annular rupture risk)",
+      "EACVI 2023 structural intervention imaging"
+    ],
+    "car": "yes",
+    "today": "Not on the site: the TAVR page says nothing about oversizing or annular rupture. B3-tavr-ct-24's kept fix makes CAR/CSTR 2024 part 2 the lead for the numbers it gives, oversizing among them.",
+    "home": "TAVR planning: annulus sizing",
+    "proposed": {
+      "priority": "no",
+      "why": "Device size is the implanters' choice, as ruled for LAAO (B3-laao-ct-13); the rupture-risk calcium the radiologist reports is under landing-zone-and-sub-annular-calcium."
+    }
   },
   {
     "id": "landing-zone-and-sub-annular-calcium",
     "topic": "Landing-zone and sub-annular calcium",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. SCCT 2019 (Landing zone calcium; Table 5, strong) and ESCR (Table 5) ask for annular and sub-annular calcium graded and located; the page only mentions it inside the bicuspid box.",
-    "home": "TAVR planning"
+    "lead": "SCCT 2019 TAVI/TAVR CT expert consensus",
+    "leadSource": "scct-tavi-2019",
+    "alternatives": [
+      "CAR/CSTR 2024 cardiac CT part 2 (report calcium extent and location)",
+      "ESCR 2020 TAVI CT and MRI consensus"
+    ],
+    "car": "yes",
+    "today": "Not on the site: the TAVR page mentions calcium only in its bicuspid box ('eccentric or bulky calcification increases paravalvular leak and annular rupture risk'). B3-tavr-ct-05 offered SCCT's sub-annular calcium description in place of the LVOT row, but that row was kept as local practice.",
+    "home": "TAVR planning: annular and LVOT calcium (extent and location)",
+    "proposed": {
+      "priority": "now",
+      "why": "Graded, located annular and LVOT calcium belongs in every pre-TAVR report (rupture and leak risk); CAR asks for it and SCCT defines it."
+    }
   },
   {
     "id": "tavr-ct-acquisition",
     "topic": "TAVR CT acquisition",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. CAR (p. 506: systolic sizing phase, coverage from the subclavian arteries to the lesser trochanter) and SCCT 2019 (Tables 1–3: no nitroglycerin, no routine beta blockade, >250 HU, reconstruction ≤1 mm) are not on the page, which points to the old protocols site instead.",
-    "home": "TAVR planning"
+    "lead": "CAR/CSTR 2024 cardiac CT practice guideline, part 2 (non-coronary)",
+    "leadSource": "car-cstr-cardiac-ct-2-2024",
+    "alternatives": [
+      "SCCT 2019 TAVI/TAVR CT consensus (Tables 1–3)",
+      "ESCR 2020 TAVI CT and MRI consensus",
+      "EACVI 2023 structural intervention imaging"
+    ],
+    "car": "yes",
+    "today": "Not on the site: the TAVR page links the old protocols site for scan protocols and names only systole for the annulus. B3-cardiac-site-01 (ruled 2026-11-27) has the rebuilt page carry the guideline acquisition points instead.",
+    "home": "TAVR planning: technique (phase, coverage, contrast, reconstruction)",
+    "proposed": {
+      "priority": "now",
+      "why": "Ruled in by B3-cardiac-site-01; the sizing phase and the access coverage decide whether the scan can be used."
+    }
   },
   {
     "id": "aortic-valve-calcium-score",
     "topic": "Aortic valve calcium score in discordant or low-gradient aortic stenosis",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. SCCT 2019 (Non-contrast cardiac CT: Agatston ≥3000 men / ≥1600 women makes severe AS very likely; <1600 / <800 unlikely) and CAR (p. 507) describe it; it may belong on the valve grading page rather than here.",
-    "home": "TAVR planning"
+    "lead": "ACC/AHA 2020 valvular heart disease guideline",
+    "leadSource": "acc-aha-vhd-2020",
+    "alternatives": [
+      "ESC/EACTS 2025 valvular heart disease guideline",
+      "ASE/EACVI 2017 aortic stenosis focused update",
+      "SCCT 2019 TAVI/TAVR CT consensus",
+      "CAR/CSTR 2024 cardiac CT part 2",
+      "CAR cardiovascular referral guideline 2024 (CV06A: valve calcium score CT when AS severity is unclear)"
+    ],
+    "car": "yes",
+    "today": "Since batch 3 the valve page's notice gives the aortic valve calcium score for discordant low-gradient AS with ACC/AHA 2020's thresholds (≥1300 AU women, ≥2000 AU men), and B3-valve-grading-06 (ruled 2026-11-27) puts it on the rebuilt valve page in place of 'CT planimetry'. The TAVR page mentions calcium only in its bicuspid box.",
+    "home": "Valve disease: aortic stenosis (low-gradient AS), linked from TAVR planning",
+    "proposed": {
+      "priority": "no",
+      "why": "Already covered: B3-valve-grading-06 puts it on the valve page with ACC/AHA's thresholds; TAVR planning links there."
+    }
   },
   {
     "id": "structured-pre-tavr-report",
     "topic": "Structured pre-TAVR report",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. SCCT 2019 Table 9 lists the report items (incl. image quality and phase, annular area and perimeter, LM and RCA heights, mean sinus, STJ, access findings by femoral-head level); the page has no reporting section.",
-    "home": "TAVR planning"
+    "lead": "SCCT 2019 TAVI/TAVR CT expert consensus",
+    "leadSource": "scct-tavi-2019",
+    "alternatives": [
+      "ESCR 2020 TAVI CT and MRI consensus (structured reporting)",
+      "CAR/CSTR 2024 cardiac CT part 2 (report items)"
+    ],
+    "car": "yes",
+    "today": "Not on the site: the TAVR page has no reporting section, and the CCTA page's 'Structural / Device Planning' checklist has five general items.",
+    "home": "TAVR planning: report",
+    "proposed": {
+      "priority": "soon",
+      "why": "A pre-TAVR report residents can follow item by item; SCCT's Table 9 lists the items."
+    }
   },
   {
     "id": "transapical-access-planning-for-tmvr",
     "topic": "Transapical access planning for TMVR",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. EACVI (Transapical puncture, p. e211) says the transapical entry point is planned on CT (LV apex, coronary arteries, papillary muscles, lung, angle of entry), and the only CE-marked TMVR device in 2023 was transapical (p. e262); the page covers only transseptal planning.",
-    "home": "TMVR planning"
+    "lead": "ESCR/NASCI 2026 CT and MRI recommendations for TMVR",
+    "leadSource": "escr-nasci-tmvr-2026",
+    "alternatives": [
+      "EACVI 2023 structural intervention imaging",
+      "Blanke 2015 TMVR multimodality imaging consensus"
+    ],
+    "car": "no",
+    "today": "Not on the site: the TMVR page plans only transseptal access (fossa ovalis, puncture height); 'transapical' appears only in the TAVR page's access table.",
+    "home": "TMVR planning: access (transseptal and transapical)",
+    "proposed": {
+      "priority": "later",
+      "why": "Specialist, for centres using transapical devices; ESCR/NASCI 2026 says what to report for the apical approach."
+    }
   },
   {
     "id": "follow-up-after-tmvr",
     "topic": "Follow-up after TMVR",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. EACVI (p. e264: TTE first, CT for specific questions) and SCCT 2025 (prosthetic valves in all positions, incl. leaflet thickening and reduced motion assessed in diastole for mitral valves, §14.2, p. 380) are not reflected; the page stops at planning.",
-    "home": "TMVR planning"
+    "lead": "ESCR/NASCI 2026 CT and MRI recommendations for TMVR",
+    "leadSource": "escr-nasci-tmvr-2026",
+    "alternatives": [
+      "SCCT 2025 prosthetic heart valve CT consensus",
+      "EACVI 2023 structural intervention imaging"
+    ],
+    "car": "no",
+    "today": "Not on the site: the TMVR page stops at planning. The TAVR page's post-procedural paragraph (HALT, RELM) is the site's only post-implant CT, and B3-tavr-ct-22's kept fix grades HALT as SCCT 2025 does. Same topic for the tricuspid: post-ttvr-ct-device-position-leaflet-thi.",
+    "home": "TMVR planning: after the procedure, with HALT and leaflet motion written once in a shared 'CT after transcatheter valve replacement' section (TAVR, TMVR, TTVR)",
+    "proposed": {
+      "priority": "later",
+      "why": "CT after TMVR is for specific questions (echo first) and few patients; write it with the shared post-TAVR section."
+    }
   },
   {
     "id": "post-ttvr-ct-device-position-leaflet-thi",
     "topic": "Post-TTVR CT (device position, leaflet thickening and valve thrombosis)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. The page stops at planning. Hausleiter 2025 uses CT after implantation for device position, leaflet morphology and complications (p. 272; Figure 7, p. 278: HALT after Evoque; Figure 10, p. 284: valve thrombosis at 2 months); scct-prosthetic-valves-2025 covers transcatheter valves in all positions (not checked here for the tricuspid).",
-    "home": "TTVR planning"
+    "lead": "Hausleiter 2025 transcatheter tricuspid valve replacement expert consensus (JACC)",
+    "leadSource": "hausleiter-ttvr-2025",
+    "alternatives": [
+      "SCCT 2025 prosthetic heart valve CT consensus",
+      "EACVI 2023 structural intervention imaging"
+    ],
+    "car": "no",
+    "today": "Not on the site: the TTVR page stops at planning. Same topic for the mitral: follow-up-after-tmvr.",
+    "home": "TTVR planning: after the procedure, with HALT and leaflet motion written once in a shared 'CT after transcatheter valve replacement' section (TAVR, TMVR, TTVR)",
+    "proposed": {
+      "priority": "later",
+      "why": "TTVR is new and done in few centres; add it to the shared post-implant CT section when that is written."
+    }
   },
   {
     "id": "post-laao-ct-peri-device-leak-device-rel",
     "topic": "Post-LAAO CT (peri-device leak, device-related thrombus, position)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. The page has no post-procedure section. CAR Part 2 names post-procedural CT (p. 509); SCAI/HRS 2023 recommends TEE or CT at 45–90 days (recommendation 12) and the 2025 SCAI/HRS guideline suggests TEE or CT after LAAO (recommendation 6.1); EACVI advises TOE surveillance at 45–90 days (pp. 406–407). Korsholm 2024 (the CT position statement) is not readable yet.",
-    "home": "LAAO planning"
+    "lead": "Korsholm 2024 position statement on cardiac CT after LAA occlusion",
+    "leadSource": "korsholm-laao-post-ct-2024",
+    "alternatives": [
+      "SCAI/HRS 2025 LAAO guideline (TEE or CT after LAAO)",
+      "SCAI/HRS 2023 LAAC consensus (TEE or CT at 45–90 days)",
+      "EACVI 2025 LA and LAA imaging statement",
+      "ELAACC 2026 LAAC multimodality imaging (not read)",
+      "CAR/CSTR 2024 cardiac CT part 2"
+    ],
+    "car": "yes",
+    "today": "Not on the site: the LAAO page has no post-procedure section. Korsholm 2024, unread when this gap was raised, has since been read from the owner's copy (2026-11-29).",
+    "home": "LAAO planning: after the procedure (peri-device leak, device-related thrombus, position)",
+    "proposed": {
+      "priority": "soon",
+      "why": "CT at 45–90 days is often used instead of TEE; Korsholm 2024 is the dedicated CT statement."
+    }
   },
   {
     "id": "laao-ct-acquisition-and-the-sizing-phase",
     "topic": "LAAO CT acquisition and the sizing phase",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. The page leaves acquisition to the Protocol Manager and names no phase for measurement. CAR Part 1 Table 1 (p. 490) marks retrospective gating for LAA closure; SCAI/HRS 2023 (recommendation 3) gives 0.5–1.5 mm reconstructions, a late-pass delayed scan and mid-to-late systolic measurement; EACVI p. 393 a single arterial phase on ≥64-slice CT with a mandatory delayed scan.",
-    "home": "LAAO planning"
+    "lead": "Korsholm 2020 expert recommendations on cardiac CT for LAAO planning",
+    "leadSource": "korsholm-laao-ct-2020",
+    "alternatives": [
+      "Korsholm 2020 CT planning recommendations for LAAO",
+      "EACVI 2025 LA and LAA imaging statement",
+      "CAR/CSTR 2024 cardiac CT parts 1 (gating) and 2 (delayed phase)",
+      "SCAI/HRS 2025 LAAO guideline (TEE or CT before LAAO)",
+      "SCAI/HRS 2023 LAAC expert consensus statement",
+      "CAR/CSTR 2024 cardiac CT part 2 (ECG-gated CT, delayed phase; no acquisition numbers)"
+    ],
+    "car": "yes",
+    "today": "Not on the site: the LAAO page links the old protocols site for acquisition. Since batch 3 its notice names mid-to-late systole for the landing zone, and its thrombus box gives a 60 s delayed phase; B3-cardiac-site-01 (ruled 2026-11-27) has the rebuilt page carry the guideline acquisition points.",
+    "home": "LAAO planning: technique (gating, measuring phase, delayed scan, reconstruction)",
+    "proposed": {
+      "priority": "now",
+      "why": "Ruled in by B3-cardiac-site-01; the measuring phase and the delayed scan decide the sizing measurements and the thrombus call."
+    }
   },
   {
     "id": "sizing-for-lobe-and-disc-devices-amulet",
     "topic": "Sizing for lobe-and-disc devices (Amulet) and other occluders",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. The page sizes only the Watchman; the Amulet instructions for use (landing zone and lobe sizing) were not read.",
-    "home": "LAAO planning"
+    "lead": "Korsholm 2020 CT planning recommendations for LAAO",
+    "leadSource": "korsholm-laao-ct-2020",
+    "alternatives": [
+      "Amulet instructions for use (not read)",
+      "SCAI/HRS 2023 LAAC consensus"
+    ],
+    "car": "no",
+    "today": "Not on the site: the LAAO page sizes only the Watchman, and B3-laao-ct-13 (ruled 2026-11-27) takes device sizing off the page: it gives the measurements and leaves device choice to the implanters and the instructions for use.",
+    "home": "LAAO planning: measurements",
+    "proposed": {
+      "priority": "no",
+      "why": "Ruled out by B3-laao-ct-13: the page gives the measurements, not device sizing."
+    }
   },
   {
     "id": "tricuspid-stenosis-grading",
     "topic": "Tricuspid stenosis grading",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. The page grades the other three stenoses but not tricuspid stenosis; EAE/ASE 2009 Table 10 (p. 19) gives the findings of significant TS, and the front-page summary claims 'each valve'.",
-    "home": "Valve disease"
+    "lead": "EAE/ASE 2009 valve stenosis recommendations (Table 10)",
+    "leadSource": "eae-ase-valve-stenosis-2009",
+    "alternatives": [
+      "ESC/EACTS 2025 valvular heart disease guideline (tricuspid stenosis section)",
+      "CAR cardiovascular referral guideline 2024 (CV06D)"
+    ],
+    "car": "yes",
+    "today": "Not on the valve page, which grades aortic, mitral and pulmonary stenosis only; the Bernoulli page has a tricuspid tab (>5 mmHg, <1.0 cm²) whose edges its notice corrects to EAE/ASE 2009 Table 10. The front-page valve summary no longer says 'each' valve (B3-valve-grading-51).",
+    "home": "Valve disease: tricuspid stenosis (with the Bernoulli calculator's tricuspid tab)",
+    "proposed": {
+      "priority": "later",
+      "why": "Tricuspid stenosis is rare, and the Bernoulli notice already carries the findings; ACC/AHA 2020 has no tricuspid stenosis section, so the echo document leads."
+    }
   },
   {
     "id": "rvsp-from-the-tricuspid-regurgitant-jet",
     "topic": "RVSP from the tricuspid regurgitant jet",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "unknown",
-    "today": "Not on the site. The calculators index card for this calculator promises \"TR jet → RVSP estimation\", but the Bernoulli page has none. EAE/ASE 2009 Table 8 (p. 17) gives sPAP = 4v²tricuspid + RA pressure. Whether the converter should offer it, with an RA pressure input, is a stage 3 choice; the valve-grading page's RVSP and RAP lines are audited there.",
-    "home": "Valve disease"
+    "lead": "ASE 2025 right heart guideline",
+    "leadSource": "ase-right-heart-2025",
+    "alternatives": [
+      "EAE/ASE 2009 valve stenosis recommendations (Table 8)",
+      "ESC/ERS 2022 pulmonary hypertension guideline"
+    ],
+    "car": "no",
+    "today": "The valve page gives RVSP = 4V² + RAP with IVC-based RAP estimates; the calculators index card promises 'TR jet → RVSP estimation', but the Bernoulli page has no RVSP mode. B4-cardiac-calculators-index-04's kept fix drops that promise unless the rebuilt calculator adds the RAP step.",
+    "home": "Bernoulli calculator: an RVSP mode with an RA pressure input (the formula stays on Valve disease)",
+    "proposed": {
+      "priority": "later",
+      "why": "The formula is already on the valve page (B3-valve-grading-46); a calculator mode is a convenience, otherwise the card's promise goes."
+    }
   },
   {
     "id": "local-native-t1-t2-and-ecv-reference-ranges-for-the-site-s-s",
-    "topic": "Local native T1, T2 and ECV reference ranges for the site's scanners and sequences",
+    "topic": "Scanner-specific native T1, T2 and ECV reference ranges",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "SCMR 2025 reference values (Kawel-Boehm), as guidance",
+    "leadSource": "kawel-boehm-normals-2025",
+    "alternatives": [
+      "SCMR/EACVI 2017 mapping consensus (Messroghli: report against a local range)"
+    ],
     "car": "no",
-    "today": "The SCMR/EACVI consensus says quantitative T1/T2 results should not be reported without a local reference range (Messroghli p. 4); the page has only fixed numbers with no scanner or sequence (B4-cardiac-mri-sequences-20 to -22).",
-    "home": "Cardiac MRI technique"
+    "today": "Since batch 4 the CMR overview's notice tells readers to use their scanner's own T1 and T2 ranges, and B4-cardiac-mri-sequences-20 to -22 (ruled 2026-11-30) take the page's fixed ranges off until local ranges exist, with SCMR 2025 as guidance. The ECV page keeps its bands, labelled local practice.",
+    "home": "Cardiac MRI technique: mapping (T1, T2, ECV)",
+    "proposed": {
+      "priority": "no",
+      "why": "A local value: batch 4's ruling stands (pages ask for the scanner's own range, with SCMR 2025 as guidance; B4-cardiac-mri-sequences-20, -22, B4-ecv-15)."
+    }
   },
   {
     "id": "paediatric-cmr-reference-values",
     "topic": "Paediatric CMR reference values",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "SCMR 2025 reference values (Kawel-Boehm)",
+    "leadSource": "kawel-boehm-normals-2025",
+    "alternatives": [
+      "SCMR/ESCI/ASE/SPR/NASCI 2022 paediatric CMR guideline (Fogel)",
+      "SCMR 2013 congenital CMR protocols (Fratz)"
+    ],
     "car": "no",
-    "today": "The LV and RV tables are adult values without saying so; SCMR 2025 has separate sections for children's ventricles, atria, mapping and strain (Kawel-Boehm 2025).",
-    "home": "Cardiac MRI technique"
+    "today": "The CMR overview's LV and RV tables are adult values without saying so; B4-cardiac-mri-sequences-18 and -19 replace them with SCMR 2025's adult tables, and nothing on the site gives children's values.",
+    "home": "Cardiac MRI technique: normal values (children)",
+    "proposed": {
+      "priority": "later",
+      "why": "Paediatric CMR is specialist; link SCMR 2025's children's tables when the adult tables are rebuilt."
+    }
   },
   {
     "id": "feature-tracking-strain-reference-values",
     "topic": "Feature-tracking strain reference values",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "SCMR reference values for CMR, 2025 update (Kawel-Boehm), strain section",
+    "leadSource": "kawel-boehm-normals-2025",
+    "alternatives": [
+      "SCMR 2025 reference values (Kawel-Boehm), strain tables",
+      "SCMR 2026 CMR strain statement (Gulsin)"
+    ],
     "car": "no",
-    "today": "SCMR 2026 calls tagging largely superseded and gives reference values only for cine feature tracking (Gulsin 2026 Table 1 p. 5, §7 p. 10); the page has only a tagging number.",
-    "home": "Cardiac MRI technique"
+    "today": "The CMR overview gives only a tagging circumferential strain ('−20 to −25%'), which B4-cardiac-mri-sequences-16's kept fix corrects or replaces with feature-tracking strain per SCMR 2026; the valve page's AR table has a CMR-GLS row.",
+    "home": "Cardiac MRI technique: strain",
+    "proposed": {
+      "priority": "later",
+      "why": "Feature-tracking strain matters mainly in cardio-oncology and research; B4-cardiac-mri-sequences-16 already fixes the tagging row."
+    }
   },
   {
     "id": "myocarditis-by-cmr",
     "topic": "Myocarditis by CMR: the Lake Louise 2018 criteria (one T2-based and one T1-based criterion, site-specific mapping ranges, supportive criteria)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "no",
-    "today": "The cardiomyopathy page names myocarditis patterns and an optional T2 map, but no page on the old site gives the criteria themselves; lead ferreira-lake-louise-2018, with acc-myocarditis-ecdp-2024 for diagnosis and care and esc-myocarditis-pericarditis-2025 under Other guidelines differ.",
-    "home": "Cardiomyopathy CMR protocol"
+    "lead": "Lake Louise 2018 CMR criteria (JACC expert recommendations)",
+    "leadSource": "ferreira-lake-louise-2018",
+    "alternatives": [
+      "ACC 2024 myocarditis expert consensus decision pathway",
+      "ESC 2025 myocarditis and pericarditis guideline",
+      "CAR cardiovascular referral guideline 2024 (CV01F: TTE, then CMR)"
+    ],
+    "car": "yes",
+    "today": "No page gives the criteria: the cardiomyopathy page has subepicardial lateral and septal mid-wall LGE rows and an optional T2 map 'helpful in myocarditis'. B4-cmr-cardiomyopathy-04's optional fix would only say which sequences meet the T1 and T2 criteria.",
+    "home": "Cardiomyopathy CMR protocol: myocarditis (Lake Louise 2018)",
+    "proposed": {
+      "priority": "now",
+      "why": "Suspected myocarditis is one of the commonest CMR referrals, and the report must say whether the criteria are met."
+    }
   },
   {
     "id": "hypertrophic-cardiomyopathy-by-cmr",
     "topic": "Hypertrophic cardiomyopathy by CMR: wall-thickness criteria, extensive LGE ≥15% of LV mass, apical aneurysm, LVOT obstruction",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "no",
-    "today": "The page says only that HCM LGE \"correlates with arrhythmia risk\"; the numbers that change ICD decisions are in aha-acc-hcm-2024 (§6.3, Table 8), with esc-cardiomyopathies-2023 differing.",
-    "home": "Cardiomyopathy CMR protocol"
+    "lead": "AHA/ACC 2024 hypertrophic cardiomyopathy guideline",
+    "leadSource": "aha-acc-hcm-2024",
+    "alternatives": [
+      "ESC 2023 cardiomyopathy guideline",
+      "EJHF 2026 hypertrophic cardiomyopathy expert consensus",
+      "CAR cardiovascular referral guideline 2024 (CV07B)"
+    ],
+    "car": "yes",
+    "today": "The cardiomyopathy page's HCM row says only that patchy LGE 'correlates with arrhythmia risk'. B4-cmr-cardiomyopathy-19's kept fix adds extensive LGE ≥15% of LV mass; wall-thickness criteria, apical aneurysm and LVOT obstruction are nowhere on the site.",
+    "home": "Cardiomyopathy CMR protocol: hypertrophic cardiomyopathy",
+    "proposed": {
+      "priority": "now",
+      "why": "HCM is a routine CMR question, and these findings feed ICD and septal-reduction decisions."
+    }
   },
   {
     "id": "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet",
     "topic": "Cardiac sarcoidosis by CMR (LGE patterns, oedema, when FDG-PET follows)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "no",
-    "today": "Not on the site; the page's septal mid-wall row omits it. Lead aha-sarcoidosis-2024, with hrs-sarcoidosis-2014 and jcs-sarcoidosis-2016 where it is silent.",
-    "home": "Cardiomyopathy CMR protocol"
+    "lead": "AHA 2024 cardiac sarcoidosis scientific statement",
+    "leadSource": "aha-sarcoidosis-2024",
+    "alternatives": [
+      "HRS 2014 cardiac sarcoidosis consensus",
+      "JCS 2016 cardiac sarcoidosis guideline",
+      "CAR cardiovascular referral guideline 2024 (CV07C: FDG-PET-CT)"
+    ],
+    "car": "yes",
+    "today": "No section on the site. Since batch 4 the cardiomyopathy notice names sarcoidosis among the causes of septal mid-wall and non-coronary subendocardial LGE, and B4-cmr-cardiomyopathy-15 and -18 add it to the LGE rows.",
+    "home": "Cardiomyopathy CMR protocol: cardiac sarcoidosis",
+    "proposed": {
+      "priority": "soon",
+      "why": "A regular CMR question; the reader needs the LGE patterns and when to suggest FDG-PET."
+    }
   },
   {
     "id": "cardiac-amyloidosis",
     "topic": "Cardiac amyloidosis: CMR criteria and the next tests (monoclonal protein screen, bone scintigraphy)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "no",
-    "today": "The page has a pattern box but not the diagnostic criteria or the pathway; CMR criteria dorbala-amyloid-imaging-1-2021/-2-2021, care acc-amyloid-ecdp-2023, esc-amyloid-position-2021 differs.",
-    "home": "Cardiomyopathy CMR protocol"
+    "lead": "2021 multisociety cardiac amyloidosis imaging consensus, part 2 (diagnostic criteria)",
+    "leadSource": "dorbala-amyloid-imaging-2-2021",
+    "alternatives": [
+      "2021 multisociety cardiac amyloidosis imaging consensus, part 1 (methods)",
+      "ACC 2023 cardiac amyloidosis expert consensus decision pathway",
+      "ESC 2021 cardiac amyloidosis position statement",
+      "CAR cardiovascular referral guideline 2024 (CV07C: pyrophosphate scan)"
+    ],
+    "car": "yes",
+    "today": "The cardiomyopathy page has an amyloid pattern box and a diffuse subendocardial LGE row, and B4-ecv-08 and -10 tie an ECV over 40% to amyloid; no page gives the CMR criteria or the next tests.",
+    "home": "Cardiomyopathy CMR protocol: cardiac amyloidosis",
+    "proposed": {
+      "priority": "now",
+      "why": "A common CMR question; advising the monoclonal protein screen before bone scintigraphy is what keeps light-chain amyloid from being missed."
+    }
   },
   {
     "id": "stress-adequacy-and-dose-escalation",
     "topic": "Stress adequacy and dose escalation",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "SCMR 2020 CMR protocols",
+    "leadSource": "scmr-protocols-2020",
+    "alternatives": [
+      "SCMR 2025 quantitative perfusion consensus (Chiribiri)",
+      "SCMR 2020 post-processing",
+      "Regadenoson and adenosine US prescribing information"
+    ],
     "car": "no",
-    "today": "The page never says how to judge an adequate vasodilator response (heart-rate rise of 10 bpm, systolic fall of more than 10 mmHg, symptoms) or what to do when it is inadequate; SCMR 2020 p. 2 and Chiribiri 2025 give both, and SCMR post-processing (pp. 6-8) makes the check part of reading.",
-    "home": "Stress perfusion CMR"
+    "today": "Since batch 4 the stress page's notice gives SCMR's adenosine check (heart rate up 10 bpm and/or systolic pressure down more than 10 mmHg after 2–3 minutes, else consider 210 µg/kg/min); nothing covers regadenoson, and B4-cmr-stress-perfusion-22's optional fix only adds 'provided the stress response was adequate' to the reading.",
+    "home": "Stress perfusion CMR: stress adequacy",
+    "proposed": {
+      "priority": "now",
+      "why": "An inadequate stress makes a normal perfusion study falsely reassuring; the rebuilt page must say how to check it and what to do."
+    }
   },
   {
     "id": "quantitative-perfusion-mbf-and-mpr",
     "topic": "Quantitative perfusion (MBF and MPR)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "SCMR 2025 quantitative perfusion consensus (Chiribiri)",
+    "leadSource": "chiribiri-quant-perfusion-2025",
+    "alternatives": [
+      "AHA/ACC 2021 chest pain guideline",
+      "AHA/ACC 2023 chronic coronary disease guideline",
+      "ESC 2024 chronic coronary syndromes guideline"
+    ],
     "car": "no",
-    "today": "Chiribiri 2025 (SCMR) covers acquisition and reading, and ACC/AHA 2021 and 2023 support adding MBFR to stress CMR; the page has none.",
-    "home": "Stress perfusion CMR"
+    "today": "Not on the site: the stress page reads perfusion visually only.",
+    "home": "Stress perfusion CMR: quantitative perfusion (MBF, MPR)",
+    "proposed": {
+      "priority": "later",
+      "why": "Needs inline quantitative perfusion mapping, which few scanners run yet."
+    }
   },
   {
     "id": "reversal-and-emergency-drugs-for-vasodilator-stress",
     "topic": "Reversal and emergency drugs for vasodilator stress",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "Regadenoson (Lexiscan) US prescribing information, revised 2018",
+    "leadSource": "fda-lexiscan-label-2018",
+    "alternatives": [
+      "Adenosine (Adenoscan) US prescribing information, revised 2014",
+      "SCMR 2020 CMR protocols"
+    ],
     "car": "no",
-    "today": "SCMR 2020 p. 3 lists aminophylline reversal of regadenoson (100 mg IV, with caution) and the drugs to have at hand; the regadenoson label gives aminophylline 50-250 mg (§10). The page has none.",
-    "home": "Stress perfusion CMR"
+    "today": "Not on the site: the stress page lists contraindications and, since batch 4, says to keep a bronchodilator at hand for regadenoson, but gives no reversal (aminophylline) or emergency drug list.",
+    "home": "Stress perfusion CMR: safety (reversal and emergency drugs)",
+    "proposed": {
+      "priority": "now",
+      "why": "Whoever supervises a stress study needs the reversal dose at hand; the label governs safety, with SCMR's difference stated (B4-cmr-stress-perfusion-06)."
+    }
   },
   {
     "id": "thrombus-nulling-inversion-time-and-post-contrast-timing",
     "topic": "Thrombus-nulling inversion time and post-contrast timing",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "SCMR 2020 CMR protocols",
+    "leadSource": "scmr-protocols-2020",
+    "alternatives": [
+      "SCMR 2026 cardio-oncology statement",
+      "Angeli 2024 cardiac masses review (teaching)"
+    ],
     "car": "no",
-    "today": "Neither protocol on the page gives the TI that nulls thrombus (about 500-550 ms at 1.5 T, 850-900 ms at 3 T; SCMR 2020 p. 17, SCMR 2026) or when to image early and late (Angeli: EGE at 1-3 min, LGE at 10-15 min), which is how thrombus and tumour are told apart.",
-    "home": "Cardiac masses CMR"
+    "today": "Neither masses protocol gives a thrombus-nulling TI or the early and late delays (EGE and LGE rows without times). B4-cmr-masses-05 (ruled 2026-11-30: 'the proposed TI and first-pass perfusion lines stand') and B4-cmr-masses-06's kept fix add the TI and early and late thrombus-nulling images.",
+    "home": "Cardiac masses CMR: protocol",
+    "proposed": {
+      "priority": "no",
+      "why": "Already ruled in by B4-cmr-masses-05 and -06 (SCMR 2020 p. 17); stage 3 writes the delays with them."
+    }
   },
   {
     "id": "criteria-for-malignancy",
     "topic": "Criteria for malignancy",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "no",
-    "today": "SCMR 2022 makes \"criteria for malignancy\" a recommended report element (p. 9); Angeli gives the red flags (size >5 cm, polylobate, sessile, infiltration, effusion) and the CMR mass score; the page has none.",
-    "home": "Cardiac masses CMR"
+    "lead": "SCMR 2022 CMR reporting guideline (criteria for malignancy as a report element)",
+    "leadSource": "scmr-reporting-2022",
+    "alternatives": [
+      "CMR mass score (Paolisso, Circ Cardiovasc Imaging 2024; research)",
+      "Angeli 2024 cardiac masses review (teaching)",
+      "Tyebally 2020 cardiac tumours review (teaching)",
+      "SCMR 2026 cardio-oncology statement",
+      "Shenoy 2021 multicentre CMR outcomes study in suspected cardiac tumour (research)",
+      "CAR cardiovascular referral guideline 2024 (CV05B: MRI to characterise a mass)"
+    ],
+    "car": "yes",
+    "today": "Not on the site: the masses page lists malignant tumours by type but gives no criteria for malignancy. B4-cmr-masses-04's optional fix would list SCMR's five report elements, criteria for malignancy among them.",
+    "home": "Cardiac masses CMR: benign or malignant (criteria, then histology)",
+    "proposed": {
+      "priority": "soon",
+      "why": "A report element SCMR asks for but does not list; stage 3 traces each criterion to its primary paper (e.g. the CMR mass score)."
+    }
   },
   {
     "id": "histology-when-a-neoplasm-is-suspected",
     "topic": "Histology when a neoplasm is suspected",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "No guideline or society statement: Angeli 2024 cardiac masses review (teaching only)",
+    "leadSource": "angeli-cardiac-masses-2024",
+    "alternatives": [
+      "Tyebally 2020 cardiac tumours review (teaching)",
+      "ESC 2022 cardio-oncology guideline (not read)"
+    ],
     "car": "no",
-    "today": "SCMR 2026 (PDF p. 38): \"histology should always be obtained\" when a neoplasm is strongly suspected; the page does not say so.",
-    "home": "Cardiac masses CMR"
+    "today": "Not on the site: neither masses table says that histology is needed when a neoplasm is strongly suspected.",
+    "home": "Cardiac masses CMR: benign or malignant (criteria, then histology)",
+    "proposed": {
+      "priority": "soon",
+      "why": "One line beside the malignancy criteria, and it changes the report's recommendation."
+    }
   },
   {
     "id": "shunt-quantification-by-lesion-qp-and-qs-flows-for-asd-vsd-p",
     "topic": "Shunt quantification by lesion (Qp and Qs flows for ASD, VSD, PDA and combined shunts)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "SCMR 2024 congenital CMR reporting guideline (Grosse-Wortmann), Table 3",
+    "leadSource": "grosse-wortmann-chd-reporting-2024",
+    "alternatives": [
+      "SCMR 2013 congenital CMR protocols (Fratz)",
+      "ACC/AHA 2025 adult congenital heart disease guideline (significant shunt at Qp:Qs ≥1.5)"
+    ],
     "car": "no",
-    "today": "Grosse-Wortmann 2024 Table 3 makes the flows lesion-specific; the page gives one PA/Ao formula and the calculator applies it to every lesion.",
-    "home": "Flow quantification (phase contrast and 4D flow)"
+    "today": "Since batch 4 the congenital/4D flow page's notice gives Qp and Qs by lesion (ASD and PAPVC, VSD, PDA, combined shunts), and B4-cmr-congenital-4d-flow-11's kept fix puts them on the rebuilt page; its Qp:Qs section still shows one PA/aorta formula. The calculator side is lesion-specific-shunt-calculator-pda-avsd-mapcas-single-vent.",
+    "home": "Flow quantification (phase contrast and 4D flow): Qp:Qs by lesion",
+    "proposed": {
+      "priority": "no",
+      "why": "Already covered by B4-cmr-congenital-4d-flow-11 (Grosse-Wortmann Table 3), kept with batch 4."
+    }
   },
   {
     "id": "phase-contrast-and-4d-flow-quality-checks-internal-consisten",
     "topic": "Phase-contrast and 4D flow quality checks (internal consistency)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "4D flow CMR consensus, 2023 update (Bissell)",
+    "leadSource": "bissell-4d-flow-2023",
+    "alternatives": [
+      "SCMR 2026 4D flow post-processing in congenital heart disease (Garcia)",
+      "SCMR 2020 post-processing",
+      "SCMR 2013 congenital CMR protocols (Fratz)"
+    ],
     "car": "no",
-    "today": "Bissell 2023 pp. 9-10 (Ao = PA, RPA + LPA = MPA, branch PAs = PVs, SVC + DAo = AAo, within 5%) and Fratz 2013 p. 13 give checks that no page states.",
-    "home": "Flow quantification (phase contrast and 4D flow)"
+    "today": "The CMR overview's '4D Flow Quality Check' tip says SVC + IVC ≈ PA and Ao ≈ PA in normal hearts (correct, B4-cardiac-mri-sequences-28), with no tolerance and no branch-PA, pulmonary-vein or aortic checks.",
+    "home": "Flow quantification (phase contrast and 4D flow): quality checks",
+    "proposed": {
+      "priority": "soon",
+      "why": "Every shunt and regurgitant number rests on these checks; one short table with the 5% tolerance."
+    }
   },
   {
     "id": "lesion-specific-shunt-calculator-pda-avsd-mapcas-single-vent",
     "topic": "Lesion-specific shunt calculator (PDA, AVSD, MAPCAs, single ventricle)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "SCMR 2024 congenital CMR reporting guideline (Grosse-Wortmann), Tables 3–4",
+    "leadSource": "grosse-wortmann-chd-reporting-2024",
+    "alternatives": [
+      "SCMR 2026 4D flow post-processing in congenital heart disease (Garcia)"
+    ],
     "car": "no",
-    "today": "Grosse-Wortmann 2024 Tables 3-4 give lesion-specific Qp and Qs; the calculator applies one PA/aorta formula on its Standard tab.",
-    "home": "4D flow calculator"
+    "today": "The 4D flow calculator has been switched off since 30 November 2026 (one Qp:Qs formula for every lesion); B4-flow-4d-04's kept fix makes the rebuilt calculator say which lesions its PA/aorta ratio fits, with a lesion choice as an option. The page text is shunt-quantification-by-lesion-qp-and-qs-flows-for-asd-vsd-p.",
+    "home": "4D flow calculator: lesion choice (Qp and Qs vessels by lesion, Fontan collaterals)",
+    "proposed": {
+      "priority": "later",
+      "why": "Beyond B4-flow-4d-04's minimum; a lesion selector fits the 'algorithm is the interface' direction but is specialist congenital work."
+    }
   },
   {
     "id": "synthetic-ecv-hematocrit-estimated-from-blood-pool-t1",
     "topic": "Synthetic ECV (hematocrit estimated from blood-pool T1)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "SCMR/EACVI 2017 mapping consensus (synthetic ECV)",
+    "leadSource": "messroghli-mapping-2017",
+    "alternatives": [
+      "SCMR/EACVI 2017 mapping consensus (Messroghli)",
+      "SCMR reference values 2025 update (scanner- and sequence-specific formula)",
+      "SCMR 2020 post-processing"
+    ],
     "car": "no",
-    "today": "Messroghli Table 1 (p. 3) defines it and p. 9 calls the data preliminary; SCMR post-processing 2020 p. 12 (k) offers it when no same-day hematocrit is available. It needs a scanner- and sequence-specific calibration, so neither form can do it; the rebuilt page could say when it is acceptable.",
-    "home": "ECV"
+    "today": "Not on the site: the ECV page and the front-page ECV module need a measured hematocrit (same-day labs; point-of-care acceptable, as local practice).",
+    "home": "ECV: when no hematocrit is available",
+    "proposed": {
+      "priority": "later",
+      "why": "Needs a scanner- and sequence-specific calibration the site can't supply; at most a line on when it is acceptable."
+    }
   },
   {
     "id": "which-test-in-adult-congenital-heart-disease-echo-cmr-ct",
     "topic": "Which test in adult congenital heart disease (echo, CMR, CT)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "no",
-    "today": "The overview gives MRI tips only. CAR leads the modality line: its referral guideline (CV06C, PDF pp. 21-22: TTE first, CMR for ventricular size and function, CT when MRI can't be done) and the CAR/CSTR cardiac CT guideline part 2 (congenital subsection, PDF p. 8: MRI primary, CT when MRI is contraindicated and for coronaries, collaterals and before transcatheter pulmonary valves).",
-    "home": "Congenital heart disease CMR"
+    "lead": "CAR/CSTR 2024 cardiac CT practice guideline, part 2 (congenital heart disease section: MRI first, CT when MRI can't be done or for coronaries, collaterals and pulmonary vessels)",
+    "leadSource": "car-cstr-cardiac-ct-2-2024",
+    "alternatives": [
+      "CAR 2024 cardiovascular imaging referral guideline (CV06C: TTE first, then cardiac MRI, CT if MRI is not possible)",
+      "ACC/AHA 2025 adult congenital heart disease guideline (each lesion's imaging recommendations)",
+      "EACVI 2018 adult congenital imaging position paper"
+    ],
+    "car": "yes",
+    "today": "The overview's 'General MRI Tips' give a CMR sequence order only; no page says when echo, CMR or CT is the test, and CT appears only in passing (ASD closure sizing, TGA coronaries, coarctation follow-up). Same topic as which-test-after-echo (TOF).",
+    "home": "Congenital heart disease (overview) › Technique: which test (echo, CMR, CT), written once and linked from each lesion page",
+    "proposed": {
+      "priority": "soon",
+      "why": "One shared paragraph for every congenital referral; CAR's line (MRI first, CT when MRI can't be done) is short and already read."
+    }
   },
   {
     "id": "reporting-templates-for-pda-anomalous-pulmonary-veins-papvc",
     "topic": "Reporting templates for PDA, anomalous pulmonary veins (PAPVC, scimitar) and heterotaxy",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "SCMR 2024 congenital CMR reporting guideline (Grosse-Wortmann): PDA, pulmonary vein (PAPVC, scimitar) and heterotaxy sections, Table 5",
+    "leadSource": "grosse-wortmann-chd-reporting-2024",
+    "alternatives": [
+      "SCMR 2013 congenital CMR protocols (Fratz)",
+      "ACC/AHA 2025 adult congenital heart disease guideline (§4.1.4 anomalous pulmonary veins, §4.1.5 PDA)"
+    ],
     "car": "no",
-    "today": "Grosse-Wortmann 2024 has report elements for each (PDA; pulmonary vein pathologies; heterotaxy with Table 5's segmental patterns), and the template's tabs cover none of them; heterotaxy appears only as '[or heterotaxy]' in two tabs.",
-    "home": "Congenital heart disease CMR"
+    "today": "The segmental template now shows only its Normal text, since batch 5 switched the ten lesion tabs off; none of the ten covered PDA, anomalous pulmonary veins or heterotaxy, and the Normal text states there is no anomalous pulmonary venous return.",
+    "home": "Congenital heart disease CMR › Reporting (segmental template: PDA, anomalous pulmonary veins including scimitar, heterotaxy)",
+    "proposed": {
+      "priority": "soon",
+      "why": "Three report sets SCMR 2024 already defines; PAPVC and PDA reach residents, heterotaxy less often."
+    }
   },
   {
     "id": "pah-assessment-and-pvr-tiers-before-asd-closure",
     "topic": "PAH assessment and PVR tiers before ASD closure",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.1 'PAH and shunt closure' (Tables 11 and 13) and §4.1.1 recs 2-3, 5, 8-9, 12-13",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ESC 2020 adult congenital heart disease guideline",
+      "CCS 2022 adult congenital interventions guideline"
+    ],
     "car": "no",
-    "today": "The page never mentions PAH or PVR, which decide closure in ACC/AHA 2025 §4.1.1 recs 2-3, 5, 8-9, 12-13 (PVR ≤2, >2 to <5, 5-8 WU; Eisenmenger harm), with ESC 2020 (3 and 5 WU) and CCS 2022 (fractions of systemic pressure and resistance) differing.",
-    "home": "Atrial septal defect"
+    "today": "Since batch 5 the ASD notice gives the PVR tiers (≤ 2 WU class 1, > 2 to < 5 WU 2a, 5-8 WU only if PAH therapy brings it below 5, never with Eisenmenger physiology) and B5-asd-05/-06 carry them into the rebuild; nothing says how PAH is looked for (recs 2-3, Table 13) or who manages it. Same topic as pah-assessment-and-specialist-care (VSD) and pvr-tiers-and-eisenmenger (AVSD).",
+    "home": "Shunt closure and pulmonary hypertension (one shared section for ASD, VSD and AVSD) › Management",
+    "proposed": {
+      "priority": "now",
+      "why": "The shared section the ASD, VSD and AVSD closure criteria rest on: the PAH check comes first (class 1), and Table 13 lists its echo and imaging signs."
+    }
   },
   {
     "id": "paradoxical-embolism-as-a-closure-indication",
     "topic": "Paradoxical embolism as a closure indication",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.1.1 rec 7",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ESC 2020 adult congenital heart disease guideline",
+      "CCS 2022 adult congenital interventions guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA rec 7 (class 1) closes for paradoxical embolism whatever the size or Qp:Qs; ESC IIa, CCS weak; the page omits it.",
-    "home": "Atrial septal defect"
+    "today": "Not on the ASD page or its notice; batch 5's kept fix B5-asd-04 adds rec 7 (closure for paradoxical embolism whatever the Qp:Qs, class 1) to the rebuilt page.",
+    "home": "Atrial septal defect › Management",
+    "proposed": {
+      "priority": "no",
+      "why": "Already covered: B5-asd-04's kept fix writes rec 7 into the rebuilt ASD page; nothing new to write."
+    }
   },
   {
     "id": "anomalous-pulmonary-venous-connections",
     "topic": "Anomalous pulmonary venous connections",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.1.4 (recs 1-8, Tables 16-17)",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ESC 2020 adult congenital heart disease guideline",
+      "SCMR 2024 congenital CMR reporting guideline (Grosse-Wortmann) (PAPVC and scimitar report elements)"
+    ],
     "car": "no",
-    "today": "ACC/AHA §4.1.4 recommends CMR (rec 1, class 1) and gives repair thresholds (recs 5, 7, 8 at Qp:Qs ≥1.5 with RV volume overload); the page only mentions the association.",
-    "home": "Atrial septal defect"
+    "today": "The ASD page mentions anomalous return only as a sinus venosus association to look for on 4D flow and a reason for surgical closure; nothing on CMR as the test (rec 1, class 1), isolated PAPVC, scimitar or the repair thresholds (recs 5, 7, 8).",
+    "home": "Anomalous pulmonary venous connections (new topic page, linked from Atrial septal defect and the CMR template) › Management",
+    "proposed": {
+      "priority": "soon",
+      "why": "Incidental PAPVC on chest CT is a common resident question; the answer is CMR for Qp:Qs and RV size, with repair at Qp:Qs ≥ 1.5 and RV overload."
+    }
   },
   {
     "id": "follow-up-intervals",
     "topic": "Follow-up intervals",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.1.1 Table 12 and supportive text 1",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ASE/SCAI 2015 ASD and PFO echo guideline (post-device schedule)",
+      "ESC 2020 adult congenital heart disease guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA Table 12 (TTE and ECG by physiological stage) and ASE 2015's post-device schedule are not on the page.",
-    "home": "Atrial septal defect"
+    "today": "The ASD notice now gives the post-device echo schedule (before discharge, at 1, 6 and 12 months, then every 1-2 years) with CT or CMR only for a specific question, and batch 5's kept fix B5-asd-15 adds Table 12's intervals by stage.",
+    "home": "Atrial septal defect › Management",
+    "proposed": {
+      "priority": "no",
+      "why": "Already covered: the ASD notice and B5-asd-15's kept fix carry the follow-up schedule into the rebuild."
+    }
   },
   {
     "id": "rvot-obstruction-double-chambered-rv-before-perimembranous-r",
     "topic": "RVOT obstruction / double-chambered RV before perimembranous repair",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.1.2 rec 2 (with §4.3.3 on DCRV)",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ESC 2020 adult congenital heart disease guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA §4.1.2 rec 2 (class 1) asks for it; the page doesn't mention double-chambered RV.",
-    "home": "Ventricular septal defect"
+    "today": "The VSD page doesn't mention double-chambered RV; batch 5's kept fix B5-vsd-10 replaces its associated-lesions list with RVOT obstruction or DCRV to exclude before perimembranous repair (rec 2, class 1).",
+    "home": "Ventricular septal defect › Background",
+    "proposed": {
+      "priority": "no",
+      "why": "Already covered: B5-vsd-10's kept fix adds rec 2 to the rebuilt VSD page."
+    }
   },
   {
     "id": "endocarditis-and-ar-as-closure-indications",
     "topic": "Endocarditis and AR as closure indications",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.1.2 recs 6-7",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ESC 2020 adult congenital heart disease guideline",
+      "CCS 2022 adult congenital interventions guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA recs 6 (2a) and 7 (2b), ESC IIa, CCS recs 4 and 6; the closure list omits both.",
-    "home": "Ventricular septal defect"
+    "today": "The VSD page names aortic regurgitation with outlet defects but not as a reason to close, and never mentions endocarditis; batch 5's kept fix B5-vsd-05 adds both exceptions below Qp:Qs 1.5 (rec 6, 2a; rec 7, 2b).",
+    "home": "Ventricular septal defect › Management",
+    "proposed": {
+      "priority": "no",
+      "why": "Already covered: B5-vsd-05's kept fix writes recs 6-7 into the rebuilt VSD page."
+    }
   },
   {
     "id": "pah-assessment-and-specialist-care",
     "topic": "PAH assessment and specialist care",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.1 'PAH and shunt closure' (Tables 11 and 13) and §4.1.2 recs 1, 3-5, 8, 10",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ESC 2020 adult congenital heart disease guideline",
+      "CCS 2022 adult congenital interventions guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA recs 1 and 3 (class 1) and the PVR tiers (recs 4, 5, 8, 10) are what decide closure; the page has no PVR value.",
-    "home": "Ventricular septal defect"
+    "today": "The VSD notice now gives the PVR tiers (≤ 2 WU class 1, > 2 to < 5 WU 2a, 5-8 WU uncertain, never with Eisenmenger physiology) and B5-vsd-14/-16 carry them into the rebuild; checking every VSD for PAH (rec 1) and specialist care (rec 3) are still missing. Same topic as pah-assessment-and-pvr-tiers-before-asd-closure and pvr-tiers-and-eisenmenger.",
+    "home": "Shunt closure and pulmonary hypertension (one shared section for ASD, VSD and AVSD) › Management",
+    "proposed": {
+      "priority": "now",
+      "why": "Same shared section as pah-assessment-and-pvr-tiers-before-asd-closure, written once for ASD, VSD and AVSD."
+    }
   },
   {
     "id": "left-av-valve-surgery-thresholds",
     "topic": "Left AV valve surgery thresholds",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.1.3 rec 4 (decided as for mitral regurgitation)",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ESC 2020 adult congenital heart disease guideline",
+      "CCS 2022 adult congenital interventions guideline",
+      "ACC/AHA 2020 valvular heart disease guideline (mitral regurgitation)"
+    ],
     "car": "no",
-    "today": "ACC/AHA §4.1.3 rec 4 (class 1): severe regurgitation with symptoms, LVESD ≥40 mm or LVEF <60%; ESC 2020 LVESD ≥45 mm and/or LVEF ≤60% (I), AF or sPAP >50 mmHg (IIa); CCS 2022 as mitral guidelines. The page has none.",
-    "home": "Atrioventricular septal defect"
+    "today": "The AVSD page says left AV valve regurgitation may progress and need replacement, with no criteria; batch 5's kept fixes B5-avsd-14 and -23 add rec 4 (severe regurgitation with symptoms, LVESD ≥ 40 mm or LVEF < 60%) with ESC and CCS under 'differ'.",
+    "home": "Atrioventricular septal defect › Management",
+    "proposed": {
+      "priority": "no",
+      "why": "Already covered: B5-avsd-14 and -23's kept fixes write rec 4 into the rebuilt AVSD page."
+    }
   },
   {
     "id": "lvot-obstruction-thresholds",
     "topic": "LVOT obstruction thresholds",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.1.3 recs 3 and 7, supportive text 3",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ESC 2020 adult congenital heart disease guideline",
+      "CCS 2022 adult congenital interventions guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA rec 3 (symptoms or LVEF <50%, class 1), rec 7 (2b) and supportive text 3 (peak ≥50 / mean ≥40 mm Hg as severe); CCS 2022 rec 3 (mean ≥40 mm Hg). The page lists LVOT narrowing without criteria.",
-    "home": "Atrioventricular septal defect"
+    "today": "The AVSD page lists LVOT narrowing, subaortic stenosis and LVOT follow-up without criteria; batch 5's kept fixes name recs 3 and 7 (B5-avsd-13, -23) but not rec 3's LVEF < 50% trigger or the gradients counted severe (peak ≥ 50, mean ≥ 40 mm Hg).",
+    "home": "Atrioventricular septal defect › Management",
+    "proposed": {
+      "priority": "soon",
+      "why": "The second commonest reoperation after AVSD repair; the report's LVEF (< 50%) is one of rec 3's triggers."
+    }
   },
   {
     "id": "pvr-tiers-and-eisenmenger",
     "topic": "PVR tiers and Eisenmenger",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.1 'PAH and shunt closure' (Tables 11 and 13) and §4.1.3 recs 1-2, 5-6, 8",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ESC 2020 adult congenital heart disease guideline",
+      "CCS 2022 adult congenital interventions guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA recs 1-2, 5-6, 8 (PVR ≤2, >2 to <5, >10 WU) decide repair; the page has no PVR value.",
-    "home": "Atrioventricular septal defect"
+    "today": "The AVSD notice now gives the tiers (≤ 2 WU class 1, > 2 to < 5 WU 2a, never with Eisenmenger physiology or PVR > 10 WU) and B5-avsd-22 carries them into the rebuild; PAH assessment and specialist care (recs 1-2) are missing. Same topic as pah-assessment-and-pvr-tiers-before-asd-closure and pah-assessment-and-specialist-care.",
+    "home": "Shunt closure and pulmonary hypertension (one shared section for ASD, VSD and AVSD) › Management",
+    "proposed": {
+      "priority": "now",
+      "why": "Same shared section as pah-assessment-and-pvr-tiers-before-asd-closure, written once for ASD, VSD and AVSD."
+    }
   },
   {
     "id": "balanced-versus-unbalanced-avsd-and-the-conduction-system",
     "topic": "Balanced versus unbalanced AVSD and the conduction system",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.1.3 synopsis (displaced AV node and His bundle)",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "Textbook (Gatzoulis, Webb and Daubeney, 3rd ed., 2018), ch. 31, teaching only",
+      "ESC 2020 adult congenital heart disease guideline"
+    ],
     "car": "no",
-    "today": "Textbook ch. 31 (AV valve index, RV:LV inflow angle, displaced AV node) and ACC/AHA synopsis cover them; the page doesn't.",
-    "home": "Atrioventricular septal defect"
+    "today": "The AVSD page names heart block from the nearby conduction tissue (found correct, B5-avsd-26), and batch 5's kept fix B5-avsd-16 adds ventricular balance; the AV valve index and inflow angle used to plan repair in infancy are not on it.",
+    "home": "Atrioventricular septal defect › Background",
+    "proposed": {
+      "priority": "no",
+      "why": "Already covered for adults: B5-avsd-16 adds balance and the heart-block line stays; the repair-planning indices belong to infant surgery."
+    }
   },
   {
     "id": "cmr-surveillance-intervals-after-tof-repair",
     "topic": "CMR surveillance intervals after TOF repair",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.3.5 supportive text 2 and Table 34",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ASE 2014 repaired tetralogy multimodality imaging guideline",
+      "ESC 2020 adult congenital heart disease guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA 2025 (§4.3.5 supportive text 2, PDF p. 71): CMR every 3–5 years with normal ventricular function and no more than mild PR, every 2–3 years with dysfunction or moderate or greater PR; ASE 2014 Table 6 has its own schedule. The page gives none.",
-    "home": "Tetralogy of Fallot"
+    "today": "The TOF page and its notice give no interval; the same intervals appear only on the DORV notice, for TOF-type repairs.",
+    "home": "Tetralogy of Fallot › Management (follow-up)",
+    "proposed": {
+      "priority": "now",
+      "why": "Repaired TOF is the commonest adult congenital CMR, and the report is asked when the next is due: every 3-5 years, or 2-3 with dysfunction or moderate PR."
+    }
   },
   {
     "id": "scd-risk-factors-and-scores",
     "topic": "SCD risk factors and scores",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.3.5 Tables 32-33 and recs 5, 8, 11",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ESC 2020 adult congenital heart disease guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA Tables 32–33 (PDF p. 69) and recs 5, 8, 11: the page names only QRS.",
-    "home": "Tetralogy of Fallot"
+    "today": "The TOF page ties arrhythmia risk to QRS > 180 ms and 'untreated severe RV dilation'; batch 5 keeps QRS ≥ 180 ms (B5-tof-09) and offers the other Table 32 factors only as optional fixes (B5-tof-15, -16).",
+    "home": "Tetralogy of Fallot › Reporting and Management",
+    "proposed": {
+      "priority": "soon",
+      "why": "Table 33's Brompton score uses CMR's RV LGE extent, RVEF, LVEF and akinetic RVOT length, so the report should give them."
+    }
   },
   {
     "id": "ct-before-transcatheter-pvr-and-coronary-compression",
     "topic": "CT before transcatheter PVR and coronary compression",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "no",
-    "today": "ACC/AHA recs 3–4 (1, B-NR, PDF p. 68) and the SCCT/CHSS/SCAI 2023 RVOT CT paper (scct-rvot-ct-2023); CAR/CSTR 2024 part 2 names coronary proximity to the PA before transcatheter PV intervention.",
-    "home": "Tetralogy of Fallot"
+    "lead": "SCCT/CHSS/SCAI 2023 white paper on CT for RVOT intervention (Han)",
+    "leadSource": "scct-rvot-ct-2023",
+    "alternatives": [
+      "ACC/AHA 2025 adult congenital heart disease guideline (§4.3.5 recs 3-4: coronary compression risk, CT for native-RVOT suitability)",
+      "CAR/CSTR 2024 cardiac CT practice guideline, part 2 (TPVR paragraph: what CT assesses, no measurements)"
+    ],
+    "car": "yes",
+    "today": "No page covers it: the old site's structural CT pages are TAVR, TMVR, TTVR and LAAO, and the TOF page never mentions CT.",
+    "home": "Cardiac CT › Transcatheter pulmonary valve planning (new page beside TAVR, TMVR and TTVR), linked from Tetralogy of Fallot",
+    "proposed": {
+      "priority": "later",
+      "why": "Specialist structural CT done in few centres; the SCCT 2023 paper is already read for when the structural pages grow."
+    }
   },
   {
     "id": "which-test-after-echo",
     "topic": "Which test after echo",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "no",
-    "today": "CAR 2024 CV06C leads: TTE first, then CMR for ventricular size and function in TOF, CT if MRI is not possible. The page assumes CMR.",
-    "home": "Tetralogy of Fallot"
+    "lead": "CAR/CSTR 2024 cardiac CT practice guideline, part 2 (congenital heart disease section: MRI first, CT when MRI can't be done or for coronaries, collaterals and pulmonary vessels)",
+    "leadSource": "car-cstr-cardiac-ct-2-2024",
+    "alternatives": [
+      "CAR 2024 cardiovascular imaging referral guideline (CV06C: TTE, then cardiac MRI for ventricular size and function as in TOF, CT if MRI is not possible)",
+      "ACC/AHA 2025 adult congenital heart disease guideline (§4.3.5 recs 1-2 and 4)",
+      "ASE 2014 repaired tetralogy multimodality imaging guideline"
+    ],
+    "car": "yes",
+    "today": "The TOF page assumes CMR and never says when echo or CT is used; B5-tof-01's reference box names CAR CV06C for the order of tests but adds no text. Same topic as which-test-in-adult-congenital-heart-disease-echo-cmr-ct.",
+    "home": "Congenital heart disease (overview) › Technique: which test (echo, CMR, CT), written once and linked from each lesion page",
+    "proposed": {
+      "priority": "soon",
+      "why": "Same shared section as which-test-in-adult-congenital-heart-disease-echo-cmr-ct, linked from the TOF page."
+    }
   },
   {
     "id": "lge-residual-vsd-collaterals-and-the-lvot-on-cmr",
     "topic": "LGE, residual VSD, collaterals and the LVOT on CMR",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "SCMR 2024 congenital CMR reporting guideline (Grosse-Wortmann): post-operative tetralogy items",
+    "leadSource": "grosse-wortmann-chd-reporting-2024",
+    "alternatives": [
+      "SCMR 2024 congenital CMR reporting guideline (Grosse-Wortmann) (repaired TOF report)",
+      "ASE 2014 repaired tetralogy multimodality imaging guideline",
+      "ACC/AHA 2025 adult congenital heart disease guideline (§4.3.5 rec 2)"
+    ],
     "car": "no",
-    "today": "ACC/AHA rec 2 (1, B-NR) lists them; the page omits them.",
-    "home": "Tetralogy of Fallot"
+    "today": "The TOF page's CMR sections cover RV and LV size and function, PR, the RVOT, branch PAs and the aortic root, but not LGE, residual shunts, aortopulmonary collateral flow or the LVOT; batch 5's template fix B5-chd-overview-04 adds only a residual VSD prompt.",
+    "home": "Tetralogy of Fallot › Technique and Reporting",
+    "proposed": {
+      "priority": "now",
+      "why": "Rec 2 (class 1) is the list a repaired-TOF CMR must cover, and the rebuilt page would leave out four of its items."
+    }
   },
   {
     "id": "cmr-intervals-after-atrial-and-arterial-switch",
     "topic": "CMR intervals after atrial and arterial switch",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.4.1.1 and §4.4.1.2 supportive text 1 (Tables 36-37)",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ASE 2016 TGA multimodality imaging guideline",
+      "ESC 2020 adult congenital heart disease guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA 2025: atrial switch every 3–5 years or 1–3 years (PDF p. 78); arterial switch every 3–5 years if the neoaorta is <5 cm with unobstructed or mildly obstructed PAs, every 1–2 years if >5 cm or moderate or greater branch PA stenosis (PDF pp. 81–82). The page gives none.",
-    "home": "Transposition of the great arteries"
+    "today": "The TGA page says only 'periodic CMR' after an atrial switch and nothing after an arterial switch; batch 5's fix for the atrial-switch interval is optional (B5-tga-13), and the arterial-switch interval appears only on the DORV notice.",
+    "home": "Transposition of the great arteries › Management (follow-up)",
+    "proposed": {
+      "priority": "now",
+      "why": "The routine question on every switch CMR: atrial switch every 3-5 or 1-3 years, arterial switch every 3-5 or 1-2 years."
+    }
   },
   {
     "id": "imaging-before-pacemaker-or-icd-after-atrial-switch",
     "topic": "Imaging before pacemaker or ICD after atrial switch",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.4.1.1 rec 4 (with rec 13)",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ASE 2016 TGA multimodality imaging guideline",
+      "ESC 2020 adult congenital heart disease guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA rec 4 (1, C-LD), PDF p. 77: image for baffle stenosis and leaks before leads; not on the page.",
-    "home": "Transposition of the great arteries"
+    "today": "Not on the TGA page: it lists SVC and IVC baffle stenosis and leaks (and the notice adds leaks in both directions) but never ties them to device leads.",
+    "home": "Transposition of the great arteries › Management (atrial switch)",
+    "proposed": {
+      "priority": "soon",
+      "why": "A common reason for CT or CMR in atrial-switch adults: rec 4 (class 1) asks for baffle imaging before transvenous leads."
+    }
   },
   {
     "id": "rastelli-repair",
     "topic": "Rastelli repair",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.4.1.3 (rec 1, supportive text 1, Table 38)",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ASE 2016 TGA multimodality imaging guideline (Table 7, echo after Rastelli or Nikaidoh)",
+      "ESC 2020 adult congenital heart disease guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA §4.4.1.3 (PDF p. 83) and ASE 2016 Table 7 cover conduit, residual VSD and LVOT obstruction; the page covers only the two switch operations.",
-    "home": "Transposition of the great arteries"
+    "today": "The TGA page covers only the arterial and atrial switch; Rastelli repairs appear only on the DORV page, whose notice gives conduit criteria and intervals.",
+    "home": "Transposition of the great arteries › Categories and Management (Rastelli repair, linked from the DORV page)",
+    "proposed": {
+      "priority": "soon",
+      "why": "Rastelli adults are a steady part of conduit follow-up; ACC/AHA's imaging targets (conduit, residual VSD, LVOT, RV) and intervals are short."
+    }
   },
   {
     "id": "branch-pa-stenosis-and-differential-flow-after-arterial-swit",
     "topic": "Branch PA stenosis and differential flow after arterial switch",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.4.1.2 recs 1, 5-6",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "SCMR 2024 congenital CMR reporting guideline (Grosse-Wortmann) (branch PA flow split)",
+      "ESC 2020 adult congenital heart disease guideline",
+      "CCS 2022 adult congenital interventions guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA recs 5–6 and SCMR 2024 reporting; the page mentions only the anastomosis.",
-    "home": "Transposition of the great arteries"
+    "today": "The TGA page names only the anastomotic narrowing; its notice and batch 5's kept fixes B5-tga-04/-05 add branch (especially left) PA stenosis and the flow split, but not when it is treated (recs 5-6).",
+    "home": "Transposition of the great arteries › Management (arterial switch)",
+    "proposed": {
+      "priority": "soon",
+      "why": "The commonest late lesion after an arterial switch; the report's grading of moderate or worse stenosis feeds recs 5-6."
+    }
   },
   {
     "id": "cctga-follow-up-and-cmr-intervals",
     "topic": "ccTGA follow-up and CMR intervals",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.4.2 supportive text 2 and Table 39",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ESC 2020 adult congenital heart disease guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA 2025 §4.4.2 supportive text 2 (PDF p. 85): CMR every 3–5 years with less than moderate RV dysfunction or TR, every 1–3 years otherwise; Table 39 for clinic, ECG and echo. The page gives none.",
-    "home": "Congenitally corrected TGA"
+    "today": "The ccTGA page says only 'serial follow-up for RV size and function' and its notice gives no interval; no batch 5 fix adds one.",
+    "home": "Congenitally corrected TGA › Management (follow-up)",
+    "proposed": {
+      "priority": "now",
+      "why": "Every ccTGA CMR raises when the next is due: every 3-5 years, or 1-3 with moderate RV dysfunction or TR."
+    }
   },
   {
     "id": "systemic-tricuspid-valve-replacement-criteria",
     "topic": "Systemic tricuspid valve replacement criteria",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.4.2 recs 4-5 and supportive text 5",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ESC 2020 adult congenital heart disease guideline",
+      "CCS 2022 adult congenital interventions guideline"
+    ],
     "car": "no",
-    "today": "The key adult intervention (ACC/AHA recs 4–5, RVEF 40–50% as mildly impaired) is missing from the page.",
-    "home": "Congenitally corrected TGA"
+    "today": "The ccTGA notice now gives recs 4-5 (class 1 with symptoms, 2a without, while RV function is normal or mildly impaired), and batch 5's kept fix B5-cctga-30 adds supportive text 5's RVEF 40-50% with ESC and CCS under 'differ'.",
+    "home": "Congenitally corrected TGA › Management",
+    "proposed": {
+      "priority": "no",
+      "why": "Already covered: the notice and B5-cctga-30's kept fix carry recs 4-5 into the rebuild."
+    }
   },
   {
     "id": "av-block-surveillance-and-pacing",
     "topic": "AV block surveillance and pacing",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.4.2 recs 3 and 6, supportive text 3 and 6",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ESC 2020 adult congenital heart disease guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA rec 3 (ambulatory monitoring, every 5 years without conduction disease) and rec 6 (physiological pacing; CRT upgrade if paced >40%).",
-    "home": "Congenitally corrected TGA"
+    "today": "The ccTGA page gives heart block in about half; batch 5's kept fixes correct its frequency (B5-cctga-17) and add physiological pacing (B5-cctga-30).",
+    "home": "Congenitally corrected TGA › Background",
+    "proposed": {
+      "priority": "no",
+      "why": "Outside the site's scope: Holter timing and pacing mode are cardiology's, and the imaging-relevant lines are already in batch 5's fixes."
+    }
   },
   {
     "id": "endocarditis-prophylaxis-source-for-the-acc-aha-side",
     "topic": "Endocarditis prophylaxis source for the ACC/AHA side",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2020 valvular heart disease guideline, §2.4.2 (endocarditis prophylaxis)",
+    "leadSource": "acc-aha-vhd-2020",
+    "alternatives": [
+      "AHA 2021 scientific statement on preventing viridans streptococcal endocarditis (not read)",
+      "AHA 2007 endocarditis prevention guideline (not read)",
+      "ESC 2023 endocarditis guideline",
+      "ESC 2020 adult congenital heart disease guideline (§3.4.6)"
+    ],
     "car": "no",
-    "today": "ACC/AHA 2025 defers to the endocarditis guidelines; the AHA 2021 statement on prevention of viridans group streptococcal endocarditis was not read (doi:10.1161/CIR.0000000000000969).",
-    "home": "Congenitally corrected TGA"
+    "today": "The ccTGA notice limits prophylaxis to high-risk patients (ESC 2020); ACC/AHA 2025 makes no recommendation of its own and cites the AHA 2007 prevention guideline, which the unread AHA 2021 statement updates (B5-cctga-31).",
+    "home": "Congenital heart disease (overview) › Management (endocarditis prophylaxis, one shared line)",
+    "proposed": {
+      "priority": "no",
+      "why": "Not a content gap: a source to read (the AHA 2021 statement, recorded unread in B5-cctga-31); the ACC/AHA 2020 valve guideline §2.4.2, already read, covers the ACC/AHA side meanwhile."
+    }
   },
   {
     "id": "the-lead-s-rule-for-dorv",
     "topic": "The lead's rule for DORV",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.4.4 (synopsis only; points to §4.3.5, §4.3.7, §4.4.1.2-4.4.1.3 and §4.4.5)",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "AHA 2019 Fontan scientific statement",
+      "SCMR 2024 congenital CMR reporting guideline (Grosse-Wortmann)"
+    ],
     "car": "no",
-    "today": "ACC/AHA 2025 §4.4.4 (PDF p. 86) has no DORV recommendations and sends readers to TOF, conduit, arterial switch, Rastelli and Fontan sections; the page should say so and link those topics rather than carry its own thresholds.",
-    "home": "Double-outlet right ventricle"
+    "today": "The DORV notice already applies the sections §4.4.4 points to (TOF criteria, conduits, arterial switch and Rastelli intervals, Fontan), and batch 5's kept fix B5-dorv-01 builds the reference box on §4.4.4 and those sections.",
+    "home": "Double-outlet right ventricle › Background (reference box)",
+    "proposed": {
+      "priority": "no",
+      "why": "Not a content gap: how the lead applies to DORV is already set by the notice and B5-dorv-01's kept fix."
+    }
   },
   {
     "id": "reporting-of-tetralogy-type-dorv",
     "topic": "Reporting of tetralogy-type DORV",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "SCMR 2024 congenital CMR reporting guideline (Grosse-Wortmann): repaired TOF and tetralogy-type DORV report",
+    "leadSource": "grosse-wortmann-chd-reporting-2024",
+    "alternatives": [
+      "ACC/AHA 2025 adult congenital heart disease guideline (§4.3.5 rec 2)"
+    ],
     "car": "no",
-    "today": "SCMR 2024 (Grosse-Wortmann) reports tetralogy-type DORV with repaired TOF; the page does not cite it.",
-    "home": "Double-outlet right ventricle"
+    "today": "The DORV page has a TOF-type repair section, and batch 5's kept fix B5-dorv-01 cites SCMR 2024 for tetralogy-type DORV, which SCMR reports with repaired TOF.",
+    "home": "Double-outlet right ventricle › Reporting (links to the Tetralogy of Fallot report)",
+    "proposed": {
+      "priority": "no",
+      "why": "Already covered: SCMR reports it as repaired TOF, so the DORV page links to the TOF report list, which B5-dorv-01 cites."
+    }
   },
   {
     "id": "complex-dorv-anatomy",
     "topic": "Complex DORV anatomy",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.4.4 synopsis",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "Textbook (Gatzoulis, Webb and Daubeney, 3rd ed., 2018), ch. 54, teaching only",
+      "SCMR 2024 congenital CMR reporting guideline (Grosse-Wortmann)"
+    ],
     "car": "no",
-    "today": "ACC/AHA §4.4.4 names atrial isomerism, AVSD, multiple VSDs, hypoplastic ventricles, straddling valves and PA anomalies as dictating biventricular vs univentricular repair.",
-    "home": "Double-outlet right ventricle"
+    "today": "The associations line (found correct, B5-dorv-05) already lists straddling AV valves, ventricular hypoplasia and right atrial isomerism; AVSD, multiple VSDs and PA anomalies, and their part in choosing biventricular or univentricular repair, are not on the page.",
+    "home": "Double-outlet right ventricle › Categories",
+    "proposed": {
+      "priority": "later",
+      "why": "Mostly on the page already; the rest explains a repair decision made in infancy, niche for adult imaging."
+    }
   },
   {
     "id": "fontan-ct-angiography-technique-pathway-thrombus",
     "topic": "Fontan CT angiography technique (pathway thrombus)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
-    "car": "no",
-    "today": "ACC/AHA 2025 rec 7 (1, C-EO, PDF p. 87) requires CT protocols that avoid false-positive and false-negative thrombus (dual upper- and lower-limb injection and/or multiple phases, supportive text 7, p. 89), and CAR/CSTR 2024 part 2 (Fig. 8, p. 8) shows delayed imaging to avoid mixing artefact; the page has no CT guidance.",
-    "home": "Fontan circulation"
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.4.5 recs 6–7 (CT angiography protocols that avoid false results)",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "CAR/CSTR 2024 cardiac CT part 2 (congenital section, Fig. 8 legend: delayed imaging to avoid mixing artefact)",
+      "SCCT 2015 congenital CT consensus, part 2 (technical recommendations; not readable)",
+      "AHA 2019 Fontan scientific statement"
+    ],
+    "car": "yes",
+    "today": "No page gives Fontan CT technique: the Fontan page is CMR only, and its notice covers anticoagulation for thrombus, not how to image it.",
+    "home": "Fontan circulation › Technique (CT angiography)",
+    "proposed": {
+      "priority": "now",
+      "why": "Mixing artefact mimics pathway thrombus, a classic false positive that changes anticoagulation; ACC/AHA makes a protocol that avoids it class 1."
+    }
   },
   {
     "id": "fontan-liver-surveillance-fald-hepatocellular-carcinoma",
     "topic": "Fontan liver surveillance (FALD, hepatocellular carcinoma)",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "EASL-ERN 2023 position paper on liver involvement in Fontan circulation (imaging method and nodule reading)",
+    "leadUrl": "https://doi.org/10.1016/j.jhep.2023.07.013",
+    "alternatives": [
+      "ACC/AHA 2025 adult congenital heart disease guideline (§4.4.5 rec 2: liver imaging and tests at least yearly; its interval is kept)",
+      "AHA 2019 Fontan scientific statement",
+      "ESC 2020 adult congenital heart disease guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA 2025 rec 2 (1, C-LD) asks for liver imaging and laboratory tests at least annually; the page names cirrhosis but no surveillance.",
-    "home": "Fontan circulation"
+    "today": "The Fontan notice now asks for liver imaging and blood tests at least yearly, and batch 5's kept fix B5-fontan-20 carries that into the rebuild; the page names cirrhosis but not HCC, which test to use or how to read liver nodules.",
+    "home": "Fontan circulation › Management (liver surveillance), linked from the liver pages",
+    "proposed": {
+      "priority": "soon",
+      "why": "Abdominal radiologists read these yearly scans. The dedicated document leads its own criteria, as Lake Louise does for myocarditis (batch 4 rule), under ACC/AHA's yearly interval."
+    }
   },
   {
     "id": "fontan-pathway-stenosis-and-collateral-closure-criteria",
     "topic": "Fontan pathway stenosis and collateral closure criteria",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.4.5 recs 20-21 and supportive text 20-21",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "AHA 2019 Fontan scientific statement",
+      "SCMR 2024 congenital CMR reporting guideline (Grosse-Wortmann) (pathway and collateral flow)",
+      "ESC 2020 adult congenital heart disease guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA 2025 recs 20-21 (2a, C-EO) and supportive text 20 (PDF p. 92: 25% internal narrowing or ≥ 1 mm Hg pullback gradient has been used) give the catheter criteria a CMR report feeds; the page has none.",
-    "home": "Fontan circulation"
+    "today": "The Fontan page gives no stenosis criterion (only the DORV notice says to intervene for a haemodynamically significant obstruction); batch 5's kept fix B5-fontan-07 ties collateral closure to rec 21, while rec 20 and the 25% narrowing or ≥ 1 mm Hg pullback gradient appear nowhere.",
+    "home": "Fontan circulation › Management",
+    "proposed": {
+      "priority": "soon",
+      "why": "The report's pathway narrowing feeds the stenting decision; ACC/AHA gives the 25% or 1 mm Hg yardstick used at catheterization."
+    }
   },
   {
     "id": "coarctation-intervention-criteria",
     "topic": "Coarctation intervention criteria",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.2.6 rec 8, Table 25 and supportive text 8",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ESC 2020 adult congenital heart disease guideline",
+      "CCS 2022 adult congenital interventions guideline (Table 8)"
+    ],
     "car": "no",
-    "today": "The page never says when coarctation is significant or needs repair: ACC/AHA 2025 rec 8 (1, B-NR) with Table 25 (PDF p. 57), ESC 2020 (p. 604: peak-to-peak ≥ 20 mmHg, ≥ 50% narrowing) and CCS 2022 Table 8 (p. 876) all give criteria a CMR report feeds (isthmus ratio, narrowing against the diaphragmatic aorta, collaterals).",
-    "home": "Coarctation of the aorta"
+    "today": "The coarctation notice now lists Table 25's signs of significance (arm-leg, echo mean and catheter peak-to-peak gradients > 20 mm Hg, isthmus ratio < 0.5-0.7, collaterals, diastolic tail) and B5-coarctation-05/-08 carry them into the rebuild; rec 8 itself (surgery or stent for anatomically and hemodynamically significant coarctation) and the < 0.7 ratio note are not on the page.",
+    "home": "Coarctation of the aorta › Management",
+    "proposed": {
+      "priority": "now",
+      "why": "Completes the management section: the signs are already committed, and rec 8 is the decision they feed."
+    }
   },
   {
     "id": "intracranial-aneurysm-screening-in-coarctation",
     "topic": "Intracranial aneurysm screening in coarctation",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.2.6 rec 7 and supportive text 7",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ESC 2020 adult congenital heart disease guideline (routine screening not recommended)",
+      "CAR 2025 central nervous system referral guideline (CN19: MRA or CTA to screen high-risk adults; coarctation not among its examples)",
+      "CCS 2009 consensus on outflow lesions and coarctation (2010)"
+    ],
     "car": "no",
-    "today": "Not on the page; ACC/AHA 2025 rec 7 (2b, B-NR, PDF p. 57) says brain MR or CT angiography may be considered, while ESC 2020 (p. 605) does not recommend routine screening in asymptomatic patients: a 'guidelines differ' item for the rebuilt page.",
-    "home": "Coarctation of the aorta"
+    "today": "Not on the coarctation page or its notice; batch 5 offered intracranial aneurysm only as an optional addition to the associated-findings list (B5-coarctation-11).",
+    "home": "Coarctation of the aorta › Management (with 'Other guidelines differ')",
+    "proposed": {
+      "priority": "soon",
+      "why": "Radiologists get these brain MRA requests; ACC/AHA says screening may be considered (2b) and ESC advises against routine screening."
+    }
   },
   {
     "id": "pseudocoarctation",
     "topic": "Pseudocoarctation",
     "raisedBy": "candidate",
-    "lead": "to find",
+    "lead": "EACVI/ESC 2023 thoracic aortic disease imaging consensus",
+    "leadSource": "eacvi-thoracic-aorta-2023",
     "alternatives": [],
     "car": "no",
-    "today": "EACVI 2023 (PDF p. 17) gives the imaging signs that separate it from true coarctation (high elongated arch, kinking without narrowing, no collaterals); useful on a coarctation page, absent here.",
-    "home": "Coarctation of the aorta"
+    "today": "Not on the coarctation page, which gives no differential diagnosis.",
+    "home": "Coarctation of the aorta › Background (differential)",
+    "proposed": {
+      "priority": "later",
+      "why": "A rare mimic; EACVI's signs (high elongated arch, kinking without narrowing, no collaterals) fit in a line."
+    }
   },
   {
     "id": "ebstein-cmr-surveillance-intervals",
     "topic": "Ebstein CMR surveillance intervals",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "ACC/AHA 2025 adult congenital heart disease guideline, §4.3.1 supportive text 2 (Table 26)",
+    "leadSource": "acc-aha-achd-2025",
+    "alternatives": [
+      "ESC 2020 adult congenital heart disease guideline"
+    ],
     "car": "no",
-    "today": "ACC/AHA 2025 supportive text 2 (PDF p. 61) gives baseline CMR at transfer, then every 36–60 months if stable or 12–24 months with moderate/severe TR or RV dysfunction; the page has no interval.",
-    "home": "Ebstein anomaly"
+    "today": "The Ebstein page has no interval and its notice adds none; batch 5's kept fix B5-ebstein-23 adds ACC/AHA's (baseline CMR at transfer, then every 36-60 months, or 12-24 with moderate or severe TR or RV dysfunction).",
+    "home": "Ebstein anomaly › Management",
+    "proposed": {
+      "priority": "no",
+      "why": "Already covered: B5-ebstein-23's kept fix writes the intervals into the rebuilt page."
+    }
   },
   {
     "id": "ebstein-cmr-severity-measures",
     "topic": "Ebstein CMR severity measures",
     "raisedBy": "candidate",
-    "lead": "to find",
-    "alternatives": [],
+    "lead": "SCMR 2024 congenital CMR reporting guideline (Grosse-Wortmann): Ebstein anomaly section",
+    "leadSource": "grosse-wortmann-chd-reporting-2024",
+    "alternatives": [
+      "SCMR 2013 congenital CMR protocols (Fratz)",
+      "ACC/AHA 2025 adult congenital heart disease guideline (§4.3.1 recs 6 and 8: progressive RV enlargement or dysfunction)"
+    ],
     "car": "no",
-    "today": "Grosse-Wortmann 2024 asks for atrialized and functional RV volumes and the total right heart volume index; the page names only the functional RV.",
-    "home": "Ebstein anomaly"
+    "today": "The page measures the functional RV only; batch 5's kept template fix B5-chd-overview-17 adds functional RV EF and the total right/left heart volume index, and the page fix for the atrialized volume is optional (B5-ebstein-10).",
+    "home": "Ebstein anomaly › Measurement (shared with the template's Ebstein entry)",
+    "proposed": {
+      "priority": "soon",
+      "why": "The measures SCMR asks for in every Ebstein CMR, written once for the page and the template."
+    }
   },
   {
     "id": "aats-2025-ebstein-consensus",
     "topic": "AATS 2025 Ebstein consensus",
     "raisedBy": "candidate",
-    "lead": "to find",
+    "lead": "AATS 2025 expert consensus on Ebstein anomaly in children and adults",
+    "leadUrl": "https://doi.org/10.1016/j.jtcvs.2025.03.014",
     "alternatives": [],
     "car": "no",
-    "today": "The only lesion-specific society document (doi:10.1016/j.jtcvs.2025.03.014) is not readable; once read it may add surgical timing or imaging criteria. No finding on this page rests on it alone.",
-    "home": "Ebstein anomaly"
+    "today": "Recorded as aats-ebstein-2025 in sources.json (not readable); no Ebstein finding rests on it alone, and the page's surgery criteria follow ACC/AHA 2025 through its notice.",
+    "home": "Ebstein anomaly › Other guidelines differ",
+    "proposed": {
+      "priority": "no",
+      "why": "Not a content gap: a source to read, aats-ebstein-2025 in sources.json (not readable); the owner can supply a copy."
+    }
   }
 ]

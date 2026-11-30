@@ -13,7 +13,10 @@ The owner is the clinical authority on every content change.
 - `batch-N.json`: the findings of one batch, with the owner's rulings once made.
   `batch-N.md` is generated from it for reading on GitHub.
 - `batch-N/cases/`: the test cases run through the old calculators, and their results.
-- `gaps.json` (`gaps.md`): what the site lacks, with each topic's lead source and priority.
+- `gaps.json` (`gaps.md`): what the site lacks, with each topic's lead source, whether CAR has
+  guidance, a proposed priority with its reason, and the owner's priority once ruled.
+  `gaps.rulings.json` holds the owner's answers to the gap list's questions.
+- `car-guidance.md`: everything CAR has published, which the gap list's CAR column answers from.
 - `review/`: the review page's source and the data it shows the owner.
 
 `batch-N.rulings.json` holds the owner's rulings: batch 1's as saved on the review page,
@@ -80,6 +83,32 @@ front page's Bernoulli module, run in code (`"mode": "module"`).
 
 Before the owner sees a batch, an independent reviewer re-checks against the sources
 every finding other than *correct*, and every threshold marked *correct*.
+
+## The gap list
+
+A gap is something the site lacks: a topic the owner raised, an empty placeholder page on the old
+guidelines site, or a candidate found while auditing a page.
+
+**The lead.** Each gap names its lead document by the rules below:
+- `leadSource`, when it is in `sources.json` and was read;
+- otherwise `leadUrl` (a DOI link where there is one), confirmed on Crossref or on the
+  publisher's page.
+
+Naming a lead does not verify content: stage 3 reads it before writing. `car` says whether a CAR
+document covers the topic (`car-guidance.md`).
+
+**Priorities.** Each gap carries a proposed priority with its reason. The owner rules on the
+questions, and the rest are kept as proposed, as for findings:
+- **now:** stage 3's first round of new writing. A gap that is a section of an existing page is
+  written with that page's rebuild.
+- **soon:** the next round.
+- **later:** when time allows.
+- **no:** not written as a gap. Either it is already covered (a kept finding's fix writes it in,
+  named in the reason), or it is a source to read, a local value, or outside the site's scope.
+
+The unit tests check that a named lead has a source or a link, that a gap to be written has a
+lead, and, once `gaps.rulings.json` exists, that every gap has a priority and every question the
+owner's answer.
 
 ## Which guideline leads
 
