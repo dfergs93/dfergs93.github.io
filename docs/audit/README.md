@@ -367,6 +367,11 @@ Everything else in the layout is kept as proposed.
 - The thoracic aorta page takes over the valve page's root thresholds when it is written.
 - Round 1 starts with the guideline pages.
 
+Stage 3 keeps a trace per batch in `stage-3/<batch>.json`: every clinical statement on the
+batch's pages, the findings and gaps it carries, and the place in the source it comes from
+(with the owner's PDF page and a short quote). The pages' reference pop-ups and the owner's
+review page (`npm run review -- <batch>`, local only) are built from it.
+
 Stage 3 (the owner, 2026-11-30, on the page mockup): the Fleischner page has no Reporting section. Its one
 specific line, compare with the earliest prior CT, moved to Measurement, with its gap.
 
