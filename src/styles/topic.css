@@ -4,7 +4,7 @@
 .topic { max-width: 760px; padding: 8px 0 48px; }
 
 .topic-head .crumb { margin: 0 0 6px; font-size: 0.85rem; color: var(--muted); }
-.topic-head h1 { margin: 0; font-size: 1.75rem; line-height: 1.2; letter-spacing: -0.01em; text-wrap: balance; }
+.topic-head h1 { margin: 0; font-size: 2rem; line-height: 1.2; letter-spacing: -0.01em; text-wrap: balance; }
 .topic-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 8px 0 14px; font-size: 0.88rem; color: var(--muted); }
 .topic-meta .mono { color: var(--ink); }
 
@@ -12,10 +12,13 @@
 .jumps a { white-space: nowrap; font-size: 0.85rem; color: var(--muted); text-decoration: none; border: 1px solid var(--line); border-radius: 4px; padding: 2px 8px; }
 .jumps a:hover { color: var(--ink); transition-delay: var(--hover-delay); }
 
-.topic-section { padding: 18px 0; border-top: 1px solid var(--line); }
+/* Headings step down by at least 1.2 each level, as on the old guidelines site (owner,
+   2026-12-01): title 2rem, section 1.5rem, sub-heading 1.2rem, text 1rem. */
+.topic-section { padding: 28px 0 22px; border-top: 1px solid var(--line); }
 .topic-section:first-of-type { border-top: 0; }
-.topic-section h2 { margin: 0 0 10px; font-size: 1.12rem; scroll-margin-top: 16px; }
-.topic-section h3 { margin: 0 0 8px; position: relative; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.topic-section h2 { margin: 0 0 14px; font-size: 1.5rem; letter-spacing: -0.005em; scroll-margin-top: 16px; }
+.topic-section h3 { margin: 28px 0 10px; position: relative; font-size: 1.2rem; }
+.topic-section h3:first-child { margin-top: 0; }
 .topic-section p { margin: 0 0 10px; max-width: 68ch; }
 .topic-section ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; max-width: 68ch; }
 .topic-section a { text-decoration-color: var(--line); }

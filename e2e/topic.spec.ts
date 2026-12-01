@@ -87,6 +87,29 @@ test('no horizontal scroll at 320 px', async ({ page }) => {
   expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
 });
 
+test('headings step down clearly: title, section, sub-heading, text (owner, 2026-12-01)', async ({ page }) => {
+  await page.goto(URL);
+  const size = (sel: string) => page.locator(sel).first().evaluate((el) => parseFloat(getComputedStyle(el).fontSize));
+  const [h1, h2, h3, text] = [await size('.topic-head h1'), await size('#calculator > h2'), await size('#calculator > h3'), await size('#measurement li')];
+  // Each step at least 1.2 times the next, as on the old guidelines site (32 / 25 / 20 / 16 px).
+  expect(h1 / h2).toBeGreaterThanOrEqual(1.2);
+  expect(h2 / h3).toBeGreaterThanOrEqual(1.2);
+  expect(h3 / text).toBeGreaterThanOrEqual(1.2);
+  // Sub-headings read as headings: as written, in the text colour, not small grey capitals.
+  for (const sel of ['#calculator > h3', '.scope-use h3']) {
+    const s = await page.locator(sel).first().evaluate((el) => ({ transform: getComputedStyle(el).textTransform, size: parseFloat(getComputedStyle(el).fontSize) }));
+    expect(s.transform).toBe('none');
+    expect(s.size).toBe(h3);
+  }
+  const ink = await page.evaluate(() => getComputedStyle(document.body).color);
+  await expect(page.locator('#calculator > h3').first()).toHaveCSS('color', ink);
+  // Room above a sub-heading: Notes clears the result panel, the partial-CT heading the notes.
+  const gapAbove = (sel: string) =>
+    page.locator(sel).evaluate((el) => el.getBoundingClientRect().top - el.previousElementSibling!.getBoundingClientRect().bottom);
+  expect(await gapAbove('#calculator > h3:nth-of-type(1)')).toBeGreaterThanOrEqual(20);
+  expect(await gapAbove('#calculator > h3:nth-of-type(2)')).toBeGreaterThanOrEqual(20);
+});
+
 test.describe('the calculator', () => {
   const calc = (page: Page) => page.locator('.chart-calc');
   const button = (page: Page, key: string, value: string) => calc(page).locator(`button[data-set="${key}"][data-val="${value}"]`);

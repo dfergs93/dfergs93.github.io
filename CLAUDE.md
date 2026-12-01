@@ -147,6 +147,9 @@ with `npx astro preview stop`.
   pages the lit table cell is the selected item: `--hit` with a 2 px accent outline.
 - Applies to panels are tinted (`--yes-bg`/`--no-bg`, headings `--yes-ink`/`--no-ink`; owner,
   2026-11-30): colour, not ticks or crosses.
+- Topic-page headings step down by at least 1.2 each level, as on the old guidelines site
+  (owner, 2026-12-01): title 2rem, section 1.5rem, sub-heading 1.2rem in the text colour,
+  text 1rem, with room above each sub-heading. No small grey capitals for headings (tested).
 - Hover effects wait 100 ms (`--hover-delay`); leaving is immediate. No coloured edge stripes.
 - IBM Plex Sans 400/600 and Plex Mono 400, self-hosted; tabular numerals on counts and versions.
 - No cookies or accounts. Local storage holds only `radref:favorites` and `radref:theme`
