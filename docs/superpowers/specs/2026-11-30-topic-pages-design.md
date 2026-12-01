@@ -115,12 +115,27 @@ From the approved mockup:
 - **Background:** a few sentences at most.
 - **Sources:** the citations, from `docs/audit/sources.json` by id, with DOI or web links. Then
   "Checked <date>" and the site's Report an error link.
+- **Each table names its source.** Under every table, chart and lead-specific part (such as
+  each part of Contrast safety's Management), one muted line names its source ("Source:
+  Fleischner 2017"), linked to the Sources entry. The head shows the page's lead as the layout
+  gives it; pages with several leads (LI-RADS, PI-RADS) name each. This keeps the kept finding
+  B1-guidelines-site-01: pages "state their sources per table and the date the owner signed
+  them off".
+- **Checked dates:** the head's "Checked" is the date the owner signed off the page. A section
+  added or changed in a later batch (e.g. Fleischner's Technique in round 2) carries its own
+  "Checked <date>" on its source line, so neither the older sections nor the new one is
+  misdated.
+- **Local practice is labelled where it appears.** A threshold or rule that is local practice
+  rather than the source's carries "Local practice" on its line or table, per the kept finding
+  B1-guidelines-site-02.
 - **Links between pages** name a registry id and a section, and the build resolves them. A link
   to a page not yet rebuilt goes to that resource's current address (the old page), without the
   section. It switches by itself when the page goes live, and a missing id fails the build.
-- **Section pages** `/guidelines/` and `/cardiac/` list their live topic pages by area, with the
-  front page's rows (star, calculator mark, version). The header links Guidelines and Cardiac
-  appear with the first batch.
+- **Section pages:** `/guidelines/` lists every resource in the non-cardiac areas by area, and
+  `/cardiac/` the cardiac and congenital ones. They use the front page's rows (star,
+  calculator mark, version). A row links to the new page once it is live and to its current
+  address until then, as the front page does, so neither section page is ever empty. The
+  header links Guidelines and Cardiac appear with plan 1a-i.
 - **Look and behaviour:** the site's tokens and rules (CLAUDE.md "Look and behaviour rules").
   - New tokens for the two panel tints and their heading colours, in both themes. Every text
     colour on them is at least 4.5:1 (tested).
@@ -147,6 +162,19 @@ From the owner's feedback on the mockup:
   "may") is dropped. Each shortened clinical line is shown to the owner beside the text it
   replaces.
 
+## Reuse terms
+
+`sources.json` records each source's reuse terms (stage 2), and pages follow them:
+- **`restate-and-link`** (most sources, Fleischner, Bosniak 2019 and ACR adrenal among them)
+  and **`unknown`**: the page restates. Its tables and charts are the site's own drawing, in
+  its own words. They keep the guideline's categories, numbers and structure, because those
+  are the recommendation. Each has a link to the source (the "Source" line above). No figure,
+  image, or run of the source's sentences is copied. The shorter wording already rewords most
+  cells. What stays the same is short clinical fact ("CT at 6–12 months").
+- **`reproduce`**: the page may reproduce, but restates anyway, to keep the writing rules.
+
+The trace record notes each table's source.
+
 ## Calculators
 
 - One module per calculator, to the contract in `shared/calculators/types.ts`, shared by its
@@ -165,11 +193,22 @@ From the owner's feedback on the mockup:
   - hand-worked examples, every band edge and every invalid case;
   - a chart parity test: every cell or outcome is reachable, and its text equals the advice the
     module gives there.
+- **Exits outside the table:** some answers are not cells of the guideline's table, such as
+  Fleischner's "no follow-up needed" for benign features. They are outcomes of the module
+  too, so the page, the quick view and the assistant all give them. The parity test counts
+  them as outcomes that are not cells.
 - **Fleischner** is the first. Its module takes:
   - the shorter wording from the mockup;
-  - the "no follow-up needed" exit for benign features, from the gap
-    `nodules-that-need-no-follow-up-benign-calcificat`;
-  - its chart.
+  - its chart;
+  - the "no follow-up needed" exit, from the gap
+    `nodules-that-need-no-follow-up-benign-calcificat`. It is a new optional choice field,
+    `benign`, with one option per benign feature the paper names (benign calcification, fat,
+    a typical intrapulmonary lymph node, apical scarring), read from the paper when the
+    module is written. On the page it is a row of buttons above the type tabs, headed "No
+    follow-up needed if". The quick view shows it too. Choosing one gives "No follow-up"
+    with that feature's note, and dims the table. Left unchosen, the calculator works as
+    now. Stability over time is not an input: the paper's rules differ by nodule type, so
+    they are notes under the table.
 
   The adrenal page brings the first flowchart (batch 1a, second plan).
 
@@ -214,8 +253,15 @@ Batch 1a is two plans:
 - **1a-ii:** Lung cancer screening, LI-RADS, adrenal (the first flowchart), Bosniak and the
   renal mass page.
 
-The owner sees the template on one real page before it is used on five more. After 1a, each
-batch is one plan. The areas Obstetrics and Vascular join `shared/areas.ts` with their first
+The owner sees the template on one real page before it is used on five more. Each plan
+merges and goes live by itself after the owner's sign-off, so 1a-i takes all the batch
+steps for its one page:
+- the Fleischner registry row points at the new page, and its calculator row at
+  `#calculator`;
+- the old Fleischner page redirects;
+- the header links and section pages go live.
+
+After 1a, each batch is one plan. The areas Obstetrics and Vascular join `shared/areas.ts` with their first
 pages (batch 1c).
 
 ## Redirects
@@ -257,7 +303,16 @@ pages (batch 1c).
 - **Calculator and Management:** joined on the page when the chart is the management table;
   separate in the record.
 - **Links:** by registry id, falling back to old pages until they're rebuilt.
-- **Section pages:** list live topic pages by area, with the front page's rows.
+- **Section pages:** list every resource in their areas, with the front page's rows, old
+  addresses until rebuilt.
+- **Going live:** each plan goes live by itself; 1a-i puts the Fleischner page live alone.
+- **Reuse terms:** applied as restating, with the source linked under each table;
+  `unknown` treated as `restate-and-link`.
+- **Sources and labels:** per-table source lines and "Local practice" labels, from kept
+  findings B1-guidelines-site-01 and -02.
+- **Checked dates:** one per page, plus a section's own date when it was signed off later.
+- **Fleischner benign exit:** a `benign` choice row above the tabs, also in the quick view;
+  stability as notes, not an input.
 - **Contract:** a chart (table or flow) added to it.
 - **Trace record:** one per batch, plus a fresh-reader check of new statements.
 - **Shortened wording:** shown beside the originals at sign-off.
