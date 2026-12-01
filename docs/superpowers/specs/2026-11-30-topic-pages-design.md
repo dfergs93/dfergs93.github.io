@@ -1,6 +1,6 @@
 # Stage 3, topic pages: design
 
-Date: 2026-11-30. Status: draft for the owner's review.
+Date: 2026-11-30. Status: approved by the owner 2026-11-30 ("Good"), after the source-reference changes.
 Builds on: the site design (`2026-11-24-radiology-reference-site-design.md`, stage 3 outline),
 the calculator contract (`shared/calculators/types.ts`, from the quick-calculators pilot and the
 Fleischner rebuild), and the stage 2 audit, whose step 7 layout (`docs/audit/layout.json`,
