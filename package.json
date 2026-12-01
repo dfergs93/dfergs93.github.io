@@ -23,7 +23,8 @@
     "db:migrate:remote": "wrangler d1 migrations apply radref --remote -c worker/wrangler.jsonc",
     "counts": "wrangler d1 execute radref --remote -c worker/wrangler.jsonc --command \"$(grep -v \"^--\" worker/sql/counts.sql)\"",
     "audit:render": "node scripts/audit/render.ts",
-    "audit:calc": "node scripts/audit/old-calc.ts"
+    "audit:calc": "node scripts/audit/old-calc.ts",
+    "review": "node scripts/review/serve.ts"
   },
   "dependencies": {
     "@astrojs/mdx": "8.1.6",
