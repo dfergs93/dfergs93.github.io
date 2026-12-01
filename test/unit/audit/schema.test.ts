@@ -36,6 +36,13 @@ const batch = (...findings: object[]) => ({
   recheckList: [],
 });
 const sources = parseSources([SOURCE, LOCKED]);
+
+describe('sources', () => {
+  it('a source may carry a short name, for the pages that cite it', () => {
+    expect(parseSources([{ ...SOURCE, short: 'Fleischner 2017' }])[0]!.short).toBe('Fleischner 2017');
+    expect(() => parseSources([{ ...SOURCE, short: '' }])).toThrow(/short/);
+  });
+});
 const parse = (...findings: object[]) => parseBatch(batch(...findings), sources);
 const wrong = { ...FINDING, verdict: 'wrong', fix: 'Correct the cut-off to 6 mm.' };
 

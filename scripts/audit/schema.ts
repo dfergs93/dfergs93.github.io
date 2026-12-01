@@ -58,6 +58,8 @@ const sourceSchema = z.strictObject({
   access: z.enum(['open', 'owner-supplied', 'not-readable']),
   reuse: z.enum(['reproduce', 'restate-and-link', 'unknown']),
   note: text.optional(),
+  /** The name a topic page shows in its reference pop-ups ("Fleischner 2017"), stage 3. */
+  short: text.optional(),
 });
 
 const sourceRefSchema = z.strictObject({ source: slug, location: text });
