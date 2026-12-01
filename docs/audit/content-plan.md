@@ -817,7 +817,7 @@ Findings recorded as not carried into any page: B1-lung-rads-39, B1-guidelines-s
 
 | Id | Page | Address | |
 |---|---|---|---|
-| fleischner | Incidental pulmonary nodules | /guidelines/fleischner/ | current, retitled from "Fleischner Society" |
+| fleischner | Incidental pulmonary nodules | /guidelines/fleischner/ | current |
 | lung-rads | Lung cancer screening | /guidelines/lung-rads/ | current, retitled from "Lung-RADS" |
 | li-rads | LI-RADS | /guidelines/li-rads/ | current |
 | adrenal | Incidental adrenal mass | /guidelines/adrenal/ | current, retitled from "Adrenal nodule" |

@@ -224,7 +224,7 @@ test.describe('Fleischner', () => {
     await expect(fl(page).locator('.quick-headline')).toHaveText('CT at 6–12 months, then consider CT at 18–24 months');
     await expect(fl(page).locator('.quick-subject')).toHaveText('Single solid nodule, 6 mm, low risk');
     await expect(fl(page).locator('.quick-full')).toHaveText('Full calculator →');
-    await expect(fl(page).locator('.quick-full')).toHaveAttribute('href', /\/fleischner\//);
+    await expect(fl(page).locator('.quick-full')).toHaveAttribute('href', 'https://dfergs93.github.io/guidelines/fleischner/#calculator');
   });
 
   test('no explanatory text: no intro, hints, notes or working lines (owner, 2026-11-25)', async ({ page }) => {
@@ -268,7 +268,9 @@ test.describe('Fleischner', () => {
     const phone = testInfo.project.name === 'phone';
     const layout = () =>
       fl(page).evaluate((view, phone) => {
-        const fields = [...view.querySelectorAll('.quick-item')].map((item) => Math.round(item.getBoundingClientRect().top));
+        // Measured from the quick view's top, so a page scroll (a shorter page clamping it) isn't counted as a move.
+        const top = view.getBoundingClientRect().top;
+        const fields = [...view.querySelectorAll('.quick-item')].map((item) => Math.round(item.getBoundingClientRect().top - top));
         return phone ? { fields } : { fields, height: Math.round(view.getBoundingClientRect().height) };
       }, phone);
     const start = await layout();

@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { checkLinks } from '../../scripts/check-links.ts';
+import { checkLinks, splitUrls } from '../../scripts/check-links.ts';
 
 const URLS = ['https://a.test/', 'https://b.test/', 'https://c.test/'];
 
@@ -45,4 +45,16 @@ test('at most 6 requests run at once, and results keep the input order', async (
   };
   expect(await checkLinks(urls, fetcher)).toEqual(['https://x.test/3/', 'https://x.test/17/']);
   expect(peak).toBe(6);
+});
+
+test('own topic pages are checked in the build, not on the network', () => {
+  const urls = [
+    'https://dfergs93.github.io/guidelines/fleischner/',
+    'https://dfergs93.github.io/guidelines_manager/pulmonary/lung_rads/',
+    'https://dfergs93.github.io/cardiac/ecv/',
+  ];
+  expect(splitUrls(urls)).toEqual({
+    network: ['https://dfergs93.github.io/guidelines_manager/pulmonary/lung_rads/'],
+    local: ['https://dfergs93.github.io/guidelines/fleischner/', 'https://dfergs93.github.io/cardiac/ecv/'],
+  });
 });

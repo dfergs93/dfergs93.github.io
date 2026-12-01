@@ -1,5 +1,12 @@
 // Checks that every registry url answers 200, so a stale link to the old sites
-// fails CI. Usage: node scripts/check-links.ts
+// fails CI. This site's own topic pages are checked in the build (dist/) instead: on a
+// merge commit CI runs before the deploy has published them. Usage (after a build):
+// node scripts/check-links.ts
+
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { SITE } from '../shared/site.ts';
+import { isTopicPageUrl } from '../shared/topics/urls.ts';
 
 const CONCURRENCY = 6;
 const TIMEOUT_MS = 15_000;
@@ -28,6 +35,11 @@ export async function checkLinks(urls: string[], fetcher: Fetcher): Promise<stri
   return urls.filter((_, i) => !ok[i]);
 }
 
+/** Own topic pages (checked in the build) apart from everything else (fetched). */
+export function splitUrls(urls: string[]): { network: string[]; local: string[] } {
+  return { network: urls.filter((u) => !isTopicPageUrl(u)), local: urls.filter((u) => isTopicPageUrl(u)) };
+}
+
 const realFetch: Fetcher = async (url) => {
   const res = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(TIMEOUT_MS) });
   await res.body?.cancel();
@@ -37,7 +49,9 @@ const realFetch: Fetcher = async (url) => {
 if (import.meta.main) {
   const { RESOURCES } = await import('../shared/registry.ts');
   const urls = RESOURCES.map((r) => r.url);
-  const failed = await checkLinks(urls, realFetch);
+  const { network, local } = splitUrls(urls);
+  const missing = local.filter((u) => !existsSync(join('dist', u.slice(SITE.origin.length), 'index.html')));
+  const failed = [...missing, ...(await checkLinks(network, realFetch))];
   for (const url of failed) console.error(`✗ ${url}`);
   if (failed.length) process.exit(1);
   console.log(`✓ all ${urls.length} registry urls answer 200`);

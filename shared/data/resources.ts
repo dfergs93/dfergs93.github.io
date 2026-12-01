@@ -20,13 +20,13 @@ export const RESOURCE_DATA = [
   // Chest
   {
     id: 'fleischner',
-    title: 'Fleischner Society',
+    title: 'Incidental pulmonary nodules', // retitled for the topic (stage 3; owner signs off at the preview)
     area: 'chest',
     version: '2017',
     calculator: true, // the front page's quick view (shared/calculators/fleischner.ts); the old page's is off
     summary: 'Follow-up of incidental lung nodules on CT, age 35+; not for screening, known cancer or immunosuppression.',
-    aliases: ['nodule', 'lung nodule', 'pulmonary nodule', 'incidental nodule', 'fleishner', 'fleischer'],
-    url: `${G}pulmonary/fleischner/`,
+    aliases: ['fleischner', 'fleischner society', 'nodule', 'lung nodule', 'pulmonary nodule', 'incidental nodule', 'fleishner', 'fleischer'],
+    url: 'https://dfergs93.github.io/guidelines/fleischner/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'lung-rads',

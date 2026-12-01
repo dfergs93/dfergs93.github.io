@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 
 // The e2e build sets PUBLIC_COUNT_URL=https://count.test/count (playwright.config.ts).
 const COUNT_URL = 'https://count.test/count';
-const FLEISCHNER = 'https://dfergs93.github.io/guidelines_manager/pulmonary/fleischner/';
+const FLEISCHNER = 'https://dfergs93.github.io/guidelines/fleischner/';
 
 test.beforeEach(async ({ page }) => {
   await page.route('https://dfergs93.github.io/**', (r) => r.fulfill({ body: 'ok', contentType: 'text/html' }));

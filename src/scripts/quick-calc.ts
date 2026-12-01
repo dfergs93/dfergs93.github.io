@@ -6,6 +6,7 @@
 // which belong on the page; and it keeps its shape as you use it, so fields that
 // don't apply are disabled in place, not hidden.
 
+import { calculatorLink } from '../../shared/topics/urls.ts';
 import { applies, parseField, type Calculator, type ChoiceField, type Choices, type Field, type NumberField, type Outcome, type Values } from '../../shared/calculators/types.ts';
 
 let serial = 0;
@@ -134,7 +135,8 @@ export function createQuickCalc(calc: Calculator, fullUrl: string): HTMLElement 
   // Hidden by visibility, not `hidden`, so it keeps its place and the foot doesn't reflow.
   copy.classList.add('is-idle');
   const full = el('a', 'quick-full', calc.link?.text ?? 'Full calculator →');
-  full.href = calc.link?.href ?? fullUrl;
+  // A rebuilt topic page opens at its Calculator section.
+  full.href = calc.link?.href ?? calculatorLink(fullUrl);
   const actions = el('span', 'quick-actions');
   actions.append(copy, full);
   const foot = el('div', 'quick-foot');
