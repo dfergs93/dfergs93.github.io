@@ -124,7 +124,7 @@ const NOTE = {
   groundGlassFirstScan: 'First CT at 6 months, especially if over 10 mm or with bubbly lucencies.',
   groundGlassResection: 'New solid part or growth: consider resection.',
   partSolidSuspicious: 'Lobulated, cystic, or a growing solid part: PET/CT, biopsy or resection.',
-  partSolidLargeComponent: 'May first consider CT at 3–6 months: nodules that resolve can also have large solid parts.',
+  partSolidLargeComponent: 'Consider CT at 3–6 months to check it persists: nodules that resolve can also have large solid parts.',
   partSolidSmall: 'Under 6 mm a nodule can’t be called part solid.',
   // Recommendation 4 (p236): treated like pure ground-glass nodules of that size (owner, 2026-11-25).
   partSolidSmallLikeGroundGlass: 'Manage as ground glass: if suspicious, consider CT at 2 and 4 years.',

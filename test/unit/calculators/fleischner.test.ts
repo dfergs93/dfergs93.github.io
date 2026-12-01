@@ -211,7 +211,7 @@ describe('Fleischner 2017', () => {
         'Lobulated, cystic, or a growing solid part: PET/CT, biopsy or resection.',
       ]);
       expect(notes({ type: 'part-solid', count: 'single' }, { size: 15, solid: 9 })).toEqual([
-        'May first consider CT at 3–6 months: nodules that resolve can also have large solid parts.',
+        'Consider CT at 3–6 months to check it persists: nodules that resolve can also have large solid parts.',
       ]);
     });
     test('single part solid under 6 mm: managed like ground glass of that size (owner, 2026-11-25)', () => {

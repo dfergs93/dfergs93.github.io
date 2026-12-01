@@ -88,8 +88,7 @@ describe.each(pages)('$id', ({ id, source }) => {
     expect(planned.filter((item) => !written.has(item))).toEqual([]);
   });
 
-  // Task 9 adds the fresh reader's checks; until then this is expected to fail.
-  test.fails('every statement from a gap, or that shortens older wording, has a fresh-reader check', () => {
+  test('every statement from a gap, or that shortens older wording, has a fresh-reader check', () => {
     const gapIds = new Set(ctx.gaps.map((g) => g.id));
     const needing = mine.filter((s) => s.was !== undefined || s.items.some((i) => gapIds.has(i)));
     expect(needing.filter((s) => !s.recheck).map((s) => s.text)).toEqual([]);
