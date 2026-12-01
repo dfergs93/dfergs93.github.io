@@ -31,12 +31,26 @@ test('the contrast helper matches known WCAG values', () => {
 
 const THEMES = { dark: block(':root'), light: block(':root[data-theme="light"]') };
 const TEXT = ['ink', 'muted', 'dim', 'accent', 'star'];
-const ALL = ['ground', 'panel', 'line', ...TEXT];
+const ALL = ['ground', 'panel', 'line', 'hit', 'yes-bg', 'no-bg', 'yes-ink', 'no-ink', ...TEXT];
+// Topic pages: the lit cell and the Applies to panels (stage 3); text that sits on each.
+const ON_TINTS: [string, string][] = [
+  ['ink', 'hit'],
+  ['ink', 'yes-bg'],
+  ['ink', 'no-bg'],
+  ['yes-ink', 'yes-bg'],
+  ['no-ink', 'no-bg'],
+  ['accent', 'yes-bg'],
+  ['accent', 'no-bg'],
+];
 
 describe.each(Object.entries(THEMES))('%s theme', (_name, tokens) => {
   test('defines every token', () => expect(Object.keys(tokens).sort()).toEqual([...ALL].sort()));
 
   test.each(TEXT.flatMap((t) => [[t, 'ground'], [t, 'panel']]))('--%s on --%s has contrast of at least 4.5:1', (fg, bg) => {
+    expect(contrast(tokens[fg]!, tokens[bg]!)).toBeGreaterThanOrEqual(4.5);
+  });
+
+  test.each(ON_TINTS)('--%s on --%s (topic pages) has contrast of at least 4.5:1', (fg, bg) => {
     expect(contrast(tokens[fg]!, tokens[bg]!)).toBeGreaterThanOrEqual(4.5);
   });
 });

@@ -14,6 +14,12 @@
   --dim: #7a8392;
   --accent: #5fc2b0;
   --star: #e3b341;
+  /* Topic pages: the lit table cell and the Applies to panels (owner, 2026-11-30). */
+  --hit: #173a36;
+  --yes-bg: #12302b;
+  --yes-ink: #7fd3c3;
+  --no-bg: #36201d;
+  --no-ink: #f0a596;
   color-scheme: dark;
 }
 
@@ -26,6 +32,11 @@
   --dim: #5c6573;
   --accent: #0b6e63;
   --star: #8a5a00;
+  --hit: #d3ebe7;
+  --yes-bg: #dcefeb;
+  --yes-ink: #0b5e54;
+  --no-bg: #f7e1dc;
+  --no-ink: #9b2c1c;
   color-scheme: light;
 }
 

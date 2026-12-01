@@ -1,0 +1,72 @@
+/* Topic pages (stage 3). Approved look: docs/superpowers/mockups/2026-11-30-topic-page-b.html.
+   Colours come from tokens.css only, and the site rules (CLAUDE.md) hold: flat, no shadows. */
+
+.topic { max-width: 760px; padding: 8px 0 48px; }
+
+.topic-head .crumb { margin: 0 0 6px; font-size: 0.85rem; color: var(--muted); }
+.topic-head h1 { margin: 0; font-size: 1.75rem; line-height: 1.2; letter-spacing: -0.01em; text-wrap: balance; }
+.topic-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 8px 0 14px; font-size: 0.88rem; color: var(--muted); }
+.topic-meta .mono { color: var(--ink); }
+
+.jumps { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 18px; }
+.jumps a { white-space: nowrap; font-size: 0.85rem; color: var(--muted); text-decoration: none; border: 1px solid var(--line); border-radius: 4px; padding: 2px 8px; }
+.jumps a:hover { color: var(--ink); transition-delay: var(--hover-delay); }
+
+.topic-section { padding: 18px 0; border-top: 1px solid var(--line); }
+.topic-section:first-of-type { border-top: 0; }
+.topic-section h2 { margin: 0 0 10px; font-size: 1.12rem; scroll-margin-top: 16px; }
+.topic-section h3 { margin: 0 0 8px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.topic-section p { margin: 0 0 10px; max-width: 68ch; }
+.topic-section ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; max-width: 68ch; }
+.topic-section a { text-decoration-color: var(--line); }
+.topic-section a:hover { text-decoration-color: currentColor; }
+.topic-section .note, .topic-section table + p { font-size: 0.85rem; color: var(--muted); margin-top: 8px; }
+
+/* Applies to: two tinted panels. */
+.scope { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.scope-use, .scope-not { padding: 12px 14px; border-radius: var(--radius); background: var(--yes-bg); }
+.scope-not { background: var(--no-bg); }
+.scope-use h3 { color: var(--yes-ink); }
+.scope-not h3 { color: var(--no-ink); }
+.scope ul { list-style: none; padding: 0; }
+.scope a { color: var(--accent); }
+@media (max-width: 520px) { .scope { grid-template-columns: minmax(0, 1fr); } }
+
+/* Reference markers and their pop-ups. */
+.ref { position: relative; display: inline-block; margin-left: 6px; vertical-align: super; font-size: 0.68rem; font-weight: 400; line-height: 1; }
+.ref-mark { font-family: var(--mono); color: var(--muted); text-decoration: none; padding: 1px 3px; border-radius: 3px; }
+.ref-mark:hover, .ref-mark[aria-expanded="true"] { color: var(--ink); transition-delay: var(--hover-delay); }
+.ref-pop {
+  position: absolute; top: calc(100% + 6px); z-index: 10;
+  display: grid; gap: 4px; width: max-content; max-width: min(320px, calc(100vw - 16px));
+  padding: 8px 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel);
+  font-size: 0.8rem; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--ink); line-height: 1.4; vertical-align: baseline;
+  opacity: 0; transform: translateY(-2px); transition: opacity 120ms ease, transform 120ms ease;
+}
+.ref-pop.is-open { opacity: 1; transform: none; }
+.ref-name { font-weight: 600; }
+.ref-place { display: flex; flex-wrap: wrap; gap: 2px 10px; color: var(--muted); }
+.ref-place a { color: var(--accent); }
+
+/* Tables written in the pages (Categories and the like). */
+.topic-section table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.topic-section th, .topic-section td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.topic-section thead th { color: var(--muted); font-size: 0.8rem; font-weight: 600; }
+.topic-section tbody td:first-child { font-weight: 600; font-size: 0.86rem; }
+/* On a phone a row's label becomes a band across the row. */
+@media (max-width: 600px) {
+  .topic-section table, .topic-section thead, .topic-section tbody { display: block; }
+  .topic-section tr { display: flex; flex-wrap: wrap; }
+  .topic-section th, .topic-section td { flex: 1 1 0; min-width: 0; padding: 7px 6px; font-size: 0.84rem; }
+  .topic-section thead th:first-child { display: none; }
+  .topic-section tbody td:first-child { flex-basis: 100%; background: var(--panel); padding-block: 5px; }
+}
+
+/* Sources. */
+.sources { margin: 0; padding-left: 1.4em; display: grid; gap: 8px; font-size: 0.85rem; }
+.sources .cite { font-family: var(--mono); font-size: 0.8rem; }
+.sources a { color: var(--accent); word-break: break-all; }
+.sources .places { display: block; color: var(--muted); }
+.checked { margin-top: 12px; font-size: 0.85rem; color: var(--muted); }
+
+@media (prefers-reduced-motion: reduce) { .ref-pop { transition: none; } }

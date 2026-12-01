@@ -1,0 +1,30 @@
+---
+// One reference marker: a small number (its source's place in the Sources list) that
+// opens a pop-up on hover or tap (src/scripts/refs.ts). Without the script it is a link
+// to the Sources entry. Several refs to one source in a section share one marker.
+import { refById, sourceById } from '../../lib/audit.ts';
+import { refHref, refNumber } from '../../../shared/topics/refs.ts';
+
+interface Props {
+  refs: string[];
+}
+
+const pageSources = Astro.locals.topicSources ?? [];
+const refs = Astro.props.refs.map(refById);
+const source = sourceById(refs[0]!.source);
+const n = refNumber(pageSources, refs[0]!);
+const name = source.short ?? source.id;
+const label = `Source ${n}: ${name}, ${refs.map((r) => r.label).join('; ')}`;
+---
+<span class="ref" data-ref>
+  <a class="ref-mark" href={`#source-${n}`} aria-label={label}>{n}</a>
+  <span class="ref-pop" role="note" hidden>
+    <span class="ref-name">{name}</span>
+    {refs.map((r) => (
+      <span class="ref-place">
+        <span>{r.label}</span>
+        <a href={refHref(source, r)} target="_blank" rel="noopener">Open</a>
+      </span>
+    ))}
+  </span>
+</span>

@@ -1,0 +1,14 @@
+---
+// A link to another resource by registry id: its rebuilt page's section, or its current
+// address until it is rebuilt. An unknown id fails the build.
+import { RESOURCES } from '../../../shared/registry.ts';
+import { topicHref } from '../../../shared/topics/urls.ts';
+
+interface Props {
+  to: string;
+  section?: string;
+}
+
+const { to, section } = Astro.props;
+---
+<a href={topicHref(RESOURCES, to, section)}><slot /></a>
