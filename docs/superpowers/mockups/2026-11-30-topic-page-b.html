@@ -1,0 +1,416 @@
+<title>Topic Page Mockups</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<style>
+/* Layout: the reference site's own page, one reading column; the site's tokens,
+   dark for everyone, light only through the header switch. */
+:root {
+  --ground: #0c0f14; --panel: #12161d; --raise: #19202a; --line: #202733; --line-strong: #2e3746;
+  --ink: #e6eaf0; --muted: #8a94a3; --accent: #5fc2b0; --accent-ink: #0c0f14; --hit: #173a36;
+  --yes-bg: #12302b; --yes-ink: #7fd3c3; --no-bg: #36201d; --no-ink: #f0a596;
+  --sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --hover-delay: 100ms;
+  color-scheme: dark;
+}
+:root.light {
+  --ground: #f6f7f9; --panel: #eceef2; --raise: #e2e6ec; --line: #d6dae1; --line-strong: #c3c9d3;
+  --ink: #161a21; --muted: #4d5664; --accent: #0b6e63; --accent-ink: #ffffff; --hit: #d3ebe7;
+  --yes-bg: #dcefeb; --yes-ink: #0b5e54; --no-bg: #f7e1dc; --no-ink: #9b2c1c;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { background: var(--ground); color: var(--ink); font: 15px/1.55 var(--sans); }
+button, input { font: inherit; color: inherit; }
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Mockup strip (not part of the site) */
+.mock { border-bottom: 1px solid var(--line-strong); background: var(--raise); padding-block: 10px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.mock-in { max-width: 1080px; margin: 0 auto; display: grid; gap: 4px; }
+.mock b { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.mock p { margin: 0; color: var(--muted); font-size: 0.88rem; max-width: 90ch; }
+
+/* The site */
+.site-head { border-bottom: 1px solid var(--line); padding-block: 12px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.site-head .in { max-width: 1080px; margin: 0 auto; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.brand { font-weight: 600; text-decoration: none; color: var(--ink); }
+.site-nav { display: flex; gap: 14px; margin-left: auto; align-items: center; font-size: 0.92rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav button { background: none; border: 1px solid var(--line); border-radius: 4px; padding: 2px 8px; cursor: pointer; color: var(--muted); font-size: 0.85rem; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 20px 72px; }
+.col { max-width: 760px; }
+.crumb { font-size: 0.85rem; color: var(--muted); margin: 0 0 6px; }
+h1 { font-size: 1.75rem; line-height: 1.2; margin: 0; font-weight: 600; letter-spacing: -0.01em; text-wrap: balance; }
+h2 { font-size: 1.12rem; margin: 0 0 10px; font-weight: 600; scroll-margin-top: 16px; }
+h3 { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; font-weight: 600; }
+p { margin: 0 0 10px; max-width: 68ch; }
+.meta { display: flex; flex-wrap: wrap; gap: 4px 14px; color: var(--muted); font-size: 0.88rem; margin: 8px 0 14px; }
+.meta .ver { font-family: var(--mono); color: var(--ink); }
+.jumps { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 18px; }
+.jumps a { white-space: nowrap; font-size: 0.85rem; color: var(--muted); text-decoration: none; border: 1px solid var(--line); border-radius: 4px; padding: 2px 8px; }
+section.s { padding-block: 18px; border-top: 1px solid var(--line); }
+section.s:first-of-type { border-top: 0; }
+.muted { color: var(--muted); }
+.mono { font-family: var(--mono); font-size: 0.86em; }
+ul.plain { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; max-width: 68ch; }
+
+/* Applies to: two tinted panels side by side */
+.scope { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.scope > div { padding: 12px 14px; border-radius: 6px; background: var(--yes-bg); }
+.scope > .no { background: var(--no-bg); }
+.scope h3 { color: var(--yes-ink); }
+.scope .no h3 { color: var(--no-ink); }
+.scope ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+@media (max-width: 520px) { .scope { grid-template-columns: minmax(0, 1fr); } }
+
+/* Choice controls */
+.field { display: grid; gap: 5px; }
+.flabel { font-size: 0.85rem; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg button { border: 1px solid var(--line-strong); background: transparent; border-radius: 4px; padding: 6px 12px; cursor: pointer; min-height: 36px; transition: background 0s; }
+.seg button:hover:not(:disabled) { background: var(--raise); transition-delay: var(--hover-delay); }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.seg button:disabled { opacity: 0.4; cursor: not-allowed; }
+.num { display: flex; align-items: center; gap: 8px; }
+.num input { width: 6.5rem; background: var(--ground); border: 1px solid var(--line-strong); border-radius: 4px; padding: 6px 10px; font-variant-numeric: tabular-nums; min-height: 36px; }
+.num input:disabled { opacity: 0.4; }
+.num .unit { color: var(--muted); font-size: 0.9rem; }
+.fhint { font-size: 0.8rem; color: var(--muted); }
+.tabs { display: flex; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.tabs button { background: none; border: 0; border-bottom: 2px solid transparent; padding: 8px 12px; cursor: pointer; color: var(--muted); margin-bottom: -1px; }
+.tabs button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; }
+/* One grid for the four inputs: labels on one line, controls on the next, hints under */
+.controls { display: grid; grid-template-columns: repeat(4, max-content); gap: 14px 24px; align-items: start; margin: 12px 0; }
+@media (max-width: 600px) { .controls { grid-template-columns: repeat(2, minmax(0, max-content)); gap: 12px 20px; } }
+@media (max-width: 360px) { .controls { grid-template-columns: minmax(0, 1fr); } }
+
+/* Result */
+.result { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 14px; min-height: 7rem; display: grid; align-content: start; gap: 6px; margin-top: 14px; }
+.result .subject { margin: 0; color: var(--muted); font-size: 0.88rem; font-variant-numeric: tabular-nums; }
+.result .headline { margin: 0; font-size: 1.12rem; font-weight: 600; line-height: 1.35; }
+.result .headline.pending { color: var(--muted); font-weight: 400; font-size: 1rem; }
+.result ul { margin: 0; padding-left: 1.1em; color: var(--muted); font-size: 0.9rem; display: grid; gap: 4px; }
+.copyrow { display: flex; gap: 10px; align-items: center; margin-top: 4px; flex-wrap: wrap; }
+.copy { border: 1px solid var(--line-strong); background: transparent; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 0.88rem; }
+.copy:disabled { opacity: 0.4; cursor: not-allowed; }
+.copied { font-size: 0.85rem; color: var(--accent); }
+
+/* Tables as grids */
+.tbl { display: grid; border-top: 1px solid var(--line); font-size: 0.9rem; }
+.tbl.solid { grid-template-columns: minmax(7.5rem, 0.9fr) repeat(3, minmax(0, 1.3fr)); }
+.tbl.subsolid { grid-template-columns: minmax(7.5rem, 0.9fr) repeat(2, minmax(0, 1.6fr)); }
+.tbl.cat { grid-template-columns: minmax(6.5rem, 0.6fr) repeat(2, minmax(0, 1.3fr)); }
+.tbl > div { padding: 8px 10px; border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); min-width: 0; }
+.tbl > div:last-child, .tbl > .end { border-right: 0; }
+.tbl .hd { color: var(--muted); font-size: 0.8rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.tbl .hd small { display: block; font-weight: 400; font-family: var(--mono); font-size: 0.72rem; }
+.tbl .rl { font-weight: 600; font-size: 0.86rem; }
+.tbl .c { transition: background 0s; }
+.tbl .on-row, .tbl .on-col { background: var(--panel); }
+.tbl .hit { background: var(--hit); box-shadow: inset 0 0 0 2px var(--accent); }
+.tbl .sub { display: grid; gap: 6px; }
+.tbl .sub span { display: block; padding: 4px 6px; border-radius: 3px; }
+.tbl .sub span.hit { background: var(--hit); box-shadow: inset 0 0 0 2px var(--accent); }
+.tbl .sub b { font-family: var(--mono); font-weight: 400; font-size: 0.78rem; color: var(--muted); display: block; }
+.tbl.clickable .c { cursor: pointer; }
+.tbl.clickable .c:hover { background: var(--raise); transition-delay: var(--hover-delay); }
+.tbl.clickable .c.hit:hover { background: var(--hit); }
+.tbl.cat .c { display: grid; gap: 2px; align-content: start; }
+.tbl.cat .big { font-family: var(--mono); font-size: 0.95rem; }
+.tnote { font-size: 0.85rem; color: var(--muted); margin-top: 8px; }
+@media (max-width: 600px) {
+  .tbl.solid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tbl.subsolid, .tbl.cat { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tbl .rl { grid-column: 1 / -1; background: var(--raise); border-right: 0; padding-block: 5px; }
+  .tbl .corner { display: none; }
+  .tbl > div { border-right: 0; font-size: 0.84rem; padding: 7px 6px; }
+  .tbl .c:not(.end), .tbl .hd:not(.end):not(.corner) { border-right: 1px solid var(--line); }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+
+<div class="mock" role="region" aria-label="About this mockup">
+  <div class="mock-in">
+    <b>Mockup · version B, second draft · not the live site</b>
+    <p>Changed: Applies to is two lists; Categories is a table; Reporting is gone (its one useful line, compare with the earliest CT, is under Measurement); wording cut throughout, the calculator's included.</p>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="in">
+    <a class="brand" href="#" data-noop>Radiology reference</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="#" data-noop>Guidelines</a><a href="#" data-noop>Cardiac</a><a href="#" data-noop>About</a>
+      <button type="button" id="theme">Light</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="page"></main>
+
+<script>
+(() => {
+  // ---- Fleischner 2017, the audited module's logic (shared/calculators/fleischner.ts), shorter wording ----
+  const NOTE = {
+    highRiskSmall: 'Consider CT at 12 months if the morphology is suspicious or it is in an upper lobe.',
+    mostSuspicious: 'Manage by the most suspicious nodule.',
+    perifissural: 'Perifissural or juxtapleural with lymph-node morphology: no follow-up, even over 6 mm. Consider CT at 6–12 months if spiculated, displacing the fissure, or with a cancer history.',
+    groundGlassSmall: 'If suspicious, consider CT at 2 and 4 years. New solid part or growth: consider resection.',
+    groundGlassFirstScan: 'First CT at 6 months, especially if over 10 mm or with bubbly lucencies.',
+    groundGlassResection: 'New solid part or growth: consider resection.',
+    partSolidSuspicious: 'Lobulated, cystic, or a growing solid part: PET/CT, biopsy or resection.',
+    partSolidLargeComponent: 'May first consider CT at 3–6 months: nodules that resolve can also have large solid parts.',
+    partSolidSmall: 'Under 6 mm a nodule can’t be called part solid.',
+    partSolidSmallLikeGroundGlass: 'Manage as ground glass: if suspicious, consider CT at 2 and 4 years.',
+    subsolidMultipleSmall: 'Usually benign. Selected high-risk patients: consider CT at 2 and 4 years.',
+  };
+  const TXT = {
+    ggnLarge: 'CT at 6–12 months; if it persists, CT every 2 years to 5 years',
+    psSmallSolid: 'CT at 3–6 months; if unchanged, yearly CT for 5 years',
+    psMidSolid: 'Consider CT at 3–6 months; if it persists, highly suspicious',
+    psLargeSolid: 'PET/CT, biopsy or resection',
+    multiSmall: 'CT at 3–6 months; if stable, consider CT at 2 and 4 years',
+    multiLarge: 'CT at 3–6 months, then manage by the most suspicious nodule',
+  };
+  function solidAdvice(single, high, mm) {
+    const notes = single ? [] : [NOTE.mostSuspicious];
+    if (mm < 6) { if (single && high) notes.push(NOTE.highRiskSmall); return { headline: high ? 'Optional CT at 12 months' : 'No routine follow-up', notes }; }
+    notes.push(NOTE.perifissural);
+    if (single) {
+      if (mm > 8) return { headline: 'Consider CT at 3 months, PET/CT, or tissue sampling', notes };
+      return { headline: high ? 'CT at 6–12 months, then CT at 18–24 months' : 'CT at 6–12 months, then consider CT at 18–24 months', notes };
+    }
+    return { headline: high ? 'CT at 3–6 months, then at 18–24 months' : 'CT at 3–6 months, then consider CT at 18–24 months', notes };
+  }
+  function groundGlassAdvice(mm) {
+    if (mm < 6) return { headline: 'No routine follow-up', notes: [NOTE.groundGlassSmall] };
+    return { headline: TXT.ggnLarge, notes: [NOTE.groundGlassFirstScan, NOTE.groundGlassResection] };
+  }
+  function partSolidAdvice(mm, c) {
+    if (mm < 6 || c === undefined) return { headline: 'No routine follow-up', notes: [NOTE.partSolidSmall, NOTE.partSolidSmallLikeGroundGlass] };
+    if (c < 6) return { headline: TXT.psSmallSolid, notes: [] };
+    if (c <= 8) return { headline: TXT.psMidSolid, notes: [NOTE.partSolidSuspicious] };
+    return { headline: TXT.psLargeSolid, notes: [NOTE.partSolidLargeComponent] };
+  }
+  function subsolidMultipleAdvice(mm) {
+    if (mm < 6) return { headline: TXT.multiSmall, notes: [NOTE.subsolidMultipleSmall] };
+    return { headline: TXT.multiLarge, notes: [] };
+  }
+  const BAND_MM = { lt6: 5, '6-8': 7, gt8: 9, ge6: 7 };
+
+  // A typed size wins; a tapped table cell gives only its band.
+  const S = { type: 'solid', count: 'single', risk: 'high', size: '7', solid: '', band: null };
+
+  const num = (v) => { if (v === '' || v === null || v === undefined) return undefined; const n = Number(v); return Number.isFinite(n) ? n : undefined; };
+  const looksCm = (r) => r > 0 && r < 3 && !Number.isInteger(r);
+
+  function compute() {
+    const missing = [];
+    if (!S.type) missing.push('nodule type');
+    if (!S.count) missing.push('number');
+    if (S.type === 'solid' && !S.risk) missing.push('risk');
+    const raw = num(S.size);
+    const fromBand = raw === undefined && S.band;
+    if (raw === undefined && !S.band) missing.push('size');
+    const mm = raw !== undefined ? Math.round(raw) : fromBand ? BAND_MM[S.band] : undefined;
+    const needsSolid = S.type === 'part-solid' && S.count === 'single' && mm !== undefined && mm >= 6;
+    const rawSolid = num(S.solid);
+    if (needsSolid && rawSolid === undefined) missing.push('solid part');
+    if (missing.length) return { status: 'incomplete', message: 'Still needed: ' + missing.join(', ') + '.' };
+    if (raw !== undefined && raw <= 0) return { status: 'invalid', message: 'Size must be over 0 mm.' };
+    if (raw !== undefined && looksCm(raw)) return { status: 'invalid', message: `Size in millimetres (${Math.round(raw * 10)}, not ${raw}).` };
+    if (needsSolid && rawSolid <= 0) return { status: 'invalid', message: 'Solid part must be over 0 mm.' };
+    if (needsSolid && raw !== undefined && rawSolid >= raw) return { status: 'invalid', message: 'The solid part must be smaller than the whole nodule.' };
+    const c = needsSolid ? Math.round(rawSolid) : undefined;
+    const single = S.count === 'single', high = S.risk === 'high';
+    let a;
+    if (S.type === 'solid') a = solidAdvice(single, high, mm);
+    else if (!single) a = subsolidMultipleAdvice(mm);
+    else if (S.type === 'ground-glass') a = groundGlassAdvice(mm);
+    else a = partSolidAdvice(mm, c);
+    const kind = S.type;
+    const sizeText = fromBand ? { lt6: '< 6 mm', '6-8': '6–8 mm', gt8: '> 8 mm', ge6: '≥ 6 mm' }[S.band] : `${mm} mm`;
+    const nodules = single ? `Single ${kind} nodule, ${sizeText}` : `Multiple ${kind} nodules, largest ${sizeText}`;
+    const comp = c === undefined ? '' : `, solid part ${c} mm`;
+    const riskText = S.type === 'solid' ? `, ${S.risk} risk` : '';
+    const described = single ? `single ${kind} nodule, ${mm} mm` : `multiple ${kind} nodules, largest ${mm} mm`;
+    return {
+      status: 'ok', subject: nodules + comp + riskText, headline: a.headline, notes: a.notes,
+      report: fromBand ? null : `Fleischner 2017 (${described}${c === undefined ? '' : `, solid part ${c} mm`}${riskText}): ${a.headline}.`,
+    };
+  }
+
+  // Which table, rows, column and solid-part band the choices so far point to.
+  function target() {
+    const raw = num(S.size);
+    const mm = raw !== undefined && raw > 0 && !looksCm(raw) ? Math.round(raw) : undefined;
+    const t = { table: null, rows: [], col: null, sub: null };
+    if (!S.type) return t;
+    if (S.type === 'solid') {
+      t.table = 'solid';
+      t.rows = ['single-low', 'single-high', 'multiple-low', 'multiple-high'].filter((r) => (!S.count || r.startsWith(S.count)) && (!S.risk || r.endsWith(S.risk)));
+      t.col = mm !== undefined ? (mm < 6 ? 'lt6' : mm <= 8 ? '6-8' : 'gt8') : S.band;
+    } else {
+      t.table = 'subsolid';
+      const single = S.type === 'ground-glass' ? 'ggn' : 'ps';
+      t.rows = S.count === 'single' ? [single] : S.count === 'multiple' ? ['multi'] : [single, 'multi'];
+      t.col = mm !== undefined ? (mm < 6 ? 'lt6' : 'ge6') : S.band;
+      const c = num(S.solid);
+      if (S.type === 'part-solid' && S.count === 'single' && t.col === 'ge6' && c !== undefined && c > 0) t.sub = c < 6 ? 'c-lt6' : c <= 8 ? 'c-6-8' : 'c-gt8';
+    }
+    return t;
+  }
+
+  // ---- page content (drafted from the audit; signed off in batch 1a) ----
+  const SOLID_ROWS = [
+    ['single-low', 'Single, low risk', ['No routine follow-up', 'CT at 6–12 months, then consider CT at 18–24 months', 'Consider CT at 3 months, PET/CT, or tissue sampling']],
+    ['single-high', 'Single, high risk', ['Optional CT at 12 months', 'CT at 6–12 months, then CT at 18–24 months', 'Consider CT at 3 months, PET/CT, or tissue sampling']],
+    ['multiple-low', 'Multiple, low risk', ['No routine follow-up', 'CT at 3–6 months, then consider CT at 18–24 months', 'CT at 3–6 months, then consider CT at 18–24 months']],
+    ['multiple-high', 'Multiple, high risk', ['Optional CT at 12 months', 'CT at 3–6 months, then at 18–24 months', 'CT at 3–6 months, then at 18–24 months']],
+  ];
+  const SOLID_COLS = [['lt6', '< 6 mm', '< 100 mm³'], ['6-8', '6–8 mm', '100–250 mm³'], ['gt8', '> 8 mm', '> 250 mm³']];
+  function solidTable() {
+    let h = '<div class="tbl solid clickable" data-table="solid" aria-label="Solid nodules">';
+    h += '<div class="hd corner">Solid</div>' + SOLID_COLS.map(([, a, b], i) => `<div class="hd${i === 2 ? ' end' : ''}">${a}<small>${b}</small></div>`).join('');
+    for (const [id, label, cells] of SOLID_ROWS) {
+      h += `<div class="rl" data-row="${id}">${label}</div>`;
+      h += cells.map((txt, i) => `<div class="c${i === 2 ? ' end' : ''}" data-cell="solid|${id}|${SOLID_COLS[i][0]}">${txt}</div>`).join('');
+    }
+    return h + '</div>';
+  }
+  function subsolidTable() {
+    const cell = (row, col, html, end) => `<div class="c${end ? ' end' : ''}" data-cell="subsolid|${row}|${col}">${html}</div>`;
+    let h = '<div class="tbl subsolid clickable" data-table="subsolid" aria-label="Subsolid nodules">';
+    h += '<div class="hd corner">Subsolid</div><div class="hd">&lt; 6 mm<small>&lt; 100 mm³</small></div><div class="hd end">≥ 6 mm<small>≥ 100 mm³</small></div>';
+    h += '<div class="rl">Single ground glass</div>' + cell('ggn', 'lt6', 'No routine follow-up') + cell('ggn', 'ge6', TXT.ggnLarge, true);
+    h += '<div class="rl">Single part solid</div>' + cell('ps', 'lt6', 'No routine follow-up') + cell('ps', 'ge6',
+      `<div class="sub"><span data-sub="c-lt6"><b>solid part &lt; 6 mm</b>${TXT.psSmallSolid}</span>` +
+      `<span data-sub="c-6-8"><b>solid part 6–8 mm</b>${TXT.psMidSolid}</span>` +
+      `<span data-sub="c-gt8"><b>solid part &gt; 8 mm</b>${TXT.psLargeSolid}</span></div>`, true);
+    h += '<div class="rl">Multiple</div>' + cell('multi', 'lt6', TXT.multiSmall) + cell('multi', 'ge6', TXT.multiLarge, true);
+    return h + '</div>';
+  }
+
+  const seg = (key, label, opts) => `<div class="field"><span class="flabel" id="l-${key}">${label}</span><div class="seg" role="group" aria-labelledby="l-${key}">` +
+    opts.map(([v, t]) => `<button type="button" data-set="${key}" data-val="${v}" aria-pressed="false">${t}</button>`).join('') + '</div></div>';
+  const numField = (key, label, hint) => `<div class="field"><label class="flabel" for="in-${key}">${label}</label><div class="num"><input id="in-${key}" data-input="${key}" inputmode="decimal" autocomplete="off" placeholder="mm"><span class="unit">mm</span></div><span class="fhint">${hint}</span></div>`;
+
+  const SECTIONS = [
+    ['applies', 'Applies to', `<div class="scope">
+      <div><h3>Use for</h3><ul><li>Incidental lung nodules on CT</li><li>Adults 35 and over</li></ul></div>
+      <div class="no"><h3>Not for</h3><ul><li><span>Lung cancer screening CT: <a href="#" data-noop>Lung cancer screening</a></span></li><li>Known primary cancer</li><li>Immunosuppression</li><li>Under 35</li></ul></div>
+    </div>`],
+    ['calculator', 'Calculator', `
+      <div class="tabs" role="group" aria-label="Nodule type"><button type="button" data-set="type" data-val="solid" aria-pressed="false">Solid</button><button type="button" data-set="type" data-val="ground-glass" aria-pressed="false">Ground glass</button><button type="button" data-set="type" data-val="part-solid" aria-pressed="false">Part solid</button></div>
+      <div class="controls">${seg('count', 'Number', [['single', 'Single'], ['multiple', 'Multiple']])}${seg('risk', 'Risk', [['low', 'Low'], ['high', 'High']])}${numField('size', 'Average diameter', 'Largest, if several')}${numField('solid', 'Solid part', 'Part solid only')}</div>
+      <div data-show="solid">${solidTable()}</div><div data-show="subsolid">${subsolidTable()}</div>
+      <div class="result" aria-live="polite"><p class="subject"></p><p class="headline"></p><ul class="notes"></ul><div class="copyrow"><button type="button" class="copy">Copy report line</button><span class="copied" role="status"></span></div></div>
+      <h3 style="margin-top:16px">Notes</h3>
+      <ul class="plain"><li>${NOTE.perifissural}</li><li>Multiple nodules: manage by the most suspicious.</li><li>Ground glass ≥ 6 mm: ${NOTE.groundGlassFirstScan.charAt(0).toLowerCase() + NOTE.groundGlassFirstScan.slice(1)}</li></ul>`],
+    ['categories', 'Categories', `
+      <div class="tbl cat" aria-label="Risk">
+        <div class="hd corner"></div><div class="hd">Low risk</div><div class="hd end">High risk</div>
+        <div class="rl">Cancer risk</div><div class="c"><span class="big">&lt; 5%</span></div><div class="c end"><span class="big">≥ 5%</span></div>
+        <div class="rl">Patient</div><div class="c"><span>Younger</span><span>Little or no smoking</span></div><div class="c end"><span>Older</span><span>≥ 30 pack-years, quit &lt; 15 years ago</span><span>Emphysema or fibrosis</span><span>Family history</span><span>Asbestos, radon or uranium</span></div>
+        <div class="rl">Nodule</div><div class="c"><span>Smaller</span><span>Smooth margin</span><span>Not upper lobe</span></div><div class="c end"><span>Larger</span><span>Irregular or spiculated</span><span>Upper lobe</span></div>
+      </div>
+      <p class="tnote">Solid nodules only. The subsolid table doesn’t use risk.</p>`],
+    ['measurement', 'Measurement', `<ul class="plain">
+      <li>Average of the long and short axes, on the image (any plane) where the nodule is largest; nearest whole mm.</li>
+      <li>Lung window; the solid part with a sharp kernel.</li>
+      <li>Part solid: the whole nodule picks the column, the solid part the management.</li>
+      <li>Volume may replace diameter (100 mm³ ≈ 6 mm, 250 mm³ ≈ 8 mm), with the same software each time.</li>
+      <li>Growth: compare with the earliest prior CT, not just the last.</li></ul>`],
+    ['differs', 'Other guidelines differ', `<ul class="plain">
+      <li>Screening CT: BC Lung Screening Protocol, on <a href="#" data-noop>Lung cancer screening</a>.</li>
+      <li>PanCan (Brock) malignancy risk: on <a href="#" data-noop>Lung cancer screening</a>.</li></ul>`],
+    ['background', 'Background', `<p>The 2017 update raised the threshold for routine follow-up to 6 mm and gives intervals as ranges, to suit risk, nodule features and patient preference.</p>`],
+    ['sources', 'Sources', `<p class="mono" style="font-size:0.82rem">MacMahon H, Naidich DP, Goo JM, et al. Guidelines for management of incidental pulmonary nodules detected on CT images: from the Fleischner Society 2017. Radiology 2017;284:228–243. <a href="https://doi.org/10.1148/radiol.2017161659" target="_blank" rel="noopener">doi:10.1148/radiol.2017161659</a></p><p class="muted" style="font-size:0.85rem">Checked <span class="mono">(sign-off date)</span> · <a href="#" data-noop>Report an error</a></p>`],
+  ];
+
+  const page = document.getElementById('page');
+  page.innerHTML = `<div class="col"><p class="crumb">Chest</p><h1>Incidental pulmonary nodules</h1>
+    <div class="meta"><span>Fleischner Society <span class="ver">2017</span></span><span>Checked <span class="ver">(sign-off date)</span></span></div>
+    <nav class="jumps" aria-label="On this page">${SECTIONS.map(([id, title]) => `<a href="#" data-jump="s-${id}">${title}</a>`).join('')}</nav>
+    ${SECTIONS.map(([id, title, body]) => `<section class="s" id="s-${id}"><h2>${title}</h2>${body}</section>`).join('')}</div>`;
+  page.querySelector('#in-size').value = S.size;
+
+  function update() {
+    for (const b of page.querySelectorAll('[data-set]')) {
+      const k = b.dataset.set;
+      b.setAttribute('aria-pressed', String(S[k] === b.dataset.val));
+      b.disabled = k === 'risk' && S.type !== null && S.type !== 'solid';
+    }
+    page.querySelector('#in-solid').disabled = !(S.type === 'part-solid' && S.count === 'single');
+    const out = compute();
+    const r = page.querySelector('.result');
+    const subj = r.querySelector('.subject'), hl = r.querySelector('.headline'), ul = r.querySelector('.notes'), cp = r.querySelector('.copy');
+    ul.replaceChildren(); r.querySelector('.copied').textContent = '';
+    if (out.status === 'ok') {
+      subj.textContent = out.subject; hl.textContent = out.headline; hl.classList.remove('pending');
+      for (const n of out.notes) { const li = document.createElement('li'); li.textContent = n; ul.append(li); }
+      cp.disabled = !out.report;
+      if (!out.report) { const li = document.createElement('li'); li.textContent = 'Enter the size for a report line.'; ul.append(li); }
+    } else {
+      subj.textContent = ''; hl.textContent = out.message; hl.classList.add('pending'); cp.disabled = true;
+    }
+    const t = target();
+    for (const box of page.querySelectorAll('[data-show]')) box.hidden = box.dataset.show !== (t.table ?? 'solid');
+    for (const c of page.querySelectorAll('[data-cell]')) {
+      const [tbl, row, col] = c.dataset.cell.split('|');
+      const mine = tbl === t.table;
+      const onRow = mine && t.rows.includes(row) && t.rows.length < (tbl === 'solid' ? 4 : 3);
+      const onCol = mine && t.col === col;
+      const hit = mine && t.rows.length === 1 && t.rows[0] === row && onCol && !(row === 'ps' && col === 'ge6' && t.sub);
+      c.classList.toggle('on-row', onRow && !hit); c.classList.toggle('on-col', onCol && !hit && !onRow); c.classList.toggle('hit', hit);
+    }
+    for (const s of page.querySelectorAll('[data-sub]')) s.classList.toggle('hit', t.table === 'subsolid' && t.sub === s.dataset.sub);
+    for (const rl of page.querySelectorAll('.rl[data-row]')) rl.classList.toggle('on-row', t.table === 'solid' && t.rows.length === 1 && t.rows[0] === rl.dataset.row);
+  }
+
+  page.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-set]');
+    if (b && !b.disabled) {
+      const k = b.dataset.set;
+      S[k] = S[k] === b.dataset.val && k !== 'type' ? null : b.dataset.val;
+      if (k === 'type') S.band = null;
+      update(); return;
+    }
+    const cell = e.target.closest('.clickable [data-cell]');
+    if (cell) {
+      const [tbl, row, col] = cell.dataset.cell.split('|');
+      if (tbl === 'solid') { const [c, r] = row.split('-'); S.count = c; S.risk = r; }
+      else { S.count = row === 'multi' ? 'multiple' : 'single'; if (row !== 'multi') S.type = row === 'ggn' ? 'ground-glass' : 'part-solid'; }
+      const raw = num(S.size);
+      const sizeCol = raw === undefined ? null : tbl === 'solid' ? (Math.round(raw) < 6 ? 'lt6' : Math.round(raw) <= 8 ? '6-8' : 'gt8') : (Math.round(raw) < 6 ? 'lt6' : 'ge6');
+      if (sizeCol !== col) { S.size = ''; page.querySelector('#in-size').value = ''; S.band = col; }
+      update(); return;
+    }
+    const cp = e.target.closest('.copy');
+    if (cp && !cp.disabled) {
+      const out = compute(); const msg = cp.parentElement.querySelector('.copied');
+      const done = () => { msg.textContent = 'Copied'; setTimeout(() => (msg.textContent = ''), 1600); };
+      try { navigator.clipboard.writeText(out.report).then(done, () => (msg.textContent = out.report)); } catch { msg.textContent = out.report; }
+      return;
+    }
+    const j = e.target.closest('[data-jump]');
+    if (j) { e.preventDefault(); document.getElementById(j.dataset.jump)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  });
+  page.addEventListener('input', (e) => {
+    const i = e.target.closest('[data-input]');
+    if (!i) return;
+    S[i.dataset.input] = i.value.trim().replace(',', '.');
+    if (i.dataset.input === 'size') S.band = null;
+    update();
+  });
+  document.addEventListener('click', (e) => { if (e.target.closest('[data-noop]')) e.preventDefault(); });
+  document.getElementById('theme').addEventListener('click', (e) => {
+    const light = document.documentElement.classList.toggle('light');
+    e.currentTarget.textContent = light ? 'Dark' : 'Light';
+  });
+  update();
+})();
+</script>
