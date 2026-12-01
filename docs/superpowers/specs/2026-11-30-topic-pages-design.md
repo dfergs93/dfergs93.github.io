@@ -115,16 +115,32 @@ From the approved mockup:
 - **Background:** a few sentences at most.
 - **Sources:** the citations, from `docs/audit/sources.json` by id, with DOI or web links. Then
   "Checked <date>" and the site's Report an error link.
-- **Each table names its source.** Under every table, chart and lead-specific part (such as
-  each part of Contrast safety's Management), one muted line names its source ("Source:
-  Fleischner 2017"), linked to the Sources entry. The head shows the page's lead as the layout
-  gives it; pages with several leads (LI-RADS, PI-RADS) name each. This keeps the kept finding
-  B1-guidelines-site-01: pages "state their sources per table and the date the owner signed
-  them off".
-- **Checked dates:** the head's "Checked" is the date the owner signed off the page. A section
-  added or changed in a later batch (e.g. Fleischner's Technique in round 2) carries its own
-  "Checked <date>" on its source line, so neither the older sections nor the new one is
-  misdated.
+- **Each table names its source, out of sight until wanted** (the owner: "I wouldn't like the
+  clutter, but if it could be a hover or hyperlink or other hidden reference that may be
+  acceptable", 2026-11-30).
+  - Every table, chart, section and lead-specific part (such as each part of Contrast
+    safety's Management) ends its heading or caption with a small muted reference number. It
+    is the number of its source in the page's Sources list, as in a journal.
+  - Hovering it (after the site's 100 ms wait) or tapping it opens a small pop-up. The pop-up
+    holds the source's short name, where in the source (section, table, page) and an "Open"
+    link that goes as close to that place as the source allows:
+    - an online PDF opens at the page (`#page=`). iPhone may open page 1, so the page number
+      is always in the text;
+    - a web page jumps to the passage and highlights it (a text fragment);
+    - a journal article goes to the article, and the page and table numbers say where to
+      look.
+  - The pop-up eases in and closes on Escape, a tap elsewhere or leaving the marker. It opens
+    from the keyboard, and its label is read aloud.
+  - Without the script, the number is a plain link to its Sources entry. That entry lists
+    the places on the page that use it, with their locations.
+
+  The head shows the page's lead as the layout gives it; pages with several leads (LI-RADS,
+  PI-RADS) name each. This keeps the kept finding B1-guidelines-site-01: pages "state their
+  sources per table and the date the owner signed them off".
+- **Checked dates:** the head's "Checked" is the date the owner signed off the page. When a
+  later batch adds or changes a section (e.g. Fleischner's Technique in round 2), the head
+  reads "Checked <date> · updated <date>". The section's own sign-off date is in its pop-up and
+  its Sources entry, so neither the older sections nor the new one is misdated.
 - **Local practice is labelled where it appears.** A threshold or rule that is local practice
   rather than the source's carries "Local practice" on its line or table, per the kept finding
   B1-guidelines-site-02.
@@ -168,7 +184,7 @@ From the owner's feedback on the mockup:
 - **`restate-and-link`** (most sources, Fleischner, Bosniak 2019 and ACR adrenal among them)
   and **`unknown`**: the page restates. Its tables and charts are the site's own drawing, in
   its own words. They keep the guideline's categories, numbers and structure, because those
-  are the recommendation. Each has a link to the source (the "Source" line above). No figure,
+  are the recommendation. Each links to its source through its reference number. No figure,
   image, or run of the source's sentences is copied. The shorter wording already rewords most
   cells. What stays the same is short clinical fact ("CT at 6–12 months").
 - **`reproduce`**: the page may reproduce, but restates anyway, to keep the writing rules.
@@ -214,10 +230,29 @@ The trace record notes each table's source.
 
 ## Traceability and checks
 
-- **Trace record:** each batch has `docs/audit/stage-3/<batch>.json`. For every finding and gap
-  that `layout.json` places on the batch's pages, it says where it was written (page and
-  section). For each new clinical statement (from a gap, or re-read from a source), it gives the
-  source id and location. A finding not carried over says why, with the owner's ruling.
+- **Trace record:** each batch has `docs/audit/stage-3/<batch>.json`, one entry per clinical
+  statement on the batch's pages. Each entry holds:
+  - the page, section and the statement as the page words it;
+  - the finding or gap it carries out (every finding and gap that `layout.json` places on
+    those pages appears; one not carried over says why, with the owner's ruling);
+  - the source id and the location, in two forms: a label ("Table, journal p230") and, for
+    linking, the PDF page number of the owner's copy. The printed page isn't the PDF page:
+    Fleischner's p230 is page 3 of its PDF.
+  - the source's own words at that place, kept short, as stage 2 quoted them;
+  - for open web sources, the text fragment that highlights the passage.
+
+  The public pages' reference pop-ups are built from the same record.
+- **The owner's review page (the owner: "1 for sure", 2026-11-30):** each batch's preview comes
+  with a review page, one row per statement:
+  - what the page says;
+  - the source's own words beside it;
+  - the location;
+  - a link that opens the owner's own copy of the source at that page, from `audit-sources/`.
+
+  Shortened lines also show the wording they replace. The review page and the PDFs are served
+  only by the preview, from the owner's Mac to their phone over the tailnet. They are never
+  built into the public site or committed, since many sources are paywalled or for personal
+  use.
 - **Tests:**
   - every layout item on a live page has a trace entry;
   - each page's sections match its layout entry in presence and order;
@@ -237,8 +272,9 @@ The trace record notes each table's source.
    a 360 px phone.
 3. The fresh-reader check of new statements, then a final review of the branch.
 4. The owner reviews a preview on desktop and phone: the built site, served over the tailnet,
-   as for the Fleischner calculator. They sign off:
-   - the wording, with shortened lines shown beside the originals;
+   as for the Fleischner calculator, with the batch's review page. They sign off:
+   - the wording, checked line by line against the sources on the review page, with
+     shortened lines shown beside the originals;
    - the retitled front-page rows;
    - new summaries and version labels.
 5. Merge to `main` on the owner's go, which makes it live. Each page's "Checked" date is the
@@ -308,9 +344,14 @@ pages (batch 1c).
 - **Going live:** each plan goes live by itself; 1a-i puts the Fleischner page live alone.
 - **Reuse terms:** applied as restating, with the source linked under each table;
   `unknown` treated as `restate-and-link`.
-- **Sources and labels:** per-table source lines and "Local practice" labels, from kept
-  findings B1-guidelines-site-01 and -02.
-- **Checked dates:** one per page, plus a section's own date when it was signed off later.
+- **Sources on the page:** a reference number per table, section or part, with a hover or tap
+  pop-up giving the location and a link as close as the source allows. "Local practice"
+  labels stay visible, because they are a clinical caveat, not a reference. From the owner's
+  answer and kept findings B1-guidelines-site-01 and -02.
+- **The review page:** built from the trace record and served only by the preview, with the
+  owner's PDFs.
+- **Checked dates:** one per page, "· updated <date>" in the head when a later batch changes it,
+  and a section's own date in its pop-up and Sources entry.
 - **Fleischner benign exit:** a `benign` choice row above the tabs, also in the quick view;
   stability as notes, not an input.
 - **Contract:** a chart (table or flow) added to it.
