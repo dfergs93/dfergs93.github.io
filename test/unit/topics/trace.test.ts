@@ -10,7 +10,7 @@ const SOURCES = [
 const REF = { source: 'fleischner-2017', label: 'Table, journal p230', pdfPage: 3, quote: 'No routine follow-up' };
 const STATEMENT = {
   page: 'fleischner',
-  section: 'calculator',
+  section: 'calculator' as const,
   text: 'No routine follow-up',
   items: ['B1-fleischner-03'],
   ref: 'fl-table',
