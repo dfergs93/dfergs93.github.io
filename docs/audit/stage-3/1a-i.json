@@ -78,6 +78,102 @@
       "label": "§5.1, p15",
       "pdfPage": 15,
       "quote": "using the Pan Can Lung nodule management protocol for the baseline (first) LDCT"
+    },
+    "fl-table": {
+      "source": "fleischner-2017",
+      "label": "Table, journal p230",
+      "pdfPage": 3,
+      "quote": "Single Low risk No routine follow-up CT at 6–12 months, then consider CT at 18–24 months Consider CT at 3 months, PET/CT, or tissue sampling"
+    },
+    "fl-table-note": {
+      "source": "fleischner-2017",
+      "label": "Table, footnote, journal p230",
+      "pdfPage": 3,
+      "quote": "Dimensions are average of long and short axes, rounded to the nearest millimeter."
+    },
+    "fl-table-comments": {
+      "source": "fleischner-2017",
+      "label": "Table, comments, journal p230",
+      "pdfPage": 3,
+      "quote": "Use most suspicious nodule as guide to management."
+    },
+    "fl-fig1": {
+      "source": "fleischner-2017",
+      "label": "Figure 1, journal p231",
+      "pdfPage": 4,
+      "quote": "internal fat and calcification, consistent with a hamartoma. No further CT follow-up is recommended for such findings."
+    },
+    "fl-fig2": {
+      "source": "fleischner-2017",
+      "label": "Figure 2, journal p231",
+      "pdfPage": 4,
+      "quote": "central calcification, typical of a healed granuloma. No further CT follow-up is recommended for such nodules."
+    },
+    "fl-perifissural": {
+      "source": "fleischner-2017",
+      "label": "Perifissural Nodules and Figure 5, journal pp240 and 233",
+      "pdfPage": 13,
+      "quote": "follow-up CT is not recommended, even if the average dimension exceeds 6 mm"
+    },
+    "fl-apical": {
+      "source": "fleischner-2017",
+      "label": "Apical Scarring, journal p240",
+      "pdfPage": 13,
+      "quote": "Certain features are suggestive of a scar, including a pleural-based configuration, an elongated shape, straight or concave margins, and the presence of similar adjacent opacities."
+    },
+    "fl-stability": {
+      "source": "fleischner-2017",
+      "label": "Solid nodules, stability, journal p233",
+      "pdfPage": 6,
+      "quote": "we recommend optionally discontinuing follow-up of well-defined solid nodules with benign morphology at 12–18 months if the nodule is accurately measurable and unequivocally stable"
+    },
+    "fl-incomplete": {
+      "source": "fleischner-2017",
+      "label": "Incomplete Thoracic CT Scans, journal p240",
+      "pdfPage": 13,
+      "quote": "For intermediate-size (6–8-mm) nodules, we recommend follow-up CT of the complete chest after an appropriate interval (3–12 months depending on clinical risk)"
+    },
+    "fl-partial": {
+      "source": "fleischner-2017",
+      "label": "Partial Thoracic CT Scans, journal p240",
+      "pdfPage": 13,
+      "quote": "We do not recommend use of partial thoracic scans"
+    },
+    "fl-table-ps": {
+      "source": "fleischner-2017",
+      "label": "Table, part solid comment, journal p230",
+      "pdfPage": 3,
+      "quote": "Persistent part-solid nodules with solid components ≥6 mm should be considered highly suspicious"
+    },
+    "fl-table-multi": {
+      "source": "fleischner-2017",
+      "label": "Table, multiple subsolid comment, journal p230",
+      "pdfPage": 3,
+      "quote": "Multiple <6 mm pure ground-glass nodules are usually benign, but consider follow-up in selected patients at high risk at 2 and 4 years"
+    },
+    "fl-rec3": {
+      "source": "fleischner-2017",
+      "label": "Recommendation 3, journal pp235–236",
+      "pdfPage": 9,
+      "quote": "These include larger lesion size, especially diameter greater than 10 mm, and the presence of bubbly lucencies"
+    },
+    "fl-rec4-small": {
+      "source": "fleischner-2017",
+      "label": "Recommendation 4, journal p236",
+      "pdfPage": 9,
+      "quote": "they should be treated similar to the way in which pure ground-glass lesions of equivalent size are treated"
+    },
+    "fl-rec4": {
+      "source": "fleischner-2017",
+      "label": "Recommendation 4, journal p237",
+      "pdfPage": 10,
+      "quote": "For nodules with particularly suspicious morphology (ie, lobulated margins or cystic components), a growing solid component, or a solid component larger than 8 mm, PET/CT, biopsy, or resection are recommended"
+    },
+    "fl-rec4-transient": {
+      "source": "fleischner-2017",
+      "label": "Recommendation 4, journal p237",
+      "pdfPage": 10,
+      "quote": "However, a large solid component can also be seen in transient part-solid nodules"
     }
   },
   "statements": [
@@ -254,6 +350,290 @@
         "B1-fleischner-23"
       ],
       "ref": "fl-doi"
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Solid, single: < 6 mm no routine follow-up (low risk) or optional CT at 12 months (high risk); 6–8 mm CT at 6–12 months, then (consider) CT at 18–24 months; > 8 mm consider CT at 3 months, PET/CT, or tissue sampling",
+      "items": [
+        "B1-fleischner-07"
+      ],
+      "ref": "fl-table"
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Solid, multiple: < 6 mm no routine follow-up (low risk) or optional CT at 12 months (high risk); 6–8 mm and > 8 mm CT at 3–6 months, then (consider) CT at 18–24 months",
+      "items": [
+        "B1-fleischner-09",
+        "B1-fleischner-10",
+        "B1-fleischner-04"
+      ],
+      "ref": "fl-table"
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Sizes: average of the long and short axes, rounded to the nearest whole mm (the calculator rounds before choosing the column)",
+      "items": [
+        "B1-fleischner-02",
+        "B1-fleischner-03"
+      ],
+      "ref": "fl-table-note"
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Single ground glass ≥ 6 mm: CT at 6–12 months; if it persists, CT every 2 years to 5 years",
+      "items": [
+        "B1-fleischner-12"
+      ],
+      "ref": "fl-table",
+      "was": "CT at 6–12 months to confirm persistence, then CT every 2 years until 5 years"
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Single part solid ≥ 6 mm, solid part < 6 mm: CT at 3–6 months; if unchanged, yearly CT for 5 years",
+      "items": [
+        "B1-fleischner-05",
+        "B1-fleischner-14"
+      ],
+      "ref": "fl-table",
+      "was": "CT at 3–6 months to confirm persistence. If unchanged and solid component remains < 6 mm, annual CT should be performed for 5 years."
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Single part solid, solid part 6–8 mm: Consider CT at 3–6 months; if it persists, highly suspicious",
+      "items": [
+        "B1-fleischner-05",
+        "B1-fleischner-14"
+      ],
+      "ref": "fl-table-ps",
+      "was": "Consider CT at 3–6 months to assess persistence; a persistent part-solid nodule with a solid component ≥ 6 mm is highly suspicious."
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Single part solid, solid part > 8 mm: PET/CT, biopsy or resection",
+      "items": [
+        "B1-fleischner-05"
+      ],
+      "ref": "fl-rec4",
+      "was": "PET/CT, biopsy, or resection recommended."
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Multiple subsolid < 6 mm: CT at 3–6 months; if stable, consider CT at 2 and 4 years",
+      "items": [
+        "B1-fleischner-12"
+      ],
+      "ref": "fl-table",
+      "was": "CT at 3–6 months. If stable, consider CT at 2 and 4 years."
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Multiple subsolid ≥ 6 mm: CT at 3–6 months, then manage by the most suspicious nodule",
+      "items": [
+        "B1-fleischner-12"
+      ],
+      "ref": "fl-table",
+      "was": "CT at 3–6 months. Subsequent management based on the most suspicious nodule(s)."
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Consider CT at 12 months if the morphology is suspicious or it is in an upper lobe.",
+      "items": [
+        "B1-fleischner-08"
+      ],
+      "ref": "fl-table-comments",
+      "was": "May warrant CT at 12 months with suspicious morphology, upper lobe location, or both."
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Manage by the most suspicious nodule.",
+      "items": [
+        "B1-fleischner-09"
+      ],
+      "ref": "fl-table-comments",
+      "was": "Use the most suspicious nodule as a guide to management."
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Perifissural or juxtapleural with lymph-node morphology: no follow-up, even over 6 mm. Consider CT at 6–12 months if spiculated, displacing the fissure, or with a cancer history.",
+      "items": [
+        "B1-fleischner-11"
+      ],
+      "ref": "fl-perifissural",
+      "was": "A perifissural or juxtapleural nodule with lymph-node morphology needs no follow-up, even over 6 mm; consider CT at 6–12 months if its border is spiculated, the fissure is displaced, or there is a history of cancer."
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "If suspicious, consider CT at 2 and 4 years. New solid part or growth: consider resection.",
+      "items": [
+        "B1-fleischner-13"
+      ],
+      "ref": "fl-table-comments",
+      "was": "< 6 mm and suspicious: consider CT at 2 and 4 years. If a solid component or growth develops, consider resection."
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "First CT at 6 months, especially if over 10 mm or with bubbly lucencies.",
+      "items": [
+        "B1-fleischner-12"
+      ],
+      "ref": "fl-rec3",
+      "was": "Make the first scan at 6 months, especially over 10 mm or with bubbly lucencies."
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "New solid part or growth: consider resection.",
+      "items": [
+        "B1-fleischner-13"
+      ],
+      "ref": "fl-table-comments",
+      "was": "If a solid component or growth develops, consider resection."
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Lobulated, cystic, or a growing solid part: PET/CT, biopsy or resection.",
+      "items": [
+        "B1-fleischner-14"
+      ],
+      "ref": "fl-rec4",
+      "was": "PET/CT, biopsy or resection if the morphology is suspicious (lobulated margins, cystic components) or the solid component grows."
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "May first consider CT at 3–6 months: nodules that resolve can also have large solid parts.",
+      "items": [
+        "B1-fleischner-14"
+      ],
+      "ref": "fl-rec4-transient",
+      "was": "A CT at 3–6 months to confirm it persists may be considered first; large solid components are also seen in nodules that clear up."
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Under 6 mm a nodule can’t be called part solid.",
+      "items": [
+        "B1-fleischner-05"
+      ],
+      "ref": "fl-table-comments",
+      "was": "Part-solid nodules can't be defined as such until 6 mm."
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Manage as ground glass: if suspicious, consider CT at 2 and 4 years.",
+      "items": [
+        "B1-fleischner-05"
+      ],
+      "ref": "fl-rec4-small",
+      "was": "Managed like a ground-glass nodule of the same size: if suspicious, consider CT at 2 and 4 years."
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Usually benign. Selected high-risk patients: consider CT at 2 and 4 years.",
+      "items": [
+        "B1-fleischner-12"
+      ],
+      "ref": "fl-table-multi",
+      "was": "Usually benign; in selected high-risk patients consider CT at 2 and 4 years."
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "No follow-up needed if: benign calcification (central or laminar, typical of a healed granuloma)",
+      "items": [
+        "nodules-that-need-no-follow-up-benign-calcificat"
+      ],
+      "ref": "fl-fig2"
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "No follow-up needed if: fat (internal fat, as in a hamartoma)",
+      "items": [
+        "nodules-that-need-no-follow-up-benign-calcificat"
+      ],
+      "ref": "fl-fig1"
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "No follow-up needed if: typical lymph node (perifissural or juxtapleural, triangular or oval, with a thin line to the pleura); consider CT at 6–12 months if spiculated, displacing the fissure, or with a cancer history",
+      "items": [
+        "nodules-that-need-no-follow-up-benign-calcificat",
+        "B1-fleischner-11"
+      ],
+      "ref": "fl-perifissural"
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Solid, well defined, benign-looking and unequivocally stable: follow-up may stop at 12–18 months. Subsolid nodules need longer.",
+      "items": [
+        "nodules-that-need-no-follow-up-benign-calcificat"
+      ],
+      "ref": "fl-stability"
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Apical scarring can look nodular: pleural-based, elongated, straight or concave margins, similar opacities nearby. Coronal and sagittal images help.",
+      "items": [
+        "nodules-that-need-no-follow-up-benign-calcificat"
+      ],
+      "ref": "fl-apical"
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "On a partial chest CT (neck, heart, abdomen): < 6 mm nothing further",
+      "items": [
+        "nodules-on-incomplete-thoracic-ct-neck-cardiac-a"
+      ],
+      "ref": "fl-incomplete"
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "On a partial chest CT: 6–8 mm, CT of the whole chest at 3–12 months, by risk; a prior study showing it stable may suffice",
+      "items": [
+        "nodules-on-incomplete-thoracic-ct-neck-cardiac-a"
+      ],
+      "ref": "fl-incomplete"
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "On a partial chest CT: large or very suspicious, CT of the whole chest",
+      "items": [
+        "nodules-on-incomplete-thoracic-ct-neck-cardiac-a"
+      ],
+      "ref": "fl-incomplete"
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Follow-up CTs cover the whole chest, not part of it.",
+      "items": [
+        "nodules-on-incomplete-thoracic-ct-neck-cardiac-a"
+      ],
+      "ref": "fl-partial"
     }
   ],
   "dropped": [

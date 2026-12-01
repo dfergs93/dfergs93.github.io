@@ -70,3 +70,64 @@
 .checked { margin-top: 12px; font-size: 0.85rem; color: var(--muted); }
 
 @media (prefers-reduced-motion: reduce) { .ref-pop { transition: none; } }
+
+/* The chart calculator. Without its script the tables stay as a reference and the inputs hide. */
+.chart-calc:not(.is-live) .chart-controls, .chart-calc:not(.is-live) .chart-result { display: none; }
+.chart-calc .field { display: grid; gap: 5px; align-content: start; }
+.chart-calc .flabel { font-size: 0.85rem; color: var(--muted); }
+.chart-calc .fhint { font-size: 0.8rem; color: var(--muted); }
+.chart-optional { margin-bottom: 12px; }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg button, .copy {
+  border: 1px solid var(--line); background: transparent; border-radius: 4px; padding: 6px 12px; min-height: 36px; cursor: pointer;
+}
+.seg button:hover:not(:disabled), .copy:hover:not(:disabled) { background: var(--panel); transition-delay: var(--hover-delay); }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--ground); border-color: var(--accent); }
+.seg button:disabled, .copy:disabled { opacity: 0.4; cursor: not-allowed; }
+.chart-tabs { display: flex; flex-wrap: wrap; border-bottom: 1px solid var(--line); }
+.chart-tabs button { background: none; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; padding: 8px 12px; cursor: pointer; color: var(--muted); }
+.chart-tabs button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; }
+/* One grid for the inputs: labels on a line, controls on the next, hints under (owner, 2026-11-30). */
+.chart-fields { display: grid; grid-template-columns: repeat(4, max-content); gap: 14px 24px; align-items: start; margin: 12px 0; }
+@media (max-width: 600px) { .chart-fields { grid-template-columns: repeat(2, minmax(0, max-content)); gap: 12px 20px; } }
+@media (max-width: 360px) { .chart-fields { grid-template-columns: minmax(0, 1fr); } }
+.num { display: flex; align-items: center; gap: 8px; }
+.num input { width: 6.5rem; min-height: 36px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 4px; background: var(--ground); color: var(--ink); font: inherit; font-variant-numeric: tabular-nums; }
+.num input:disabled { opacity: 0.4; }
+.num .unit { font-size: 0.9rem; color: var(--muted); }
+
+.chart-table { display: grid; grid-template-columns: minmax(7.5rem, 0.9fr) repeat(var(--cols), minmax(0, 1.3fr)); border-top: 1px solid var(--line); font-size: 0.9rem; }
+.chart-table > * { padding: 8px 10px; border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); min-width: 0; }
+.chart-table > .end { border-right: 0; }
+.chart-table .hd { color: var(--muted); font-size: 0.8rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.chart-table .hd small { display: block; font-family: var(--mono); font-size: 0.72rem; font-weight: 400; }
+.chart-table .rl { font-size: 0.86rem; font-weight: 600; }
+.chart-table button.cell, .chart-table .band {
+  display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start;
+  width: 100%; text-align: left; font: inherit; color: inherit; background: transparent; border: 0; cursor: pointer;
+}
+.chart-table .has-bands { display: grid; gap: 6px; }
+.chart-table .band { padding: 4px 6px; border-radius: 3px; height: auto; }
+.chart-table .band b { display: block; font-family: var(--mono); font-size: 0.78rem; font-weight: 400; color: var(--muted); }
+.chart-table :is(.cell, .band):hover { background: var(--panel); transition-delay: var(--hover-delay); }
+.chart-table :is(.cell, .band, .rl):is(.on-row, .on-col) { background: var(--panel); }
+/* The lit cell: the accent as the selected item, with an outline (no shadows on this site). */
+.chart-table :is(.cell, .band).hit, .chart-table :is(.cell, .band).hit:hover { background: var(--hit); outline: 2px solid var(--accent); outline-offset: -2px; }
+.chart-tables.is-dim .chart-table { opacity: 0.45; }
+@media (max-width: 600px) {
+  .chart-table { grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); }
+  .chart-table .corner { display: none; }
+  .chart-table .rl { grid-column: 1 / -1; background: var(--panel); border-right: 0; padding-block: 5px; }
+  .chart-table > * { font-size: 0.84rem; padding: 7px 6px; }
+  .chart-table > .cell:not(.end), .chart-table > .hd:not(.end):not(.corner) { border-right: 1px solid var(--line); }
+}
+
+.chart-result { display: grid; gap: 6px; align-content: start; min-height: 7rem; margin-top: 14px; padding: 14px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.chart-result p { margin: 0; }
+.chart-result .subject { font-size: 0.88rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.chart-result .headline { font-size: 1.12rem; font-weight: 600; line-height: 1.35; }
+.chart-result .headline.pending { font-size: 1rem; font-weight: 400; color: var(--muted); }
+.chart-result .notes { margin: 0; padding-left: 1.1em; display: grid; gap: 4px; font-size: 0.9rem; color: var(--muted); }
+.copyrow { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 4px; }
+.copy { padding: 4px 10px; min-height: 32px; font-size: 0.88rem; }
+.copied { font-size: 0.85rem; color: var(--accent); }

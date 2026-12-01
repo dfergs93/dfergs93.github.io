@@ -1,0 +1,112 @@
+---
+// The guideline's table as the calculator (approved mockup B, 2026-11-30): optional
+// choices as toggle buttons, the table-picking choice as tabs, the other inputs on one
+// grid, the tables with their cells as buttons, and the result under them.
+// src/scripts/topic-calc.ts brings it to life; without it the tables are a static reference.
+import { CALCULATORS } from '../../../shared/calculators/index.ts';
+import type { ChoiceField, Field, NumberField } from '../../../shared/calculators/types.ts';
+
+interface Props {
+  id: string;
+}
+
+const calc = CALCULATORS.get(Astro.props.id);
+if (!calc?.chart) throw new Error(`no chart calculator ${Astro.props.id}`);
+const chart = calc.chart;
+const fields = calc.groups.flatMap((g) => g.fields);
+const optional = fields.filter((f): f is ChoiceField => f.kind === 'choice' && f.optional === true);
+const tabs = fields.find((f): f is ChoiceField => f.kind === 'choice' && f.key === chart.tabs);
+const rest = fields.filter((f) => !optional.includes(f as ChoiceField) && f !== tabs);
+const isChoice = (f: Field): f is ChoiceField => f.kind === 'choice';
+const uid = (key: string) => `calc-${calc.id}-${key}`;
+---
+<div class="chart-calc" data-calc={calc.id}>
+  <div class="chart-controls">
+    {optional.map((f) => (
+      <div class="field chart-optional">
+        <span class="flabel" id={uid(f.key)}>{f.label}</span>
+        <div class="seg" role="group" aria-labelledby={uid(f.key)}>
+          {f.options.map((o) => <button type="button" data-set={f.key} data-val={o.value} aria-pressed="false">{o.label}</button>)}
+        </div>
+      </div>
+    ))}
+    {tabs && (
+      <div class="chart-tabs" role="group" aria-label={tabs.label}>
+        {tabs.options.map((o) => <button type="button" data-set={tabs.key} data-val={o.value} aria-pressed="false">{o.label}</button>)}
+      </div>
+    )}
+    <div class="chart-fields">
+      {rest.map((f) =>
+        isChoice(f) ? (
+          <div class="field">
+            <span class="flabel" id={uid(f.key)}>{f.label}</span>
+            <div class="seg" role="group" aria-labelledby={uid(f.key)}>
+              {f.options.map((o) => <button type="button" data-set={f.key} data-val={o.value} aria-pressed="false">{o.label}</button>)}
+            </div>
+          </div>
+        ) : (
+          <div class="field">
+            <label class="flabel" for={uid(f.key)}>{f.label}</label>
+            <div class="num">
+              <input id={uid(f.key)} name={f.key} data-input={f.key} type="text" inputmode="decimal" autocomplete="off" placeholder={(f as NumberField).placeholder} />
+              <span class="unit">{(f as NumberField).unit}</span>
+            </div>
+            {f.hint && <span class="fhint">{f.hint}</span>}
+          </div>
+        ),
+      )}
+    </div>
+  </div>
+
+  <div class="chart-tables">
+    {chart.tables.map((t) => (
+      <div class="chart-table" data-table={t.id} style={`--cols: ${t.columns.length}`} role="group" aria-label={`${t.label} nodules`}>
+        <div class="hd corner">{t.label}</div>
+        {t.columns.map((c, i) => <div class:list={['hd', { end: i === t.columns.length - 1 }]}>{c.label}{c.sub && <small>{c.sub}</small>}</div>)}
+        {t.rows.map((r) => (
+          <>
+            <div class="rl" data-table={t.id} data-row={r.id}>{r.label}</div>
+            {r.cells.map((cell, i) => {
+              const column = t.columns.find((c) => c.id === cell.column)!;
+              const end = i === r.cells.length - 1;
+              return cell.bands ? (
+                <div class:list={['cell', 'has-bands', { end }]} data-table={t.id} data-row={r.id} data-column={cell.column}>
+                  {cell.bands.map((b) => (
+                    <button type="button" class="band" data-table={t.id} data-row={r.id} data-column={cell.column} data-band={b.id} aria-label={`${r.label}, ${column.label}, ${b.label}: ${b.text}`}>
+                      <b>{b.label}</b>{b.text}
+                    </button>
+                  ))}
+                </div>
+              ) : (
+                <button type="button" class:list={['cell', { end }]} data-table={t.id} data-row={r.id} data-column={cell.column} aria-label={`${r.label}, ${column.label}: ${cell.text}`}>
+                  {cell.text}
+                </button>
+              );
+            })}
+          </>
+        ))}
+      </div>
+    ))}
+    <p class="note">Sizes: average of the long and short axes, rounded to the nearest whole mm. Tap a cell to read it.</p>
+  </div>
+
+  <div class="chart-result" aria-live="polite">
+    <p class="subject"></p>
+    <p class="headline"></p>
+    <ul class="notes"></ul>
+    <div class="copyrow">
+      <button type="button" class="copy" disabled>Copy report line</button>
+      <span class="copied" role="status"></span>
+    </div>
+  </div>
+</div>
+
+<script>
+  import { CALCULATORS } from '../../../shared/calculators/index.ts';
+  import { initTopicCalc } from '../../scripts/topic-calc.ts';
+
+  for (const root of document.querySelectorAll<HTMLElement>('.chart-calc')) {
+    const calc = CALCULATORS.get(root.dataset.calc ?? '');
+    if (calc) initTopicCalc(root, calc);
+  }
+</script>
