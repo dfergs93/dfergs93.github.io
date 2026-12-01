@@ -4,7 +4,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { parseCaseFile } from '../../../scripts/audit/old-calc.ts';
-import { layoutProblems, parseLayout } from '../../../scripts/audit/layout.ts';
+import { dueSections, layoutProblems, parseLayout } from '../../../scripts/audit/layout.ts';
 import { AUDIT_DIR, layoutContext, renderedFiles } from '../../../scripts/audit/render.ts';
 import { applyGapRulings, applyRulings, type SavedGapRuling, type SavedRuling } from '../../../scripts/audit/rulings.ts';
 import { gapProblems, parseBatch, parseGaps, parseSources, reviewProblems } from '../../../scripts/audit/schema.ts';
@@ -32,6 +32,12 @@ describe('the layout (step 7)', () => {
 
   it.skipIf(!existsSync(path))('places every kept finding, every gap to write, every old page and every front-page id', () => {
     expect(layoutProblems(parseLayout(JSON.parse(readFileSync(path, 'utf8'))), layoutContext(AUDIT_DIR))).toEqual([]);
+  });
+
+  it.skipIf(!existsSync(path))("fleischner's round 1 sections: no Reporting; the reporting gap is under Measurement (owner, 2026-11-30)", () => {
+    const due = dueSections(parseLayout(JSON.parse(readFileSync(path, 'utf8'))), layoutContext(AUDIT_DIR), 'fleischner', 1);
+    expect(due.map((s) => s.id)).toEqual(['applies-to', 'calculator', 'categories', 'management', 'measurement', 'differs', 'background', 'sources']);
+    expect(due.find((s) => s.id === 'measurement')!.gaps).toContain('reporting-incidental-nodules-always-give-a-recom');
   });
 });
 

@@ -7,21 +7,9 @@
 import { z } from 'zod';
 import { OLD_CARDIAC_URL, OLD_GUIDELINES_URL } from '../../shared/data/resources.ts';
 
-/** Every topic page's sections, in this order; a page shows only the ones it has. */
-export const SECTIONS = [
-  { id: 'applies-to', title: 'Applies to' },
-  { id: 'calculator', title: 'Calculator' },
-  { id: 'categories', title: 'Categories' },
-  { id: 'management', title: 'Management' },
-  { id: 'measurement', title: 'Measurement' },
-  { id: 'reporting', title: 'Reporting' },
-  { id: 'technique', title: 'Technique' },
-  { id: 'differs', title: 'Other guidelines differ' },
-  { id: 'background', title: 'Background' },
-  { id: 'sources', title: 'Sources' },
-] as const;
+import { SECTIONS, type SectionId } from '../../shared/topics/sections.ts';
 
-export type SectionId = (typeof SECTIONS)[number]['id'];
+export { SECTIONS, type SectionId };
 
 const SECTION_IDS = SECTIONS.map((s) => s.id) as [SectionId, ...SectionId[]];
 const ORDER = new Map<string, number>(SECTIONS.map((s, i) => [s.id, i]));
@@ -191,6 +179,31 @@ function place(layout: Layout, ctx: LayoutContext): Placement {
     slot(home).gaps.push(g);
   }
   return out;
+}
+
+/**
+ * The sections a page has by a given round, in template order, and what each is written
+ * from. A section is due when it holds a finding, a gap whose priority falls in this round
+ * or an earlier one, a link or a note; Sources is always due.
+ */
+export function dueSections(
+  layout: Layout,
+  ctx: LayoutContext,
+  pageId: string,
+  round: 1 | 2 | 3,
+): { id: SectionId; findings: string[]; gaps: string[] }[] {
+  const page = layout.pages.find((p) => p.id === pageId);
+  if (!page) throw new Error(`unknown page ${pageId}`);
+  const placed = place(layout, ctx);
+  const due: { id: SectionId; findings: string[]; gaps: string[] }[] = [];
+  for (const s of page.sections) {
+    const slot = placed.bySection.get(`${page.id}#${s.id}`);
+    const findings = (slot?.findings ?? []).map((f) => f.id);
+    const gaps = (slot?.gaps ?? []).filter((g) => g.priority !== undefined && g.priority !== 'no' && ROUND_OF[g.priority] <= round).map((g) => g.id);
+    const linked = (s.linksTo?.length ?? 0) > 0 || s.note !== undefined;
+    if (s.id === 'sources' || findings.length || gaps.length || linked) due.push({ id: s.id, findings, gaps });
+  }
+  return due.sort((a, b) => ORDER.get(a.id)! - ORDER.get(b.id)!);
 }
 
 const sortedList = (xs: string[]) => [...xs].sort().join(', ');

@@ -367,3 +367,6 @@ Everything else in the layout is kept as proposed.
 - The thoracic aorta page takes over the valve page's root thresholds when it is written.
 - Round 1 starts with the guideline pages.
 
+Stage 3 (the owner, 2026-11-30, on the page mockup): the Fleischner page has no Reporting section. Its one
+specific line, compare with the earliest prior CT, moved to Measurement, with its gap.
+
