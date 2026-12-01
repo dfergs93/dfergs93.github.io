@@ -4,6 +4,7 @@
 // leaving when hover opened it. Without this script a marker is a link to its Sources entry.
 
 const HOVER_DELAY_MS = 100;
+const LEAVE_GRACE_MS = 150;
 const EDGE = 8;
 
 export function initRefs(root: HTMLElement): void {
@@ -71,7 +72,8 @@ export function initRefs(root: HTMLElement): void {
     ref.addEventListener('pointerleave', (e) => {
       if (e.pointerType !== 'mouse') return;
       clearTimeout(timer);
-      if (open?.ref === ref && open.byHover) close();
+      // A moment's grace, so a pointer crossing to the pop-up doesn't close it.
+      if (open?.ref === ref && open.byHover) timer = setTimeout(() => open?.ref === ref && open.byHover && close(), LEAVE_GRACE_MS);
     });
   });
 

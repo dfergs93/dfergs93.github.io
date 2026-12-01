@@ -15,7 +15,7 @@
 .topic-section { padding: 18px 0; border-top: 1px solid var(--line); }
 .topic-section:first-of-type { border-top: 0; }
 .topic-section h2 { margin: 0 0 10px; font-size: 1.12rem; scroll-margin-top: 16px; }
-.topic-section h3 { margin: 0 0 8px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.topic-section h3 { margin: 0 0 8px; position: relative; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .topic-section p { margin: 0 0 10px; max-width: 68ch; }
 .topic-section ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; max-width: 68ch; }
 .topic-section a { text-decoration-color: var(--line); }
@@ -44,6 +44,8 @@
   opacity: 0; transform: translateY(-2px); transition: opacity 120ms ease, transform 120ms ease;
 }
 .ref-pop.is-open { opacity: 1; transform: none; }
+/* Bridges the gap under the marker, so a pointer on its way to "Open" stays inside (final review). */
+.ref-pop::before { content: ''; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
 .ref-name { font-weight: 600; }
 .ref-place { display: flex; flex-wrap: wrap; gap: 2px 10px; color: var(--muted); }
 .ref-place a { color: var(--accent); }
@@ -113,6 +115,8 @@
 .chart-table :is(.cell, .band, .rl):is(.on-row, .on-col) { background: var(--panel); }
 /* The lit cell: the accent as the selected item, with an outline (no shadows on this site). */
 .chart-table :is(.cell, .band).hit, .chart-table :is(.cell, .band).hit:hover { background: var(--hit); outline: 2px solid var(--accent); outline-offset: -2px; }
+/* A lit band's label is read on --hit, where --muted is too faint (final review). */
+.chart-table .band.hit b { color: var(--ink); }
 .chart-tables.is-dim .chart-table { opacity: 0.45; }
 @media (max-width: 600px) {
   .chart-table { grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); }

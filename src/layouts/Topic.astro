@@ -6,6 +6,7 @@ import Base from './Base.astro';
 import ChartCalculator from '../components/topic/ChartCalculator.astro';
 import Link from '../components/topic/Link.astro';
 import NotFor from '../components/topic/NotFor.astro';
+import Refs from '../components/topic/Refs.astro';
 import Scope from '../components/topic/Scope.astro';
 import Section from '../components/topic/Section.astro';
 import Sources from '../components/topic/Sources.astro';
@@ -40,7 +41,7 @@ const jumps = [...sectionTags(entry.body ?? '').map((t) => t.id), 'sources'] as 
     <nav class="jumps" aria-label="On this page">
       {jumps.map((id) => <a href={`#${id}`}>{sectionTitle(id)}</a>)}
     </nav>
-    <Content components={{ Section, Scope, Use, NotFor, Link, ChartCalculator }} />
+    <Content components={{ Section, Scope, Use, NotFor, Link, ChartCalculator, Refs }} />
     <Sources page={entry.id} sources={sources} checked={checked} updated={updated} />
   </article>
 </Base>

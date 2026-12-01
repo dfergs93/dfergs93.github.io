@@ -222,6 +222,12 @@
       "label": "Incomplete Thoracic CT Scans, journal p240",
       "pdfPage": 13,
       "quote": "In the case of a large or very suspicious nodule, we recommend proceeding with a complete thoracic CT examination for further evaluation."
+    },
+    "fl-table-multi-solid": {
+      "source": "fleischner-2017",
+      "label": "Table, multiple solid rows, journal p230",
+      "pdfPage": 3,
+      "quote": "Multiple Low risk No routine follow-up CT at 3–6 months, then consider CT at 18–24 months CT at 3–6 months, then consider CT at 18–24 months"
     }
   },
   "statements": [
@@ -421,7 +427,7 @@
         "B1-fleischner-10",
         "B1-fleischner-04"
       ],
-      "ref": "fl-table"
+      "ref": "fl-table-multi-solid"
     },
     {
       "page": "fleischner",

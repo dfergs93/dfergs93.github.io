@@ -11,10 +11,23 @@ export function sectionForArea(area: string): 'cardiac' | 'guidelines' {
   return CARDIAC_AREAS.has(area) ? 'cardiac' : 'guidelines';
 }
 
-/** True for a rebuilt topic page on this site: /guidelines/<slug>/ or /cardiac/<slug>/. */
+const TOPIC_PATH = /^\/(guidelines|cardiac)\/[a-z0-9]+(-[a-z0-9]+)*\/$/;
+
+/** True for a rebuilt topic page on this site, by full address or by path: /guidelines/<slug>/ or /cardiac/<slug>/. */
 export function isTopicPageUrl(url: string): boolean {
+  if (url.startsWith('/')) return TOPIC_PATH.test(url);
   if (!url.startsWith(`${SITE.origin}/`)) return false;
-  return /^\/(guidelines|cardiac)\/[a-z0-9]+(-[a-z0-9]+)*\/$/.test(url.slice(SITE.origin.length));
+  return TOPIC_PATH.test(url.slice(SITE.origin.length));
+}
+
+/**
+ * How a page links to a resource: this site's own topic pages by path (so a preview opens
+ * the preview's page, not the live one), everything else by its full address.
+ */
+export function localHref(url: string): string {
+  const [base, hash] = url.split('#') as [string, string | undefined];
+  if (!base.startsWith(`${SITE.origin}/`) || !isTopicPageUrl(base)) return url;
+  return base.slice(SITE.origin.length) + (hash === undefined ? '' : `#${hash}`);
 }
 
 /** A link to a registry resource, with its section only when it is a rebuilt topic page. */

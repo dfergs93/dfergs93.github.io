@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { chartTarget } from '../../../shared/calculators/chart.ts';
+import { bandFor, chartTarget } from '../../../shared/calculators/chart.ts';
 import type { Chart } from '../../../shared/calculators/types.ts';
 
 // Two tables chosen by a tab, like Fleischner's solid and subsolid tables.
@@ -84,5 +84,18 @@ describe('chartTarget', () => {
 
   it('lights no column for a size of 0, a negative or a blank', () => {
     for (const size of [0, -3, undefined]) expect(chartTarget(CHART, { type: 'solid' }, { size }).column).toBeUndefined();
+  });
+});
+
+describe('bandFor', () => {
+  const sub = CHART.tables[1]!;
+  it("finds the band a second size falls in, for one row's cell", () => {
+    expect(bandFor(sub, 'ps', 'ge6', 4.4)).toBe('c-lt6');
+    expect(bandFor(sub, 'ps', 'ge6', 6)).toBe('c-ge6');
+  });
+  it('gives nothing for a cell without bands, or a blank or zero size', () => {
+    expect(bandFor(sub, 'ps', 'lt6', 4)).toBeUndefined();
+    expect(bandFor(sub, 'ps', 'ge6', undefined)).toBeUndefined();
+    expect(bandFor(sub, 'ps', 'ge6', 0)).toBeUndefined();
   });
 });

@@ -67,7 +67,7 @@ describe.each(pages)('$id', ({ id, source }) => {
   test('every source it lists is in sources.json with a short name, and every reference cites a listed source', () => {
     const listed = fm.sources as string[];
     for (const s of listed) expect(sources.get(s)?.short, `${s} needs a short name in sources.json`).toBeTruthy();
-    for (const t of tags) for (const r of t.refs) expect(listed, `${t.id}: ref ${r}`).toContain(refs.get(r)?.source);
+    for (const t of tags) for (const r of [...t.refs, ...t.innerRefs]) expect(listed, `${t.id}: ref ${r}`).toContain(refs.get(r)?.source);
   });
 
   test('every link names a registry id', () => {
@@ -78,7 +78,7 @@ describe.each(pages)('$id', ({ id, source }) => {
   test("each section's markers list every reference its statements use", () => {
     for (const t of tags) {
       const used = new Set(mine.filter((s) => s.section === t.id || t.also.includes(s.section)).map((s) => s.ref));
-      for (const r of used) expect(t.refs, `${t.id} uses ${r}`).toContain(r);
+      for (const r of used) expect([...t.refs, ...t.innerRefs], `${t.id} uses ${r}`).toContain(r);
     }
   });
 

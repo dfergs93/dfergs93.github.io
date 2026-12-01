@@ -24,7 +24,7 @@ test('loads with Popular selected, its 10 rows in the seeded order', async ({ pa
 test('a row shows its title, version, calc mark, area and summary', async ({ page }) => {
   await page.goto('/');
   const row = page.locator('#list-popular li.row[data-id="fleischner"]');
-  await expect(row.locator('.row-link')).toHaveAttribute('href', 'https://dfergs93.github.io/guidelines/fleischner/');
+  await expect(row.locator('.row-link')).toHaveAttribute('href', '/guidelines/fleischner/');
   await expect(row.locator('.version')).toHaveText('2017');
   await expect(row.locator('.row-area')).toHaveText('Chest');
   await expect(row.locator('.summary')).toContainText('lung nodules');
@@ -206,7 +206,7 @@ test('the header links to Guidelines and Cardiac, and each section page lists it
   await page.getByRole('navigation', { name: 'Site' }).getByRole('link', { name: 'Guidelines' }).click();
   await expect(page).toHaveURL(/\/guidelines\/$/);
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Guidelines');
-  await expect(page.locator('li.row[data-id="fleischner"] .row-link')).toHaveAttribute('href', 'https://dfergs93.github.io/guidelines/fleischner/');
+  await expect(page.locator('li.row[data-id="fleischner"] .row-link')).toHaveAttribute('href', '/guidelines/fleischner/');
   await expect(page.locator('li.row[data-id="ecv"]')).toHaveCount(0);
   await page.getByRole('navigation', { name: 'Site' }).getByRole('link', { name: 'Cardiac' }).click();
   await expect(page).toHaveURL(/\/cardiac\/$/);

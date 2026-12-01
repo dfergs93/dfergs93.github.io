@@ -34,3 +34,10 @@ export function chartTarget(chart: Chart, choices: Choices, values: Values): Cha
   if (band) target.band = band.id;
   return target;
 }
+
+/** The band of one row's cell that a second size (e.g. the solid part) falls in. */
+export function bandFor(table: ChartTable, rowId: string, columnId: string, raw: number | undefined): string | undefined {
+  const mm = wholeMm(raw);
+  const bands = table.rows.find((r) => r.id === rowId)?.cells.find((c) => c.column === columnId)?.bands;
+  return mm === undefined || !bands ? undefined : bands.find((b) => inRange(mm, b))?.id;
+}

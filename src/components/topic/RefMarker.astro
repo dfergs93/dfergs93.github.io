@@ -14,7 +14,8 @@ const refs = Astro.props.refs.map(refById);
 const source = sourceById(refs[0]!.source);
 const n = refNumber(pageSources, refs[0]!);
 const name = source.short ?? source.id;
-const label = `Source ${n}: ${name}, ${refs.map((r) => r.label).join('; ')}`;
+// Short, since it sits in a heading; the places are in the pop-up it opens.
+const label = `Source ${n}: ${name}`;
 ---
 <span class="ref" data-ref>
   <a class="ref-mark" href={`#source-${n}`} aria-label={label}>{n}</a>

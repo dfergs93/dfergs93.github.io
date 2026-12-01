@@ -58,6 +58,29 @@ test('reference pop-up stays on screen at 320 px and closes', async ({ page }) =
   }
 });
 
+test('a hover-opened pop-up stays open while the pointer moves to its Open link (final review)', async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name === 'phone', 'hover is a desktop pointer');
+  await page.goto(URL);
+  const ref = page.locator('#differs [data-ref]');
+  await ref.scrollIntoViewIfNeeded();
+  const mark = (await ref.locator('.ref-mark').boundingBox())!;
+  await page.mouse.move(mark.x + mark.width / 2, mark.y + mark.height / 2);
+  const open = ref.locator('.ref-pop a', { hasText: 'Open' });
+  await expect(open).toBeVisible();
+  const target = (await open.boundingBox())!;
+  await page.mouse.move(target.x + target.width / 2, target.y + target.height / 2, { steps: 12 });
+  await page.waitForTimeout(250);
+  await expect(open).toBeVisible();
+});
+
+test('sub-tables and notes name their own sources; marker labels stay short (final review)', async ({ page }) => {
+  await page.goto(URL);
+  await expect(page.locator('#calculator h3 [data-ref]')).toHaveCount(2);
+  for (const label of await page.locator('.ref-mark').evaluateAll((els) => els.map((e) => e.getAttribute('aria-label') ?? ''))) {
+    expect(label.length).toBeLessThanOrEqual(60);
+  }
+});
+
 test('no horizontal scroll at 320 px', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 740 });
   await page.goto(URL);
@@ -120,6 +143,61 @@ test.describe('the calculator', () => {
     await expect(calc(page).locator('.chart-tables')).not.toHaveClass(/\bis-dim\b/);
     await expect(headline(page)).toHaveText('Still needed: number, average diameter.');
   });
+
+  test('a tapped band is read even when the nodule size is typed (final review)', async ({ page }) => {
+    await page.goto(`${URL}?type=part-solid&count=single&size=10&solid=3`);
+    await expect(calc(page).locator('.band[data-band="c-lt6"]')).toHaveClass(/\bhit\b/);
+    await calc(page).locator('.band[data-band="c-gt8"]').click();
+    await expect(calc(page).locator('.band[data-band="c-gt8"]')).toHaveClass(/\bhit\b/);
+    await expect(headline(page)).toHaveText('PET/CT, biopsy or resection');
+    await expect(calc(page).locator('input[name="solid"]')).toHaveValue('');
+    await expect(calc(page).locator('.chart-result .copy')).toBeDisabled();
+  });
+
+  test('a tapped band stays lit when its solid part is typed (final review)', async ({ page }) => {
+    await page.goto(URL);
+    await button(page, 'type', 'part-solid').click();
+    await calc(page).locator('.band[data-band="c-6-8"]').click();
+    await expect(calc(page).locator('.band[data-band="c-6-8"]')).toHaveClass(/\bhit\b/);
+    await calc(page).locator('input[name="solid"]').fill('7');
+    await expect(calc(page).locator('.band[data-band="c-6-8"]')).toHaveClass(/\bhit\b/);
+    await expect(headline(page)).toHaveText('Consider CT at 3–6 months; if it persists, highly suspicious');
+    await size(page).fill('12');
+    await expect(calc(page).locator('.band[data-band="c-6-8"]')).toHaveClass(/\bhit\b/);
+    await expect(calc(page).locator('.chart-result .copy')).toBeEnabled();
+  });
+
+  for (const theme of ['dark', 'light']) {
+    test(`the lit cell and band are readable in ${theme} (at least 4.5:1; final review)`, async ({ page }) => {
+      await page.goto(`${URL}?type=part-solid&count=single&size=12&solid=7`);
+      if (theme === 'light') await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'light'));
+      await expect(calc(page).locator('.band.hit')).toHaveCount(1);
+      // Colours ease for 120 ms (base.css); read them once settled.
+      await page.waitForTimeout(400);
+      const ratios = await page.evaluate(() => {
+        const rgb = (s: string) => (s.match(/[\d.]+/g) ?? []).map(Number);
+        // The first background that isn't transparent, from the element up.
+        const backdrop = (el: Element | null): string => {
+          for (; el; el = el.parentElement) {
+            const c = getComputedStyle(el).backgroundColor;
+            const v = rgb(c);
+            if (v.length < 4 || v[3]! > 0) return c;
+          }
+          return 'rgb(0, 0, 0)';
+        };
+        const lum = ([r, g, b]: number[]) =>
+          [r!, g!, b!].map((v) => v / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)).reduce((a, v, i) => a + v * [0.2126, 0.7152, 0.0722][i]!, 0);
+        const ratio = (fg: string, bg: string) => {
+          const [a, b] = [lum(rgb(fg)), lum(rgb(bg))].sort((x, y) => y - x);
+          return (a! + 0.05) / (b! + 0.05);
+        };
+        const band = document.querySelector<HTMLElement>('.band.hit')!;
+        const bg = backdrop(band);
+        return [ratio(getComputedStyle(band).color, bg), ratio(getComputedStyle(band.querySelector('b')!).color, bg)];
+      });
+      for (const r of ratios) expect(r).toBeGreaterThanOrEqual(4.5);
+    });
+  }
 
   test('address prefill fills the calculator', async ({ page }) => {
     await page.goto(`${URL}?type=solid&count=single&risk=high&size=7`);

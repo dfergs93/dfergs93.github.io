@@ -3,7 +3,7 @@
 // typed it shows that cell's advice (no report line). A typed size always wins.
 
 import { fromAddress } from '../../shared/calculators/address.ts';
-import { chartTarget } from '../../shared/calculators/chart.ts';
+import { bandFor, chartTarget } from '../../shared/calculators/chart.ts';
 import { applies, parseField, type Calculator, type ChartTable, type Choices, type Values } from '../../shared/calculators/types.ts';
 
 const COPY_FEEDBACK_MS = 1600;
@@ -64,8 +64,9 @@ export function initTopicCalc(root: HTMLElement, calc: Calculator): void {
     const outcome = calc.compute(v, changed, picked);
     const target = chartTarget(chart, picked, v);
     const table: ChartTable = chart.tables.find((t) => t.id === target.table) ?? chart.tables[0]!;
-    // A tapped cell counts only while no size is typed for it.
-    const tap = tapped && tapped.table === table.id && v[table.sizeKey] === undefined ? tapped : undefined;
+    const tap = tapped && tapped.table === table.id ? tapped : undefined;
+    const sizeTyped = v[table.sizeKey] !== undefined;
+    const bandTyped = table.bandKey !== undefined && v[table.bandKey] !== undefined;
     const benign = outcome.status === 'ok' && outcome.exit !== undefined;
 
     for (const b of root.querySelectorAll<HTMLButtonElement>('[data-set]')) {
@@ -79,11 +80,23 @@ export function initTopicCalc(root: HTMLElement, calc: Calculator): void {
     tablesBox.classList.toggle('is-dim', benign);
 
     // What to light: the rows still possible, the column, and the one cell (or band).
+    // A typed size wins; a tapped column or band stands in while its size is blank.
     const rows = target.rows.length < table.rows.length ? target.rows : [];
-    const column = target.column ?? tap?.column;
+    const column = target.column ?? (!sizeTyped ? tap?.column : undefined);
+    const oneRow = target.rows.length === 1 ? target.rows[0] : undefined;
+    let band: string | undefined;
+    if (oneRow !== undefined && column !== undefined) {
+      if (bandTyped) band = bandFor(table, oneRow, column, v[table.bandKey!]);
+      else if (tap?.band !== undefined && tap.row === oneRow && tap.column === column) band = tap.band;
+    }
+    const fromTap = (column !== undefined && target.column === undefined) || (band !== undefined && !bandTyped);
     let hit: Tapped | undefined;
     if (!benign && outcome.status === 'ok' && outcome.at) hit = outcome.at;
-    else if (!benign && tap && target.rows.length === 1 && target.rows[0] === tap.row) hit = tap;
+    else if (!benign && fromTap && oneRow !== undefined && column !== undefined) {
+      const cell = table.rows.find((r) => r.id === oneRow)!.cells.find((c) => c.column === column)!;
+      if (!cell.bands) hit = { table: table.id, row: oneRow, column };
+      else if (band !== undefined) hit = { table: table.id, row: oneRow, column, band };
+    }
     for (const el of root.querySelectorAll<HTMLElement>(`[data-table="${table.id}"].cell, [data-table="${table.id}"].band, [data-table="${table.id}"].rl`)) {
       const isRowLabel = el.classList.contains('rl');
       const inRow = rows.includes(el.dataset.row!);
@@ -100,16 +113,17 @@ export function initTopicCalc(root: HTMLElement, calc: Calculator): void {
       showResult(outcome.subject ?? '', outcome.headline, outcome.notes ?? [], false, outcome.report);
       return;
     }
-    if (tap && hit) {
-      // Band-only: the tapped cell's own advice, without a report line.
-      const row = table.rows.find((r) => r.id === tap.row)!;
-      const cell = row.cells.find((c) => c.column === tap.column)!;
-      const band = cell.bands?.find((b) => b.id === tap.band);
-      const columnLabel = table.columns.find((c) => c.id === tap.column)!.label;
+    if (hit) {
+      // Read from a tapped cell or band: its own advice, without a report line until the sizes are typed.
+      const row = table.rows.find((r) => r.id === hit.row)!;
+      const cell = row.cells.find((c) => c.column === hit.column)!;
+      const bandInfo = cell.bands?.find((b) => b.id === hit.band);
+      const columnLabel = table.columns.find((c) => c.id === hit.column)!.label;
+      const missing = !sizeTyped ? 'size' : (fields.find((f) => f.key === table.bandKey)?.label.toLowerCase() ?? 'size');
       showResult(
-        [row.label, columnLabel, band?.label].filter(Boolean).join(', '),
-        band?.text ?? cell.text,
-        ['Enter the size for a report line.'],
+        [row.label, columnLabel, bandInfo?.label].filter(Boolean).join(', '),
+        bandInfo?.text ?? cell.text,
+        [`Enter the ${missing} for a report line.`],
         false,
         undefined,
       );
@@ -166,11 +180,14 @@ export function initTopicCalc(root: HTMLElement, calc: Calculator): void {
   root.addEventListener('input', (e) => {
     const input = (e.target as HTMLElement).closest<HTMLInputElement>('[data-input]');
     if (!input) return;
-    if (sizeKeys.has(input.dataset.input!) && input.value.trim() !== '') {
-      // A typed size replaces a tapped column (or band) for that size.
-      const table = chart.tables.find((t) => t.sizeKey === input.dataset.input || t.bandKey === input.dataset.input);
-      if (tapped && table?.sizeKey === input.dataset.input) tapped = undefined;
-      else if (tapped && table?.bandKey === input.dataset.input) delete tapped.band;
+    // A typed size in another column than the tapped one replaces the tap. A typed band size
+    // takes over from a tapped band while it is there (update() decides).
+    if (tapped && sizeKeys.has(input.dataset.input!) && input.value.trim() !== '') {
+      const table = chart.tables.find((t) => t.id === tapped!.table);
+      if (table?.sizeKey === input.dataset.input) {
+        const here = chartTarget(chart, choices as Choices, values());
+        if (here.column !== undefined && here.column !== tapped.column) tapped = undefined;
+      }
     }
     update(input.dataset.input);
   });

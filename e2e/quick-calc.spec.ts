@@ -224,7 +224,7 @@ test.describe('Fleischner', () => {
     await expect(fl(page).locator('.quick-headline')).toHaveText('CT at 6–12 months, then consider CT at 18–24 months');
     await expect(fl(page).locator('.quick-subject')).toHaveText('Single solid nodule, 6 mm, low risk');
     await expect(fl(page).locator('.quick-full')).toHaveText('Full calculator →');
-    await expect(fl(page).locator('.quick-full')).toHaveAttribute('href', 'https://dfergs93.github.io/guidelines/fleischner/#calculator');
+    await expect(fl(page).locator('.quick-full')).toHaveAttribute('href', '/guidelines/fleischner/#calculator');
   });
 
   test('no explanatory text: no intro, hints, notes or working lines (owner, 2026-11-25)', async ({ page }) => {

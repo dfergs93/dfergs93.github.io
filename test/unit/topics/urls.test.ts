@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { calculatorLink, isTopicPageUrl, topicHref } from '../../../shared/topics/urls.ts';
+import { calculatorLink, isTopicPageUrl, localHref, topicHref } from '../../../shared/topics/urls.ts';
 
 const NEW = 'https://dfergs93.github.io/guidelines/fleischner/';
 const OLD = 'https://dfergs93.github.io/guidelines_manager/pulmonary/lung_rads/';
@@ -37,5 +37,17 @@ describe('calculatorLink', () => {
   it("goes to a rebuilt page's Calculator section, and to an old page as it is", () => {
     expect(calculatorLink(NEW)).toBe(`${NEW}#calculator`);
     expect(calculatorLink(OLD)).toBe(OLD);
+  });
+});
+
+describe('localHref (final review: a preview must not send people to the live site)', () => {
+  it("links this site's topic pages by path, and everything else as it is", () => {
+    expect(localHref(NEW)).toBe('/guidelines/fleischner/');
+    expect(localHref(`${NEW}#calculator`)).toBe('/guidelines/fleischner/#calculator');
+    expect(localHref(OLD)).toBe(OLD);
+  });
+  it('treats a topic page path as a topic page', () => {
+    expect(isTopicPageUrl('/guidelines/fleischner/')).toBe(true);
+    expect(calculatorLink('/guidelines/fleischner/')).toBe('/guidelines/fleischner/#calculator');
   });
 });

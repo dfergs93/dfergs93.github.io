@@ -1,0 +1,18 @@
+---
+// Reference markers for a sub-heading or table caption inside a section, so each table
+// names its own source (spec). One marker per source, as on a section heading.
+import { refById } from '../../lib/audit.ts';
+import RefMarker from './RefMarker.astro';
+
+interface Props {
+  refs: string[];
+}
+
+const bySource = new Map<string, string[]>();
+for (const r of Astro.props.refs) {
+  const source = refById(r).source;
+  if (!bySource.has(source)) bySource.set(source, []);
+  bySource.get(source)!.push(r);
+}
+---
+{[...bySource.values()].map((group) => <RefMarker refs={group} />)}
