@@ -75,10 +75,13 @@ function choiceField(rootId: string, field: ChoiceField): { row: HTMLFieldSetEle
   const row = el('fieldset', 'quick-choice');
   row.append(el('legend', 'quick-field-label', field.label));
   const options = el('div', 'quick-options');
-  const radios = field.options.map((option) => {
+  // An optional field gets a leading "None", ticked at the start: radios can't be unticked.
+  const all = field.optional ? [{ value: '', label: 'None' }, ...field.options] : field.options;
+  const radios = all.map((option) => {
     const radio = el('input', '');
     Object.assign(radio, { type: 'radio', name: `${rootId}-${field.key}`, value: option.value });
     radio.dataset.key = field.key;
+    if (field.optional && option.value === '') radio.checked = true;
     const label = el('label', 'quick-option');
     label.append(radio, el('span', '', option.label));
     options.append(label);
@@ -149,7 +152,7 @@ export function createQuickCalc(calc: Calculator, fullUrl: string): HTMLElement 
   root.append(result, foot);
 
   const choices = (): Choices =>
-    Object.fromEntries([...radios].map(([key, group]) => [key, group.find((r) => r.checked)?.value]));
+    Object.fromEntries([...radios].map(([key, group]) => [key, group.find((r) => r.checked)?.value || undefined]));
 
   // Disable what doesn't apply, in place, and clear it, so a choice that no longer applies
   // is never reused silently. Choices can depend on earlier choices, so repeat until

@@ -26,3 +26,8 @@ test('every condition must hold', () => {
   expect(applies(solid, { type: 'part-solid', count: 'single' })).toBe(true);
   expect(applies(solid, { type: 'part-solid', count: 'multiple' })).toBe(false);
 });
+
+test('an optional choice field may stay unchosen; it applies like any other', () => {
+  const benign: Field = { kind: 'choice', key: 'benign', label: 'No follow-up needed if', optional: true, options: [{ value: 'fat', label: 'Fat' }] };
+  expect(applies(benign, {})).toBe(true);
+});
