@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest';
 import { flowProblems } from '../../../shared/calculators/chart.ts';
 import { CALCULATORS } from '../../../shared/calculators/index.ts';
-import { applies, type ChartFlow, type Field, type FlowBranch } from '../../../shared/calculators/types.ts';
+import { applies, type Calculator, type ChartFlow, type Field, type FlowBranch } from '../../../shared/calculators/types.ts';
 
 const risk: Field = {
   kind: 'choice',
@@ -59,4 +59,43 @@ describe('flowchart shape', () => {
 
   test.each([...CALCULATORS.values()].filter((c) => c.chart?.kind === 'flow'))('$id: its flowchart is sound', (calc) =>
     expect(flowProblems(calc.chart as ChartFlow)).toEqual([]));
+});
+
+// A "choose all that apply" field's value is a comma list, so anything that compares a choice
+// with one value (`applies`, a table's `when`, the tabs, what a row or column stands for, a
+// flow question) would never match it. Such a field is read by its module only.
+describe('choose-all-that-apply fields', () => {
+  const misuse = (calc: Calculator): string[] => {
+    const fields = calc.groups.flatMap((g) => g.fields);
+    const many = new Set(fields.filter((f) => f.kind === 'choice' && f.multiple).map((f) => f.key));
+    const out: string[] = [];
+    for (const f of fields) for (const k of Object.keys(f.when ?? {})) if (many.has(k)) out.push(`${f.key} applies by ${k}`);
+    const chart = calc.chart;
+    if (chart?.kind === 'tables') {
+      if (chart.tabs !== undefined && many.has(chart.tabs)) out.push(`tabs ${chart.tabs}`);
+      for (const t of chart.tables) {
+        for (const k of Object.keys(t.when)) if (many.has(k)) out.push(`table ${t.id} by ${k}`);
+        for (const x of [...t.rows, ...t.columns]) for (const k of Object.keys(x.choices ?? {})) if (many.has(k)) out.push(`${t.id}/${x.id} stands for ${k}`);
+      }
+    }
+    if (chart?.kind === 'flow') for (const n of chart.nodes) if (many.has(n.key)) out.push(`question ${n.id} asks ${n.key}`);
+    return out;
+  };
+
+  test('the check finds each misuse', () => {
+    const foci: Field = { kind: 'choice', key: 'foci', label: 'Foci', multiple: true, options: [{ value: 'a', label: 'A' }] };
+    const bad: Calculator = {
+      id: 'bad', title: 'Bad', implements: 'none', citation: { full: 'x', short: 'x' },
+      groups: [{ fields: [foci, { ...risk, when: { foci: ['a'] } }] }],
+      chart: {
+        kind: 'tables', tabs: 'foci',
+        tables: [{ id: 't', label: 'T', when: { foci: ['a'] }, columns: [{ id: 'c', label: 'C', choices: { foci: 'a' } }], rows: [{ id: 'r', label: 'R', choices: { foci: 'a' }, cells: [] }] }],
+      },
+      compute: () => ({ status: 'incomplete', message: 'x' }),
+    };
+    expect(misuse(bad)).toEqual(['risk applies by foci', 'tabs foci', 'table t by foci', 't/r stands for foci', 't/c stands for foci']);
+  });
+
+  test.each([...CALCULATORS.values()])('$id: none is a tab, a condition, or what a row, column or question stands for', (calc) =>
+    expect(misuse(calc)).toEqual([]));
 });

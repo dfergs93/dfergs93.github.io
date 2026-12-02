@@ -359,3 +359,28 @@ test.describe('Fleischner', () => {
     expect(Math.min(...heights)).toBeGreaterThanOrEqual(32);
   });
 });
+
+// TI-RADS's echogenic foci add up, so the quick view's field says all that apply, ticks
+// several, and None stands alone (final review of plan 1b).
+test.describe('TI-RADS quick view', () => {
+  const tick = (page: Page, key: string, value: string) =>
+    panel(page, 'popular', 'ti-rads').locator('label.quick-option', { has: page.locator(`input[data-key="${key}"][value="${value}"]`) }).click();
+
+  test('echogenic foci: all that apply, the points add, None stands alone', async ({ page }) => {
+    await page.goto('/');
+    await toggle(page, 'popular', 'ti-rads').click();
+    const p = panel(page, 'popular', 'ti-rads');
+    await expect(p.locator('fieldset', { has: page.locator('input[data-key="foci"]') }).locator('legend')).toHaveText('Echogenic foci (all that apply)');
+    await expect(p.locator('input[data-key="foci"]').first()).toHaveAttribute('type', 'checkbox');
+    for (const [key, value] of [['comp', 'solid'], ['echo', 'iso'], ['shape', 'wider'], ['margin', 'smooth'], ['foci', 'punctate']] as const) await tick(page, key, value);
+    await p.locator('input[name="size"]').fill('1.2');
+    // 2 + 1 + 0 + 0 + 3 = 6 points, TR4: under 1.5 cm, follow-up.
+    await expect(p.locator('.quick-result')).toContainText('Ultrasound at 1, 2, 3 and 5 years');
+    await tick(page, 'foci', 'macro');
+    // + 1 for macrocalcifications = 7 points, TR5: 1 cm or more, FNA.
+    await expect(p.locator('.quick-result')).toContainText('FNA recommended');
+    await tick(page, 'foci', 'none');
+    await expect(p.locator('input[data-key="foci"]:checked')).toHaveCount(1);
+    await expect(p.locator('input[data-key="foci"][value="none"]')).toBeChecked();
+  });
+});

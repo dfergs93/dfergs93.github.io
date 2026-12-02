@@ -1,0 +1,210 @@
+---
+title: Prostate MRI
+area: gu-pelvis
+lead: PI-RADS
+version: 'v2.1 · CAR prostate MRI 2022'
+sources: [pirads-2-1, car-prostate-mri-2022, pirads-2-1-revisions, cua-prostate-early-diagnosis-2022]
+checked: '2026-12-02'
+description: Prostate MRI by PI-RADS v2.1, with its assessment tables as the calculator, and CAR's prostate MRI white paper for technique and reporting.
+---
+
+<Section id="applies-to" refs={['pr-scope', 'pr-mpmri', 'pr-x', 'pr-recurrence', 'pr-not-addressed']}>
+
+<Scope>
+<Use>
+
+- Suspected prostate cancer in a treatment-naive gland
+- Multiparametric MRI: T2W, DWI and DCE
+- Biparametric MRI (no DCE): DCE is scored X
+
+</Use>
+<NotFor>
+
+- Suspected recurrence after treatment: PI-RADS criteria don't apply
+- Progression during surveillance: not addressed by v2.1
+- Other parts of the body (e.g. the skeleton): not addressed by v2.1
+
+</NotFor>
+</Scope>
+
+</Section>
+
+<Section id="calculator" refs={['pr-table-pz', 'pr-table-tz', 'pr-no-dce', 'pr-no-dwi', 'pr-both-x', 'pr-dce-minor', 'pr-tz-upgrade', 'pr-x', 'pr-t2-table', 'pr-dwi-table', 'pr-dce-table', 'pr-mri-only', 'pr-volume-always', 'pr-categories', 'pr-biopsy', 'pr-biopsy-3', 'pr-x-dwi', 'pr-psad', 'pr-example', 'pr-template-lesion', 'pr-car-psad']}>
+
+<ChartCalculator id="pi-rads" />
+
+### Notes <Refs refs={['pr-x-dwi', 'pr-both-x', 'pr-mri-only']} />
+
+- DWI X is a substantial limitation: say so clearly in the report, even if it affects only part of the gland.
+- Inadequate DWI should usually prompt a repeat, if the cause can be remedied.
+- DWI and DCE both X: no category; assessment should be limited to staging (extraprostatic extension).
+- PSA and volume give the PSA density, shown with the result. It doesn't change the category, which comes from the MRI alone.
+
+</Section>
+
+<Section id="categories" refs={['pr-categories', 'pr-mri-only', 'pr-dominant', 'pr-dominant-tz', 'pr-table-pz']}>
+
+| Category | Clinically significant cancer |
+|---|---|
+| PI-RADS 1, very low | Highly unlikely to be present |
+| PI-RADS 2, low | Unlikely to be present |
+| PI-RADS 3, intermediate | Equivocal |
+| PI-RADS 4, high | Likely to be present |
+| PI-RADS 5, very high | Highly likely to be present |
+
+- A category for each lesion, from the MRI findings only: not PSA, rectal exam, clinical history or planned treatment.
+- The dominant sequence sets the category: DWI in the peripheral zone, T2W in the transition zone.
+- So a peripheral zone DWI 4 with T2W 2 is PI-RADS 4, and a transition zone T2W 4 with DWI 2 is PI-RADS 4.
+- The other sequences change it only as the tables show (Calculator).
+
+### Zones <Refs refs={['pr-anatomy', 'pr-origin', 'pr-afms', 'pr-zone-vital', 'pr-four-zones', 'pr-central-gland', 'pr-cz', 'pr-cz-signs']} />
+
+| Zone | Glandular tissue | Cancers arising there |
+|---|---|---|
+| Peripheral | 70–80% | About 70–75% |
+| Transition | 5%; the zone grows with BPH | About 20–30% |
+| Central | About 20% | Uncommon |
+| Anterior fibromuscular stroma | None | None |
+
+- The zone is vital, since the dominant sequence differs. It may be hardest at the central–peripheral zone interface at the base, and where the anterior horn of the peripheral zone meets the transition zone and stroma.
+- The central zone is a separate zone, not part of the transition zone. "Central gland" for the two together is discouraged.
+- Most cancer in the central zone arises in the adjacent peripheral or transition zone and extends into it.
+- Central zone: focal early enhancement, or right–left asymmetry on T2W, ADC or high b-value images, may indicate cancer. Asymmetry in size alone may be normal, especially with BPH.
+- Anterior fibromuscular stroma: score a lesion there with peripheral or transition zone criteria, by the zone it most likely arises from. That zone is not always certain.
+
+### T2W <Refs refs={['pr-t2-pz', 'pr-t2-table', 'pr-no-dwi', 'pr-encapsulated', 'pr-tz-encapsulated', 'pr-tz-typical', 'pr-tz-planes']} />
+
+| Score | Peripheral zone | Transition zone |
+|---|---|---|
+| 1 | Uniform hyperintense (normal) | Normal transition zone (rare), or a round, completely encapsulated nodule ("typical nodule") |
+| 2 | Linear or wedge-shaped hypointensity, or diffuse mild hypointensity; usually an indistinct margin | A mostly encapsulated nodule; or a homogeneous circumscribed nodule without a capsule ("atypical nodule"); or a homogeneous mildly hypointense area between nodules |
+| 3 | Heterogeneous, or non-circumscribed, rounded, moderate hypointensity; or anything that isn't 2, 4 or 5 | Heterogeneous, with obscured margins; or anything that isn't 2, 4 or 5 |
+| 4 | Circumscribed, homogeneous, moderately hypointense focus or mass, confined to the prostate, &lt; 1.5 cm | Lenticular or non-circumscribed, homogeneous, moderately hypointense, &lt; 1.5 cm |
+| 5 | As 4, but ≥ 1.5 cm, or definite extraprostatic extension or invasive behaviour | As 4, but ≥ 1.5 cm, or definite extraprostatic extension or invasive behaviour |
+
+- Sizes are the greatest dimension.
+- Peripheral zone T2W sets the category only when DWI is X.
+- Completely encapsulated: entirely surrounded by a smooth low-signal line in at least two planes.
+- Round or oval, well-circumscribed, encapsulated transition zone nodules, homogeneous or heterogeneous, are considered BPH, even with restricted diffusion or focal enhancement. They don't have to be assigned a category.
+- Typical BPH nodules are T2W 1, a normal variant; they needn't be reported separately.
+- Assess the shape and margins of transition zone findings in at least two planes.
+
+### DWI <Refs refs={['pr-dwi-table', 'pr-dwi-compare', 'pr-markedly', 'pr-extruded', 'pr-high-b']} />
+
+| Score | ADC and high b-value images, either zone |
+|---|---|
+| 1 | Normal on both |
+| 2 | Linear or wedge-shaped: hypointense on ADC and/or hyperintense on high b-value |
+| 3 | Focal (discrete, different from the background): hypointense on ADC and/or hyperintense on high b-value; may be marked on one, but not both |
+| 4 | Focal, markedly hypointense on ADC and markedly hyperintense on high b-value; &lt; 1.5 cm |
+| 5 | As 4, but ≥ 1.5 cm, or definite extraprostatic extension or invasive behaviour |
+
+- Sizes are the greatest dimension.
+- Compare the lesion's signal with average normal tissue in its own zone.
+- Markedly: a more pronounced change than any other focus in the same zone.
+- An encapsulated, circumscribed, round nodule in the peripheral or central zone is likely extruded BPH, even if hypointense on ADC: PI-RADS 2.
+- High b-value images sometimes show cancer better than ADC, especially next to or invading the anterior fibromuscular stroma, under the capsule, and at the apex and base.
+
+### DCE <Refs refs={['pr-dce-table', 'pr-dce-neg', 'pr-dce-minor']} />
+
+| DCE | Criteria |
+|---|---|
+| Positive | All three: focal; earlier than or at the same time as adjacent normal prostate; matches a suspicious T2W or DWI finding |
+| Negative | No early or simultaneous enhancement; or diffuse multifocal enhancement not matching a focal T2W or DWI finding; or focal enhancement of a lesion with BPH features on T2W, including extruded BPH in the peripheral zone |
+
+- A positive DCE changes the category only from a peripheral zone DWI 3, or from T2W 3 when DWI is X (Calculator).
+
+</Section>
+
+<Section id="management" refs={['pr-biopsy', 'pr-biopsy-3', 'pr-no-mgmt', 'pr-car-psad']}>
+
+- Biopsy should be considered for PI-RADS 4 or 5, not for 1 or 2.
+- PI-RADS 3: biopsy may or may not be appropriate, depending on factors other than the MRI.
+- PI-RADS v2.1 makes no other management recommendation: management must also take into account clinical and laboratory history, and local preferences, expertise and standards of care.
+- CAR: for PI-RADS 3, PSA density thresholds of about 0.10–0.15 have been suggested for biopsy.
+
+### CUA 2022 differs <Refs refs={['pr-cua-5a', 'pr-cua-positive', 'pr-cua-negative', 'pr-cua-missed', 'pr-cua-psad']} />
+
+- Biopsy-naive men at elevated risk of clinically significant cancer, with suspected clinically localized cancer, who are candidates for curative management: mpMRI before biopsy.
+- Then, if the mpMRI is positive: MRI-targeted and TRUS-guided systematic biopsy should be done together.
+- If it is negative: consider forgoing any biopsy, after discussing the risks and benefits with the patient (shared decision-making), with ongoing follow-up.
+- A negative mpMRI may miss 8–24% of clinically significant cancers.
+- PSA density: a threshold of > 0.15 ng/mL/cm³ has been suggested to distinguish men at risk. Using it alone for decisions is discouraged; it can be considered as an adjunct when the prostate volume is known.
+
+</Section>
+
+<Section id="measurement" refs={['pr-volume', 'pr-psad', 'pr-measure', 'pr-measure-seq', 'pr-car-volume']}>
+
+- Prostate volume: AP × craniocaudal × transverse × 0.52 (ellipsoid).
+- AP and craniocaudal: the maximum, on the mid-sagittal T2W image. Transverse: the maximum, on the axial T2W image.
+- Or manual or automated segmentation; say which method was used (CAR).
+- PSA density = PSA ÷ prostate volume (ng/mL/mL).
+- Lesion: at least its largest dimension on an axial image. If it is larger on sagittal or coronal images, that measurement and plane too; if it isn't clear on axial images, the image that shows it best.
+- Peripheral zone lesions on ADC, transition zone lesions on T2W. If that is difficult or compromised, the sequence that shows the lesion best.
+- Give the series and image numbers and the sequence used.
+
+</Section>
+
+<Section id="reporting" refs={['pr-template-intro', 'pr-lesions', 'pr-index', 'pr-template-lesion', 'pr-seq-optional', 'pr-car-history', 'pr-car-technique', 'pr-car-highb', 'pr-car-table1', 'pr-car-size', 'pr-car-hem', 'pr-car-scores', 'pr-car-extent', 'pr-car-nodes', 'pr-car-impression']}>
+
+- Indication, PSA (value and date, when available), prior biopsies (date and results), prior therapy, and age.
+- Technique: PI-RADS v2.1 compliant or not; field strength and coil; enough to tell biparametric from multiparametric. Giving the high b-value is encouraged (CAR).
+- Image quality: should be reported (CAR).
+- Comparison: dates of prior exams.
+- Gland: size L × W × H, volume (and how measured), PSA density; any hemorrhage; nodular hyperplasia and any bladder changes.
+- Up to four lesions of PI-RADS 3–5, highest category first, then by size. At times more may be appropriate.
+- Index lesion: the highest category; if two or more share it, the one with extraprostatic extension; if none has any, the largest.
+- Each lesion: v2.1 sector and series and image numbers; size; T2W, DWI and DCE scores; overall category; prostate margin (no involvement, indeterminate, or definite extraprostatic extension).
+- Sequence scores: CAR asks for them; PI-RADS makes them optional.
+- Capsule (extraprostatic extension, with distance and location), seminal vesicles, bladder neck and neurovascular bundles: involvement, or a pertinent negative.
+- Nodes and bones in the field: involvement, or a pertinent negative.
+- Impression: every lesion of PI-RADS 3 or more, and any disease outside the capsule.
+
+### Sector map <Refs refs={['pr-sector', 'pr-sector-fig', 'pr-sectors-span', 'pr-car-mandatory']} />
+
+| Zone | Sectors, v2.1 |
+|---|---|
+| Peripheral | 18: anterior, medial posterior and lateral posterior; at base, mid gland and apex; right and left |
+| Transition | 12: anterior and posterior; at base, mid gland and apex; right and left |
+| Anterior fibromuscular stroma | 6: base, mid gland and apex; right and left |
+| Central | 2: right and left, at the base |
+| Seminal vesicles | 2: right and left |
+| External urethral sphincter | 1 |
+
+- 41 sectors: 38 for the prostate, 2 for the seminal vesicles, 1 for the sphincter.
+- CAR: the v2.1 lexicon and sector map should be considered mandatory.
+- A finding that crosses sectors: mark every sector involved, as one lesion.
+
+### Staging <Refs refs={['pr-staging-epe', 'pr-staging-svi', 'pr-svi-types', 'pr-nodes']} />
+
+| Extraprostatic extension | Seminal vesicle invasion |
+|---|---|
+| Asymmetry or invasion of the neurovascular bundles<br />Bulging prostatic contour<br />Irregular or spiculated margin<br />Obliteration of the rectoprostatic angle<br />Tumor–capsule interface over 1.0 cm<br />Breach of the capsule with direct tumor extension, or bladder wall invasion | Focal or diffuse low T2W signal and/or abnormal enhancement, within or along the seminal vesicle<br />Restricted diffusion<br />Obliteration of the prostate–seminal vesicle angle<br />Direct tumor extension from the base into and around the seminal vesicle |
+
+- The features PI-RADS uses to assess each.
+- Seminal vesicle invasion has three types: spread along the ejaculatory ducts; direct extension from the base; a separate (metachronous) deposit in the distal seminal vesicle.
+- Lymph nodes: in general, over 8 mm in short axis is suspicious, but nodes with metastases are not always enlarged.
+
+</Section>
+
+<Section id="technique" refs={['pr-t2-tech', 'pr-t2-inplane', 'pr-dwi-tech', 'pr-dwi-max', 'pr-dwi-high-b', 'pr-dwi-slice', 'pr-dce-3d', 'pr-dce-tech', 'pr-dce-fov', 'pr-dce-fat', 'pr-mp-after', 'pr-car-t2', 'pr-car-dwi', 'pr-car-dwi-highb', 'pr-car-dce', 'pr-car-field', 'pr-car-coil', 'pr-car-bpmri', 'pr-car-treated']}>
+
+| Sequence | Minimum |
+|---|---|
+| T2W | Axial, sagittal and coronal (CAR; PI-RADS: axial and at least one orthogonal plane)<br />3 mm, no gap<br />In-plane ≤ 0.7 mm (phase) × ≤ 0.4 mm (frequency) |
+| DWI | ADC map from a low b of 50–100 s/mm² (PI-RADS: 0–100, preferably 50–100) and an intermediate b of 800–1000<br />No b above 1000 in the ADC map (recommended)<br />High b-value images, ≥ 1400 s/mm² (CAR: > 1400), are mandatory: acquired or calculated<br />≤ 4 mm, no gap |
+| DCE | 3D T1W gradient echo (CAR; PI-RADS: preferred)<br />Temporal resolution ≤ 15 s; observation over 2 min<br />Covers the prostate and seminal vesicles<br />Fat suppression and/or subtraction (recommended) |
+
+- 3 T whenever possible (CAR). 1.5 T for a device that is MR conditional at 1.5 T but not 3 T, or one whose artifact may degrade the images (e.g. a metal hip prosthesis). Below 1.5 T is not recommended.
+- Endorectal coil: not necessary; it may help large patients (CAR).
+- mpMRI is the standard of care (CAR). Biparametric MRI is at the radiologist's discretion, in centres that have shown local bpMRI performance similar to mpMRI.
+- After treatment: mpMRI with contrast; contrast is critical for recurrent disease (CAR).
+- After prostate interventions (TRUS, TURP, BPH therapy, radiotherapy, focal therapy or embolization) or drug or hormonal therapies that change prostate morphology (e.g. testosterone, 5-alpha reductase drugs): mpMRI, at a suitable time after (PI-RADS).
+
+</Section>
+
+<Section id="background" refs={['pr-cs-def', 'pr-v1', 'pr-v2', 'pr-ref17', 'pr-cover', 'pr-car-csdef', 'pr-rev-major', 'pr-rev-tz']}>
+
+For PI-RADS v2.1, clinically significant cancer is defined on pathology as Gleason score ≥ 7 (including 3+4 with a prominent but not predominant Gleason 4 component), and/or volume ≥ 0.5 cc, and/or extraprostatic extension. CAR notes that the most widely adopted definition is Gleason ≥ 3+4 (ISUP Grade Group ≥ 2). PI-RADS v1 came from ESUR in 2012; the ACR, ESUR and the AdMeTech Foundation followed with v2 (2015) and v2.1 (2019). Among other changes, v2.1 revised transition zone T2W 1 and 2, DWI 2 and 3, the DCE negatives, prostate volume measurement and the sector map; the one change to how the category is derived is a transition zone T2W 2 with DWI 4 or 5, now PI-RADS 3. The documents: [ACR PI-RADS](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/PI-RADS).
+
+</Section>

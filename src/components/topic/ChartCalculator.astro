@@ -70,6 +70,8 @@ const tag = flow ? flowTags(flow) : new Map<string, string>();
             <div class="seg" role="group" aria-labelledby={uid(f.key)}>
               {f.options.map((o) => <button type="button" data-set={f.key} data-val={o.value} aria-pressed="false">{o.label}</button>)}
             </div>
+            {/* A choose-several field says so (TI-RADS's echogenic foci); other choice hints stay off the page's grid. */}
+            {f.multiple && f.hint && <span class="fhint">{f.hint}</span>}
           </div>
         ) : (
           <div class="field">

@@ -28,7 +28,8 @@ export type NumberField = {
   when?: When;
 };
 
-export type ChoiceOption = { value: string; label: string };
+/** `alone`: in a `multiple` field, an option chosen only by itself (None); see ChoiceField. */
+export type ChoiceOption = { value: string; label: string; alone?: true };
 
 /** Pick one of a few options (shown as a radio group). `key` is its address parameter. */
 export type ChoiceField = {
@@ -36,6 +37,13 @@ export type ChoiceField = {
   key: string;
   label: string;
   options: readonly ChoiceOption[];
+  /**
+   * Choose all that apply (TI-RADS's echogenic foci). The value is the chosen options' values
+   * joined by commas, in option order (`?foci=macro,punctate`); choosing an `alone` option
+   * clears the others, and choosing another clears it. Only the module reads the value: no
+   * `when`, tab, row, column or flow question may name such a field (contract test).
+   */
+  multiple?: true;
   /**
    * May be left unchosen (e.g. Fleischner's benign features). The quick view, whose radios
    * can't be unticked, adds a leading "None"; the topic page draws toggle buttons.
@@ -98,11 +106,25 @@ export type ChartColumn = {
   maxMm?: number;
   choices?: Readonly<Record<string, string>>;
 };
-/** A band inside a cell, set by a second size (Fleischner's solid part). */
-export type ChartBand = { id: string; label: string; text: string; minMm?: number; maxMm?: number };
+/**
+ * A band inside a cell, set by a second size: in whole mm by `minMm`/`maxMm` (Fleischner's solid
+ * part), or by a `range` in the field's own unit, compared as entered (TI-RADS's cm). A blank,
+ * zero or negative size falls in no band.
+ */
+export type ChartBand = { id: string; label: string; text: string; minMm?: number; maxMm?: number; range?: FlowRange };
 export type ChartCell = { column: string; text: string; bands?: readonly ChartBand[] };
-/** A row stands for the choices it names; tapping it sets them. */
-export type ChartRow = { id: string; label: string; choices: Readonly<Record<string, string>>; cells: readonly ChartCell[] };
+/**
+ * A row stands for the choices it names; tapping it sets them. A row with a `range` is also
+ * picked by a number (typed, or worked out by `derive`, e.g. TI-RADS's point total): it stays
+ * possible while `values[range.key]` is blank or in the range. Such rows have `choices: {}`.
+ */
+export type ChartRow = {
+  id: string;
+  label: string;
+  choices: Readonly<Record<string, string>>;
+  range?: FlowRange & { key: string };
+  cells: readonly ChartCell[];
+};
 export type ChartTable = {
   id: string;
   label: string;
@@ -191,6 +213,32 @@ export function applies(field: Field, choices: Choices): boolean {
     const chosen = choices[key];
     return chosen !== undefined && allowed.includes(chosen);
   });
+}
+
+/**
+ * The options a choice field's value holds, in option order: for a `multiple` field the listed
+ * members of its comma list (each once), else the value itself if it is an option.
+ */
+export function choiceList(field: ChoiceField, value: string | undefined): string[] {
+  if (value === undefined) return [];
+  const members = new Set(field.multiple ? value.split(',').map((v) => v.trim()) : [value]);
+  return field.options.map((o) => o.value).filter((v) => members.has(v));
+}
+
+/**
+ * A choice field's value after option `value` is pressed: a plain field takes it, or clears on a
+ * second press; a `multiple` field adds it or takes it out, an `alone` option clearing the others
+ * and any other clearing it. Undefined when nothing is left.
+ */
+export function toggleChoice(field: ChoiceField, current: string | undefined, value: string): string | undefined {
+  if (!field.multiple) return current === value ? undefined : value;
+  const option = field.options.find((o) => o.value === value);
+  const list = choiceList(field, current);
+  if (!option) return list.length ? list.join(',') : undefined;
+  const alone = new Set(field.options.filter((o) => o.alone).map((o) => o.value));
+  const kept = list.includes(value) ? list.filter((v) => v !== value) : [...list.filter((v) => !option.alone && !alone.has(v)), value];
+  const next = choiceList(field, kept.join(','));
+  return next.length ? next.join(',') : undefined;
 }
 
 /** A field's text as a number; blank or anything that isn't a finite number is `undefined`. */

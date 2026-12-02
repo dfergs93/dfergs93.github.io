@@ -115,8 +115,9 @@ const TABLE: [id: string, area: string, url: string][] = [
   ['li-rads', 'abdomen', 'guidelines/li-rads/'],
   ['bosniak', 'gu-pelvis', 'guidelines/bosniak/'],
   ['renal-mass', 'gu-pelvis', 'guidelines/renal-mass/'],
-  ['pi-rads', 'gu-pelvis', 'guidelines_manager/genitourinary/pi_rads/'],
-  ['ti-rads', 'head-neck-neuro', 'guidelines_manager/thyroid/tirads/'],
+  ['breast-biopsy', 'breast', 'guidelines/breast-biopsy/'],
+  ['pi-rads', 'gu-pelvis', 'guidelines/pi-rads/'],
+  ['ti-rads', 'head-neck-neuro', 'guidelines/ti-rads/'],
   ['bi-rads', 'breast', 'guidelines_manager/breast/bi_rads/'],
   ['contrast-safety', 'contrast', 'guidelines_manager/contrast/contrast_safety/'],
 ];
@@ -150,15 +151,16 @@ describe('the real registry', () => {
   // batch 2 (docs/audit/batch-2.md, 2026-11-26), and 4D flow after batch 4
   // (docs/audit/batch-4.md, 2026-11-30), so their rows carry no calc mark.
   // Fleischner's was rebuilt as a module (the front page's quick view), then adrenal, LI-RADS
-  // and Bosniak with their topic pages (stage 3, plan 1a-ii), which also added renal-mass.
-  test('has 35 entries, 6 calculators and these area counts', () => {
-    expect(RESOURCES).toHaveLength(35);
+  // and Bosniak with their topic pages (stage 3, plan 1a-ii), which also added renal-mass, then
+  // PI-RADS and TI-RADS (plan 1b), which also added breast-biopsy.
+  test('has 36 entries, 8 calculators and these area counts', () => {
+    expect(RESOURCES).toHaveLength(36);
     expect(RESOURCES.filter((r) => r.calculator).map((r) => r.id).sort()).toEqual(
-      ['adrenal', 'bernoulli', 'bosniak', 'ecv', 'fleischner', 'li-rads'],
+      ['adrenal', 'bernoulli', 'bosniak', 'ecv', 'fleischner', 'li-rads', 'pi-rads', 'ti-rads'],
     );
     expect(areaCounts(RESOURCES)).toEqual({
       chest: 2, cardiac: 14, congenital: 11, abdomen: 2, 'gu-pelvis': 3,
-      'head-neck-neuro': 1, msk: 0, breast: 1, oncology: 0, contrast: 1,
+      'head-neck-neuro': 1, msk: 0, breast: 2, oncology: 0, contrast: 1,
     });
   });
 

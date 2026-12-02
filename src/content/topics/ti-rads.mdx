@@ -1,0 +1,160 @@
+---
+title: Thyroid nodules
+area: head-neck-neuro
+lead: ACR TI-RADS
+version: '2017'
+sources: [tirads-2017, acr-tirads-atlas, acr-tirads-chart]
+checked: '2026-12-02'
+description: ACR TI-RADS 2017 for thyroid nodules on ultrasound in adults, with the chart’s levels and its FNA and follow-up sizes as the calculator.
+---
+
+<Section id="applies-to" refs={['ti-fig1-comp', 'ti-adults', 'ti-nodes-features', 'ti-sampled', 'ti-clinical', 'ti-prior-fna']}>
+
+<Scope>
+<Use>
+
+- Thyroid nodules on ultrasound, cystic ones included
+- Adults
+
+</Use>
+<NotFor>
+
+- Children and adolescents
+- Cervical lymph nodes: judged by their own features (Lymph nodes, below)
+- Follow-up of a nodule already sampled: TI-RADS doesn’t address it. Repeat biopsy is typically the referring physician’s call, guided by the advice for the prior FNA result (Bethesda)
+
+</NotFor>
+</Scope>
+
+The FNA decision should also weigh the referring physician’s preference and the patient’s risk factors for thyroid cancer, anxiety, comorbidities, life expectancy and other relevant considerations.
+
+Ask about prior FNA or ethanol ablation: either may make a nodule look suspicious at follow-up.
+
+</Section>
+
+<Section id="calculator" also={['management']} refs={['ti-fig1-levels', 'ti-fig1-tr3', 'ti-fig1-tr4', 'ti-fig1-tr5', 'ti-fig1-star', 'ti-zero-or-two', 'ti-thresholds', 'ti-follow-limits', 'ti-size-level', 'ti-timing-tr5', 'ti-timing-tr4', 'ti-timing-tr3', 'ti-overview', 'ti-fig1-comp', 'ti-fig1-mixed', 'ti-fig1-comp-calc', 'ti-fig1-spongiform', 'ti-fig1-echo-notes', 'ti-fig1-very', 'ti-fig1-echo-unknown', 'ti-composition', 'ti-micro-fna', 'ti-micro-report', 'ti-measure', 'ti-halo', 'ti-sampled', 'ti-stop', 'ti-enlarge', 'ti-rises', 'ti-atlas-choose', 'ti-atlas-assume', 'ti-atlas-spongiform', 'ti-atlas-taller', 'ti-atlas-wider']}>
+
+<ChartCalculator id="ti-rads" />
+
+### Follow-up <Refs refs={['ti-interval', 'ti-stop', 'ti-enlarge', 'ti-rises']} />
+
+- Scans less than 1 year apart aren’t warranted, except for proven cancers under active surveillance, which may need them at the referring physician’s discretion.
+- Imaging can stop at 5 years if the size hasn’t changed.
+- Significant growth while still under the FNA size at 5 years: continued follow-up is probably warranted.
+- If the level rises on follow-up, the next scan is in 1 year, whatever the first level.
+
+### FNA <Refs refs={['ti-micro', 'ti-micro-fna', 'ti-two']} />
+
+- No routine FNA under 1 cm, even if highly suspicious.
+- TR5 at 5–9 mm: FNA may be appropriate in some circumstances, by shared decision between the referring physician and the patient.
+- No more than two nodules for FNA: those with the highest points that meet FNA criteria, even if not the largest.
+
+### Lymph nodes <Refs refs={['ti-nodes', 'ti-nodes-features', 'ti-nodes-fna']} />
+
+- Assess the cervical lymph nodes at every thyroid ultrasound.
+- Suggesting metastasis: globular shape, loss of the normal echogenic hilum, peripheral rather than hilar flow, heterogeneity with cystic parts, punctate echogenic foci.
+- FNA suspicious nodes, as well as up to two nodules that meet TI-RADS criteria.
+
+</Section>
+
+<Section id="categories" refs={['ti-overview', 'ti-atlas-choose']}>
+
+### Composition: choose one <Refs refs={['ti-fig1-comp', 'ti-atlas-cystic', 'ti-composition', 'ti-fig1-spongiform', 'ti-atlas-spongiform', 'ti-mixed', 'ti-atlas-mixed', 'ti-atlas-solid', 'ti-fig1-comp-calc']} />
+
+| Feature | Points | What it is |
+|---|---|---|
+| Cystic or almost completely cystic | 0 | Entirely or nearly entirely cystic |
+| Spongiform | 0 | Mostly (over 50%) small cystic spaces; not a few scattered ones in an otherwise solid nodule<br />No points from the other categories<br />Benign: if the margin is irregular or the echogenic foci look suspicious, reconsider it |
+| Mixed cystic and solid | 1 | Soft tissue and cystic spaces, mostly cystic or mostly solid<br />Score the other categories on the solid part |
+| Solid or almost completely solid | 2 | Entirely or nearly entirely soft tissue, a few tiny cystic spaces at most<br />Also when calcification hides the composition |
+
+### Echogenicity: choose one <Refs refs={['ti-fig1-echo', 'ti-atlas-anechoic', 'ti-fig1-echo-notes', 'ti-fig1-echo-unknown', 'ti-fig1-very']} />
+
+| Feature | Points | What it is |
+|---|---|---|
+| Anechoic | 0 | No soft tissue; cystic or almost completely cystic nodules only |
+| Hyperechoic or isoechoic | 1 | Brighter than or like the adjacent thyroid<br />Also when echogenicity can’t be determined |
+| Hypoechoic | 2 | Darker than the adjacent thyroid |
+| Very hypoechoic | 3 | Darker than the strap muscles |
+
+### Shape: choose one <Refs refs={['ti-fig1-shape', 'ti-atlas-wider', 'ti-atlas-taller', 'ti-fig1-shape-note', 'ti-shape-visual']} />
+
+| Feature | Points | What it is |
+|---|---|---|
+| Wider-than-tall | 0 | Height no greater than width (ratio ≤ 1) |
+| Taller-than-wide | 3 | Height greater than width (ratio &gt; 1) |
+
+On a transverse image: height parallel to the beam, width perpendicular to it. Usually evident by eye; rarely needs measuring.
+
+### Margin: choose one, the most suspicious <Refs refs={['ti-fig1-margin', 'ti-atlas-choose', 'ti-atlas-smooth', 'ti-atlas-ill', 'ti-atlas-assume', 'ti-fig1-margin-notes', 'ti-ete', 'ti-fig1-ete', 'ti-ete-caution', 'ti-interrupted-rim']} />
+
+| Feature | Points | What it is |
+|---|---|---|
+| Smooth | 0 | Uninterrupted, well-defined, curved edge |
+| Ill-defined | 0 | Hard to tell from the thyroid around it<br />Also when the margin can’t be determined |
+| Lobulated or irregular | 2 | Lobulated: protrusions into adjacent tissue<br />Irregular: jagged, spiculated or sharp angles |
+| Extrathyroidal extension | 3 | Through the thyroid border; obvious invasion means malignancy |
+
+- Be cautious calling minimal extension, especially in a nodule that otherwise looks benign.
+- Interrupted rim calcification with protruding soft tissue: also a lobulated margin (2 more points).
+
+### Echogenic foci: all that apply, points added <Refs refs={['ti-fig1-foci', 'ti-overview', 'ti-fig1-foci-notes', 'ti-comet', 'ti-macro', 'ti-atlas-punctate', 'ti-foci-text', 'ti-spongiform-foci']} />
+
+| Feature | Points | What it is |
+|---|---|---|
+| None or large comet-tail artifacts | 0 | Large comet tail: V-shaped, over 1 mm, in cystic parts; associated with colloid, and strongly suggests benign there |
+| Macrocalcifications | 1 | Coarse, with acoustic shadowing |
+| Peripheral (rim) calcifications | 2 | Along all or part of the margin |
+| Punctate echogenic foci | 3 | Dot-like, under 1 mm, smaller than macrocalcifications; no shadowing; may have small comet-tail artifacts |
+
+In a spongiform nodule, small echogenic foci add no points.
+
+</Section>
+
+<Section id="measurement" refs={['ti-axes', 'ti-measure', 'ti-halo', 'ti-consistent', 'ti-growth', 'ti-earlier']}>
+
+- Three axes: the maximum on an axial image; the maximum perpendicular to it on the same image; the maximum longitudinal on a sagittal image.
+- The maximum dimension decides FNA or follow-up.
+- Include the halo, if there is one.
+- Volume from the linear dimensions may be used. Measure and report the same way each time.
+- Growth: a 20% increase in at least two dimensions with a minimum increase of 2 mm, or a 50% or greater increase in volume.
+- Compare with earlier scans too, if available, not only the last one.
+
+</Section>
+
+<Section id="reporting" refs={['ti-overview', 'ti-size-level', 'ti-foci-text', 'ti-location', 'ti-four', 'ti-dominant', 'ti-micro-report', 'ti-fig1-tr5']}>
+
+- Score one feature in each of the first four categories; in echogenic foci, every type present, points added.
+- Size doesn’t change the level; with the level, it decides FNA or follow-up.
+- Macrocalcifications shadow (1 point); punctate echogenic foci don’t (3 points).
+- Number each nodule followed and give its location: right, left or isthmus; upper, mid or lower; if needed, lateral, medial, anterior or posterior.
+- Follow no more than four nodules under the FNA size: those with the highest points. Others may be reassessed without being numbered.
+- Avoid the term “dominant nodule” (often the largest one): it plays down the primary role of architecture in management.
+- TR5 at 5–9 mm: say whether it can be measured reproducibly, and whether it abuts the trachea or lies next to the tracheoesophageal groove.
+- Example: right mid nodule, 1.8 × 1.2 × 1.5 cm; solid 2, hypoechoic 2, wider-than-tall 0, irregular margin 2, punctate echogenic foci 3: 9 points, TR5. At 1.8 cm, FNA recommended.
+
+</Section>
+
+<Section id="differs" refs={['ti-ata-pattern', 'ti-higher']}>
+
+- ATA 2015 ([Haugen et al., Thyroid 2016](https://doi.org/10.1089/thy.2015.0020)): pattern-based rather than points; its FNA cut-offs for mildly and moderately suspicious nodules are lower than ACR’s 2.5 and 1.5 cm.
+- Korean Society of Thyroid Radiology 2016 ([Shin et al., Korean J Radiol 2016](https://doi.org/10.3348/kjr.2016.17.3.370)): its cut-offs for those nodules are lower too.
+
+</Section>
+
+<Section id="background" refs={['ti-title', 'ti-lexicon', 'ti-goal', 'ti-standards', 'ti-chart']}>
+
+The ACR TI-RADS Committee’s 2017 white paper. It scores ultrasound features from ACR’s lexicon, and aims to find most clinically significant cancers while biopsying fewer benign nodules. Its recommendations are guidance for adult patients, not standards. ACR's TI-RADS page: [ACR TI-RADS](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/TI-RADS).
+
+### Cancer risk by level <Refs refs={['ti-risk', 'ti-risk-db']} />
+
+| Level | Cancer risk |
+|---|---|
+| TR1, TR2 | ≤ 2% |
+| TR3 | 5% |
+| TR4 | 5–20% |
+| TR5 | ≥ 20% |
+
+From a partial analysis of a database of more than 3,000 proven nodules.
+
+</Section>

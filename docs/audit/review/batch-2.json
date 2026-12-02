@@ -1793,7 +1793,7 @@
           "location": "p. 1, General rows: \"5th Edition\" → \"v2025. Versioning system changed from edition numbering to year of publication\"; \"BIRADS® Atlas\" → \"BIRADS® Manual\"; introduction, p. 1: v2025 keeps Mammography, Ultrasound, MRI and Audit and Outcomes Monitoring and \"now includes Contrast Enhanced Mammography (CEM) as an intrinsic section rather than a supplement\""
         },
         {
-          "citation": "Fleming et al. CAR Practice Guidelines on Breast Imaging and Interventions: Mammography and Digital Breast Tomosynthesis. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451252",
+          "citation": "Fleming et al. CAR Practice Guidelines on Breast Imaging and Interventions: Mammography and Digital Breast Tomosynthesis. Can Assoc Radiol J. 2026;77(4):674-683. doi:10.1177/08465371261451252",
           "url": "https://doi.org/10.1177/08465371261451252",
           "location": "Reference 30, p. 9: \"Newell MS, Destounis SV, Leung JWT, DeMartini WB, Lee CH, Eby PR. ACR BI-RADS® v2025 Manual. Reston, VA, American College of Radiology; 2025.\" (the edition CAR 2026 reports by)"
         }
@@ -1855,7 +1855,7 @@
           "location": "Radiology Assistant’s v2025 mammography summary (not the manual), section ‘Assessment Categories’, table image ‘Assessment Categories’ (saved as audit-sources/ra-bi-rads-2025-images/mammo-1tab-assessment-category.jpg): 1 and 2 \"0%\", 3 \"<2%\" with \"Short-interval follow-up suggested\", 4 \"Suspicious abnormality needs tissue diagnosis\", 4A \"2-10%\", 4B \"10-50%\", 4C \"50-95%\", 5 \"> 95%\" (edges: B2-bi-rads-04); section ‘Standard Reporting’, management recommendations: \"Category 1-2 continue or resume screening at appropriate interval\", \"Category 3 recommend follow up\", \"Category 4-5 biopsy\""
         },
         {
-          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Intervention and Biopsy Procedures. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451254",
+          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Intervention and Biopsy Procedures. Can Assoc Radiol J. 2026;77(4):703-714. doi:10.1177/08465371261451254",
           "url": "https://doi.org/10.1177/08465371261451254",
           "location": "Table 1, p. 4: biopsy for primary diagnosis of lesions assessed as BI-RADS® Category 4 or 5 (stereotactic/DBT, ultrasound and MRI/CEM columns)"
         }
@@ -1886,7 +1886,7 @@
           "location": "Radiology Assistant’s v2025 mammography summary (not the manual), section ‘Assessment Categories’, table image ‘Assessment Categories’ (saved as audit-sources/ra-bi-rads-2025-images/mammo-1tab-assessment-category.jpg): 3 \"<2%\", 4A \"2-10%\", 4C \"50-95%\", 5 \"> 95%\", which put exactly 2% in 4A and exactly 95% in 4C; section ‘BI-RADS Category 5’ also writes \">95%\""
         },
         {
-          "citation": "American College of Radiology. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
+          "citation": "Newell MS, Destounis SV, Leung JWT, DeMartini WB, Lee CH, Eby PR. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
           "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Bi-Rads",
           "location": "Not readable (sold by the ACR; the owner cannot get it, 2026-11-26)"
         }
@@ -1917,7 +1917,7 @@
           "location": "Radiology Assistant’s v2025 ultrasound summary (not the manual), section ‘Assessment Categories’, table image ‘BiRads Assessment Categories’ (saved as audit-sources/ra-bi-rads-2025-images/us-1-tab-assessment-categories-1783710111.png): Category 6 management \"Clinical follow-up with surgeon and/or oncologist, and definitive local therapy (usually surgery) when clinically appropriate\", likelihood \"N/A\""
         },
         {
-          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Intervention and Biopsy Procedures. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451254",
+          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Intervention and Biopsy Procedures. Can Assoc Radiol J. 2026;77(4):703-714. doi:10.1177/08465371261451254",
           "url": "https://doi.org/10.1177/08465371261451254",
           "location": "Management Recommendations, p. 8: \"Malignant results: recommend referral to a surgeon or oncologist for consultation\""
         }
@@ -1948,7 +1948,7 @@
           "location": "Radiology Assistant’s v2025 mammography summary (not the manual), section ‘Assessment Categories’, ‘BI-RADS Category 0 – Incomplete’: \"assigned in a screening context to indicate that the examination is neither negative nor definitively benign … requires a complete diagnostic workup\"; section ‘Standard Reporting’: \"Category 0 include suggestions for next course of action\""
         },
         {
-          "citation": "Fienberg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Ultrasound. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451256",
+          "citation": "Fienberg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Ultrasound. Can Assoc Radiol J. 2026;77(4):692-697. doi:10.1177/08465371261451256",
           "url": "https://doi.org/10.1177/08465371261451256",
           "location": "Whole Breast Screening Ultrasound, Clinical Practice Recommendations, p. 4: an asynchronously read screening ultrasound \"may be given a BI-RADS® 0, 1, 2\"; any BI-RADS 0 is recalled for focused diagnostic ultrasound"
         }
@@ -2055,7 +2055,7 @@
           "location": "Radiology Assistant’s v2025 ultrasound summary (not the manual), section ‘Assessment Categories’, table image ‘BiRads Assessment Categories’ (saved as audit-sources/ra-bi-rads-2025-images/us-1-tab-assessment-categories-1783710111.png): Category 3 \"Short-interval (6-month) follow-up or continued surveillance (12 months)\""
         },
         {
-          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Intervention and Biopsy Procedures. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451254",
+          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Intervention and Biopsy Procedures. Can Assoc Radiol J. 2026;77(4):703-714. doi:10.1177/08465371261451254",
           "url": "https://doi.org/10.1177/08465371261451254",
           "location": "Table 1, p. 4: biopsy of probably benign (BI-RADS 3) lesions \"where there are clinical indications for biopsy, patient preference for biopsy over follow-up, or when short-term imaging follow-up would be difficult or unreasonable\""
         }
@@ -2128,7 +2128,7 @@
       "recheckNote": "disagreed — Reviewer: source-not-readable (management). Neither the what's-new MRI rows nor CAR's breast MRI guideline says which MRI findings qualify for category 3, so the claim that non-mass enhancement with benign-type kinetics qualifies cannot be checked. The only related change marked is terminology ('Kinetic curve assessment' is now 'Enhancement kinetics'). (bi-rads-2025-whats-new, Magnetic Resonance Imaging rows, pp6-8; car-breast-4-2026) Resolution: Stands without management: nothing readable says what MRI findings qualify for category 3, and nothing shows the page wrong; the owner's question on B2-bi-rads-37 decides what the page does with its MRI pieces.",
       "sources": [
         {
-          "citation": "American College of Radiology. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
+          "citation": "Newell MS, Destounis SV, Leung JWT, DeMartini WB, Lee CH, Eby PR. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
           "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Bi-Rads",
           "location": "Not readable (sold by the ACR; the owner cannot get it, 2026-11-26)"
         },
@@ -2138,7 +2138,7 @@
           "location": "pp. 6–8, MRI rows: no category 3 change listed (the kinetic terms are renamed, p. 6)"
         },
         {
-          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Magnetic Resonance Imaging. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451249",
+          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Magnetic Resonance Imaging. Can Assoc Radiol J. 2026;77(4):698-702. doi:10.1177/08465371261451249",
           "url": "https://doi.org/10.1177/08465371261451249",
           "location": "Reporting, p. 3: the report includes \"Level of suspicion based on imaging findings\" and the BI-RADS classification; no category criteria"
         }
@@ -2169,7 +2169,7 @@
           "location": "Radiology Assistant’s v2025 ultrasound summary (not the manual), section ‘Assessment Categories’, table image ‘BiRads Assessment Categories’ (saved as audit-sources/ra-bi-rads-2025-images/us-1-tab-assessment-categories-1783710111.png): Category 4 and 4A–4C \"Tissue diagnosis\", 4A \">2% to ≤10%\", 4B \">10% to ≤50%\", 4C \">50% to <95%\""
         },
         {
-          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Intervention and Biopsy Procedures. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451254",
+          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Intervention and Biopsy Procedures. Can Assoc Radiol J. 2026;77(4):703-714. doi:10.1177/08465371261451254",
           "url": "https://doi.org/10.1177/08465371261451254",
           "location": "Table 1, p. 4: biopsy for primary diagnosis of lesions assessed as BI-RADS® Category 4 or 5"
         }
@@ -2242,7 +2242,7 @@
       "recheckNote": "agrees — Both summaries list 4A/4B/4C, so the subdivision is part of v2025, but neither they nor the what's-new table nor the CAR guidelines say that subcategorising is 'recommended' or that its purpose is managing expectations of the biopsy result. The claim and the matching pitfall cannot be checked without the manual. (ra-bi-rads-2025-ultrasound (Radiology Assistant summary, not the manual), table 'BiRads Assessment Categories' (image us-1-tab-assessment-categories); ra-bi-rads-2025-mammography (Radiology Assistant summary, not the manual), table 'Assessment Categories' (image mammo-1tab-assessment-category); bi-rads-2025-whats-new)",
       "sources": [
         {
-          "citation": "American College of Radiology. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
+          "citation": "Newell MS, Destounis SV, Leung JWT, DeMartini WB, Lee CH, Eby PR. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
           "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Bi-Rads",
           "location": "Not readable (sold by the ACR; the owner cannot get it, 2026-11-26)"
         },
@@ -2288,7 +2288,7 @@
           "location": "Radiology Assistant’s v2025 ultrasound summary (not the manual), section ‘Assessment Categories’, table image ‘BiRads Assessment Categories’ (saved as audit-sources/ra-bi-rads-2025-images/us-1-tab-assessment-categories-1783710111.png): Category 5 \"Tissue diagnosis\", \"≥95%\""
         },
         {
-          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Intervention and Biopsy Procedures. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451254",
+          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Intervention and Biopsy Procedures. Can Assoc Radiol J. 2026;77(4):703-714. doi:10.1177/08465371261451254",
           "url": "https://doi.org/10.1177/08465371261451254",
           "location": "Overview, p. 2: minimally invasive image-guided biopsy is the most common method of diagnosis and is superior to open surgical biopsy; Table 1, p. 4: biopsy for BI-RADS 4 or 5"
         }
@@ -2517,7 +2517,7 @@
           "location": "p. 2: punctate removed because \"it is not practical to measure the size of individual calcifications in the 0.5 mm diameter range\"; no size is given for round"
         },
         {
-          "citation": "American College of Radiology. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
+          "citation": "Newell MS, Destounis SV, Leung JWT, DeMartini WB, Lee CH, Eby PR. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
           "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Bi-Rads",
           "location": "Not readable (sold by the ACR; the owner cannot get it, 2026-11-26)"
         }
@@ -2730,7 +2730,7 @@
           "location": "p. 5: simple cyst kept as an ultrasound special case (no change listed)"
         },
         {
-          "citation": "American College of Radiology. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
+          "citation": "Newell MS, Destounis SV, Leung JWT, DeMartini WB, Lee CH, Eby PR. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
           "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Bi-Rads",
           "location": "Not readable (sold by the ACR; the owner cannot get it, 2026-11-26)"
         }
@@ -2773,7 +2773,7 @@
       "recheckNote": "disagreed — Reviewer: source-not-readable (management). Neither the what's-new MRI rows nor CAR's MRI guideline describes the curve types, the Type 1/2/3 numbering, the early-phase rates or what each curve signifies, so none of it can be verified. Internally the 'Initial Phase' column mixes 'moderate' and 'medium' for the same step. (bi-rads-2025-whats-new, MRI rows, p6 (terminology only); car-breast-4-2026, Basic Requirements (kinetic data acquisition only)) Resolution: Stands without management: none of it can be checked and nothing shows it wrong; the owner's question decides what the page does with its MRI pieces.",
       "sources": [
         {
-          "citation": "American College of Radiology. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
+          "citation": "Newell MS, Destounis SV, Leung JWT, DeMartini WB, Lee CH, Eby PR. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
           "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Bi-Rads",
           "location": "Not readable (sold by the ACR; the owner cannot get it, 2026-11-26)"
         },
@@ -2783,7 +2783,7 @@
           "location": "p. 6: only the renaming of kinetic curve assessment and initial phase is listed"
         },
         {
-          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Magnetic Resonance Imaging. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451249",
+          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Magnetic Resonance Imaging. Can Assoc Radiol J. 2026;77(4):698-702. doi:10.1177/08465371261451249",
           "url": "https://doi.org/10.1177/08465371261451249",
           "location": "Technique, Basic Requirements, pp. 2–3: dynamic timing and kinetic data acquisition only; no curve interpretation"
         }
@@ -2825,7 +2825,7 @@
       "recheckNote": "agrees — The what's-new MRI rows name masses and NME only to record descriptor changes, and CAR's MRI guideline gives no lexicon definitions, so the two definitions cannot be verified. (The ultrasound summary defines a mass as '3D, space-occupying', but that is ultrasound.) The page's 'with or without margin, shape features' reads as garbled. (bi-rads-2025-whats-new, MRI rows, pp6-7; car-breast-4-2026)",
       "sources": [
         {
-          "citation": "American College of Radiology. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
+          "citation": "Newell MS, Destounis SV, Leung JWT, DeMartini WB, Lee CH, Eby PR. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
           "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Bi-Rads",
           "location": "Not readable (sold by the ACR; the owner cannot get it, 2026-11-26)"
         },
@@ -2851,7 +2851,7 @@
       "recheckNote": "disagreed — Reviewer: source-not-readable (management). The only NME distribution change the ACR lists is the removal of 'multiple regions', which the page does not list, so nothing contradicts it; but the suspicion levels and the term 'ductal' beside 'linear' are covered by neither source. (bi-rads-2025-whats-new, MRI rows, p6; car-breast-4-2026) Resolution: Stands without management, as for B2-bi-rads-37.",
       "sources": [
         {
-          "citation": "American College of Radiology. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
+          "citation": "Newell MS, Destounis SV, Leung JWT, DeMartini WB, Lee CH, Eby PR. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
           "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Bi-Rads",
           "location": "Not readable (sold by the ACR; the owner cannot get it, 2026-11-26)"
         },
@@ -2861,7 +2861,7 @@
           "location": "p. 6: \"Non-mass enhancement (NME)/distribution/multiple regions — Removed as a descriptor\"; no other distribution change listed"
         },
         {
-          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Magnetic Resonance Imaging. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451249",
+          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Magnetic Resonance Imaging. Can Assoc Radiol J. 2026;77(4):698-702. doi:10.1177/08465371261451249",
           "url": "https://doi.org/10.1177/08465371261451249",
           "location": "Whole document: no NME descriptors"
         }
@@ -2882,7 +2882,7 @@
       "recheckNote": "agrees — The four category names agree with what the ACR table shows (it names 'minimal'), and v2025 adds that minimal includes no enhancement. The percentage cut-offs (<25, 25-50, 50-75, >75%) appear in neither the what's-new rows nor CAR's guideline and cannot be verified; the same percentages appear in the ultrasound summary for the glandular tissue component, a different thing. Flag for the owner: unverified numbers. (bi-rads-2025-whats-new, MRI rows, p6; car-breast-4-2026, Reporting)",
       "sources": [
         {
-          "citation": "American College of Radiology. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
+          "citation": "Newell MS, Destounis SV, Leung JWT, DeMartini WB, Lee CH, Eby PR. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
           "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Bi-Rads",
           "location": "Not readable (sold by the ACR; the owner cannot get it, 2026-11-26)"
         },
@@ -2892,7 +2892,7 @@
           "location": "p. 6: \"Background parenchymal enhancement (BPE)/minimal (includes no enhancement) (terminology revision)\"; p. 7: level of BPE added to the MRI report organization, after amount of fibroglandular tissue"
         },
         {
-          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Magnetic Resonance Imaging. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451249",
+          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Magnetic Resonance Imaging. Can Assoc Radiol J. 2026;77(4):698-702. doi:10.1177/08465371261451249",
           "url": "https://doi.org/10.1177/08465371261451249",
           "location": "Reporting, p. 3: the report includes \"assessment of parenchyma and background enhancement\"; no categories"
         }
@@ -2913,12 +2913,12 @@
       "recheckNote": "disagreed — Reviewer: source-not-readable (management). Neither CAR's breast MRI guideline nor the what's-new MRI rows says that moderate/marked BPE obscures lesions or gives days 7-14 of the cycle, so the scheduling advice cannot be verified. (car-breast-4-2026 (whole text searched: no menstrual-cycle timing); bi-rads-2025-whats-new MRI rows) Resolution: Stands without management, as for B2-bi-rads-37.",
       "sources": [
         {
-          "citation": "American College of Radiology. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
+          "citation": "Newell MS, Destounis SV, Leung JWT, DeMartini WB, Lee CH, Eby PR. ACR BI-RADS® v2025 Manual. Reston, VA: American College of Radiology; 2025.",
           "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Bi-Rads",
           "location": "Not readable (sold by the ACR; the owner cannot get it, 2026-11-26)"
         },
         {
-          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Magnetic Resonance Imaging. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451249",
+          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Magnetic Resonance Imaging. Can Assoc Radiol J. 2026;77(4):698-702. doi:10.1177/08465371261451249",
           "url": "https://doi.org/10.1177/08465371261451249",
           "location": "Technique and Basic Requirements, pp. 2–3: no advice on menstrual-cycle timing"
         }
@@ -2949,7 +2949,7 @@
           "location": "Radiology Assistant’s v2025 mammography summary (not the manual), section ‘Breast density’: A \"Almost entirely fatty: Mammography is highly sensitive in this setting\", B \"Scattered areas of fibroglandular density\", C \"Some areas of the breasts are sufficiently dense to obscure small masses\", D \"which lowers the sensitivity of mammography\"; \"if breasts differ in density, the higher category is recorded\""
         },
         {
-          "citation": "Fleming et al. CAR Practice Guidelines on Breast Imaging and Interventions: Mammography and Digital Breast Tomosynthesis. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451252",
+          "citation": "Fleming et al. CAR Practice Guidelines on Breast Imaging and Interventions: Mammography and Digital Breast Tomosynthesis. Can Assoc Radiol J. 2026;77(4):674-683. doi:10.1177/08465371261451252",
           "url": "https://doi.org/10.1177/08465371261451252",
           "location": "Reporting, Basic Requirements, p. 5: reports include at minimum \"Breast density using ACR descriptors\""
         }
@@ -2975,7 +2975,7 @@
           "location": "B01A, recommendation 4, p. 9: \"In females undergoing screening with mammographically confirmed extremely dense breast tissue (i.e., ACR category D), we suggest supplementary imaging (↑)\", modality by regional practice and resources; 4.1, p. 10: ACR category C, \"we suggest supplementary imaging, depending on capacity constraints (↑)\"; Appendix 3A, p. 52: \"↑: conditional for\""
         },
         {
-          "citation": "Fienberg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Ultrasound. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451256",
+          "citation": "Fienberg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Ultrasound. Can Assoc Radiol J. 2026;77(4):692-697. doi:10.1177/08465371261451256",
           "url": "https://doi.org/10.1177/08465371261451256",
           "location": "Whole Breast Screening Ultrasound, p. 4: screening ultrasound is an adjunct to mammography, not a replacement for it or for MRI in high-risk screening"
         }
@@ -3037,7 +3037,7 @@
           "location": "Radiology Assistant’s v2025 ultrasound summary (not the manual), section ‘Assessment Categories’, table image ‘BiRads Assessment Categories’ (saved as audit-sources/ra-bi-rads-2025-images/us-1-tab-assessment-categories-1783710111.png): Category 3 \">0% but ≤2%\""
         },
         {
-          "citation": "Fienberg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Ultrasound. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451256",
+          "citation": "Fienberg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Ultrasound. Can Assoc Radiol J. 2026;77(4):692-697. doi:10.1177/08465371261451256",
           "url": "https://doi.org/10.1177/08465371261451256",
           "location": "Whole Breast Screening Ultrasound, Clinical Practice Recommendations, p. 4: asynchronous screening ultrasound given BI-RADS 0, 1 or 2; with synchronous diagnostic ultrasound, 2, 3, 4 or 5"
         }
@@ -3056,12 +3056,12 @@
       "home": "Breast imaging (BI-RADS) › Reporting",
       "sources": [
         {
-          "citation": "Fleming et al. CAR Practice Guidelines on Breast Imaging and Interventions: Mammography and Digital Breast Tomosynthesis. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451252",
+          "citation": "Fleming et al. CAR Practice Guidelines on Breast Imaging and Interventions: Mammography and Digital Breast Tomosynthesis. Can Assoc Radiol J. 2026;77(4):674-683. doi:10.1177/08465371261451252",
           "url": "https://doi.org/10.1177/08465371261451252",
           "location": "Reporting, Basic Requirements, p. 5: reports include at minimum \"Breast density using ACR descriptors\""
         },
         {
-          "citation": "Fienberg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Ultrasound. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451256",
+          "citation": "Fienberg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Ultrasound. Can Assoc Radiol J. 2026;77(4):692-697. doi:10.1177/08465371261451256",
           "url": "https://doi.org/10.1177/08465371261451256",
           "location": "Specifications of the Examination, p. 3: \"The ultrasound should be correlated with any prior breast imaging, including mammographic, sonographic, and MRI studies\""
         },
@@ -3087,12 +3087,12 @@
       "recheckNote": "disagreed — Reviewer: unsourced. No source says to describe the most suspicious lesion. The sources say to describe all important findings and to base the final assessment on the most suspicious one; the page's line looks like a garbled version of the second rule. UNDECIDED between unsourced and wrong: read as 'describe only the most suspicious' it contradicts CAR, but it does not say 'only'. (bi-rads-2025-whats-new, report organization rows; car-breast-1-2026, Reporting; car-breast-3-2026, AWBUS reporting) Resolution: Stands as wrong: read as written it tells the reader to describe one lesion, where CAR (\"all areas of concern should be described\") and the summary (describe all important findings) say otherwise; no management.",
       "sources": [
         {
-          "citation": "Fleming et al. CAR Practice Guidelines on Breast Imaging and Interventions: Mammography and Digital Breast Tomosynthesis. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451252",
+          "citation": "Fleming et al. CAR Practice Guidelines on Breast Imaging and Interventions: Mammography and Digital Breast Tomosynthesis. Can Assoc Radiol J. 2026;77(4):674-683. doi:10.1177/08465371261451252",
           "url": "https://doi.org/10.1177/08465371261451252",
           "location": "Reporting, Basic Requirements, p. 5: \"All areas of clinical or radiologic concern should be described in the report and imaging findings described using BI-RADS® descriptors\""
         },
         {
-          "citation": "Fienberg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Ultrasound. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451256",
+          "citation": "Fienberg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Ultrasound. Can Assoc Radiol J. 2026;77(4):692-697. doi:10.1177/08465371261451256",
           "url": "https://doi.org/10.1177/08465371261451256",
           "location": "Additional Reporting Inclusions for AWBUS, p. 5: an integrated report gives \"a final assessment based on the highest likelihood of malignancy\""
         },
@@ -3123,7 +3123,7 @@
           "location": "B02, High-risk screening (B02A–B02C): CAR’s current recommendations on who gets screening MRI"
         },
         {
-          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Intervention and Biopsy Procedures. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451254",
+          "citation": "Flegg et al. CAR Practice Guidelines on Breast Imaging and Interventions: Breast Intervention and Biopsy Procedures. Can Assoc Radiol J. 2026;77(4):703-714. doi:10.1177/08465371261451254",
           "url": "https://doi.org/10.1177/08465371261451254",
           "location": "Whole document: CAR’s 2026 guideline on breast intervention, biopsy and radiologic–pathologic correlation"
         }
@@ -3149,7 +3149,7 @@
           "location": "p. 1: the v2025 Manual replaces the 5th edition Atlas"
         },
         {
-          "citation": "Fleming et al. CAR Practice Guidelines on Breast Imaging and Interventions: Mammography and Digital Breast Tomosynthesis. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451252",
+          "citation": "Fleming et al. CAR Practice Guidelines on Breast Imaging and Interventions: Mammography and Digital Breast Tomosynthesis. Can Assoc Radiol J. 2026;77(4):674-683. doi:10.1177/08465371261451252",
           "url": "https://doi.org/10.1177/08465371261451252",
           "location": "Reference 30, p. 9: \"Newell MS, Destounis SV, Leung JWT, DeMartini WB, Lee CH, Eby PR. ACR BI-RADS® v2025 Manual. Reston, VA, American College of Radiology; 2025.\""
         }
@@ -4221,7 +4221,7 @@
       "recheckNote": "agrees — Quotation is faithful (\"BI-RADS v2023\" on the card and in the table, \"ACR BI-RADS v2023\" in the search list). No BI-RADS v2023 appears in any source: the page itself claims the 5th edition (2013) and the edition CAR's 2026 breast guidelines cite is the v2025 Manual, so the label contradicts both its own page and the current edition. (old repo: docs/index.md lines 68 and 106, guidelines_search.js (\"ACR BI-RADS v2023\"), docs/breast/bi_rads.md line 9; car-breast-1-2026 reference list (txt line 548); sources.json ids bi-rads-2013, bi-rads-2025)",
       "sources": [
         {
-          "citation": "Fleming et al. CAR Practice Guidelines on Breast Imaging and Interventions: Mammography and Digital Breast Tomosynthesis. Can Assoc Radiol J. 2026. doi:10.1177/08465371261451252",
+          "citation": "Fleming et al. CAR Practice Guidelines on Breast Imaging and Interventions: Mammography and Digital Breast Tomosynthesis. Can Assoc Radiol J. 2026;77(4):674-683. doi:10.1177/08465371261451252",
           "url": "https://doi.org/10.1177/08465371261451252",
           "location": "References: \"ACR BI-RADS® v2025 Manual\" — the current edition CAR cites; there is no 2023 edition (the 5th edition, 2013, was followed by v2025)"
         }

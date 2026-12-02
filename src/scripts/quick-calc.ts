@@ -7,7 +7,7 @@
 // don't apply are disabled in place, not hidden.
 
 import { calculatorLink } from '../../shared/topics/urls.ts';
-import { applies, parseField, type Calculator, type ChoiceField, type Choices, type Field, type NumberField, type Outcome, type Values } from '../../shared/calculators/types.ts';
+import { applies, choiceList, parseField, toggleChoice, type Calculator, type ChoiceField, type Choices, type Field, type NumberField, type Outcome, type Values } from '../../shared/calculators/types.ts';
 
 let serial = 0;
 const COPY_FEEDBACK_MS = 2000;
@@ -71,16 +71,20 @@ function numberField(rootId: string, field: NumberField): { row: HTMLElement; in
   return { row, input };
 }
 
-/** A choice field: a fieldset of radio buttons drawn as segments; nothing preselected. */
+/**
+ * A choice field: a fieldset of radio buttons drawn as segments; nothing preselected. A
+ * choose-all-that-apply field gets checkboxes, drawn the same way.
+ */
 function choiceField(rootId: string, field: ChoiceField): { row: HTMLFieldSetElement; radios: HTMLInputElement[] } {
   const row = el('fieldset', 'quick-choice');
-  row.append(el('legend', 'quick-field-label', field.label));
+  // The quick view shows no hints, so a choose-all-that-apply field says so in its legend (final review, 1b).
+  row.append(el('legend', 'quick-field-label', field.multiple ? `${field.label} (all that apply)` : field.label));
   const options = el('div', 'quick-options');
   // An optional field gets a leading "None", ticked at the start: radios can't be unticked.
-  const all = field.optional ? [{ value: '', label: 'None' }, ...field.options] : field.options;
+  const all = field.optional && !field.multiple ? [{ value: '', label: 'None' }, ...field.options] : field.options;
   const radios = all.map((option) => {
     const radio = el('input', '');
-    Object.assign(radio, { type: 'radio', name: `${rootId}-${field.key}`, value: option.value });
+    Object.assign(radio, { type: field.multiple ? 'checkbox' : 'radio', name: `${rootId}-${field.key}`, value: option.value });
     radio.dataset.key = field.key;
     if (field.optional && option.value === '') radio.checked = true;
     const label = el('label', 'quick-option');
@@ -100,7 +104,9 @@ export function createQuickCalc(calc: Calculator, fullUrl: string): HTMLElement 
   root.setAttribute('aria-label', `${calc.title} calculator`);
 
   const inputs = new Map<string, HTMLInputElement>();
+  /** Each choice field's radios (or checkboxes), in option order. */
   const radios = new Map<string, HTMLInputElement[]>();
+  const multiples = new Map<string, ChoiceField>();
   // Each field's wrapper and the control to disable while the field doesn't apply.
   const wrappers: { field: Field; wrapper: HTMLElement; control: HTMLFieldSetElement | HTMLInputElement }[] = [];
   for (const group of calc.groups) {
@@ -113,6 +119,7 @@ export function createQuickCalc(calc: Calculator, fullUrl: string): HTMLElement 
         const built = choiceField(root.id, field);
         wrapper.append(built.row);
         radios.set(field.key, built.radios);
+        if (field.multiple) multiples.set(field.key, field);
         control = built.row;
       } else {
         const built = numberField(root.id, field);
@@ -153,8 +160,24 @@ export function createQuickCalc(calc: Calculator, fullUrl: string): HTMLElement 
   });
   root.append(result, foot);
 
+  // A choose-all-that-apply field's value is its ticked boxes' values joined by commas, in option order.
   const choices = (): Choices =>
-    Object.fromEntries([...radios].map(([key, group]) => [key, group.find((r) => r.checked)?.value || undefined]));
+    Object.fromEntries([...radios].map(([key, group]) => [key, group.filter((r) => r.checked).map((r) => r.value).join(',') || undefined]));
+
+  /**
+   * A box of a choose-all-that-apply field was ticked or unticked: as on the topic page, an
+   * `alone` option (None) unticks the others and any other unticks it.
+   */
+  const settleBoxes = (box: HTMLInputElement) => {
+    const field = multiples.get(box.dataset.key!);
+    if (!field) return;
+    const boxes = radios.get(field.key)!;
+    // The list before this click: the other ticked boxes, and this one if it was ticked.
+    const before = boxes.filter((b) => b !== box && b.checked).map((b) => b.value);
+    if (!box.checked) before.push(box.value);
+    const after = choiceList(field, toggleChoice(field, before.join(','), box.value));
+    for (const b of boxes) b.checked = after.includes(b.value);
+  };
 
   // Disable what doesn't apply, in place, and clear it, so a choice that no longer applies
   // is never reused silently. Choices can depend on earlier choices, so repeat until
@@ -194,7 +217,9 @@ export function createQuickCalc(calc: Calculator, fullUrl: string): HTMLElement 
   };
 
   root.addEventListener('input', (e) => {
-    if (e.target instanceof HTMLInputElement) update(e.target.dataset.key);
+    if (!(e.target instanceof HTMLInputElement)) return;
+    if (e.target.type === 'checkbox') settleBoxes(e.target);
+    update(e.target.dataset.key);
   });
   update();
   return root;
