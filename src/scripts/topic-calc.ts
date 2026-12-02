@@ -58,8 +58,11 @@ export function initTopicCalc(root: HTMLElement, calc: Calculator): void {
   }
   let report: string | undefined;
 
-  const values = (): Values =>
-    Object.fromEntries([...inputs].map(([key, input]) => [key, parseField(input.value.replace(',', '.'))]));
+  /** The typed values, plus any the module works out from them (calc.derive). */
+  const values = (): Values => {
+    const typed: Values = Object.fromEntries([...inputs].map(([key, input]) => [key, parseField(input.value.replace(',', '.'))]));
+    return calc.derive ? { ...typed, ...calc.derive(typed, choices as Choices) } : typed;
+  };
 
   /** Clear what no longer applies (a choice can depend on another), as the quick view does. */
   function settle() {
