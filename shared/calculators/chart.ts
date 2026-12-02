@@ -150,3 +150,38 @@ export function flowRoute(flow: ChartFlow, target: string, choices: Choices, val
   };
   return walk(flow.start);
 }
+
+/**
+ * What is wrong with a flowchart's shape; empty when sound. A branch with neither a value nor
+ * a range would silently never match, and a loop or a dangling `next` breaks the walk, so
+ * every registered flow is checked by the contract test.
+ */
+export function flowProblems(flow: ChartFlow): string[] {
+  const problems: string[] = [];
+  const nodes = new Map(flow.nodes.map((n) => [n.id, n]));
+  const ends = new Set(flow.ends.map((e) => e.id));
+  if (!nodes.has(flow.start)) problems.push(`start ${flow.start} is not a node`);
+  for (const n of flow.nodes) {
+    for (const b of n.branches) {
+      if (b.value === undefined && b.range === undefined) problems.push(`${n.id}/${b.id} has neither a value nor a range`);
+      if (b.value !== undefined && b.range !== undefined) problems.push(`${n.id}/${b.id} has both a value and a range`);
+      if (!nodes.has(b.next) && !ends.has(b.next)) problems.push(`${n.id}/${b.id} leads to unknown ${b.next}`);
+    }
+  }
+  const seen = new Set<string>();
+  const visit = (id: string, trail: Set<string>) => {
+    if (trail.has(id)) {
+      problems.push(`loop at ${id}`);
+      return;
+    }
+    if (seen.has(id)) return;
+    seen.add(id);
+    const node = nodes.get(id);
+    if (!node) return;
+    const next = new Set(trail).add(id);
+    for (const b of node.branches) visit(b.next, next);
+  };
+  if (nodes.has(flow.start)) visit(flow.start, new Set());
+  for (const id of [...nodes.keys(), ...ends]) if (!seen.has(id)) problems.push(`${id} is never reached`);
+  return [...new Set(problems)];
+}
