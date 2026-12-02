@@ -18,7 +18,7 @@ test('the Valve disease page shows its head and its sections in order', async ({
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Valve disease');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Cardiac');
   await expect(page.locator('.topic-meta')).toContainText('ACC/AHA 2020 stages · ASE/EACVI echo grading');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['calculator', 'categories', 'management', 'measurement', 'technique', 'background', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Calculator', 'Categories', 'Management', 'Measurement', 'Technique', 'Background', 'Sources']);
   // No Applies to section on this page (layout.json).

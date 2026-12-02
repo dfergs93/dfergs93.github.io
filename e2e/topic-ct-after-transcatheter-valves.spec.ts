@@ -14,7 +14,7 @@ test('the CT after transcatheter valve replacement page shows its head and its s
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('CT after transcatheter valve replacement');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Cardiac');
   await expect(page.locator('.topic-meta')).toContainText('SCCT 2019/2025 (TAVR)');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['categories', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Categories', 'Sources']);
   await expect(page.locator('#categories h3')).toHaveText([/^HALT and leaflet motion/, /^After TAVR/]);

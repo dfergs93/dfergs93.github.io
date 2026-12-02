@@ -14,7 +14,7 @@ test('the Coronary CT angiography page shows its head and its sections in order'
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Coronary CT angiography');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Cardiac');
   await expect(page.locator('.topic-meta')).toContainText('CAR/CSTR cardiac CT, part 1 2024 · CAD-RADS 2.0');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['categories', 'management', 'reporting', 'technique', 'background', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Categories', 'Management', 'Reporting', 'Technique', 'Background', 'Sources']);
   await expect(page.locator('#categories h3')).toHaveText([/^Plaque burden \(P\)/, /^High-risk plaque \(HRP\)/]);

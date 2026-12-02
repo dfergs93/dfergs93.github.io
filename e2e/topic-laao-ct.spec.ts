@@ -14,7 +14,7 @@ test('the LAAO page shows its head, its sections in order and both Applies to pa
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('LAAO planning CT');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Cardiac');
   await expect(page.locator('.topic-meta')).toContainText('Korsholm expert CT recommendations 2020');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['applies-to', 'management', 'measurement', 'reporting', 'technique', 'background', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Applies to', 'Management', 'Measurement', 'Reporting', 'Technique', 'Background', 'Sources']);
   await expect(page.locator('.scope-use h3')).toHaveText('Use for');

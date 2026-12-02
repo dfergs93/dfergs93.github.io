@@ -14,7 +14,7 @@ test('the TTVR page shows its head and its sections in order', async ({ page }) 
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('TTVR planning CT');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Cardiac');
   await expect(page.locator('.topic-meta')).toContainText('Hausleiter expert consensus 2025');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['management', 'measurement', 'reporting', 'technique', 'background', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Management', 'Measurement', 'Reporting', 'Technique', 'Background', 'Sources']);
   await expect(page.locator('#measurement h3')).toHaveText([/^Annulus/, /^Coaptation gap/, /^Right heart and nearby structures/, /^Access/, /^By device type/]);
