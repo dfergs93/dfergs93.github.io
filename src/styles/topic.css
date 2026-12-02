@@ -172,3 +172,8 @@
   .flow-branches { flex-direction: column; padding-left: 0; }
   .flow-branch { display: flex; justify-content: space-between; width: 100%; }
 }
+
+/* Several items in one table cell (O-RADS lesions): one per line, a wrapped line indented under
+   its item so it can't read as a new one (final review, 1c). */
+.topic-section td .cell-item { display: block; padding-left: 0.9em; text-indent: -0.9em; }
+.topic-section td .cell-item + .cell-item { margin-top: 4px; }

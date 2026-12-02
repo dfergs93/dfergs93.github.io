@@ -14,7 +14,7 @@ test('the Obstetric ultrasound page shows its head and its sections in order', a
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Obstetric ultrasound findings');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Obstetrics');
   await expect(page.locator('.topic-meta')).toContainText('PSBC Obstetrical Ultrasound Standards November 2025, v.2');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['management', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Management', 'Sources']);
   await expect(page.locator('#management h3')).toHaveText([
@@ -92,4 +92,11 @@ test('no horizontal scroll at 320 px', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 740 });
   await page.goto(URL);
   expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+});
+
+test('a recalculated chance over 1 in 300 says what it qualifies for (final review, 1c)', async ({ page }) => {
+  await page.goto('/guidelines/obstetric-ultrasound/');
+  for (const marker of ['Echogenic bowel', 'Increased nuchal fold']) {
+    await expect(page.locator('tr', { hasText: marker }).first()).toContainText('over 1 in 300 qualifies for amniocentesis or funded NIPT');
+  }
 });

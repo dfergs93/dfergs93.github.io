@@ -4341,14 +4341,14 @@
     {
       "page": "obstetric-ultrasound",
       "section": "management",
-      "text": "Isolated echogenic bowel: after a negative NIPT, the chance of Down syndrome stays low; after SIPS/IPS/Quad or no screen, recalculate it",
+      "text": "Isolated echogenic bowel: after a negative NIPT, the chance of Down syndrome stays low; after SIPS/IPS/Quad or no screen, recalculate it; over 1 in 300 qualifies for amniocentesis or funded NIPT",
       "items": [
         "ob-us-findings"
       ],
       "ref": "ob-sm-eb-t21",
       "recheck": {
         "agrees": true,
-        "note": "Read PDF p65: negative NIPT, chance of Down syndrome remains low; SIPS/IPS/Quad or no screen, recalculate. Same."
+        "note": "Read PDF p65: negative NIPT, chance of Down syndrome remains low; SIPS/IPS/Quad or no screen, recalculate. Same. Integrator, final review: added the source's next step, read on PDF p65: 'If revised chance of Down syndrome is greater than 1 in 300, patient qualifies for amniocentesis or funded NIPT'."
       }
     },
     {
@@ -4406,14 +4406,14 @@
     {
       "page": "obstetric-ultrasound",
       "section": "management",
-      "text": "Nuchal fold 6–7 mm with normal cardiac views: after SIPS/IPS/Quad or no screen, recalculate the chance of Down syndrome",
+      "text": "Nuchal fold 6–7 mm with normal cardiac views: after SIPS/IPS/Quad or no screen, recalculate the chance of Down syndrome; over 1 in 300 qualifies for amniocentesis or funded NIPT",
       "items": [
         "ob-us-findings"
       ],
       "ref": "ob-sm-nf-recalc",
       "recheck": {
         "agrees": true,
-        "note": "Read PDF p64: 6-7 mm, normal cardiac views, SIPS/IPS/Quad or no screen, chance of Down syndrome recalculated. Same."
+        "note": "Read PDF p64: 6-7 mm, normal cardiac views, SIPS/IPS/Quad or no screen, chance of Down syndrome recalculated. Same. Integrator, final review: added the source's next step, read on PDF p64: 'If revised chance of Down syndrome is greater than 1 in 300, patient qualifies for amniocentesis or funded NIPT'."
       }
     },
     {

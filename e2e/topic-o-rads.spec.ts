@@ -14,7 +14,7 @@ test('the Ovaries and adnexa page shows its head and its sections in order', asy
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Ovaries and adnexa');
   await expect(page.locator('.topic-head .crumb')).toHaveText('GU & pelvis');
   await expect(page.locator('.topic-meta')).toContainText('ACR O-RADS US v2022 · MRI 2024');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['categories', 'management', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Categories', 'Management', 'Sources']);
   await expect(page.locator('#categories h3')).toHaveText([/^O-RADS US v2022/, /^Classic benign lesions on US/, /^US terms/, /^O-RADS MRI/]);
@@ -86,4 +86,12 @@ test('no horizontal scroll at 320 px', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 740 });
   await page.goto(URL);
   expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+});
+
+test('each lesion in a score cell is its own line, a wrap indented under it (final review, 1c)', async ({ page }) => {
+  await page.goto('/guidelines/o-rads/');
+  const row = page.locator('#categories tr', { hasText: 'Almost certainly benign' }).first();
+  await expect(row.locator('.cell-item')).toHaveCount(5);
+  const indent = await row.locator('.cell-item').first().evaluate((el) => getComputedStyle(el).textIndent);
+  expect(parseFloat(indent)).toBeLessThan(0);
 });
