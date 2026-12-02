@@ -27,7 +27,7 @@ test('the annulus is measured in both phases, with no single sizing rule', async
   const measurement = page.locator('#measurement');
   await expect(measurement).toContainText('measure it in end-systole and mid-diastole');
   await expect(measurement).toContainText('40% (systole) and 90% (diastole) of the R-R interval');
-  await expect(measurement).toContainText('The sizing phase and measurements are device-specific');
+  await expect(measurement).toContainText('Sizing measurements are device-specific');
   await expect(measurement).not.toContainText('Primary sizing metric');
   await expect(measurement).not.toContainText('40–55 mm');
 });

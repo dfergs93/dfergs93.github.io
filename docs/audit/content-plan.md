@@ -838,7 +838,7 @@ Findings recorded as not carried into any page: B1-lung-rads-39, B1-guidelines-s
 | tmvr-ct | TMVR planning CT | /cardiac/tmvr-ct/ | current |
 | ttvr-ct | TTVR planning CT | /cardiac/ttvr-ct/ | current |
 | laao-ct | LAAO planning CT | /cardiac/laao-ct/ | current |
-| valve-grading | Valve disease | /cardiac/valve-grading/ | current, retitled from "Valve grading" |
+| valve-grading | Valve disease | /cardiac/valve-grading/ | current |
 | bernoulli | Simplified Bernoulli | /cardiac/valve-grading/#calculator | current |
 | cardiac-mri-sequences | Cardiac MRI technique and normal values | /cardiac/cardiac-mri-sequences/ | current, retitled from "Cardiac MRI sequences and normal values" |
 | cmr-stress-perfusion | Stress perfusion CMR | /cardiac/cmr-stress-perfusion/ | current, retitled from "Stress perfusion protocol" |

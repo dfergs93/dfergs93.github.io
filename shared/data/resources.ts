@@ -68,17 +68,17 @@ export const RESOURCE_DATA = [
     calculator: true,
     summary: 'Converts peak velocity to peak gradient and back, with stenosis grading.',
     aliases: ['pressure gradient', 'peak velocity', 'gradient', 'stenosis', '4v2'],
-    url: `${C}calculators/bernoulli/`,
+    url: 'https://dfergs93.github.io/cardiac/valve-grading/', // the quick view's link opens its #calculator (stage 3, plan 1e)
   },
   {
     id: 'valve-grading',
-    title: 'Valve grading',
+    title: 'Valve disease', // retitled for the topic (stage 3, plan 1e)
     area: 'cardiac',
     version: 'ACC/AHA 2020 · ASE/EACVI',
     calculator: false,
-    summary: 'Severity thresholds for valve stenosis and regurgitation, by echo and CMR.',
-    aliases: ['valve', 'valvular', 'aortic stenosis', 'aortic regurgitation', 'mitral regurgitation', 'tricuspid regurgitation', 'pulmonary regurgitation', 'regurgitant fraction'],
-    url: `${C}valves/`,
+    summary: 'Grading of valve stenosis and regurgitation by echo and CMR, when to intervene, and the Bernoulli converter.',
+    aliases: ['valve', 'valvular', 'aortic stenosis', 'aortic regurgitation', 'mitral regurgitation', 'tricuspid regurgitation', 'pulmonary regurgitation', 'regurgitant fraction', 'valve disease', 'mitral stenosis', 'tricuspid stenosis', 'pulmonary stenosis', 'low flow low gradient', 'vena contracta', 'eroa', 'wilkins score', 'aortic valve calcium score', 'rvsp', 'massive torrential tr'],
+    url: 'https://dfergs93.github.io/cardiac/valve-grading/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'cardiac-mri-sequences',

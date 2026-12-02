@@ -831,7 +831,8 @@
     "url": "https://doi.org/10.1016/j.echo.2017.02.009",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Journal PDF (21 pages, pp. 372-392; printed page = PDF page + 371) from asecho.org's guideline page (www.asecho.org/guideline/update-of-aortic-valve-stenosis/), downloaded 2026-11-27 with a .txt copy. Copyright ASE/EACVI, so restate and link."
+    "note": "Journal PDF (21 pages, pp. 372-392; printed page = PDF page + 371) from asecho.org's guideline page (www.asecho.org/guideline/update-of-aortic-valve-stenosis/), downloaded 2026-11-27 with a .txt copy. Copyright ASE/EACVI, so restate and link.",
+    "short": "ASE/EACVI 2017"
   },
   {
     "id": "eae-ase-valve-stenosis-2009",
@@ -842,7 +843,8 @@
     "url": "https://doi.org/10.1016/j.echo.2008.11.029",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Journal PDF (23 pages = pp. 1-23) from asecho.org (www.asecho.org/guideline/valve-stenosis/, file '2009_Echo-Assessment-of-Valve-Stenosis_note_added.pdf'), downloaded 2026-11-27 with a .txt copy. ASE has added a note on p. 1: since this guideline ASE endorsed the 2014 AHA/ACC VHD guideline, and the 2014 AHA/ACC stages of mitral stenosis and valve areas \"should be used instead of the descriptions and values for mitral stenosis in ASE's 2009 guideline\". Republished with permission from the ESC; copyright held, so restate and link."
+    "note": "Journal PDF (23 pages = pp. 1-23) from asecho.org (www.asecho.org/guideline/valve-stenosis/, file '2009_Echo-Assessment-of-Valve-Stenosis_note_added.pdf'), downloaded 2026-11-27 with a .txt copy. ASE has added a note on p. 1: since this guideline ASE endorsed the 2014 AHA/ACC VHD guideline, and the 2014 AHA/ACC stages of mitral stenosis and valve areas \"should be used instead of the descriptions and values for mitral stenosis in ASE's 2009 guideline\". Republished with permission from the ESC; copyright held, so restate and link.",
+    "short": "EAE/ASE 2009"
   },
   {
     "id": "ase-scmr-regurgitation-2017",
@@ -853,7 +855,8 @@
     "url": "https://doi.org/10.1016/j.echo.2017.01.007",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Journal PDF (69 pages, pp. 303-371; printed page = PDF page + 302) from asecho.org (www.asecho.org/guideline/native-valvular-regurgitation/), downloaded 2026-11-27 with a .txt copy. Copyright 2017 ASE, so restate and link. Still ASE's current regurgitation guideline: ASE's October 2026 AR quick guide cites it."
+    "note": "Journal PDF (69 pages, pp. 303-371; printed page = PDF page + 302) from asecho.org (www.asecho.org/guideline/native-valvular-regurgitation/), downloaded 2026-11-27 with a .txt copy. Copyright 2017 ASE, so restate and link. Still ASE's current regurgitation guideline: ASE's October 2026 AR quick guide cites it.",
+    "short": "ASE/SCMR 2017"
   },
   {
     "id": "acc-aha-vhd-2020",
@@ -876,7 +879,8 @@
     "url": "https://doi.org/10.1093/eurheartj/ehaf194",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "The European Journal of Cardio-Thoracic Surgery co-publication (identical text; 109 pages numbered 1-109), the publisher's PDF as deposited in IRIS, the San Raffaele University repository (iris.unisr.it, handle 20.500.11768/200606), downloaded 2026-11-27 with a .txt copy. Locations are EJCTS pages, not EHJ pages. academic.oup.com and Amsterdam UMC's copy answered Cloudflare checks (not circumvented). \"Published for personal and educational use only ... may not be reproduced ... without written permission\", so restate and link."
+    "note": "The European Journal of Cardio-Thoracic Surgery co-publication (identical text; 109 pages numbered 1-109), the publisher's PDF as deposited in IRIS, the San Raffaele University repository (iris.unisr.it, handle 20.500.11768/200606), downloaded 2026-11-27 with a .txt copy. Locations are EJCTS pages, not EHJ pages. academic.oup.com and Amsterdam UMC's copy answered Cloudflare checks (not circumvented). \"Published for personal and educational use only ... may not be reproduced ... without written permission\", so restate and link.",
+    "short": "ESC/EACTS 2025"
   },
   {
     "id": "acc-ecdp-tr-2025",
@@ -887,7 +891,8 @@
     "url": "https://doi.org/10.1016/j.jacc.2025.07.002",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "valves/index.md relies on it for the 5-grade TR scheme and the referral advice. Read 2026-11-29 from the owner's copy of the publisher's PDF (40 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "valves/index.md relies on it for the 5-grade TR scheme and the referral advice. Read 2026-11-29 from the owner's copy of the publisher's PDF (40 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "ACC TR pathway 2025"
   },
   {
     "id": "myerson-ar-cmr-2012",
@@ -898,7 +903,8 @@
     "url": "https://doi.org/10.1161/CIRCULATIONAHA.111.083600",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "Primary paper for the page's 'RF >33%: 85% vs 8% progression to surgery (Myerson)'. Read 2026-11-29 from the owner's copy of the publisher's PDF (9 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "Primary paper for the page's 'RF >33%: 85% vs 8% progression to surgery (Myerson)'. Read 2026-11-29 from the owner's copy of the publisher's PDF (9 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Myerson 2012"
   },
   {
     "id": "myerson-mr-cmr-2016",
@@ -909,7 +915,8 @@
     "url": "https://doi.org/10.1161/CIRCULATIONAHA.115.017888",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Accepted manuscript as published ahead of print by Circulation (32 pages; manuscript pagination, no journal page numbers), from White Rose Research Online (eprints.whiterose.ac.uk/100181, 'Version: Accepted Version'), downloaded 2026-11-27 with a .txt copy (the <= sign drops out of the text copy). Copyright 2016 AHA, all rights reserved, so restate and link."
+    "note": "Accepted manuscript as published ahead of print by Circulation (32 pages; manuscript pagination, no journal page numbers), from White Rose Research Online (eprints.whiterose.ac.uk/100181, 'Version: Accepted Version'), downloaded 2026-11-27 with a .txt copy (the <= sign drops out of the text copy). Copyright 2016 AHA, all rights reserved, so restate and link.",
+    "short": "Myerson 2016"
   },
   {
     "id": "malahfji-ar-cmr-2023",
@@ -920,7 +927,8 @@
     "url": "https://doi.org/10.1016/j.jacc.2023.03.001",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Primary paper for the page's Malahfji rows. Full text read 2026-11-28 from the NSF Public Access Repository (par.nsf.gov/biblio/10445583, labelled 'Accepted Manuscript' but the file is the publisher's typeset article plus the supplemental appendix): 33 PDF pages, PDF pp. 1-14 = journal pp. 1885-1898 (journal page = PDF page + 1884), supplement from PDF p. 15. '© 2023 by the American College of Cardiology Foundation. Published by Elsevier': restate and link. 458 asymptomatic patients, 4 centres, moderate or severe AR by CMR (RVol >=30 mL or RF >=30%), LVEF >=50%; primary outcome a composite of AR symptoms, LVEF <50%, guideline LV-dilation referral for AVR, or death under medical management (p. 1887). Supersedes malahfji-ar-cmr-2023-abstract."
+    "note": "Primary paper for the page's Malahfji rows. Full text read 2026-11-28 from the NSF Public Access Repository (par.nsf.gov/biblio/10445583, labelled 'Accepted Manuscript' but the file is the publisher's typeset article plus the supplemental appendix): 33 PDF pages, PDF pp. 1-14 = journal pp. 1885-1898 (journal page = PDF page + 1884), supplement from PDF p. 15. '© 2023 by the American College of Cardiology Foundation. Published by Elsevier': restate and link. 458 asymptomatic patients, 4 centres, moderate or severe AR by CMR (RVol >=30 mL or RF >=30%), LVEF >=50%; primary outcome a composite of AR symptoms, LVEF <50%, guideline LV-dilation referral for AVR, or death under medical management (p. 1887). Supersedes malahfji-ar-cmr-2023-abstract.",
+    "short": "Malahfji 2023"
   },
   {
     "id": "kammerlander-ar-cmr-2019",
@@ -953,7 +961,8 @@
     "url": "https://doi.org/10.1001/jamacardio.2022.2108",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "The likely primary paper for the page's 'RF >=32-35%' and 'LVESVi >=45 mL/m2' rows (the page cites only the reviews). Read 2026-11-29 from the owner's copy of the publisher's PDF (10 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "The likely primary paper for the page's 'RF >=32-35%' and 'LVESVi >=45 mL/m2' rows (the page cites only the reviews). Read 2026-11-29 from the owner's copy of the publisher's PDF (10 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Hashimoto 2022"
   },
   {
     "id": "ranard-ar-imaging-2023",
@@ -964,7 +973,8 @@
     "url": "https://doi.org/10.1016/j.jacc.2023.08.051",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "valves/index.md AR reference 1 (citation correct). A review: per README its thresholds are traced to the papers it cites. Read 2026-11-29 from the owner's copy of the publisher's PDF (14 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "valves/index.md AR reference 1 (citation correct). A review: per README its thresholds are traced to the papers it cites. Read 2026-11-29 from the owner's copy of the publisher's PDF (14 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Ranard 2023 (review)"
   },
   {
     "id": "pawar-ar-review-2026",
@@ -975,7 +985,8 @@
     "url": "https://doi.org/10.1016/j.jacc.2025.10.026",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "valves/index.md AR reference 2 (citation correct). Read 2026-11-29 from the owner's copy of the publisher's PDF (29 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "valves/index.md AR reference 2 (citation correct). Read 2026-11-29 from the owner's copy of the publisher's PDF (29 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Pawar 2026 (review)"
   },
   {
     "id": "hahn-tr-grading-2017",
@@ -1088,7 +1099,8 @@
     "url": "https://doi.org/10.1016/j.echo.2014.10.003",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Journal PDF (53 pages: pp. 1-39 plus online appendix; printed page = PDF page) from asecho.org's guideline page (www.asecho.org/wp-content/uploads/2025/04/2015_ChamberQuantificationREV.pdf), downloaded 2026-11-27 with a .txt copy. 'Copyright 2015 by the American Society of Echocardiography', so restate and link. Used for valves/index.md's aortic root normal values (Table 14, p. 32)."
+    "note": "Journal PDF (53 pages: pp. 1-39 plus online appendix; printed page = PDF page) from asecho.org's guideline page (www.asecho.org/wp-content/uploads/2025/04/2015_ChamberQuantificationREV.pdf), downloaded 2026-11-27 with a .txt copy. 'Copyright 2015 by the American Society of Echocardiography', so restate and link. Used for valves/index.md's aortic root normal values (Table 14, p. 32).",
+    "short": "ASE/EACVI chamber quantification 2015"
   },
   {
     "id": "ase-right-heart-2025",
@@ -1099,7 +1111,8 @@
     "url": "https://doi.org/10.1016/j.echo.2025.01.006",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Journal PDF (46 pages, pp. 141-186; printed page = PDF page + 140) from asecho.org (www.asecho.org/wp-content/uploads/2025/03/PIIS0894731725000379.pdf), downloaded 2026-11-27 with a .txt copy. 'Copyright 2025 Published by Elsevier Inc. on behalf of the American Society of Echocardiography', so restate and link. Used for valves/index.md's RVSP formula and RAP estimates (p. 160)."
+    "note": "Journal PDF (46 pages, pp. 141-186; printed page = PDF page + 140) from asecho.org (www.asecho.org/wp-content/uploads/2025/03/PIIS0894731725000379.pdf), downloaded 2026-11-27 with a .txt copy. 'Copyright 2025 Published by Elsevier Inc. on behalf of the American Society of Echocardiography', so restate and link. Used for valves/index.md's RVSP formula and RAP estimates (p. 160).",
+    "short": "ASE right heart 2025"
   },
   {
     "id": "myerson-ar-cmr-2012-abstract",
@@ -1132,7 +1145,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/30448117/",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "The authors' own abstract of kammerlander-ar-cmr-2019 (full text not readable), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/kammerlander-ar-cmr-2019-abstract.txt. Abstract only. 'Copyright © 2019 American College of Cardiology Foundation ... All rights reserved.'"
+    "note": "The authors' own abstract of kammerlander-ar-cmr-2019 (full text not readable), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/kammerlander-ar-cmr-2019-abstract.txt. Abstract only. 'Copyright © 2019 American College of Cardiology Foundation ... All rights reserved.'",
+    "short": "Kammerlander 2019 (abstract)"
   },
   {
     "id": "senapati-ar-fibrosis-2021-abstract",
@@ -1143,7 +1157,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/34274265/",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "The authors' own abstract of senapati-ar-fibrosis-2021 (full text not readable), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/senapati-ar-fibrosis-2021-abstract.txt. Abstract only. 'Copyright © 2021 American College of Cardiology Foundation ... All rights reserved.'"
+    "note": "The authors' own abstract of senapati-ar-fibrosis-2021 (full text not readable), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/senapati-ar-fibrosis-2021-abstract.txt. Abstract only. 'Copyright © 2021 American College of Cardiology Foundation ... All rights reserved.'",
+    "short": "Senapati 2021 (abstract)"
   },
   {
     "id": "hashimoto-ar-cmr-2022-abstract",
@@ -1165,7 +1180,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/41177341/",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "The authors' own abstract of benzoni-tr-vca-2026 (full text not readable), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/benzoni-tr-vca-2026-abstract.txt. Abstract only. 'Copyright © 2025 American Society of Echocardiography. Published by Elsevier Inc. All rights reserved.'"
+    "note": "The authors' own abstract of benzoni-tr-vca-2026 (full text not readable), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/benzoni-tr-vca-2026-abstract.txt. Abstract only. 'Copyright © 2025 American Society of Echocardiography. Published by Elsevier Inc. All rights reserved.'",
+    "short": "Benzoni 2026 (abstract)"
   },
   {
     "id": "faber-ar-cmr-2021",
@@ -1176,7 +1192,8 @@
     "url": "https://doi.org/10.1007/s10554-021-02255-7",
     "access": "owner-supplied",
     "reuse": "reproduce",
-    "note": "Primary paper Ranard 2023 (ref. 22) cites for the CMR regurgitant fraction (32%) that predicts the need for aortic valve surgery (B3-valve-grading-11). Read 2026-11-29 from the owner's copy of the publisher's PDF (9 pages). Open access under CC BY 4.0, so its tables may be reproduced with attribution and a link to the licence."
+    "note": "Primary paper Ranard 2023 (ref. 22) cites for the CMR regurgitant fraction (32%) that predicts the need for aortic valve surgery (B3-valve-grading-11). Read 2026-11-29 from the owner's copy of the publisher's PDF (9 pages). Open access under CC BY 4.0, so its tables may be reproduced with attribution and a link to the licence.",
+    "short": "Faber 2021"
   },
   {
     "id": "vejpongsa-ar-remodelling-2022",
@@ -1187,7 +1204,8 @@
     "url": "https://doi.org/10.1016/j.jcmg.2022.05.006",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "Primary paper Ranard 2023 (ref. 23) cites for the 35% regurgitant fraction (B3-valve-grading-11, -16). Read 2026-11-29 from the owner's copy of the publisher's PDF (12 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "Primary paper Ranard 2023 (ref. 23) cites for the 35% regurgitant fraction (B3-valve-grading-11, -16). Read 2026-11-29 from the owner's copy of the publisher's PDF (12 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Vejpongsa 2022"
   },
   {
     "id": "seldrum-lv-remodelling-2019",
@@ -1198,7 +1216,8 @@
     "url": "https://doi.org/10.1053/j.jvca.2018.11.013",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "Primary paper Ranard 2023 (ref. 56) cites for LVEDVi >155 mL/m2 (B3-valve-grading-20). Read 2026-11-29 from the owner's copy of the publisher's PDF (11 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "Primary paper Ranard 2023 (ref. 56) cites for LVEDVi >155 mL/m2 (B3-valve-grading-20). Read 2026-11-29 from the owner's copy of the publisher's PDF (11 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Seldrum 2019"
   },
   {
     "id": "fernandez-golfin-ar-strain-2021",
@@ -1209,7 +1228,8 @@
     "url": "https://doi.org/10.1007/s00330-020-07651-6",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "Primary paper Ranard 2023 (ref. 59) and Pawar 2026 (ref. 67) cite for the CMR global longitudinal strain figure (B3-valve-grading-21). Read 2026-11-29 from the owner's copy of the publisher's PDF (10 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "Primary paper Ranard 2023 (ref. 59) and Pawar 2026 (ref. 67) cite for the CMR global longitudinal strain figure (B3-valve-grading-21). Read 2026-11-29 from the owner's copy of the publisher's PDF (10 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Fernández-Golfín 2021"
   },
   {
     "id": "tvarc-tr-2023",
@@ -1220,7 +1240,8 @@
     "url": "https://doi.org/10.1093/eurheartj/ehad653",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "Academic research consortium definitions; the ACC 2025 TR pathway credits its Table 2 five-grade TR scale to it (B3-valve-grading-41). Read 2026-11-29 from the owner's copy of the publisher's PDF (25 pages). Open access under CC BY-NC-ND 4.0: it may be shared unchanged, non-commercially, with attribution, but not adapted, so its tables are restated and linked."
+    "note": "Academic research consortium definitions; the ACC 2025 TR pathway credits its Table 2 five-grade TR scale to it (B3-valve-grading-41). Read 2026-11-29 from the owner's copy of the publisher's PDF (25 pages). Open access under CC BY-NC-ND 4.0: it may be shared unchanged, non-commercially, with attribution, but not adapted, so its tables are restated and linked.",
+    "short": "TVARC 2023"
   },
   {
     "id": "scmr-protocols-2020",

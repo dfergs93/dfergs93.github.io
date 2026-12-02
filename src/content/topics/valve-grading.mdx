@@ -1,0 +1,286 @@
+---
+title: Valve disease
+area: cardiac
+lead: ACC/AHA
+version: '2020 stages · ASE/EACVI echo grading'
+sources: [acc-aha-vhd-2020, ase-eacvi-as-2017, ase-scmr-regurgitation-2017, eae-ase-valve-stenosis-2009, esc-eacts-vhd-2025, tvarc-tr-2023, acc-ecdp-tr-2025, benzoni-tr-vca-2026-abstract, car-cstr-cardiac-ct-2-2024, ase-chamber-quant-2015, ase-right-heart-2025, myerson-ar-cmr-2012, faber-ar-cmr-2021, hashimoto-ar-cmr-2022, vejpongsa-ar-remodelling-2022, malahfji-ar-cmr-2023, kammerlander-ar-cmr-2019-abstract, senapati-ar-fibrosis-2021-abstract, fernandez-golfin-ar-strain-2021, seldrum-lv-remodelling-2019, myerson-mr-cmr-2016, ranard-ar-imaging-2023, pawar-ar-review-2026]
+checked: pending
+description: Grading of valve stenosis and regurgitation by echo and CMR (ACC/AHA 2020 stages, ASE grading), when to intervene, and the Bernoulli calculator.
+---
+
+<Section id="calculator" refs={['vg-bern-formula', 'vg-bern-mean', 'vg-bern-proximal']}>
+
+{/* Plan 1e: the front page's Bernoulli quick view, shown on the page (QuickCalculator is added at integration). */}
+<QuickCalculator id="bernoulli" />
+
+### Notes
+
+- 4v² of the peak velocity is the peak (maximum) gradient.
+- The mean gradient is traced from the Doppler envelope; it can’t be worked out from one velocity.
+- With a proximal (LVOT) velocity over 1.5 m/s, or a peak velocity under 3.0 m/s, use ΔP = 4(Vmax² − Vproximal²) (ASE/EACVI 2017).
+
+</Section>
+
+<Section id="categories" refs={['vg-acc-stages']}>
+
+### Aortic stenosis <Refs refs={['vg-acc-as-a', 'vg-acc-as-b', 'vg-acc-as-c', 'vg-acc-as-vs', 'vg-acc-as-ratio', 'vg-ase-as-velocity', 'vg-ase-as-area', 'vg-ase-as-any', 'vg-ase-peak', 'vg-eae-ava']} />
+
+| Grade | Vmax (m/s) | Mean gradient (mmHg) | AVA (cm²) | AVAi (cm²/m²) | Velocity ratio |
+|---|---|---|---|---|---|
+| At risk (stage A) | &lt; 2.0, normal leaflet motion | | | | |
+| Mild (stage B) | 2.0–2.9 | &lt; 20 | > 1.5 | > 0.85 | > 0.50 |
+| Moderate (stage B) | 3.0–3.9 | 20–39 | 1.0–1.5 | 0.60–0.85 | 0.25–0.50 |
+| Severe (stages C1, C2, D1) | ≥ 4.0 | ≥ 40 | &lt; 1.0 | &lt; 0.6 | &lt; 0.25 |
+| Very severe | ≥ 5.0 | ≥ 60 | | | |
+
+- Vmax and mean gradient: ACC/AHA 2020’s stage criteria, either one. AVA, AVAi and velocity ratio: ASE/EACVI 2017.
+- Any one of AVA &lt; 1.0 cm², Vmax ≥ 4.0 m/s or mean gradient ≥ 40 mmHg can suggest severe AS; ideally all agree.
+- ACC/AHA 2020: in severe AS the AVA is typically ≤ 1.0 cm² (AVAi ≤ 0.6 cm²/m²) but isn’t required; a velocity ratio ≤ 0.25 is consistent with severe AS.
+- ASE/EACVI 2017 calls Vmax ≤ 2.5 m/s aortic sclerosis (mild from 2.6 m/s) and puts moderate at 3.0–4.0 m/s and 20–40 mmHg.
+- Peak gradient adds nothing to Vmax: 2.0, 3.0, 4.0 and 5.0 m/s are 16, 36, 64 and 100 mmHg.
+- Normal AVA in adults: about 3.0–4.0 cm².
+
+### Low-flow, low-gradient aortic stenosis <Refs refs={['vg-acc-as-d2', 'vg-acc-as-dse', 'vg-acc-as-d3', 'vg-acc-as-d3-bp', 'vg-ase-lflg', 'vg-acc-calcium-use', 'vg-esc-lflg', 'vg-esc-flow-reserve']} />
+
+| | Reduced LVEF (stage D2) | Normal LVEF, paradoxical (stage D3) |
+|---|---|---|
+| LVEF | &lt; 50% | ≥ 50% |
+| AVA | ≤ 1.0 cm² | ≤ 1.0 cm² (AVAi ≤ 0.6 cm²/m²) |
+| At rest | Vmax &lt; 4 m/s or mean gradient &lt; 40 mmHg | Vmax &lt; 4 m/s or mean gradient &lt; 40 mmHg |
+| Stroke volume index | &lt; 35 mL/m² (ASE/EACVI 2017) | &lt; 35 mL/m², measured when normotensive (systolic BP &lt; 140 mmHg) |
+| Next | Dobutamine stress echo: severe if AVA &lt; 1.0 cm² with Vmax ≥ 4 m/s at any flow rate. CT calcium score (Technique) | CT calcium score (Technique) |
+
+- ESC/EACTS 2025 differs: stroke volume index ≤ 35 mL/m² in both; flow reserve on dobutamine is a stroke volume rise ≥ 20%.
+
+### Aortic regurgitation <Refs refs={['vg-scmr-ar', 'vg-scmr-ar-vc', 'vg-scmr-ar-sub', 'vg-acc-ar-moderate', 'vg-acc-ar-severe', 'vg-scmr-cmr', 'vg-esc-ar-fig4']} />
+
+| Grade | RVol (mL/beat) | RF (%) | EROA (cm²) | Vena contracta (mm) |
+|---|---|---|---|---|
+| Mild (I) | &lt; 30 | &lt; 30 | &lt; 0.10 | &lt; 3 |
+| Moderate (II) | 30–44 | 30–39 | 0.10–0.19 | 3–6 |
+| Moderate (III) | 45–59 | 40–49 | 0.20–0.29 | 3–6 |
+| Severe (IV) | ≥ 60 | ≥ 50 | ≥ 0.30 | > 6 |
+
+- Echo grading, ASE/SCMR 2017: RVol, RF and EROA split moderate into grades II and III.
+- ACC/AHA 2020: one moderate band (RVol 30–59 mL, RF 30–49%, EROA 0.10–0.29 cm²); chronic severe AR also needs LV dilation.
+- CMR uses the same cut-offs: severe at RF ≥ 50% (ASE/SCMR 2017, ACC/AHA 2020). Lower CMR thresholds from outcome studies are research findings (Background).
+- ESC/EACTS 2025 differs: severe AR at RF > 40% by CMR, > 50% by echo.
+
+### Mitral stenosis <Refs refs={['vg-acc-ms-a', 'vg-acc-ms-b', 'vg-acc-ms-cd', 'vg-acc-ms-area', 'vg-acc-ms-severe', 'vg-acc-ms-gradient', 'vg-acc-echo-ms', 'vg-eae-mva', 'vg-eae-note', 'vg-esc-ms']} />
+
+| Stage | Valve and flow | Consequences |
+|---|---|---|
+| A, at risk | Mild valve doming in diastole; normal transmitral flow velocity | None |
+| B, progressive | MVA > 1.5 cm²; pressure half-time &lt; 150 ms | Mild to moderate LA enlargement; normal pulmonary pressure at rest |
+| C and D, severe (D with symptoms) | MVA ≤ 1.5 cm²; pressure half-time ≥ 150 ms | Severe LA enlargement; PASP > 50 mmHg |
+
+- Rheumatic MS. MVA by planimetry (2D or 3D) or from the pressure half-time.
+- There is no moderate stage: an MVA of 1.0–1.5 cm² is severe.
+- Mean gradient isn’t a severity criterion: it varies with heart rate and flow. In severe MS it is usually > 5 to 10 mmHg.
+- Echo without symptoms and with normal LV function: every 3–5 years at MVA > 1.5 cm², every 1–2 years at 1.0–1.5 cm², every year below 1.0 cm².
+- Normal MVA: 4.0–5.0 cm².
+- These stages replace EAE/ASE 2009’s mitral stenosis values (ASE’s note).
+- ESC/EACTS 2025: an MVA ≤ 1.5 cm² with symptoms, high thromboembolic risk or haemodynamic decompensation is clinically severe MS.
+
+### Mitral regurgitation <Refs refs={['vg-scmr-mr', 'vg-scmr-mr-vc', 'vg-scmr-mr-grades', 'vg-acc-mr-primary', 'vg-scmr-cmr', 'vg-acc-mr-secondary', 'vg-acc-mr-secondary-notes', 'vg-scmr-mr-secondary', 'vg-esc-mr-fig10', 'vg-esc-smr']} />
+
+| Grade | RVol (mL) | RF (%) | EROA (cm²) | Vena contracta (mm) |
+|---|---|---|---|---|
+| Mild (I) | &lt; 30 | &lt; 30 | &lt; 0.20 | &lt; 3 |
+| Moderate (II) | 30–44 | 30–39 | 0.20–0.29 | Intermediate |
+| Moderate (III) | 45–59 | 40–49 | 0.30–0.39 | Intermediate |
+| Severe (IV) | ≥ 60 | ≥ 50 | ≥ 0.40 | ≥ 7 (> 8 biplane) |
+
+- Echo grading, ASE/SCMR 2017: RVol, RF and EROA split moderate into grades II and III.
+- ACC/AHA 2020 severe primary MR: vena contracta ≥ 7 mm, RVol ≥ 60 mL, RF ≥ 50%, EROA ≥ 0.40 cm².
+- CMR uses the same cut-offs: severe at RF ≥ 50%.
+- Secondary MR, ACC/AHA 2020: severe is defined as for primary MR (EROA ≥ 0.40 cm², RVol ≥ 60 mL, RF ≥ 50%).
+- In secondary MR, 2D PISA underestimates the EROA (crescent-shaped convergence), and the RVol may be lower in low flow (ACC/AHA 2020); the severe EROA may be lower with an elliptical orifice (ASE/SCMR 2017).
+- ESC/EACTS 2025 differs: severe MR is EROA ≥ 40 mm² (≥ 30 mm² with an elliptical orifice), RVol ≥ 60 mL (≥ 45 mL in low flow), RF ≥ 50%. In secondary MR, EROA ≥ 30 mm² and/or RVol ≥ 45 mL affect outcomes.
+
+### Tricuspid regurgitation <Refs refs={['vg-tvarc-vc', 'vg-tvarc-eroa-rvol', 'vg-tvarc-vca', 'vg-acctr-table', 'vg-scmr-tr', 'vg-acc-tr', 'vg-esc-tr-fig15', 'vg-scmr-tr-vca', 'vg-benzoni', 'vg-scmr-tr-cmr-rvol', 'vg-scmr-tr-cmr-rf', 'vg-tvarc-trials']} />
+
+| Grade | Vena contracta (mm) | EROA, PISA (cm²) | RVol, PISA (mL) | 3D VCA (mm²) |
+|---|---|---|---|---|
+| Mild | &lt; 3 | &lt; 0.20 | &lt; 30 | |
+| Moderate | 3–6.9 | 0.20–0.39 | 30–44 | |
+| Severe | 7–13.9 | 0.40–0.59 | 45–59 | 75–94.9 |
+| Massive | 14–20.9 | 0.60–0.79 | 60–74 | 95–114.9 |
+| Torrential | ≥ 21 | ≥ 0.80 | ≥ 75 | ≥ 115 |
+
+- Five grades: TVARC 2023; the ACC 2025 TR pathway reprints its vena contracta, EROA and 3D VCA rows. ASE/SCMR 2017 and ACC/AHA 2020 stop at severe: vena contracta ≥ 7 mm, EROA ≥ 0.40 cm², RVol ≥ 45 mL.
+- Massive and torrential are proposed grades, defined for trials (Background).
+- Severe by 3D VCA: ≥ 0.75 cm² (ESC/EACTS 2025, ACC 2025 TR pathway, TVARC 2023). No 3D VCA values for mild or moderate.
+- ASE/SCMR 2017 used a 3D VCA > 0.4 cm² for severe. Benzoni 2026 (secondary TR, abstract) proposes five 3D VCA grades: severe 0.68–0.88, massive 0.89–1.26, torrential > 1.26 cm².
+- CMR has no TR volume thresholds of its own. RF, borrowed from MR: ≤ 15% mild, 16–25% moderate, 25–48% moderate to severe, > 48% severe (ASE/SCMR 2017).
+
+### Pulmonary regurgitation <Refs refs={['vg-scmr-pr', 'vg-scmr-pr-cmr', 'vg-scmr-pr-rvol']} />
+
+| Grade | RF |
+|---|---|
+| Mild | &lt; 20% |
+| Moderate | 20–40% |
+| Severe | > 40% |
+
+- ASE/SCMR 2017; RF mostly from CMR. Exactly 40% is moderate.
+- CMR has no PR thresholds of its own: these are borrowed from echo, as one recommendation.
+- There are no RVol grades for PR by CMR.
+
+### Pulmonary stenosis <Refs refs={['vg-eae-ps', 'vg-eae-ps-bernoulli', 'vg-eae-ps-intervention']} />
+
+| Grade | Peak velocity (m/s) | Peak gradient (mmHg) |
+|---|---|---|
+| Mild | &lt; 3 | &lt; 36 |
+| Moderate | 3–4 | 36–64 |
+| Severe | > 4 | > 64 |
+
+- EAE/ASE 2009. Peak gradient = 4v² of the peak velocity (the calculator above).
+- No specific Doppler gradient has been agreed for intervention.
+
+### Tricuspid stenosis <Refs refs={['vg-eae-ts', 'vg-eae-ts-support', 'vg-eae-ts-tr', 'vg-esc-ts']} />
+
+| Finding | Haemodynamically significant |
+|---|---|
+| Mean gradient | ≥ 5 mmHg |
+| Inflow VTI | > 60 cm |
+| Pressure half-time | ≥ 190 ms |
+| Valve area by continuity | ≤ 1 cm² |
+| Supportive | RA enlargement ≥ moderate; dilated IVC |
+
+- EAE/ASE 2009. With more than mild TR the continuity area is underestimated; ≤ 1 cm² still implies a significant haemodynamic burden.
+- ESC/EACTS 2025 differs: severe TS at a mean gradient > 5 mmHg at a normal heart rate.
+
+</Section>
+
+<Section id="management">
+
+### Aortic regurgitation: surgery <Refs refs={['vg-acc-ar-1', 'vg-acc-ar-2', 'vg-acc-ar-3', 'vg-acc-ar-4', 'vg-acc-ar-6']} />
+
+| Severe AR (ACC/AHA 2020) | Aortic valve surgery | Class |
+|---|---|---|
+| Symptoms (stage D), whatever the LV function | Indicated | 1 |
+| No symptoms, LVEF ≤ 55% (stage C2), no other cause of systolic dysfunction found | Indicated | 1 |
+| Cardiac surgery for another reason (stage C or D) | Indicated | 1 |
+| No symptoms, LVEF > 55%, LVESD > 50 mm or LVESDi > 25 mm/m² (stage C2) | Reasonable | 2a |
+| No symptoms, LVEF > 55% (stage C1), low surgical risk: LVEF falling on ≥ 3 serial studies to 55–60%, or LV dilating into the severe range (LVEDD > 65 mm) | May be considered | 2b |
+
+### ESC/EACTS 2025 differs <Refs refs={['vg-esc-ar-i', 'vg-esc-ar-iib', 'vg-esc-ar-cabg']} />
+
+- No symptoms: surgery recommended (I) at LVESD > 50 mm, LVESDi > 25 mm/m² (especially with BSA &lt; 1.68 m²) or resting LVEF ≤ 50%.
+- No symptoms, low surgical risk: surgery may be considered (IIb) at LVESDi > 22 mm/m², LVESVi > 45 mL/m² (echo or CMR) or resting LVEF ≤ 55%.
+- With CABG or ascending aorta surgery: aortic valve surgery recommended (I), with or without symptoms.
+
+### Aortic root and ascending aorta: surgery <Refs refs={['vg-acc-aorta-1', 'vg-acc-aorta-2', 'vg-acc-aorta-3', 'vg-acc-aorta-5', 'vg-esc-aorta-55', 'vg-esc-aorta-50', 'vg-esc-aorta-45', 'vg-esc-aorta-marfan']} />
+
+| Diameter | ACC/AHA 2020, bicuspid valve | ESC/EACTS 2025 |
+|---|---|---|
+| Over 55 mm (ESC: ≥ 55 mm) | Replacement recommended (1) | Surgery recommended in all patients |
+| 50–55 mm | Reasonable (2a) with a risk factor for dissection (family history, growth > 5 mm a year, coarctation); may be considered (2b) at low surgical risk without one; at a Comprehensive Valve Center | 50 mm may be considered with additional risk factors, in selected low-risk patients at experienced centres |
+| ≥ 45 mm, aortic valve surgery indicated | Reasonable (2a), with an indication for surgical AVR, at a Comprehensive Valve Center | Should be considered (IIa) at low predicted surgical risk |
+
+- Marfan syndrome isn’t covered here: ESC/EACTS 2025 refers aortic root surgery to its 2024 aortic guideline.
+
+### Mitral stenosis: Wilkins score <Refs refs={['vg-eae-wilkins', 'vg-eae-wilkins-limits', 'vg-esc-pmc', 'vg-acc-wilkins']} />
+
+- Rheumatic MS, for balloon commissurotomy: leaflet mobility, thickening, calcification and subvalvular thickening, each graded 1–4; total 4–16.
+- Score > 8: unfavourable anatomy for commissurotomy (ESC/EACTS 2025). Not absolute: 42% with a score > 8 had an optimal result (ACC/AHA 2020).
+- All scores have limited value for predicting the result of commissurotomy.
+
+### Secondary mitral regurgitation: transcatheter repair <Refs refs={['vg-acc-teer-who', 'vg-acc-teer', 'vg-acc-teer-coapt', 'vg-acc-mr-secondary-table']} />
+
+- Chronic severe secondary MR, LVEF &lt; 50%, symptoms (NYHA II–IV) on optimal therapy for heart failure (stage D): transcatheter edge-to-edge repair is reasonable (2a) with suitable anatomy on TEE, LVEF 20–50%, LVESD ≤ 70 mm and PASP ≤ 70 mmHg (ACC/AHA 2020; the COAPT trial’s criteria).
+- Severe secondary MR here is EROA ≥ 0.40 cm², RVol ≥ 60 mL, RF ≥ 50% (Categories).
+
+### Tricuspid regurgitation: referral <Refs refs={['vg-acctr-referral']} />
+
+- Consider referral to an advanced heart disease specialist for moderate or greater TR, especially when heart failure symptoms are progressing, diuretics have been escalated, or both (ACC 2025 TR pathway).
+
+</Section>
+
+<Section id="measurement" refs={['vg-ase-continuity', 'vg-scmr-mr-cmr', 'vg-scmr-mv-annulus', 'vg-rh-rvsp']}>
+
+- AVA (continuity equation) = LVOT area × LVOT VTI / aortic VTI.
+- MR by CMR: RVol = LV stroke volume − aortic total (not net) forward flow. The preferred method: other regurgitant valves generally don’t affect it.
+- Direct phase contrast at the mitral valve is harder: the annulus moves in systole.
+- RVSP = 4 × (peak TR velocity)² + RAP.
+
+### Right atrial pressure from the IVC <Refs refs={['vg-rh-rap-3', 'vg-rh-fig3', 'vg-rh-rap-8', 'vg-rh-rap-20', 'vg-rh-single', 'vg-rh-secondary']} />
+
+| IVC | RAP (mmHg) |
+|---|---|
+| ≤ 2.1 cm, collapses ≥ 50% with a sniff | 3 (0–5) |
+| > 2.1 cm, collapses &lt; 50% with a sniff | 15 (10–20) |
+| Indeterminate: normal and not collapsing, or dilated and collapsing | 8 (5–10) |
+| Markedly enlarged (> 2.5 cm), no respiratory variation, spontaneous echo contrast or reflux | 20 may be considered |
+
+- Report one value, not a range. If indeterminate, secondary signs can move 8 down to 3 or up to 15.
+
+### Normal aortic root, by echo <Refs refs={['vg-ase15-root', 'vg-ase15-method', 'vg-ase15-nomogram']} />
+
+| Site | Men | Women |
+|---|---|---|
+| Annulus | 26 ± 3 mm (13 ± 1 mm/m²) | 23 ± 2 mm (13 ± 1 mm/m²) |
+| Sinuses of Valsalva | 34 ± 3 mm; mean + 2 SD 40 mm | 30 ± 3 mm; mean + 2 SD 36 mm |
+| Proximal ascending aorta | 30 ± 4 mm; mean + 2 SD 38 mm | 27 ± 4 mm; mean + 2 SD 35 mm |
+
+- Echo values, mean ± SD (ASE/EACVI 2015). Annulus inner edge to inner edge in midsystole; the rest leading edge to leading edge at end-diastole.
+- Compare the sinus diameter with age- and BSA-based nomograms.
+
+</Section>
+
+<Section id="technique" refs={['vg-acc-calcium', 'vg-acc-calcium-use', 'vg-car-calcium', 'vg-car-planimetry', 'vg-car-ct', 'vg-car-regurg', 'vg-scmr-pr-best', 'vg-scmr-pr-direct']}>
+
+- Aortic valve calcium score (Agatston, non-contrast CT): especially useful in low-flow, low-gradient AS of unclear severity, with normal or reduced LVEF.
+- Severe AS: ≥ 1300 AU in women, ≥ 2000 AU in men (ACC/AHA 2020).
+- CT planimetry tends to overestimate the aortic valve area compared with TTE. CT is less useful for grading native valve stenosis, and unreliable for grading regurgitation (CAR/CSTR 2024).
+- Significant pulmonary regurgitation and congenital heart disease: CMR is currently the best method to quantify PR (ASE/SCMR 2017). Phase contrast above the pulmonary valve is the preferred method. 4D flow isn’t in ASE/SCMR 2017: <Link to="flow-4d">4D flow</Link>.
+
+### Calcium score: ASE/EACVI 2017 and ESC/EACTS 2025 differ <Refs refs={['vg-ase-calcium', 'vg-ase-calcium-context', 'vg-esc-calcium']} />
+
+| Severe AS | Men | Women |
+|---|---|---|
+| Likely | ≥ 2000 AU | ≥ 1200 AU |
+| Very likely | ≥ 3000 AU | ≥ 1600 AU |
+| Unlikely | &lt; 1600 AU | &lt; 800 AU |
+
+- ASE/EACVI 2017, with preserved LVEF, AVA &lt; 1.0 cm² and mean gradient &lt; 40 mmHg. ESC/EACTS 2025 gives the same numbers as > 2000 and > 1200 AU (severe), > 3000 and > 1600 AU (very specific).
+
+</Section>
+
+<Section id="background" refs={['vg-acc-stages', 'vg-ase-as-velocity', 'vg-scmr-ar', 'vg-eae-ps', 'vg-eae-note', 'vg-esc-ar-fig4']}>
+
+Severity stages and intervention thresholds follow ACC/AHA 2020. Echo grading follows ASE/EACVI 2017 for aortic stenosis, ASE/SCMR 2017 for regurgitation and EAE/ASE 2009 for pulmonary and tricuspid stenosis; ASE replaced the 2009 mitral stenosis values with the ACC/AHA stages. Where ESC/EACTS 2025 differs, it is noted beside the table.
+
+### Aortic regurgitation by CMR: outcome studies <Refs refs={['vg-scmr-cmr', 'vg-myerson12-methods', 'vg-myerson12', 'vg-myerson12-rvol', 'vg-faber', 'vg-hashimoto-pop', 'vg-hashimoto-endpoint', 'vg-hashimoto-rf', 'vg-hashimoto-lvesvi', 'vg-hashimoto-37', 'vg-vejpongsa', 'vg-vejpongsa-endpoint', 'vg-vejpongsa-50', 'vg-malahfji-pop', 'vg-malahfji', 'vg-malahfji-endpoint', 'vg-kammerlander-methods', 'vg-kammerlander', 'vg-kammerlander-endpoint', 'vg-senapati-pop', 'vg-senapati', 'vg-fg-pop', 'vg-fg-cutoff', 'vg-fg-univariate', 'vg-fg-multivariate', 'vg-seldrum-pop', 'vg-seldrum', 'vg-esc-lvesvi43', 'vg-esc-ar-iib', 'vg-ranard', 'vg-pawar']} />
+
+Research thresholds, not grades: severe AR by CMR stays at RF ≥ 50%.
+
+| Study | Patients | CMR threshold | Outcome |
+|---|---|---|---|
+| Myerson 2012 | 113 without symptoms; moderate or severe AR on echo | RF > 33%; RVol > 42 mL | Symptoms or another surgical indication: 85% above an RF of 33%, 8% at or below |
+| Faber 2021 | Chronic AR | RF > 32% | Aortic valve surgery (survival curves split at 32%) |
+| Hashimoto 2022 | 178 with at least moderate AR, 158 with no or minimal symptoms | RF ≥ 32%; LVESVi ≥ 45 mL/m² | Death, heart failure admission or worse NYHA class, on medical treatment |
+| Vejpongsa 2022 | Isolated chronic AR | RF > 35%; RVol > 38 mL | AVR, for symptoms or LV remodelling |
+| Malahfji 2023 | 458 without symptoms, LVEF preserved, multicentre | RF 43%; RVol 47 mL; LVESVi 43 mL/m²; LVEDVi 109 mL/m² | Symptoms, LVEF &lt; 50%, a guideline LV-size indication for surgery, or death |
+| Kammerlander 2019 (abstract) | 232 with chronic AR | Holodiastolic retrograde flow in the descending aorta | Heart failure admission or cardiovascular death: hazard ratio 2.77 |
+| Senapati 2021 (abstract) | 177 with isolated chronic AR | Indexed ECV ≥ 24 mL/m² with RF ≥ 30% | Highest rate of death or AVR |
+| Fernández-Golfín 2021 | 55 without symptoms | GLS worse than −16% | Events, on univariate analysis only; circumferential and radial strain were independent |
+| Seldrum 2019 | 29 having AR repair surgery | LVEDVi > 155 mL/m² before surgery | LV still dilated after surgery |
+
+- An RF of 50% was 99% specific but 25% sensitive for identifying patients who needed AVR (Vejpongsa 2022).
+- Of patients without symptoms (NYHA I) and with echo LVESDi &lt; 25 mm/m², 37% already had a CMR LVESVi ≥ 45 mL/m² (Hashimoto 2022).
+- ESC/EACTS 2025: a CMR LVESVi ≥ 43 mL/m² was recently proposed for patients without symptoms and appears more predictive than LV diameter; its class IIb uses LVESVi > 45 mL/m².
+- Reviews: Ranard 2023 and Pawar 2026 (JACC state-of-the-art reviews).
+
+### Mitral regurgitation by CMR <Refs refs={['vg-myerson16', 'vg-myerson16-pop', 'vg-myerson16-close', 'vg-myerson16-ar']} />
+
+- Myerson 2016: 109 patients without symptoms, with moderate or severe primary MR on echo. Free of symptoms or another surgical indication at 5 years: 91% with RVol ≤ 55 mL, 21% above; RF split at 40% likewise.
+- These thresholds sit close to the echo cut-offs (60 mL, 50%), and the RF threshold is higher than in AR (40% against 33%).
+
+### Tricuspid regurgitation: five grades <Refs refs={['vg-acctr-origin', 'vg-acctr-prognosis', 'vg-acctr-table', 'vg-tvarc-not', 'vg-tvarc-trials', 'vg-esc-tr-proposed', 'vg-esc-tr-grades']} />
+
+- Massive and torrential were proposed in 2017, as transcatheter trials enrolled TR more than double the severe criteria (ACC 2025 TR pathway).
+- TVARC 2023 defines them for transcatheter trials and is not a guideline; the ACC 2025 pathway reprints its table; ESC/EACTS 2025 mentions them as proposed.
+- They are prognostically relevant (ACC 2025 pathway) and may go with a proportional rise in symptoms and event risk; ESC/EACTS 2025: intervention should be considered as soon as TR is severe.
+
+</Section>
