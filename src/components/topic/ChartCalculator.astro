@@ -13,6 +13,7 @@ interface Props {
 const calc = CALCULATORS.get(Astro.props.id);
 if (!calc?.chart) throw new Error(`no chart calculator ${Astro.props.id}`);
 const chart = calc.chart;
+if (chart.kind !== 'tables') throw new Error(`${calc.id}: flowcharts arrive with plan 1a-ii, Task 2`);
 const fields = calc.groups.flatMap((g) => g.fields);
 const optional = fields.filter((f): f is ChoiceField => f.kind === 'choice' && f.optional === true);
 const tabs = fields.find((f): f is ChoiceField => f.kind === 'choice' && f.key === chart.tabs);

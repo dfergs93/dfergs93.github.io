@@ -310,6 +310,7 @@ describe('Fleischner 2017', () => {
 
   test('the chart: every cell and band is reachable and says what compute says there', () => {
     const chart = fleischner.chart!;
+    if (chart.kind !== 'tables') throw new Error('Fleischner is a table chart');
     expect(chart.tabs).toBe('type');
     const inside = (r: { minMm?: number; maxMm?: number }) => r.minMm ?? (r.maxMm !== undefined ? r.maxMm : 1);
     let checked = 0;

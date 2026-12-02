@@ -11,9 +11,11 @@ const COPY_FEEDBACK_MS = 1600;
 type Tapped = { table: string; row: string; column: string; band?: string };
 
 export function initTopicCalc(root: HTMLElement, calc: Calculator): void {
-  const chart = calc.chart!;
+  const drawn = calc.chart!;
+  if (drawn.kind !== 'tables') return; // flowcharts: plan 1a-ii, Task 2
+  const chart = drawn;
   const fields = calc.groups.flatMap((g) => g.fields);
-  const sizeKeys = new Set(chart.tables.flatMap((t) => [t.sizeKey, ...(t.bandKey ? [t.bandKey] : [])]));
+  const sizeKeys = new Set(chart.tables.flatMap((t) => [...(t.sizeKey ? [t.sizeKey] : []), ...(t.bandKey ? [t.bandKey] : [])]));
   const inputs = new Map([...root.querySelectorAll<HTMLInputElement>('[data-input]')].map((i) => [i.dataset.input!, i]));
   const result = root.querySelector<HTMLElement>('.chart-result')!;
   const tablesBox = root.querySelector<HTMLElement>('.chart-tables')!;
@@ -65,7 +67,7 @@ export function initTopicCalc(root: HTMLElement, calc: Calculator): void {
     const target = chartTarget(chart, picked, v);
     const table: ChartTable = chart.tables.find((t) => t.id === target.table) ?? chart.tables[0]!;
     const tap = tapped && tapped.table === table.id ? tapped : undefined;
-    const sizeTyped = v[table.sizeKey] !== undefined;
+    const sizeTyped = table.sizeKey !== undefined && v[table.sizeKey] !== undefined;
     const bandTyped = table.bandKey !== undefined && v[table.bandKey] !== undefined;
     const benign = outcome.status === 'ok' && outcome.exit !== undefined;
 
@@ -91,7 +93,7 @@ export function initTopicCalc(root: HTMLElement, calc: Calculator): void {
     }
     const fromTap = (column !== undefined && target.column === undefined) || (band !== undefined && !bandTyped);
     let hit: Tapped | undefined;
-    if (!benign && outcome.status === 'ok' && outcome.at) hit = outcome.at;
+    if (!benign && outcome.status === 'ok' && outcome.at && 'table' in outcome.at) hit = outcome.at;
     else if (!benign && fromTap && oneRow !== undefined && column !== undefined) {
       const cell = table.rows.find((r) => r.id === oneRow)!.cells.find((c) => c.column === column)!;
       if (!cell.bands) hit = { table: table.id, row: oneRow, column };
@@ -155,7 +157,7 @@ export function initTopicCalc(root: HTMLElement, calc: Calculator): void {
       const v = values();
       const here = chartTarget(chart, choices as Choices, v);
       // A typed size that falls elsewhere gives way to the tap.
-      if (here.column !== column) inputs.get(table.sizeKey)!.value = '';
+      if (here.column !== column && table.sizeKey) inputs.get(table.sizeKey)!.value = '';
       if (band && table.bandKey && here.band !== band) inputs.get(table.bandKey)!.value = '';
       tapped = { table: table.id, row: row.id, column, ...(band ? { band } : {}) };
       update();

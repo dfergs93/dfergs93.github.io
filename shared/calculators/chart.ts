@@ -1,7 +1,7 @@
 // What a chart lights for the choices and sizes entered so far. Pure, so the topic page,
 // its tests and later the assistant agree on it.
 
-import type { Chart, ChartBand, ChartColumn, ChartTable, Choices, Values } from './types.ts';
+import type { ChartBand, ChartColumn, ChartTable, ChartTables, Choices, Values } from './types.ts';
 
 export type ChartTarget = { table?: string; rows: string[]; column?: string; band?: string };
 
@@ -17,13 +17,13 @@ const inRange = (mm: number, r: Pick<ChartColumn | ChartBand, 'minMm' | 'maxMm'>
 /** A size in whole millimetres, or undefined for a blank, zero or negative entry. */
 const wholeMm = (raw: number | undefined) => (raw !== undefined && raw > 0 ? Math.round(raw) : undefined);
 
-export function chartTarget(chart: Chart, choices: Choices, values: Values): ChartTarget {
+export function chartTarget(chart: ChartTables, choices: Choices, values: Values): ChartTarget {
   if (chart.tabs !== undefined && choices[chart.tabs] === undefined) return { rows: [] };
   const table = chart.tables.find((t) => holds(t.when, choices));
   if (!table) return { rows: [] };
   const rows = table.rows.filter((r) => Object.entries(r.choices).every(([k, v]) => choices[k] === undefined || choices[k] === v));
   const target: ChartTarget = { table: table.id, rows: rows.map((r) => r.id) };
-  const size = wholeMm(values[table.sizeKey]);
+  const size = table.sizeKey === undefined ? undefined : wholeMm(values[table.sizeKey]);
   const column = size === undefined ? undefined : table.columns.find((c) => inRange(size, c));
   if (!column) return target;
   target.column = column.id;
