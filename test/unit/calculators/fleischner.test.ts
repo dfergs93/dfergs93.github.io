@@ -220,10 +220,11 @@ describe('Fleischner 2017', () => {
         'Manage as ground glass: if suspicious, consider CT at 2 and 4 years.',
       ]);
     });
-    test('multiple subsolid under 6 mm: usually benign', () => {
+    test('multiple ground glass under 6 mm: usually benign; the paper says it of pure ground glass only (owner, 2026-12-01)', () => {
       expect(notes({ type: 'ground-glass', count: 'multiple' }, { size: 4 })).toEqual([
         'Usually benign. Selected high-risk patients: consider CT at 2 and 4 years.',
       ]);
+      expect(notes({ type: 'part-solid', count: 'multiple' }, { size: 4 })).toEqual([]);
       expect(notes({ type: 'part-solid', count: 'multiple' }, { size: 8 })).toEqual([]);
     });
   });

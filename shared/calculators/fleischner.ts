@@ -178,8 +178,9 @@ function partSolidAdvice(mm: number, componentMm: number | undefined): Advice {
   return { headline: ADVICE.psLargeSolid, notes: [NOTE.partSolidLargeComponent], at: at('c-gt8') };
 }
 
-function subsolidMultipleAdvice(mm: number): Advice {
-  if (mm < 6) return { headline: ADVICE.multiSmall, notes: [NOTE.subsolidMultipleSmall], at: { table: 'subsolid', row: 'multi', column: 'lt6' } };
+function subsolidMultipleAdvice(mm: number, groundGlass: boolean): Advice {
+  // The table comment says "usually benign" of pure ground glass only (owner, 2026-12-01).
+  if (mm < 6) return { headline: ADVICE.multiSmall, notes: groundGlass ? [NOTE.subsolidMultipleSmall] : [], at: { table: 'subsolid', row: 'multi', column: 'lt6' } };
   return { headline: ADVICE.multiLarge, notes: [], at: { table: 'subsolid', row: 'multi', column: 'ge6' } };
 }
 
@@ -253,7 +254,7 @@ function compute(values: Values, _changed?: string, choices: Choices = {}): Outc
 
   let advice: Advice;
   if (picked.type === 'solid') advice = solidAdvice(single, high, mm);
-  else if (!single) advice = subsolidMultipleAdvice(mm);
+  else if (!single) advice = subsolidMultipleAdvice(mm, picked.type === 'ground-glass');
   else if (picked.type === 'ground-glass') advice = groundGlassAdvice(mm);
   else advice = partSolidAdvice(mm, componentMm);
 
