@@ -25,6 +25,10 @@ test.each([
   ['washout', 'adrenal'],
   ['bosnaik', 'bosniak'],
   ['concordance', 'breast-biopsy'],
+  ['ovarian cyst', 'o-rads'],
+  ['adnexal mass', 'o-rads'],
+  ['nuchal translucency', 'obstetric-ultrasound'],
+  ['placenta previa', 'obstetric-ultrasound'],
   ['psad', 'pi-rads'],
   ['spongiform', 'ti-rads'],
 ])('%s finds %s first', (q, id) => expect(ids(q)[0]).toBe(id));

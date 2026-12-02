@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 
 // Every topic page, whatever its calculator (final review of plan 1a-ii).
-const PAGES = ['fleischner', 'li-rads', 'adrenal', 'bosniak', 'renal-mass', 'pi-rads', 'ti-rads', 'breast-biopsy'];
+const PAGES = ['fleischner', 'li-rads', 'adrenal', 'bosniak', 'renal-mass', 'pi-rads', 'ti-rads', 'breast-biopsy', 'o-rads', 'obstetric-ultrasound'];
 
 for (const width of [1280, 768]) {
   for (const id of PAGES) {
