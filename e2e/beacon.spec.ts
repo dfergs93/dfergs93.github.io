@@ -31,7 +31,7 @@ test('opening from search with Enter is counted too', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('combobox').fill('kidney cyst');
   await page.getByRole('combobox').press('Enter');
-  await page.waitForURL('https://dfergs93.github.io/guidelines_manager/genitourinary/bosniak/');
+  await page.waitForURL(/\/guidelines\/bosniak\/$/); // a rebuilt page, linked by path
   await expect.poll(() => sent).toEqual([{ method: 'POST', body: 'bosniak' }]);
 });
 

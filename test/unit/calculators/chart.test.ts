@@ -367,3 +367,35 @@ describe('flowRoute', () => {
     expect(flowRoute({ ...FLOW, start: 'washout' }, 'hu', {}, {})).toBeUndefined();
   });
 });
+
+// LI-RADS sets no rounding rule: its edges are "< 10" and "10–19" mm, so 9.6 mm is under 10
+// (9.6 mm nonrim APHE with washout is LR-4, not LR-5). Fleischner rounds to the nearest mm.
+describe('how a table counts a size', () => {
+  const table = (sizeCount?: 'round' | 'floor'): Chart => ({
+    kind: 'tables',
+    tables: [{
+      id: 't', label: 'T', when: {}, sizeKey: 'size', ...(sizeCount ? { sizeCount } : {}),
+      columns: [{ id: 'lt10', label: '< 10', maxMm: 9 }, { id: '10-19', label: '10–19', minMm: 10, maxMm: 19 }, { id: 'ge20', label: '≥ 20', minMm: 20 }],
+      rows: [{ id: 'r', label: 'R', choices: {}, cells: [{ column: 'lt10', text: 'a' }, { column: '10-19', text: 'b' }, { column: 'ge20', text: 'c' }] }],
+    }],
+  });
+  const column = (chart: Chart, size: number) => (chart.kind === 'tables' ? chartTarget(chart, {}, { size }).column : undefined);
+
+  it('rounds to the nearest whole mm by default (Fleischner)', () => {
+    expect(column(table(), 9.6)).toBe('10-19');
+    expect(column(table('round'), 19.5)).toBe('ge20');
+  });
+
+  it("counts whole mm down when the table says 'floor' (LI-RADS)", () => {
+    expect(column(table('floor'), 9.6)).toBe('lt10');
+    expect(column(table('floor'), 9.99)).toBe('lt10');
+    expect(column(table('floor'), 10)).toBe('10-19');
+    expect(column(table('floor'), 19.9)).toBe('10-19');
+    expect(column(table('floor'), 20)).toBe('ge20');
+  });
+
+  it('still ignores a blank, zero or negative size', () => {
+    expect(column(table('floor'), 0)).toBeUndefined();
+    expect(column(table('floor'), -3)).toBeUndefined();
+  });
+});

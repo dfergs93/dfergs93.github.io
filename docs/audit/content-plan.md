@@ -820,9 +820,9 @@ Findings recorded as not carried into any page: B1-lung-rads-39, B1-guidelines-s
 | fleischner | Incidental pulmonary nodules | /guidelines/fleischner/ | current |
 | lung-rads | Lung cancer screening | /guidelines/lung-rads/ | current, retitled from "Lung-RADS" |
 | li-rads | LI-RADS | /guidelines/li-rads/ | current |
-| adrenal | Incidental adrenal mass | /guidelines/adrenal/ | current, retitled from "Adrenal nodule" |
-| bosniak | Cystic renal masses | /guidelines/bosniak/ | current, retitled from "Bosniak" |
-| renal-mass | Incidental renal mass | /guidelines/renal-mass/ | new |
+| adrenal | Incidental adrenal mass | /guidelines/adrenal/ | current |
+| bosniak | Cystic renal masses | /guidelines/bosniak/ | current |
+| renal-mass | Incidental renal mass | /guidelines/renal-mass/ | current |
 | pi-rads | Prostate MRI | /guidelines/pi-rads/ | current, retitled from "PI-RADS" |
 | ti-rads | Thyroid nodules | /guidelines/ti-rads/ | current, retitled from "TI-RADS" |
 | bi-rads | Breast imaging (BI-RADS) | /guidelines/bi-rads/ | current, retitled from "BI-RADS" |

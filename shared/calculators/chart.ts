@@ -21,7 +21,8 @@ const inRange = (mm: number, r: Pick<ChartColumn | ChartBand, 'minMm' | 'maxMm'>
 const isSizeRange = (c: ChartColumn) => c.minMm !== undefined || c.maxMm !== undefined;
 
 /** A size in whole millimetres, or undefined for a blank, zero or negative entry. */
-const wholeMm = (raw: number | undefined) => (raw !== undefined && raw > 0 ? Math.round(raw) : undefined);
+const wholeMm = (raw: number | undefined, count: ChartTable['sizeCount'] = 'round') =>
+  raw !== undefined && raw > 0 ? (count === 'floor' ? Math.floor(raw) : Math.round(raw)) : undefined;
 
 export function chartTarget(chart: ChartTables, choices: Choices, values: Values): ChartTarget {
   if (chart.tabs !== undefined && choices[chart.tabs] === undefined) return { rows: [] };
@@ -31,14 +32,14 @@ export function chartTarget(chart: ChartTables, choices: Choices, values: Values
   const target: ChartTarget = { table: table.id, rows: rows.map((r) => r.id) };
   // The column: the one left once the choices it stands for and the size are counted. A
   // column that is a size range is picked only by a typed size.
-  const size = table.sizeKey === undefined ? undefined : wholeMm(values[table.sizeKey]);
+  const size = table.sizeKey === undefined ? undefined : wholeMm(values[table.sizeKey], table.sizeCount);
   const left = table.columns.filter((c) => possible(c.choices, choices) && (size === undefined || inRange(size, c)));
   const column = left.length === 1 && (size !== undefined || !isSizeRange(left[0]!)) ? left[0] : undefined;
   if (!column) return target;
   target.column = column.id;
   if (rows.length !== 1 || table.bandKey === undefined) return target;
   const bands = rows[0]!.cells.find((c) => c.column === column.id)?.bands;
-  const part = wholeMm(values[table.bandKey]);
+  const part = wholeMm(values[table.bandKey], table.sizeCount);
   const band = bands && part !== undefined ? bands.find((b) => inRange(part, b)) : undefined;
   if (band) target.band = band.id;
   return target;
@@ -46,7 +47,7 @@ export function chartTarget(chart: ChartTables, choices: Choices, values: Values
 
 /** The band of one row's cell that a second size (e.g. the solid part) falls in. */
 export function bandFor(table: ChartTable, rowId: string, columnId: string, raw: number | undefined): string | undefined {
-  const mm = wholeMm(raw);
+  const mm = wholeMm(raw, table.sizeCount);
   const bands = table.rows.find((r) => r.id === rowId)?.cells.find((c) => c.column === columnId)?.bands;
   return mm === undefined || !bands ? undefined : bands.find((b) => inRange(mm, b))?.id;
 }

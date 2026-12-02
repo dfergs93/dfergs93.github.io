@@ -111,6 +111,12 @@ export type ChartTable = {
   sizeKey?: string;
   /** The number field whose size picks a band inside a cell. */
   bandKey?: string;
+  /**
+   * How a typed size is counted in whole mm against the columns: 'round' to the nearest mm
+   * (Fleischner's rule, the default) or 'floor' (LI-RADS, which sets no rounding rule:
+   * 9.6 mm is under 10).
+   */
+  sizeCount?: 'round' | 'floor';
   columns: readonly ChartColumn[];
   rows: readonly ChartRow[];
   /** The line under the table (how sizes are measured, what tapping does). */
@@ -166,6 +172,12 @@ export type Calculator = {
   link?: { text: string; href: string };
   groups: readonly FieldGroup[];
   chart?: Chart;
+  /**
+   * Values worked out from the typed ones, for flowchart questions that ask about them (the
+   * adrenal washout percentages). The page walks the flow with typed and derived values
+   * together; compute works them out itself. Pure.
+   */
+  derive?(values: Values, choices: Choices): Values;
   /**
    * Pure: no DOM. `changed` is the key of the field just changed, when it matters.
    * `choices` comes last so number-only calculators can ignore it.

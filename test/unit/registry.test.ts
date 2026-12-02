@@ -111,9 +111,10 @@ const TABLE: [id: string, area: string, url: string][] = [
   ['tga', 'congenital', 'cardiac-imaging-resources/congenital/tga/'],
   ['tof', 'congenital', 'cardiac-imaging-resources/congenital/tof/'],
   ['vsd', 'congenital', 'cardiac-imaging-resources/congenital/vsd/'],
-  ['adrenal', 'abdomen', 'guidelines_manager/adrenal/adrenal_nodule_acr_2017/'],
-  ['li-rads', 'abdomen', 'guidelines_manager/hepatobiliary/li_rads/'],
-  ['bosniak', 'gu-pelvis', 'guidelines_manager/genitourinary/bosniak/'],
+  ['adrenal', 'abdomen', 'guidelines/adrenal/'],
+  ['li-rads', 'abdomen', 'guidelines/li-rads/'],
+  ['bosniak', 'gu-pelvis', 'guidelines/bosniak/'],
+  ['renal-mass', 'gu-pelvis', 'guidelines/renal-mass/'],
   ['pi-rads', 'gu-pelvis', 'guidelines_manager/genitourinary/pi_rads/'],
   ['ti-rads', 'head-neck-neuro', 'guidelines_manager/thyroid/tirads/'],
   ['bi-rads', 'breast', 'guidelines_manager/breast/bi_rads/'],
@@ -148,14 +149,15 @@ describe('the real registry', () => {
   // the content audit (docs/audit/batch-1.md, 2026-11-25), and PI-RADS and TI-RADS after
   // batch 2 (docs/audit/batch-2.md, 2026-11-26), and 4D flow after batch 4
   // (docs/audit/batch-4.md, 2026-11-30), so their rows carry no calc mark.
-  // Fleischner's was rebuilt as a module (the front page's quick view).
-  test('has 34 entries, 3 calculators and these area counts', () => {
-    expect(RESOURCES).toHaveLength(34);
+  // Fleischner's was rebuilt as a module (the front page's quick view), then adrenal, LI-RADS
+  // and Bosniak with their topic pages (stage 3, plan 1a-ii), which also added renal-mass.
+  test('has 35 entries, 6 calculators and these area counts', () => {
+    expect(RESOURCES).toHaveLength(35);
     expect(RESOURCES.filter((r) => r.calculator).map((r) => r.id).sort()).toEqual(
-      ['bernoulli', 'ecv', 'fleischner'],
+      ['adrenal', 'bernoulli', 'bosniak', 'ecv', 'fleischner', 'li-rads'],
     );
     expect(areaCounts(RESOURCES)).toEqual({
-      chest: 2, cardiac: 14, congenital: 11, abdomen: 2, 'gu-pelvis': 2,
+      chest: 2, cardiac: 14, congenital: 11, abdomen: 2, 'gu-pelvis': 3,
       'head-neck-neuro': 1, msk: 0, breast: 1, oncology: 0, contrast: 1,
     });
   });

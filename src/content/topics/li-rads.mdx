@@ -1,0 +1,220 @@
+---
+title: LI-RADS
+area: abdomen
+lead: LI-RADS CT/MRI
+version: 'v2018 · treatment response v2024'
+sources: [li-rads-2018-core, li-rads-2018-manual-ch8, li-rads-2018-manual-ch11, li-rads-tra-nonradiation-2024, li-rads-tra-radiation-2024, bclc-2026]
+checked: pending
+description: LI-RADS CT/MRI v2018 for liver observations in adults at high risk of HCC, with the diagnostic table as the calculator, and treatment response v2024.
+---
+
+<Section id="applies-to" refs={['li-population', 'li-transplant', 'li-multiphase', 'li-path-exception', 'li-exclusions', 'li-vascular', 'li-single-phase', 'li-path']}>
+
+<Scope>
+<Use>
+
+- Cirrhosis, chronic hepatitis B, or current or prior HCC
+- Including adult liver transplant candidates and recipients
+- Multiphase CT or MRI, with an extracellular or hepatobiliary agent
+- Path-proven regenerative or dysplastic nodule: give the category and the path diagnosis
+
+</Use>
+<NotFor>
+
+- Patients without these risk factors
+- Under 18
+- Cirrhosis from congenital hepatic fibrosis
+- Cirrhosis from a vascular disorder: hereditary hemorrhagic telangiectasia, Budd-Chiari syndrome, chronic portal vein occlusion, cardiac congestion, diffuse nodular regenerative hyperplasia
+- Single-phase CT or MRI
+- Path-proven malignancy, or a path-proven benign lesion that isn’t hepatocellular (e.g. hemangioma): report the path diagnosis
+
+</NotFor>
+</Scope>
+
+</Section>
+
+<Section id="calculator" refs={['li-step1', 'li-rim', 'li-table', 'li-table-features', 'li-table-cell', 'li-unsure-major', 'li-lrm-condition', 'li-infiltrative', 'li-targetoid', 'li-tiv-report', 'li-tiebreak-tiv', 'li-lr1-examples', 'li-distinctive', 'li-fnh', 'li-af-rules', 'li-nc', 'li-nc-range', 'li-lr1', 'li-lr2', 'li-lr3', 'li-lr4', 'li-lr5', 'li-lrm', 'li-tiv-share', 'li-diagonal', 'li-infiltrative-hcc']}>
+
+<ChartCalculator id="li-rads" />
+
+### Notes <Refs refs={['li-step1-order', 'li-rim', 'li-lrm-condition', 'li-af-rules']} />
+
+- Step 1 first: the first of LR-NC, LR-TIV, LR-1, LR-2 and LR-M that applies; the table only if none does.
+- Rim APHE is targetoid: LR-M, not the no-APHE column.
+- A nontargetoid LR-M feature gives LR-M only when LR-5 criteria aren’t met.
+- After the table, ancillary features and the tiebreaking rules may change the category (Categories).
+
+</Section>
+
+<Section id="categories" refs={['li-step1-untreated']}>
+
+### Diagnostic categories <Refs refs={['li-nc', 'li-nc-range', 'li-lr1', 'li-lr1-examples', 'li-lr2', 'li-distinctive', 'li-lr3', 'li-lr4', 'li-lr5', 'li-af-no5', 'li-lrm', 'li-lrm-def', 'li-tiv', 'li-tiv-share', 'li-step1-untreated']} />
+
+| Category | Meaning | Criteria | HCC |
+|---|---|---|---|
+| LR-NC | Not categorizable | A major feature can’t be assessed (images missing or degraded), so the category could be anything from LR-1 or LR-2 to LR-4, LR-5 or LR-M | |
+| LR-1 | Definitely benign | E.g. cyst, hemangioma, perfusion alteration (e.g. arterioportal shunt), fat deposition or sparing, hypertrophic pseudomass, confluent fibrosis or focal scar; spontaneous disappearance | 0% |
+| LR-2 | Probably benign | The same, when probable; a distinctive nodule &lt; 20 mm without malignant features (below) | ~13% |
+| LR-3 | Intermediate probability of malignancy | Diagnostic table | ~38% |
+| LR-4 | Probably HCC | Diagnostic table | ~74% |
+| LR-5 | Definitely HCC | Diagnostic table; never by ancillary features | ~94% |
+| LR-M | Probably or definitely malignant, not HCC-specific | LR-M criteria (below) | ~36%; ~93% malignant |
+| LR-TIV | Tumor in vein | Unequivocal enhancing soft tissue in a vein, with or without a visible mass | Most; some are iCCA or cHCC-CCA |
+
+Untreated observations without path proof. Treated observations are not LR-1: they get a treatment response category (below).
+
+### Major features <Refs refs={['li-aphe-def', 'li-washout-def', 'li-washout-phase', 'li-washout-no-aphe', 'li-capsule-def', 'li-tg', 'li-washout-contrast']} />
+
+| Feature | Definition |
+|---|---|
+| Nonrim APHE | Arterial phase enhancement, not rim-like, unequivocally greater than liver in whole or in part |
+| Nonperipheral washout | Visually assessed fall in enhancement, in whole or in part, from earlier to later phase, to hypoenhancement relative to liver: portal venous or delayed phase (extracellular agent, gadobenate); portal venous phase only (gadoxetate). Any enhancing observation, even without APHE |
+| Enhancing capsule | Smooth, uniform, sharp rim around most or all of the observation, unequivocally thicker or more conspicuous than the fibrosis around background nodules; enhancing in the portal venous, delayed or transitional phase |
+| Threshold growth | Size increase of a mass by ≥ 50% in ≤ 6 months (Measurement) |
+
+Peripheral washout is targetoid (LR-M). Transitional or hepatobiliary phase hypointensity is an ancillary feature, not washout.
+
+### LR-M criteria <Refs refs={['li-lrm-targetoid', 'li-lrm-nontargetoid', 'li-lrm-condition', 'li-lrm-pathway', 'li-targetoid', 'li-infiltrative-hcc', 'li-infiltrative']} />
+
+| Targetoid mass, any of | Nontargetoid mass, any of |
+|---|---|
+| Rim APHE<br />Peripheral washout<br />Delayed central enhancement<br />Targetoid diffusion restriction<br />Targetoid transitional or hepatobiliary phase appearance | Infiltrative appearance<br />Marked diffusion restriction<br />Necrosis or severe ischemia<br />Another feature suggesting non-HCC malignancy (name it) |
+
+- With tumor in vein: LR-TIV, not LR-M.
+- Nontargetoid features count only when LR-5 criteria aren’t met.
+- Targetoid suggests iCCA, cHCC-CCA or another non-HCC malignancy, but doesn’t exclude HCC.
+- Infiltrative appearance: usually HCC; if it meets LR-5 criteria, LR-5.
+
+### Distinctive nodules <Refs refs={['li-distinctive', 'li-distinctive-af', 'li-distinctive-both', 'li-distinctive-20', 'li-distinctive-20-af', 'li-distinctive-examples', 'li-fnh']} />
+
+| Distinctive from background nodules; no major feature, no LR-M feature | &lt; 20 mm | ≥ 20 mm |
+|---|---|---|
+| No ancillary feature (or none applied) | LR-2 | LR-3 |
+| Ancillary features favouring malignancy only | LR-3 | LR-4 |
+| Ancillary features of both kinds | LR-2 | LR-3 |
+
+- E.g. siderotic, T1 hyperintense, T2 hypointense, DWI hypointense or HBP hyperintense nodules.
+- Features of FNH or adenoma: usually LR-3; with caution LR-2; never LR-1.
+
+### Ancillary features <Refs refs={['li-af-optional', 'li-af-rules', 'li-af-benign-rule', 'li-af-both', 'li-af-no5', 'li-af-absent', 'li-af-lists', 'li-af-hcc', 'li-af-stability']} />
+
+- Optional, at the radiologist’s discretion.
+- Favouring malignancy only (one or more): up one category, to LR-4 at most. Never to LR-5.
+- Favouring benignity only (one or more): down one category.
+- Both kinds: no change.
+- The absence of a feature never changes the category.
+
+| Favour malignancy, not HCC in particular | Favour HCC in particular | Favour benignity |
+|---|---|---|
+| US visibility as a discrete nodule<br />Subthreshold growth<br />Restricted diffusion<br />Mild-moderate T2 hyperintensity<br />Corona enhancement<br />Fat sparing in a solid mass<br />Iron sparing in a solid mass<br />Transitional phase hypointensity<br />Hepatobiliary phase hypointensity | Nonenhancing capsule<br />Nodule-in-nodule<br />Mosaic architecture<br />Blood products in mass<br />Fat in mass, more than adjacent liver | Size stability ≥ 2 years<br />Size reduction<br />Parallels blood pool<br />Undistorted vessels<br />Iron in mass, more than liver<br />Marked T2 hyperintensity<br />Hepatobiliary phase isointensity |
+
+Features favouring HCC in particular count as favouring malignancy.
+
+### Tiebreaking <Refs refs={['li-unsure-major', 'li-af-unsure', 'li-tiebreak-tiv', 'li-tiebreak', 'li-tiebreak-lr1', 'li-tiebreak-lr2', 'li-tiebreak-lr4', 'li-tiebreak-lr5', 'li-tiebreak-lrm', 'li-final-check']} />
+
+- Unsure a major or ancillary feature is present: count it absent.
+- Unsure about tumor in vein: not LR-TIV.
+- Unsure between two categories: the one with lower certainty.
+
+| Unsure between | Choose |
+|---|---|
+| LR-1 and LR-2 | LR-2 |
+| LR-2 and LR-3 | LR-3 |
+| LR-3 and LR-4 | LR-3 |
+| LR-4 and LR-5 | LR-4 |
+| LR-3 and LR-M | LR-3 |
+| LR-4 or LR-5, and LR-M | LR-M |
+
+Last, check the category seems reasonable; if not, re-evaluate.
+
+### Treatment response (v2024) <Refs refs={['li-tr-scope', 'li-tr-nonrad-list', 'li-tr-nonrad-surgery', 'li-tr-rad-list', 'li-tr-systemic', 'li-tr-outside', 'li-tr-nonrad-algo', 'li-tr-rad-algo', 'li-tr-nonrad-ne', 'li-tr-nonviable', 'li-tr-rad-viable', 'li-tr-equivocal-only', 'li-tr-nonprogressing-only', 'li-tr-masslike', 'li-tr-noenh', 'li-tr-af-nonrad', 'li-tr-af-rad', 'li-tr-af-mri', 'li-tr-tiebreak', 'li-tr-tiebreak-rad']} />
+
+- Treated HCC (path-proven, or LR-4, LR-5 or LR-M) after locoregional treatment, on multiphase CT or MRI.
+- Nonradiation algorithm: ablation (radiofrequency, microwave, cryoablation, ethanol), embolization (TAE, cTACE, DEB-TACE), and the surgical margin after resection.
+- Radiation algorithm: SBRT and TARE.
+- Not after systemic therapy alone; with caution when it is combined with locoregional treatment.
+- New or untreated observations outside the treatment zone: the diagnostic algorithm.
+
+| Category | After nonradiation treatment | After radiation treatment |
+|---|---|---|
+| LR-TR Nonevaluable | Masslike enhancement can’t be assessed (images degraded or missing) | Same |
+| LR-TR Nonviable | No masslike enhancement | Same |
+| LR-TR Equivocal | Masslike enhancement uncertain (presence or shape) | Not used |
+| LR-TR Nonprogressing | Not used | Masslike enhancement stable or smaller over time |
+| LR-TR Viable | Masslike enhancement, any degree, any phase | Masslike enhancement new or larger over time |
+
+- Masslike enhancement: enhancement of any degree, in any phase, that occupies space (e.g. nodular, irregular peripheral, a thick rim).
+- No masslike enhancement includes: lesion gone, no lesional enhancement, smooth perilesional enhancement, perfusional change.
+- Optional ancillary features (MRI only): diffusion restriction or mild-moderate T2 hyperintensity. After nonradiation treatment, in an area of uncertain masslike enhancement: Equivocal to Viable. After radiation, new or larger, in stable or shrinking masslike enhancement: Nonprogressing to Viable.
+- Unsure between two categories: Equivocal after nonradiation treatment, Nonprogressing after radiation.
+
+</Section>
+
+<Section id="management" refs={['li-mgmt-general', 'li-surveillance', 'li-bclc']}>
+
+### Untreated observations <Refs refs={['li-nc-mgmt', 'li-lr1-mgmt', 'li-lr2-mgmt', 'li-lr3-mgmt', 'li-lr4-options', 'li-lr4-mgmt', 'li-lr5-mgmt', 'li-lrm-mgmt', 'li-tiv-mgmt']} />
+
+| Category | Suggested management |
+|---|---|
+| LR-NC | Repeat or alternative diagnostic imaging in ≤ 3 months; MDD if no alternative imaging is appropriate |
+| LR-1 | Return to surveillance in 6 months |
+| LR-2 | Return to surveillance in 6 months; consider repeat diagnostic imaging in ≤ 6 months |
+| LR-3 | Repeat or alternative diagnostic imaging in 3–6 months; MDD if helpful |
+| LR-4 | MDD for tailored workup, which may include imaging, biopsy, or occasionally treatment without biopsy. If neither biopsy nor treatment is planned, repeat or alternative imaging in ≤ 3 months |
+| LR-5 | HCC confirmed: MDD for staging and treatment. Biopsy isn’t needed but may be done (e.g. trials, molecular characterization) |
+| LR-M | MDD for tailored workup and staging; biopsy should be considered |
+| LR-TIV | MDD for tailored workup and staging; may include biopsy, to be considered if it isn’t definitely due to HCC or biomarkers suggest a non-HCC malignancy |
+
+### Treated observations (v2024) <Refs refs={['li-tr-mgmt-ne', 'li-tr-mgmt-nv', 'li-tr-mgmt-eq', 'li-tr-mgmt-np', 'li-tr-mgmt-v']} />
+
+| Category | Suggested management |
+|---|---|
+| LR-TR Nonevaluable | Repeat imaging in ≤ 3 months, same or different modality |
+| LR-TR Nonviable, Equivocal or Nonprogressing | Continue monitoring in about 3 months, same or different modality; MDD in unusual or complex cases |
+| LR-TR Viable | MDD for consensus management; often retreatment |
+
+- Surveillance: the standard screening test at the standard interval.
+- These are suggestions: management also weighs the patient, the other observations and transplant eligibility.
+- Staging and treatment choice: the [BCLC 2026 update](https://doi.org/10.1016/j.jhep.2025.10.020).
+
+</Section>
+
+<Section id="measurement" refs={['li-size', 'li-size-ap', 'li-plane', 'li-tg', 'li-tg-mass', 'li-tg-prior', 'li-tg-sub', 'li-subthreshold', 'li-tg-5mm', 'li-tg-carry', 'li-tr-measure']}>
+
+- Size: largest outer edge to outer edge, capsule included.
+- Measure where the margins are clearest (phase, sequence, plane); not in the arterial phase or on DWI if they’re clear elsewhere.
+- Favour the axial plane; keep the same phase, sequence and plane on later exams if possible.
+- Threshold growth: size increase of a mass by ≥ 50% in ≤ 6 months.
+- Only for a definite mass (not a possible pseudolesion such as a perfusion alteration), against a prior CT or MRI of adequate quality (not US or CEUS).
+- Unequivocal growth short of that is subthreshold growth, an ancillary feature: e.g. ≥ 100% over more than 6 months, or a new observation ≥ 10 mm within 24 months.
+- LI-RADS suggests at least a 5 mm increase, so measurement error isn’t taken for growth.
+- Once met, threshold growth stays present on later exams.
+- Treated lesion (Equivocal, Nonprogressing or Viable): one dimension of the masslike enhancement, excluding nonenhancing areas; any phase, any standard plane.
+
+</Section>
+
+<Section id="technique" refs={['li-tech-ct', 'li-tech-ct-pre', 'li-tech-eca', 'li-tech-eca-hbp', 'li-tech-hba', 'li-tech-optional', 'li-tech-equipment']}>
+
+| Images | CT | MRI, extracellular agent or gadobenate | MRI, gadoxetate |
+|---|---|---|---|
+| Arterial phase, late arterial strongly preferred | Required | Required | Required |
+| Portal venous phase | Required | Required | Required |
+| Delayed phase | Required | Required | |
+| Transitional phase, 2–5 minutes | | | Required |
+| Hepatobiliary phase | | Suggested or optional with gadobenate, at 1–3 hours | Required |
+| Precontrast | Suggested after locoregional treatment | Required | Required |
+| T1 in- and opposed-phase | | Required | Required |
+| T2-weighted | | Required | Required |
+| Diffusion-weighted | | Suggested or optional | Suggested or optional |
+| Subtraction | | Suggested or optional | Suggested or optional |
+| Multiplanar | Suggested (reformats) | Suggested or optional | Suggested or optional |
+
+- CT: at least 8 detector rows. MRI: 1.5 or 3 T, torso phased-array coil.
+
+</Section>
+
+<Section id="background" refs={['li-version', 'li-aasld', 'li-tr-new']}>
+
+LI-RADS CT/MRI v2018 is still the ACR’s current diagnostic version; its LR-5 criteria match AASLD’s for definite HCC. Treatment response was revised in 2024 into two algorithms, nonradiation and radiation. The documents: [ACR LI-RADS](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/LI-RADS).
+
+</Section>
