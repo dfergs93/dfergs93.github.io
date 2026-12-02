@@ -42,7 +42,7 @@ const jumps = [...sectionTags(entry.body ?? '').map((t) => t.id), 'sources'] as 
       {jumps.map((id) => <a href={`#${id}`}>{sectionTitle(id)}</a>)}
     </nav>
     <Content components={{ Section, Scope, Use, NotFor, Link, ChartCalculator, Refs }} />
-    <Sources page={entry.id} sources={sources} checked={checked} updated={updated} />
+    <Sources sources={sources} checked={checked} updated={updated} />
   </article>
 </Base>
 

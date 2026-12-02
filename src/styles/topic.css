@@ -49,6 +49,8 @@
 .ref-pop.is-open { opacity: 1; transform: none; }
 /* Bridges the gap under the marker, so a pointer on its way to "Open" stays inside (final review). */
 .ref-pop::before { content: ''; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
+.ref-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
+.ref-head a { color: var(--accent); }
 .ref-name { font-weight: 600; }
 .ref-place { display: flex; flex-wrap: wrap; gap: 2px 10px; color: var(--muted); }
 .ref-place a { color: var(--accent); }
@@ -71,7 +73,6 @@
 .sources { margin: 0; padding-left: 1.4em; display: grid; gap: 8px; font-size: 0.85rem; }
 .sources .cite { font-family: var(--mono); font-size: 0.8rem; }
 .sources a { color: var(--accent); word-break: break-all; }
-.sources .places { display: block; color: var(--muted); }
 .checked { margin-top: 12px; font-size: 0.85rem; color: var(--muted); }
 
 @media (prefers-reduced-motion: reduce) { .ref-pop { transition: none; } }

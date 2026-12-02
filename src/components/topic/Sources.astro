@@ -1,32 +1,26 @@
 ---
 // The Sources list: each source in the page's order (the markers' numbers), its citation
-// and link, and the places on the page that use it. Then the sign-off date.
-import { pageRefs, sourceById } from '../../lib/audit.ts';
+// and link. The places each is used are in the markers' pop-ups, not here: listed under the
+// citation they ran to a dozen lines (owner, 2026-12-01). Then the sign-off date.
+import { sourceById } from '../../lib/audit.ts';
 import { SITE } from '../../../shared/site.ts';
-import { sectionTitle, type SectionId } from '../../../shared/topics/sections.ts';
 
 interface Props {
-  page: string;
   sources: readonly string[];
   checked: string;
   updated?: string | undefined;
 }
 
-const { page, sources, checked, updated } = Astro.props;
-const used = pageRefs(page);
+const { sources, checked, updated } = Astro.props;
 ---
 <section class="topic-section" id="sources">
   <h2>Sources</h2>
   <ol class="sources">
     {sources.map((id, i) => {
       const s = sourceById(id);
-      const places = used.get(id) ?? [];
       return (
         <li id={`source-${i + 1}`}>
           <span class="cite">{s.citation}</span> <a href={s.url} target="_blank" rel="noopener">{s.url.replace(/^https:\/\//, '')}</a>
-          {places.length > 0 && (
-            <span class="places">{places.map((p) => `${sectionTitle(p.section as SectionId)}: ${p.ref.label}`).join(' · ')}</span>
-          )}
         </li>
       );
     })}

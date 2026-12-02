@@ -26,19 +26,3 @@ export function sourceById(id: string): SourceInfo {
   if (!source) throw new Error(`unknown source ${id} (docs/audit/sources.json)`);
   return source;
 }
-
-/** The refs a page's statements cite, by source, in trace order: what its Sources list says each source was used for. */
-export function pageRefs(page: string): Map<string, { id: string; ref: Ref; section: string }[]> {
-  const out = new Map<string, { id: string; ref: Ref; section: string }[]>();
-  const seen = new Set<string>();
-  for (const t of TRACES) {
-    for (const s of t.statements) {
-      if (s.page !== page || seen.has(`${s.ref}#${s.section}`)) continue;
-      seen.add(`${s.ref}#${s.section}`);
-      const ref = refById(s.ref);
-      if (!out.has(ref.source)) out.set(ref.source, []);
-      out.get(ref.source)!.push({ id: s.ref, ref, section: s.section });
-    }
-  }
-  return out;
-}

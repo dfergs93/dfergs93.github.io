@@ -3,7 +3,7 @@
 // opens a pop-up on hover or tap (src/scripts/refs.ts). Without the script it is a link
 // to the Sources entry. Several refs to one source in a section share one marker.
 import { refById, sourceById } from '../../lib/audit.ts';
-import { refHref, refNumber } from '../../../shared/topics/refs.ts';
+import { refLines, refNumber } from '../../../shared/topics/refs.ts';
 
 interface Props {
   refs: string[];
@@ -16,15 +16,20 @@ const n = refNumber(pageSources, refs[0]!);
 const name = source.short ?? source.id;
 // Short, since it sits in a heading; the places are in the pop-up it opens.
 const label = `Source ${n}: ${name}`;
+// One line per place; one Open link when the source has one address (owner, 2026-12-01).
+const { lines, href } = refLines(source, refs);
 ---
 <span class="ref" data-ref>
   <a class="ref-mark" href={`#source-${n}`} aria-label={label}>{n}</a>
   <span class="ref-pop" role="note" hidden>
-    <span class="ref-name">{name}</span>
-    {refs.map((r) => (
+    <span class="ref-head">
+      <span class="ref-name">{name}</span>
+      {href && <a href={href} target="_blank" rel="noopener">Open</a>}
+    </span>
+    {lines.map((l) => (
       <span class="ref-place">
-        <span>{r.label}</span>
-        <a href={refHref(source, r)} target="_blank" rel="noopener">Open</a>
+        <span>{l.text}</span>
+        {!href && <a href={l.href} target="_blank" rel="noopener">Open</a>}
       </span>
     ))}
   </span>

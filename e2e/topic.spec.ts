@@ -30,7 +30,7 @@ test('a marker opens its pop-up with the place in the source, and Escape closes 
   const pop = ref.locator('.ref-pop');
   await expect(pop).toBeVisible();
   await expect(pop.locator('.ref-name')).toHaveText('Fleischner 2017');
-  await expect(pop).toContainText('Risk Estimation and Tobacco, journal p239');
+  await expect(pop).toContainText('journal p239: Risk Estimation and Tobacco');
   await expect(pop.getByRole('link', { name: 'Open' }).first()).toHaveAttribute('href', 'https://doi.org/10.1148/radiol.2017161659');
   await page.keyboard.press('Escape');
   await expect(pop).toBeHidden();
@@ -79,6 +79,18 @@ test('sub-tables and notes name their own sources; marker labels stay short (fin
   for (const label of await page.locator('.ref-mark').evaluateAll((els) => els.map((e) => e.getAttribute('aria-label') ?? ''))) {
     expect(label.length).toBeLessThanOrEqual(60);
   }
+});
+
+test('references stay short: one line per place in a pop-up, no list of places under a source (owner, 2026-12-01)', async ({ page }) => {
+  await page.goto(URL);
+  await page.locator('#calculator > h2 .ref-mark').click();
+  const pop = page.locator('#calculator > h2 .ref-pop');
+  await expect(pop.locator('.ref-place')).toHaveText(['journal p230: Table', 'journal p237: Recommendation 4', 'journal p231: Figure 2; Figure 1']);
+  // A journal article has one address: one Open link, not one per line.
+  await expect(pop.getByRole('link', { name: 'Open' })).toHaveCount(1);
+  await expect(page.locator('#sources .places')).toHaveCount(0);
+  // Each source is its citation and its link, nothing under them.
+  for (const li of await page.locator('#sources li').all()) await expect(li.locator(':scope > *')).toHaveCount(2);
 });
 
 test('no horizontal scroll at 320 px', async ({ page }) => {

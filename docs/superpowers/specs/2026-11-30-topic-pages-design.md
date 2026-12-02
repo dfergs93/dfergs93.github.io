@@ -131,8 +131,12 @@ From the approved mockup:
       look.
   - The pop-up eases in and closes on Escape, a tap elsewhere or leaving the marker. It opens
     from the keyboard, and its label is read aloud.
-  - Without the script, the number is a plain link to its Sources entry. That entry lists
-    the places on the page that use it, with their locations.
+  - The pop-up gives one line per place in the source, naming each part once ("journal p231:
+    Figure 2; Figure 1"), and one "Open" link when every line opens the same address (a
+    journal article's DOI). The full labels stay on the review page.
+  - Without the script, the number is a plain link to its Sources entry: the citation and its
+    link. Sources no longer lists the places that use each source: under the citation they ran
+    to a dozen lines (owner: "The reference with subtext gets really long", 2026-12-01).
 
   The head shows the page's lead as the layout gives it; pages with several leads (LI-RADS,
   PI-RADS) name each. This keeps the kept finding B1-guidelines-site-01: pages "state their
@@ -247,7 +251,10 @@ The trace record notes each table's source.
   - what the page says;
   - the source's own words beside it;
   - the location;
-  - a link that opens the owner's own copy of the source at that page, from `audit-sources/`.
+  - a link that opens the owner's own copy of the source at that page, from `audit-sources/`,
+    as an image of the page with the pages either side a tap away (rendered with poppler's
+    `pdftoppm`): a PDF link downloaded the file on every tap on the owner's phone (2026-12-01).
+    A source whose copy isn't named `<id>.pdf` names it in `sources.json` (`file`).
 
   Shortened lines also show the wording they replace. The review page and the PDFs are served
   only by the preview, from the owner's Mac to their phone over the tailnet. They are never
