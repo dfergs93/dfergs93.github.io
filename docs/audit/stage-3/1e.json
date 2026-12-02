@@ -3563,7 +3563,11 @@
         "B3-cardiac-ct-ccta-02"
       ],
       "ref": "cc-cr-t4-0",
-      "was": "0 | No stenosis | No CAD"
+      "was": "0 | No stenosis | No CAD",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 4 (stable chest pain, p5), read from the page image as well as the text: category 0 is 0%, no plaque or stenosis, absence of CAD. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3574,7 +3578,11 @@
         "B3-cardiac-ct-ccta-02"
       ],
       "ref": "cc-cr-t4-1",
-      "was": "1 | 1–24% | Minimal, non-obstructive"
+      "was": "1 | 1–24% | Minimal, non-obstructive",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 4 (stable chest pain, p5), read from the page image as well as the text: 1-24%, minimal non-obstructive CAD. Matches; the source row also puts plaque with no stenosis (footnote b: positive remodeling, no stenosis) in category 1, which this line leaves out but the page's own table row carries."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3595,7 +3603,11 @@
         "B3-cardiac-ct-ccta-02"
       ],
       "ref": "cc-cr-t4-2",
-      "was": "2 | 25–49% | Mild, non-obstructive"
+      "was": "2 | 25–49% | Mild, non-obstructive",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 4 (stable chest pain, p5), read from the page image as well as the text: 25-49%, mild stenosis, mild non-obstructive CAD. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3606,7 +3618,11 @@
         "B3-cardiac-ct-ccta-05"
       ],
       "ref": "cc-cr-t4-3",
-      "was": "3 | 50–69% | Moderate"
+      "was": "3 | 50–69% | Moderate",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 4 (stable chest pain, p5), read from the page image as well as the text: 50-69%, moderate stenosis. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3617,7 +3633,11 @@
         "B3-cardiac-ct-ccta-02"
       ],
       "ref": "cc-car-fig1-4a",
-      "was": "4A | 70–99% (1–2 vessels) | Severe"
+      "was": "4A | 70–99% (1–2 vessels) | Severe",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 Figure 1 (p493): severe stenosis (70%-99%) without left main >=50% or 3-vessel obstructive (>=70%) disease. Matches, with the same edges."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3628,7 +3648,11 @@
         "B3-cardiac-ct-ccta-02"
       ],
       "ref": "cc-cr-t4-4",
-      "was": "4B | 70–99% (LM or 3-vessel) | Severe"
+      "was": "4B | 70–99% (LM or 3-vessel) | Severe",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 4 (stable chest pain, p5), read from the page image as well as the text: 4B is left main >=50% or 3-vessel obstructive (>=70%) disease, severe stenosis. Matches; the >= signs were confirmed on the page image."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3639,7 +3663,11 @@
         "B3-cardiac-ct-ccta-02"
       ],
       "ref": "cc-cr-t4-5",
-      "was": "5 | Total occlusion |"
+      "was": "5 | Total occlusion |",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 4 (stable chest pain, p5), read from the page image as well as the text: 100% (total occlusion), total coronary occlusion or sub-total occlusion. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3650,7 +3678,11 @@
         "B3-cardiac-ct-ccta-02"
       ],
       "ref": "cc-cr-t4-n",
-      "was": "N | Non-diagnostic segment |"
+      "was": "N | Non-diagnostic segment |",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 4 (stable chest pain, p5), read from the page image as well as the text: non-diagnostic study, obstructive CAD cannot be excluded. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3697,7 +3729,11 @@
         "B3-cardiac-ct-ccta-09"
       ],
       "ref": "cc-cr-n-cat",
-      "was": "N | Non-diagnostic segment |"
+      "was": "N | Non-diagnostic segment |",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 section 3.3.1 (p12): N is used with at least one non-interpretable segment and no stenosis, minimal or no more than mild (25-49%) stenosis in the interpretable segments. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3798,7 +3834,11 @@
         "B3-cardiac-ct-ccta-11"
       ],
       "ref": "cc-cr-fig15-pr",
-      "was": "High-Risk Plaque Features: Low attenuation plaque (<30 HU), positive remodeling (RI >1.1), napkin-ring sign, spotty calcification"
+      "was": "High-Risk Plaque Features: Low attenuation plaque (<30 HU), positive remodeling (RI >1.1), napkin-ring sign, spotty calcification",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Figure 15 (p14): outer vessel diameter at the plaque divided by the average outer diameter of the proximal and distal vessel, greater than 1.1. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3808,7 +3848,11 @@
         "B3-cardiac-ct-ccta-11"
       ],
       "ref": "cc-cr-fig15-lap",
-      "was": "High-Risk Plaque Features: Low attenuation plaque (<30 HU), positive remodeling (RI >1.1), napkin-ring sign, spotty calcification"
+      "was": "High-Risk Plaque Features: Low attenuation plaque (<30 HU), positive remodeling (RI >1.1), napkin-ring sign, spotty calcification",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Figure 15 (p14): non-calcified plaque with internal attenuation less than 30 HU. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3818,7 +3862,11 @@
         "B3-cardiac-ct-ccta-11"
       ],
       "ref": "cc-cr-fig15-spotty",
-      "was": "High-Risk Plaque Features: Low attenuation plaque (<30 HU), positive remodeling (RI >1.1), napkin-ring sign, spotty calcification"
+      "was": "High-Risk Plaque Features: Low attenuation plaque (<30 HU), positive remodeling (RI >1.1), napkin-ring sign, spotty calcification",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Figure 15 (p14): spotty calcium is punctate calcium within a plaque. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3837,7 +3885,11 @@
         "B3-cardiac-ct-ccta-11"
       ],
       "ref": "cc-cr-fig15-napkin",
-      "was": "High-Risk Plaque Features: Low attenuation plaque (<30 HU), positive remodeling (RI >1.1), napkin-ring sign, spotty calcification"
+      "was": "High-Risk Plaque Features: Low attenuation plaque (<30 HU), positive remodeling (RI >1.1), napkin-ring sign, spotty calcification",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Figure 15 (p14): in a non-calcified plaque cross-section, a central low-attenuation area apparently in contact with the lumen and a ring-like peripheral rim of higher attenuation. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3865,7 +3917,11 @@
         "B3-cardiac-ct-ccta-02",
         "cad-rads-2-0-for-acute-chest-pain-table"
       ],
-      "ref": "cc-cr-settings"
+      "ref": "cc-cr-settings",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 section 3.1 (p3): Tables 4 and 5 give separate suggestions for stable and for acute chest pain. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3885,7 +3941,11 @@
         "B3-cardiac-ct-ccta-02"
       ],
       "ref": "cc-cr-t4-0",
-      "was": "0 | No stenosis | No CAD"
+      "was": "0 | No stenosis | No CAD",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 4 (stable chest pain, p5), read from the page image as well as the text: category 0, further investigation none; reassurance, consider non-atherosclerotic causes of symptoms. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3896,7 +3956,11 @@
         "B3-cardiac-ct-ccta-02"
       ],
       "ref": "cc-cr-t4-1",
-      "was": "1 | 1–24% | Minimal, non-obstructive"
+      "was": "1 | 1–24% | Minimal, non-obstructive",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 4 (stable chest pain, p5), read from the page image as well as the text: category 1, further cardiac investigation none. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3917,7 +3981,11 @@
         "B3-cardiac-ct-ccta-02"
       ],
       "ref": "cc-cr-t4-2",
-      "was": "2 | 25–49% | Mild, non-obstructive"
+      "was": "2 | 25–49% | Mild, non-obstructive",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 4 (stable chest pain, p5), read from the page image as well as the text: category 2, further cardiac investigation none. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3937,7 +4005,11 @@
         "B3-cardiac-ct-ccta-05"
       ],
       "ref": "cc-cr-t4-3",
-      "was": "3 | 50–69% | Moderate — functional testing recommended"
+      "was": "3 | 50–69% | Moderate — functional testing recommended",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 4 (stable chest pain, p5), read from the page image as well as the text: category 3, consider functional assessment. Matches, hedge kept."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3966,7 +4038,11 @@
         "B3-cardiac-ct-ccta-06"
       ],
       "ref": "cc-cr-t4-4",
-      "was": "4A | 70–99% (1–2 vessels) | Severe — ICA or FFR-CT"
+      "was": "4A | 70–99% (1–2 vessels) | Severe — ICA or FFR-CT",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 4 (stable chest pain, p5), read from the page image as well as the text: 4A, consider ICA or functional assessment. Matches, hedge kept."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3976,7 +4052,11 @@
         "B3-cardiac-ct-ccta-07"
       ],
       "ref": "cc-cr-t4-4",
-      "was": "4B | 70–99% (LM or 3-vessel) | Severe — heart team"
+      "was": "4B | 70–99% (LM or 3-vessel) | Severe — heart team",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 4 (stable chest pain, p5), read from the page image as well as the text: 4B, ICA is recommended. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -3998,7 +4078,11 @@
         "B3-cardiac-ct-ccta-08"
       ],
       "ref": "cc-cr-t4-5",
-      "was": "5 | Total occlusion |"
+      "was": "5 | Total occlusion |",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 4 (stable chest pain, p5), read from the page image as well as the text: category 5, consider ICA, functional and/or viability assessment. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4008,7 +4092,11 @@
         "B3-cardiac-ct-ccta-09"
       ],
       "ref": "cc-cr-t4-n",
-      "was": "N | Non-diagnostic segment |"
+      "was": "N | Non-diagnostic segment |",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 4 (stable chest pain, p5), read from the page image as well as the text: category N, additional/alternative evaluation may be needed. Matches, hedge kept."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4019,7 +4107,11 @@
         "B3-cardiac-ct-ccta-06"
       ],
       "ref": "cc-cr-t4-fc",
-      "was": "functional testing recommended; ICA or FFR-CT"
+      "was": "functional testing recommended; ICA or FFR-CT",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 4 (stable chest pain, p5), read from the page image as well as the text, footnote c: CT-FFR, CTP, stress testing (ETT, stress echocardiogram, SPECT, PET, cardiac MRI) or invasive FFR. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4077,7 +4169,11 @@
         "B3-cardiac-ct-ccta-02",
         "B3-cardiac-ct-ccta-03"
       ],
-      "ref": "cc-cr-t5-0"
+      "ref": "cc-cr-t5-0",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 5 (acute chest pain, p6): category 0, ACS highly unlikely, no further evaluation of ACS required, if troponin positive consider other sources of increased troponin, reassurance. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4087,7 +4183,11 @@
         "cad-rads-2-0-for-acute-chest-pain-table",
         "B3-cardiac-ct-ccta-02"
       ],
-      "ref": "cc-cr-t5-1"
+      "ref": "cc-cr-t5-1",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 5 (acute chest pain, p6): category 1, ACS unlikely, no further evaluation, other troponin sources; P1 or P2 outpatient follow-up for risk factor modification and preventive pharmacotherapy, P3 or P4 the aggressive form. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4097,7 +4197,11 @@
         "cad-rads-2-0-for-acute-chest-pain-table",
         "B3-cardiac-ct-ccta-02"
       ],
-      "ref": "cc-cr-t5-2"
+      "ref": "cc-cr-t5-2",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 5 (acute chest pain, p6): category 2, ACS less likely, no further evaluation; if clinical suspicion is high, troponin positive or HRP features, consider hospital admission with cardiology consultation. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4107,7 +4211,11 @@
         "cad-rads-2-0-for-acute-chest-pain-table",
         "B3-cardiac-ct-ccta-02"
       ],
-      "ref": "cc-cr-t5-2m"
+      "ref": "cc-cr-t5-2m",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 5 (acute chest pain, p6): category 2, P1 or P2 outpatient follow-up for risk factor modification and preventive pharmacotherapy; P3 or P4 aggressive. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4117,7 +4225,11 @@
         "cad-rads-2-0-for-acute-chest-pain-table",
         "B3-cardiac-ct-ccta-02"
       ],
-      "ref": "cc-cr-t5-3"
+      "ref": "cc-cr-t5-3",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 5 (acute chest pain, p6): category 3, ACS possible, consider hospital admission with cardiology consultation, consider functional assessment. Matches, both hedges kept."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4127,7 +4239,11 @@
         "cad-rads-2-0-for-acute-chest-pain-table",
         "B3-cardiac-ct-ccta-02"
       ],
-      "ref": "cc-cr-t5-3m"
+      "ref": "cc-cr-t5-3m",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 5 (acute chest pain, p6): category 3, any P, preventive management including aggressive preventive pharmacotherapy; other treatments including anti-anginal therapies considered per guideline-directed care; with modifier I+, consider ICA. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4137,7 +4253,11 @@
         "cad-rads-2-0-for-acute-chest-pain-table",
         "B3-cardiac-ct-ccta-02"
       ],
-      "ref": "cc-cr-t5-4"
+      "ref": "cc-cr-t5-4",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 5 (acute chest pain, p6): 4A, ACS likely, hospital admission with cardiology consultation, consider ICA or functional assessment. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4148,7 +4268,11 @@
         "B3-cardiac-ct-ccta-02",
         "B3-cardiac-ct-ccta-07"
       ],
-      "ref": "cc-cr-t5-4"
+      "ref": "cc-cr-t5-4",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 5 (acute chest pain, p6): 4B, ACS likely, hospital admission with cardiology consultation, ICA is recommended. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4158,7 +4282,11 @@
         "cad-rads-2-0-for-acute-chest-pain-table",
         "B3-cardiac-ct-ccta-02"
       ],
-      "ref": "cc-cr-t5-m45"
+      "ref": "cc-cr-t5-m45",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 5 (acute chest pain, p6): categories 4 and 5, any P, preventive management including aggressive preventive pharmacotherapy; other treatments including anti-anginal therapies and options of revascularization considered per guideline-directed care. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4169,7 +4297,11 @@
         "B3-cardiac-ct-ccta-02",
         "B3-cardiac-ct-ccta-08"
       ],
-      "ref": "cc-cr-t5-5"
+      "ref": "cc-cr-t5-5",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 5 (acute chest pain, p6): category 5, ACS very likely, hospital admission with cardiology consultation, expedited ICA and revascularization if suspected acute occlusion. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4180,7 +4312,11 @@
         "B3-cardiac-ct-ccta-02",
         "B3-cardiac-ct-ccta-08"
       ],
-      "ref": "cc-cr-t5-fe"
+      "ref": "cc-cr-t5-fe",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 5 (acute chest pain, p6), footnote e: unless the total occlusion can be identified as chronic (through CT and clinical characteristics or patient history). Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4191,7 +4327,11 @@
         "B3-cardiac-ct-ccta-02",
         "B3-cardiac-ct-ccta-09"
       ],
-      "ref": "cc-cr-t5-n"
+      "ref": "cc-cr-t5-n",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 Table 5 (acute chest pain, p6): category N, ACS cannot be excluded, additional or alternative evaluation for ACS is needed. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4201,7 +4341,11 @@
         "B3-cardiac-ct-ccta-11",
         "cad-rads-2-0-for-acute-chest-pain-table"
       ],
-      "ref": "cc-cr-hrp-acute"
+      "ref": "cc-cr-hrp-acute",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 section 3.3.4 (p14): in acute chest pain with HRP, hospital admission or observation may be considered even in the absence of severe stenosis. Matches, hedge kept."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4220,7 +4364,11 @@
         "B3-cardiac-ct-ccta-23"
       ],
       "ref": "cc-car-appendix",
-      "was": "Reporting Checklist (CCTA): Coronary dominance; Proximal, mid, distal segments for each vessel; CAD-RADS classification + modifiers; Non-cardiac findings (lungs, mediastinum, liver)"
+      "was": "Reporting Checklist (CCTA): Coronary dominance; Proximal, mid, distal segments for each vessel; CAD-RADS classification + modifiers; Non-cardiac findings (lungs, mediastinum, liver)",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 Appendix A (p498): the sample report has these headings in this order, including origins, dominance, left main, LAD, LCx and RCA with branches, incidental findings and conclusion. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4239,7 +4387,11 @@
         "B3-cardiac-ct-ccta-23"
       ],
       "ref": "cc-car-appendix-score",
-      "was": "CAD-RADS classification + modifiers"
+      "was": "CAD-RADS classification + modifiers",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 Appendix A (p498): the CAD-RADS score may be included but should not replace the conclusion. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4258,7 +4410,11 @@
         "B3-cardiac-ct-ccta-23"
       ],
       "ref": "cc-s26-t6",
-      "was": "Non-cardiac findings (lungs, mediastinum, liver)"
+      "was": "Non-cardiac findings (lungs, mediastinum, liver)",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2026 Table 6 (p478): anomalies, per-segment plaque type and stenosis, overall plaque burden, stent, bypass graft, myocardial ischemia/infarction, valves, great vessels, pericardium and extracardiac findings are each rated Strong. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4268,7 +4424,11 @@
         "B3-cardiac-ct-ccta-23"
       ],
       "ref": "cc-s26-segments",
-      "was": "Proximal, mid, distal segments for each vessel"
+      "was": "Proximal, mid, distal segments for each vessel",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2026 section 2.2.1 (p462): LAD and RCA are divided into proximal, middle and distal segments, the LCx into proximal and distal. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4278,7 +4438,11 @@
         "B3-cardiac-ct-ccta-23"
       ],
       "ref": "cc-s26-lm",
-      "was": "Proximal, mid, distal segments for each vessel"
+      "was": "Proximal, mid, distal segments for each vessel",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2026 Table 1 (p465): the left main is a single segment (segment 5), from its ostium to the bifurcation or trifurcation. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4298,7 +4462,11 @@
         "B3-cardiac-ct-ccta-10"
       ],
       "ref": "cc-cr-order",
-      "was": "Modifiers: `+HRP` (high-risk plaque), `+S` (stent), `+G` (graft), `+E` (exception), `+I` (ischemia)"
+      "was": "Modifiers: `+HRP` (high-risk plaque), `+S` (stent), `+G` (graft), `+E` (exception), `+I` (ischemia)",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 section 3.3.7 (p17): stenosis, then plaque (P), then modifiers, separated by a slash. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4317,7 +4485,11 @@
         "B3-cardiac-ct-ccta-10"
       ],
       "ref": "cc-cr-order-list",
-      "was": "Modifiers: `+HRP` (high-risk plaque), `+S` (stent), `+G` (graft), `+E` (exception), `+I` (ischemia)"
+      "was": "Modifiers: `+HRP` (high-risk plaque), `+S` (stent), `+G` (graft), `+E` (exception), `+I` (ischemia)",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 section 3.3.7 (p17): order is N, HRP, I, S, G, E. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4338,7 +4510,11 @@
         "B3-cardiac-ct-ccta-11"
       ],
       "ref": "cc-cr-hrp",
-      "was": "Modifiers: `+HRP` (high-risk plaque), `+S` (stent), `+G` (graft), `+E` (exception), `+I` (ischemia)"
+      "was": "Modifiers: `+HRP` (high-risk plaque), `+S` (stent), `+G` (graft), `+E` (exception), `+I` (ischemia)",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 section 3.3.4 (p13): the HRP modifier is added when a coronary plaque clearly shows two or more high-risk features. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4358,7 +4534,11 @@
         "B3-cardiac-ct-ccta-10"
       ],
       "ref": "cc-cr-i",
-      "was": "Modifiers: `+HRP` (high-risk plaque), `+S` (stent), `+G` (graft), `+E` (exception), `+I` (ischemia)"
+      "was": "Modifiers: `+HRP` (high-risk plaque), `+S` (stent), `+G` (graft), `+E` (exception), `+I` (ischemia)",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 section 3.3.5 (p15): modifier I indicates an ischemia test has been performed, either CT-FFR or stress CTP. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4377,7 +4557,11 @@
         "B3-cardiac-ct-ccta-10"
       ],
       "ref": "cc-cr-s",
-      "was": "Modifiers: `+HRP` (high-risk plaque), `+S` (stent), `+G` (graft), `+E` (exception), `+I` (ischemia)"
+      "was": "Modifiers: `+HRP` (high-risk plaque), `+S` (stent), `+G` (graft), `+E` (exception), `+I` (ischemia)",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 section 3.3.2 (p12): modifier S indicates at least one coronary stent anywhere in the coronary system. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4387,7 +4571,11 @@
         "B3-cardiac-ct-ccta-10"
       ],
       "ref": "cc-cr-g",
-      "was": "Modifiers: `+HRP` (high-risk plaque), `+S` (stent), `+G` (graft), `+E` (exception), `+I` (ischemia)"
+      "was": "Modifiers: `+HRP` (high-risk plaque), `+S` (stent), `+G` (graft), `+E` (exception), `+I` (ischemia)",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 section 3.3.3 (p12): modifier G indicates at least one coronary artery bypass graft. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4397,7 +4585,11 @@
         "B3-cardiac-ct-ccta-10"
       ],
       "ref": "cc-cr-e",
-      "was": "Modifiers: `+HRP` (high-risk plaque), `+S` (stent), `+G` (graft), `+E` (exception), `+I` (ischemia)"
+      "was": "Modifiers: `+HRP` (high-risk plaque), `+S` (stent), `+G` (graft), `+E` (exception), `+I` (ischemia)",
+      "recheck": {
+        "agrees": true,
+        "note": "CAD-RADS 2.0 section 3.3.6 (p17): modifier E accounts for any non-atherosclerotic narrowing and is added at the end of the score. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4436,7 +4628,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-scanner"
+      "ref": "cc-car-scanner",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024, CT Requirements (p489): 64-detector row or greater, axial resolution <=0.5 x 0.5 mm, z-axis <=1 mm, temporal resolution <=250 ms. Matches, with the same edges."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4446,7 +4642,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-scanner-pref"
+      "ref": "cc-car-scanner-pref",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p489): volume scanners (128 rows or greater) or dual-source scanners are generally preferred. Matches, hedge kept."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4456,7 +4656,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-prospective"
+      "ref": "cc-car-prospective",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024, Radiation Safety (p489): prospective ECG-triggering is most commonly used for CCTA. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4466,7 +4670,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-retro"
+      "ref": "cc-car-retro",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024, Acquisition Protocols (p491): retrospective gating should only be used when functional data is required or the heart rate cannot be reduced sufficiently. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4476,7 +4684,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-retro-dose"
+      "ref": "cc-car-retro-dose",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024, Radiation Safety (p489): retrospective gating results in a higher dose than prospective triggering or helical non-gated techniques. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4486,7 +4698,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-highpitch"
+      "ref": "cc-car-highpitch",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 Table 1 (p490): high-pitch helical mode is most suited to regular heart rates <60-65 beats/min. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4496,7 +4712,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-lowest"
+      "ref": "cc-car-lowest",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): whenever feasible, the lowest radiation mode available should be used. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4506,7 +4726,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-coverage"
+      "ref": "cc-car-coverage",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): carina to just beyond the bottom of the heart is generally sufficient; after bypass surgery, begin at the lung apices to include the internal mammary grafts. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4516,7 +4740,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-recon"
+      "ref": "cc-car-recon",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): thinnest slice reconstruction possible; reconstructed field of view limited to the heart. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4526,7 +4754,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-recon-large"
+      "ref": "cc-car-recon-large",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): if desired, a larger reconstructed field of view with thicker slices may be obtained for incidental findings. Matches, optional wording kept."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4536,7 +4768,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-review"
+      "ref": "cc-car-review",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): if possible, a cardiac imager reviews images immediately after the scan; a non-diagnostic examination can be repeated. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4546,7 +4782,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-dose"
+      "ref": "cc-car-dose",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): CCTA dose ranges between 3 and 5 mSv; sub-millisievert scanning is achievable on most platforms. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4556,7 +4796,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-kvp"
+      "ref": "cc-car-kvp",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): reducing tube potential from 120 to 100 kVp can reduce dose while improving vascular enhancement. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4566,7 +4810,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-kvp-large"
+      "ref": "cc-car-kvp-large",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): larger patients require a higher kVp for optimal image quality. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4576,7 +4824,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-tcm"
+      "ref": "cc-car-tcm",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p489): mAs reduced to 20% or 40% during part of the cycle, typically systole, can significantly reduce exposure. Matches; the source sentence also mentions using the lowest kVp possible, which the line omits without changing its meaning."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4586,7 +4838,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-ir"
+      "ref": "cc-car-ir",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): iterative reconstruction reduces image noise and permits imaging with lower doses. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4596,7 +4852,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-prep"
+      "ref": "cc-car-prep",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024, Patient Preparation (p491): typically, beta-blockers reduce heart rate to a target level depending on the type of scanner. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4606,7 +4866,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-ntg"
+      "ref": "cc-car-ntg",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): sublingual nitroglycerine is often given 5 minutes before; it dilates the coronary arteries and improves visualization, especially of smaller branches. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4616,7 +4880,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-t2-oral"
+      "ref": "cc-car-t2-oral",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 Table 2 (p492): 50-100 mg oral metoprolol at least 1 h before; some suggest 24 h before. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4626,7 +4894,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-t2-iv"
+      "ref": "cc-car-t2-iv",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 Table 2 (p492): 5 mg IV metoprolol with repeated blood pressure and heart rate checks, up to a maximum of 25 mg. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4636,7 +4908,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-t2-bb-ci"
+      "ref": "cc-car-t2-bb-ci",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 Table 2 (p492): all nine listed contraindications are present with the same thresholds (systolic <100 mmHg, heart rate <50). Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4646,7 +4922,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-t2-ntg"
+      "ref": "cc-car-t2-ntg",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 Table 2 (p492): 0.4-0.8 mg (1-2 sprays or tablets), 5 min before; 0.8 mg by spray preferred over tablets; vasodilatation usually lasts 20-30 min. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4656,7 +4936,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-t2-ntg-ci"
+      "ref": "cc-car-t2-ntg-ci",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 Table 2 (p492): erectile dysfunction medication within 24-48 h, increased intracranial pressure, right-sided myocardial infarction, severe anemia, known allergy or hypersensitivity. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4666,7 +4950,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-t2-iv-table"
+      "ref": "cc-car-t2-iv-table",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 Table 2 (p492): if target heart rate is not reached after the oral dose, additional IV metoprolol can be given on the CT table. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4676,7 +4964,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-t2-chronic"
+      "ref": "cc-car-t2-chronic",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 Table 2 (p492): patients on chronic beta-blockers can receive supplemental oral or IV metoprolol. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4686,7 +4978,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-t2-esmolol"
+      "ref": "cc-car-t2-esmolol",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 Table 2 footnote (p492): esmolol 0.8 mg/kg (can be repeated) as an alternative for relative contraindications to beta-blockers. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4696,7 +4992,11 @@
         "ccta-patient-preparation-and-acquisition",
         "B3-cardiac-site-01"
       ],
-      "ref": "cc-car-t2-patch"
+      "ref": "cc-car-t2-patch",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 Table 2 footnote (p492): a nitroglycerin patch may be given 30 to 45 minutes before imaging as an alternative. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4707,7 +5007,11 @@
         "ccta-patient-preparation-and-acquisition"
       ],
       "ref": "cc-s16-bh-must",
-      "was": "Poor breath-hold | Shorter breath-hold protocol; supplemental O₂; patient coaching"
+      "was": "Poor breath-hold | Shorter breath-hold protocol; supplemental O₂; patient coaching",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2016 section 4.9 recommendations: explicit breath-holding instructions and breath-hold training must be provided prior to scanning. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4717,7 +5021,11 @@
         "B3-cardiac-ct-ccta-14",
         "ccta-patient-preparation-and-acquisition"
       ],
-      "ref": "cc-s16-bh"
+      "ref": "cc-s16-bh",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2016 section 4.8.3: acquire in inspiratory breath-hold; give specific instructions and a test breath-hold, ideally after ECG lead placement on the scanner table. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4727,7 +5035,11 @@
         "B3-cardiac-ct-ccta-14",
         "ccta-patient-preparation-and-acquisition"
       ],
-      "ref": "cc-s16-bh-not"
+      "ref": "cc-s16-bh-not",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2016 section 4.8.3: coronary CTA should not be performed if a patient cannot adhere to breath-hold commands. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4737,7 +5049,11 @@
         "B3-cardiac-ct-ccta-14",
         "ccta-patient-preparation-and-acquisition"
       ],
-      "ref": "cc-s16-bh-same"
+      "ref": "cc-s16-bh-same",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2016 section 4.8.3: strongly advised that scout, calcium score and test bolus if performed, and the CTA use identical breath-hold commands. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4748,7 +5064,11 @@
         "B3-cardiac-site-01",
         "B3-cardiac-ct-ccta-15"
       ],
-      "ref": "cc-car-enh"
+      "ref": "cc-car-enh",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024, Contrast Medium Administration (p491): optimal vascular enhancement is between 250 and 300 HU. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4759,7 +5079,11 @@
         "B3-cardiac-site-01",
         "B3-cardiac-ct-ccta-15"
       ],
-      "ref": "cc-car-inj"
+      "ref": "cc-car-inj",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): in adults, 5 to 7 mL/s using an 18G needle in an antecubital vein is recommended. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4770,7 +5094,11 @@
         "B3-cardiac-site-01",
         "B3-cardiac-ct-ccta-17"
       ],
-      "ref": "cc-car-inj-right"
+      "ref": "cc-car-inj-right",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): preferably on the right, to avoid dense contrast in the left innominate vein causing streak artifact and obscuring structures such as the aorta. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4781,7 +5109,11 @@
         "B3-cardiac-site-01",
         "B3-cardiac-ct-ccta-15"
       ],
-      "ref": "cc-car-timing"
+      "ref": "cc-car-timing",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): timing by test injection or bolus tracking. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4792,7 +5124,11 @@
         "B3-cardiac-site-01",
         "B3-cardiac-ct-ccta-15"
       ],
-      "ref": "cc-car-rate-large"
+      "ref": "cc-car-rate-large",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): higher injection rates are required in larger patients and pregnant women. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4803,7 +5139,11 @@
         "B3-cardiac-site-01",
         "B3-cardiac-ct-ccta-17"
       ],
-      "ref": "cc-car-phases"
+      "ref": "cc-car-phases",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): with a dual injector, biphasic (contrast then saline) and triphasic (contrast, diluted contrast mix, then saline) protocols. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4814,7 +5154,11 @@
         "B3-cardiac-site-01",
         "B3-cardiac-ct-ccta-17"
       ],
-      "ref": "cc-car-triphasic"
+      "ref": "cc-car-triphasic",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): triphasic injection gives reduced right heart enhancement and less beam hardening from right atrial contrast while the right heart can still be assessed. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4824,7 +5168,11 @@
         "B3-cardiac-ct-ccta-12"
       ],
       "ref": "cc-car-t2-iv-table",
-      "was": "Heart rate too high | Administer additional beta-blocker; re-scan if feasible"
+      "was": "Heart rate too high | Administer additional beta-blocker; re-scan if feasible",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 Table 2 (p492): additional IV metoprolol can be given on the CT table when the target is not reached after the oral dose; 5 mg with blood pressure and heart rate checks up to 25 mg; contraindications listed in the same table. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4852,7 +5200,11 @@
         "B3-cardiac-ct-ccta-12"
       ],
       "ref": "cc-car-review",
-      "was": "Heart rate too high | Administer additional beta-blocker; re-scan if feasible"
+      "was": "Heart rate too high | Administer additional beta-blocker; re-scan if feasible",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024, Acquisition Protocols (p491): if a diagnostic quality study has not been obtained, the examination can be repeated. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4862,7 +5214,11 @@
         "B3-cardiac-ct-ccta-13"
       ],
       "ref": "cc-s16-irregular",
-      "was": "Irregular rhythm (AF, ectopy) | Switch to retrospective helical with multisegment reconstruction; use wider padding windows"
+      "was": "Irregular rhythm (AF, ectopy) | Switch to retrospective helical with multisegment reconstruction; use wider padding windows",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2016 section 9.1: irregular heart rhythms may also require retrospectively ECG-gated acquisition. Matches, hedge kept."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4908,7 +5264,11 @@
         "B3-cardiac-ct-ccta-13"
       ],
       "ref": "cc-s16-multiseg",
-      "was": "Irregular rhythm (AF, ectopy) | Switch to retrospective helical with multisegment reconstruction; use wider padding windows"
+      "was": "Irregular rhythm (AF, ectopy) | Switch to retrospective helical with multisegment reconstruction; use wider padding windows",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2016 section 10.8: caveats of multi-segment reconstruction include the requirement of an absolutely regular cardiac rhythm. Matches; the older advice to use it for an irregular rhythm is not supported by this source."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4918,7 +5278,11 @@
         "B3-cardiac-ct-ccta-14"
       ],
       "ref": "cc-s16-bh-must",
-      "was": "Poor breath-hold | Shorter breath-hold protocol; supplemental O₂; patient coaching; Respiratory motion (diaphragm) | Re-scan; increase table speed; adjust breath-hold instruction"
+      "was": "Poor breath-hold | Shorter breath-hold protocol; supplemental O₂; patient coaching; Respiratory motion (diaphragm) | Re-scan; increase table speed; adjust breath-hold instruction",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2016 sections 4.9 and 4.8.3: explicit breath-hold instructions and breath-hold training (a test breath-hold) before scanning. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4928,7 +5292,11 @@
         "B3-cardiac-ct-ccta-14"
       ],
       "ref": "cc-s26-t4-repeat",
-      "was": "Poor breath-hold | Shorter breath-hold protocol; supplemental O₂; patient coaching; Respiratory motion (diaphragm) | Re-scan; increase table speed; adjust breath-hold instruction"
+      "was": "Poor breath-hold | Shorter breath-hold protocol; supplemental O₂; patient coaching; Respiratory motion (diaphragm) | Re-scan; increase table speed; adjust breath-hold instruction",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2026 Table 4 (p473): for respiratory or body motion the listed solution is to repeat the acquisition. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4947,7 +5315,11 @@
         "B3-cardiac-ct-ccta-15"
       ],
       "ref": "cc-car-enh",
-      "was": "Poor aortic enhancement (<250 HU) | Mistimed bolus, low output, slow injection | Re-time with test bolus; increase injection rate or contrast volume"
+      "was": "Poor aortic enhancement (<250 HU) | Mistimed bolus, low output, slow injection | Re-time with test bolus; increase injection rate or contrast volume",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): optimal vascular enhancement is between 250 and 300 HU, so below that range is short of the target. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4957,7 +5329,11 @@
         "B3-cardiac-ct-ccta-15"
       ],
       "ref": "cc-s26-contrast",
-      "was": "Poor aortic enhancement (<250 HU) | Mistimed bolus, low output, slow injection | Re-time with test bolus; increase injection rate or contrast volume"
+      "was": "Poor aortic enhancement (<250 HU) | Mistimed bolus, low output, slow injection | Re-time with test bolus; increase injection rate or contrast volume",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2026 section 2.3.2 (p472): large body size, slow circulation time, contrast injection technique or extravasation. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4967,7 +5343,11 @@
         "B3-cardiac-ct-ccta-15"
       ],
       "ref": "cc-car-timing",
-      "was": "Poor aortic enhancement (<250 HU) | Mistimed bolus, low output, slow injection | Re-time with test bolus; increase injection rate or contrast volume"
+      "was": "Poor aortic enhancement (<250 HU) | Mistimed bolus, low output, slow injection | Re-time with test bolus; increase injection rate or contrast volume",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): contrast timing should be set by a test injection or bolus tracking. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -4977,7 +5357,11 @@
         "B3-cardiac-ct-ccta-15"
       ],
       "ref": "cc-car-inj",
-      "was": "Poor aortic enhancement (<250 HU) | Mistimed bolus, low output, slow injection | Re-time with test bolus; increase injection rate or contrast volume"
+      "was": "Poor aortic enhancement (<250 HU) | Mistimed bolus, low output, slow injection | Re-time with test bolus; increase injection rate or contrast volume",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): injection rate of 5 to 7 mL/s is recommended in adults. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -5005,7 +5389,11 @@
         "B3-cardiac-ct-ccta-17"
       ],
       "ref": "cc-car-inj-right",
-      "was": "Streak artifact from contrast in SVC | Left antecubital access, high concentration in SVC | Use right arm; add saline dilution mix; delay scan start"
+      "was": "Streak artifact from contrast in SVC | Left antecubital access, high concentration in SVC | Use right arm; add saline dilution mix; delay scan start",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): right arm preferred to avoid dense contrast in the left innominate vein causing streak artifact. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -5015,7 +5403,11 @@
         "B3-cardiac-ct-ccta-17"
       ],
       "ref": "cc-car-triphasic",
-      "was": "Streak artifact from contrast in SVC | Left antecubital access, high concentration in SVC | Use right arm; add saline dilution mix; delay scan start"
+      "was": "Streak artifact from contrast in SVC | Left antecubital access, high concentration in SVC | Use right arm; add saline dilution mix; delay scan start",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 (p491): with triphasic injection, beam-hardening artifacts from contrast in the right atrium are reduced. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -5034,7 +5426,11 @@
         "B3-cardiac-ct-ccta-20"
       ],
       "ref": "cc-s26-blooming",
-      "was": "Blooming from calcium / stents | Beam hardening | Use sharper reconstruction kernel; increase kV; iterative reconstruction"
+      "was": "Blooming from calcium / stents | Beam hardening | Use sharper reconstruction kernel; increase kV; iterative reconstruction",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2026 section 2.3.5 (p473): blooming results from partial volume averaging at calcified plaques or stents and leads to overestimation of luminal stenosis. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -5044,7 +5440,11 @@
         "B3-cardiac-ct-ccta-20"
       ],
       "ref": "cc-s26-blooming-fix",
-      "was": "Blooming from calcium / stents | Beam hardening | Use sharper reconstruction kernel; increase kV; iterative reconstruction"
+      "was": "Blooming from calcium / stents | Beam hardening | Use sharper reconstruction kernel; increase kV; iterative reconstruction",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2026 Table 4 (p473): wider display window, thinner sections, sharper kernel, higher-level iterative reconstruction, high-energy VMI. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -5054,7 +5454,11 @@
         "B3-cardiac-ct-ccta-21"
       ],
       "ref": "cc-s26-noise",
-      "was": "Noise / grainy images | Low tube current or high BMI | Increase mAs (or kVp); widen gating window; use iterative reconstruction"
+      "was": "Noise / grainy images | Low tube current or high BMI | Increase mAs (or kVp); widen gating window; use iterative reconstruction",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2026 section 2.3.1 (p472): large body size, low tube output or low tube energy for a given body size, or ECG-based tube current modulation. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -5064,7 +5468,11 @@
         "B3-cardiac-ct-ccta-21"
       ],
       "ref": "cc-car-kvp-large",
-      "was": "Noise / grainy images | Low tube current or high BMI | Increase mAs (or kVp); widen gating window; use iterative reconstruction"
+      "was": "Noise / grainy images | Low tube current or high BMI | Increase mAs (or kVp); widen gating window; use iterative reconstruction",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024, Radiation Safety (p491): larger patients require a higher kVp for optimal image quality. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -5074,7 +5482,11 @@
         "B3-cardiac-ct-ccta-21"
       ],
       "ref": "cc-s26-noise-fix",
-      "was": "Noise / grainy images | Low tube current or high BMI | Increase mAs (or kVp); widen gating window; use iterative reconstruction"
+      "was": "Noise / grainy images | Low tube current or high BMI | Increase mAs (or kVp); widen gating window; use iterative reconstruction",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2026 section 2.3.1 (p472): thicker reconstructions, softer kernels, higher iterative reconstruction levels or alternative VMI energy levels, though these reduce spatial resolution. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -5084,7 +5496,11 @@
         "B3-cardiac-ct-ccta-22"
       ],
       "ref": "cc-s26-transition",
-      "was": "Mis-registration (coronary snap) | Variable heart rate during helical scan | Retrospective gating with wider reconstruction window; manual phase selection"
+      "was": "Mis-registration (coronary snap) | Variable heart rate during helical scan | Retrospective gating with wider reconstruction window; manual phase selection",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2026 section 2.3.3 (p472): transition (stairstep) artifacts occur at slab interfaces from different cardiac cycles, typically due to irregular rhythm or incorrect rhythm gating. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -5094,7 +5510,11 @@
         "B3-cardiac-ct-ccta-22"
       ],
       "ref": "cc-s16-irregular",
-      "was": "Mis-registration (coronary snap) | Variable heart rate during helical scan | Retrospective gating with wider reconstruction window; manual phase selection"
+      "was": "Mis-registration (coronary snap) | Variable heart rate during helical scan | Retrospective gating with wider reconstruction window; manual phase selection",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2016 section 9.1: irregular heart rhythms may also require retrospectively ECG-gated acquisition; the line only points back to that advice. Matches, hedge kept."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -5113,7 +5533,11 @@
         "B3-cardiac-ct-ccta-22"
       ],
       "ref": "cc-s26-pseudolesion",
-      "was": "Mis-registration (coronary snap) | Variable heart rate during helical scan | Retrospective gating with wider reconstruction window; manual phase selection"
+      "was": "Mis-registration (coronary snap) | Variable heart rate during helical scan | Retrospective gating with wider reconstruction window; manual phase selection",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2026 section 2.3.3 (p472): suspected pseudolesions may resolve on reconstruction at a different cardiac phase. Matches, hedge kept."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -5135,7 +5559,11 @@
         "B3-cardiac-ct-ccta-01"
       ],
       "ref": "cc-car-intro",
-      "was": "Cardiac CT: This page covers general protocol requirements, acquisition considerations, and troubleshooting pearls. (no references)"
+      "was": "Cardiac CT: This page covers general protocol requirements, acquisition considerations, and troubleshooting pearls. (no references)",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 title page and Conclusion (p498): the guidelines were revised since the first iteration published in 2009, which was the CAR's. Matches."
+      }
     },
     {
       "page": "cardiac-ct-ccta",
@@ -5226,7 +5654,11 @@
         "B3-tavr-ct-22"
       ],
       "ref": "cv-s25-def",
-      "was": "CT is the reference standard for detecting hypo-attenuating leaflet thickening (HALT) and reduced leaflet motion (RELM) post-TAVR."
+      "was": "CT is the reference standard for detecting hypo-attenuating leaflet thickening (HALT) and reduced leaflet motion (RELM) post-TAVR.",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2025 prosthetic valve consensus statement, section 14 (p380): HALT is hypodense meniscoid thickening of the bioprosthetic leaflet(s), thickest at the base and thinnest at the tip. Matches."
+      }
     },
     {
       "page": "ct-after-transcatheter-valves",
@@ -5335,7 +5767,11 @@
         "B3-tavr-ct-22"
       ],
       "ref": "cv-s25-t1",
-      "was": "CT is the reference standard for detecting hypo-attenuating leaflet thickening (HALT) and reduced leaflet motion (RELM) post-TAVR."
+      "was": "CT is the reference standard for detecting hypo-attenuating leaflet thickening (HALT) and reduced leaflet motion (RELM) post-TAVR.",
+      "recheck": {
+        "agrees": true,
+        "note": "SCCT 2025 prosthetic valve document Table 1 (p367): HALT is rated ++ for echocardiography and +++ for CT; reduced leaflet motion + and ++. Matches."
+      }
     },
     {
       "page": "ct-after-transcatheter-valves",
@@ -5454,7 +5890,11 @@
         "B3-tavr-ct-13"
       ],
       "ref": "ta-car-coronary",
-      "was": ">15 mm | Low | Standard TAVR planning; 10–15 mm | Moderate | Consider BASILICA; evaluate sinus width; <10 mm | High | BASILICA or alternative approach; Heart Team discussion"
+      "was": ">15 mm | Low | Standard TAVR planning; 10–15 mm | Moderate | Consider BASILICA; evaluate sinus width; <10 mm | High | BASILICA or alternative approach; Heart Team discussion",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR part 2, PDF p5 (p506): low coronary ostial height (<12 mm) is associated with increased risk of coronary occlusion. Same threshold and edge."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5465,7 +5905,11 @@
         "B3-tavr-ct-14"
       ],
       "ref": "ta-sov-risk",
-      "was": "Additional factors that increase risk regardless of height: narrow sinus of Valsalva (<30 mm), low STJ, bulky or fused leaflets, valve-in-valve procedures."
+      "was": "Additional factors that increase risk regardless of height: narrow sinus of Valsalva (<30 mm), low STJ, bulky or fused leaflets, valve-in-valve procedures.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Coronary ostial height and Sinus of Valsalva assessment': sinus of Valsalva mean diameter <30 mm connotes increased risk of coronary occlusion. Matches, including 'mean'."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5476,7 +5920,11 @@
         "B3-tavr-ct-14"
       ],
       "ref": "ta-vtc-risk",
-      "was": "Also essential for valve-in-valve planning (inner diameter of implanted prosthesis, risk of coronary obstruction)."
+      "was": "Also essential for valve-in-valve planning (inner diameter of implanted prosthesis, risk of coronary obstruction).",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR part 2, PDF p6 (p507): the displaced cusps can potentially occlude the coronaries if the distance from the implanted valve to the ostium (VTC) is less than 4 mm. Same threshold; 'increased risk' keeps the meaning."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5504,7 +5952,11 @@
         "B3-tavr-ct-13"
       ],
       "ref": "ta-no-threshold",
-      "was": ">15 mm | Low | Standard TAVR planning; 10–15 mm | Moderate | Consider BASILICA; evaluate sinus width; <10 mm | High | BASILICA or alternative approach; Heart Team discussion"
+      "was": ">15 mm | Low | Standard TAVR planning; 10–15 mm | Moderate | Consider BASILICA; evaluate sinus width; <10 mm | High | BASILICA or alternative approach; Heart Team discussion",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), coronary height section: no absolute threshold at which the procedure should be considered contraindicated, given the relatively low specificity of these measurements. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5515,7 +5967,11 @@
         "B3-tavr-ct-14"
       ],
       "ref": "ta-context",
-      "was": "Additional factors that increase risk regardless of height: narrow sinus of Valsalva (<30 mm), low STJ, bulky or fused leaflets, valve-in-valve procedures."
+      "was": "Additional factors that increase risk regardless of height: narrow sinus of Valsalva (<30 mm), low STJ, bulky or fused leaflets, valve-in-valve procedures.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), coronary height section: coronary height and sinus width should be interpreted in the context of annular dimensions, overall root dimensions and the anticipated valve size, not as an isolated measure. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5525,7 +5981,11 @@
         "B3-tavr-ct-14"
       ],
       "ref": "ta-eacvi-coronary",
-      "was": "Additional factors that increase risk regardless of height: narrow sinus of Valsalva (<30 mm), low STJ, bulky or fused leaflets, valve-in-valve procedures."
+      "was": "Additional factors that increase risk regardless of height: narrow sinus of Valsalva (<30 mm), low STJ, bulky or fused leaflets, valve-in-valve procedures.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read EACVI 2023, PDF p11 (e218): coronary ostia height <12 mm is a risk factor for coronary occlusion, especially with a heavily calcified valve, small sinuses and low annular height. Matches, attribution kept."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5535,7 +5995,11 @@
         "B3-tavr-ct-14"
       ],
       "ref": "ta-viv-occlusion",
-      "was": "Additional factors that increase risk regardless of height: narrow sinus of Valsalva (<30 mm), low STJ, bulky or fused leaflets, valve-in-valve procedures."
+      "was": "Additional factors that increase risk regardless of height: narrow sinus of Valsalva (<30 mm), low STJ, bulky or fused leaflets, valve-in-valve procedures.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Valve-in-valve implantation: Overview': occlusion in 2.3% of valve-in-valve against 0.66% in native valve TAVR. Same figures."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5571,7 +6035,11 @@
         "B3-tavr-ct-02"
       ],
       "ref": "ta-annulus-def",
-      "was": "Measure perpendicular to the LVOT outflow axis (coronal oblique through the three hinge points of the aortic cusps)."
+      "was": "Measure perpendicular to the LVOT outflow axis (coronal oblique through the three hinge points of the aortic cusps).",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Aortic Annulus: Definitions' and the Figure 1 caption (in the .docx): the luminal contour in a virtual plane through the most basal attachment points of the three cusps (basal hinge points), reached as a transverse double-oblique plane. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5581,7 +6049,11 @@
         "B3-tavr-ct-02"
       ],
       "ref": "ta-oblique",
-      "was": "coronal oblique through the three hinge points of the aortic cusps"
+      "was": "coronal oblique through the three hinge points of the aortic cusps",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR 2020 (text copy, no page numbers), 'Essential aortic root assessment': standard coronal, sagittal or even single-oblique reformations are not considered suitable and lead to incorrect measurements. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5591,7 +6063,11 @@
         "B3-tavr-ct-02"
       ],
       "ref": "ta-phase",
-      "was": "Measure in systole (or the phase with the largest annular area)."
+      "was": "Measure in systole (or the phase with the largest annular area).",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Annular dynamism & phase selection': review the annulus through the available part of the cycle, pick the phase with the largest dimensions and adequate image quality (sharp contour), avoid blur or double contours. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5601,7 +6077,11 @@
         "B3-tavr-ct-02"
       ],
       "ref": "ta-systole",
-      "was": "Measure in systole (or the phase with the largest annular area)."
+      "was": "Measure in systole (or the phase with the largest annular area).",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), Table 5 and 'Annular dynamism': systolic measurements are preferred; systole commonly gives a larger annular area and perimeter than diastole. Matches, 'commonly' kept."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5639,7 +6119,11 @@
         "B3-tavr-ct-03"
       ],
       "ref": "ta-planimetry",
-      "was": "Annular area | Planimetry | Directly guides device selection"
+      "was": "Annular area | Planimetry | Directly guides device selection",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR 2020 (text copy, no page numbers), 'Planimetry of the annular plane': the annular contour is traced with a planimetry tool and the area derived. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5658,7 +6142,11 @@
         "B3-tavr-ct-03"
       ],
       "ref": "ta-formula",
-      "was": "Area-derived D | Trace annular area → D = 2√(A/π) | Cross-check"
+      "was": "Area-derived D | Trace annular area → D = 2√(A/π) | Cross-check",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR 2020 (text copy, no page numbers), 'Planimetry of the annular plane': DA = 2 × √(A/π). Same formula."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5668,7 +6156,11 @@
         "B3-tavr-ct-03"
       ],
       "ref": "ta-formula",
-      "was": "Perimeter-derived D | Trace annular perimeter → D = P/π | Primary sizing metric"
+      "was": "Perimeter-derived D | Trace annular perimeter → D = P/π | Primary sizing metric",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR 2020 (text copy, no page numbers), 'Planimetry of the annular plane': DC = C/π (circumference over π). Same formula."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5678,7 +6170,11 @@
         "B3-tavr-ct-04"
       ],
       "ref": "ta-axes",
-      "was": "Max / Min diameter | Widest and narrowest annular diameters | Assess eccentricity"
+      "was": "Max / Min diameter | Widest and narrowest annular diameters | Assess eccentricity",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Aortic Annulus: Definitions': most contouring tools provide short- and long-axis dimensions derived automatically. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5688,7 +6184,11 @@
         "B3-tavr-ct-05"
       ],
       "ref": "ta-lz-def",
-      "was": "LVOT D (3–5 mm below annulus; local practice) | Perpendicular measurement | CoreValve sizing; LVOT obstruction risk"
+      "was": "LVOT D (3–5 mm below annulus; local practice) | Perpendicular measurement | CoreValve sizing; LVOT obstruction risk",
+      "recheck": {
+        "agrees": true,
+        "note": "Judged only as asked: the row is labelled 'Local practice' on the page and does not claim a source says it. The SCCT landing zone passage speaks of the upper 4-5 mm of the LVOT for calcium only, and the row does not attribute the 3-5 mm diameter to it."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5699,7 +6199,11 @@
         "B3-tavr-ct-03"
       ],
       "ref": "ta-area-perim",
-      "was": "Area- and perimeter-derived diameters are preferred over simple 2D max/min diameters for device selection."
+      "was": "Area- and perimeter-derived diameters are preferred over simple 2D max/min diameters for device selection.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), Table 5: area and perimeter are preferred for annular sizing over isolated two-dimensional measurements and should be provided in the report. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5709,7 +6213,11 @@
         "B3-tavr-ct-03"
       ],
       "ref": "ta-device",
-      "was": "Perimeter-derived D … Primary sizing metric; Area-derived D … Cross-check"
+      "was": "Perimeter-derived D … Primary sizing metric; Area-derived D … Cross-check",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Sizing considerations': balloon-expandable devices are largely sized by annular area, self-expandable devices rely on perimeter. Matches, 'largely' kept."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5729,7 +6237,11 @@
         "B3-tavr-ct-04"
       ],
       "ref": "ta-eccentric",
-      "was": "Eccentricity index = (max D − min D) / max D; values >0.10 indicate significant eccentricity."
+      "was": "Eccentricity index = (max D − min D) / max D; values >0.10 indicate significant eccentricity.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Aortic Annulus: Definitions': short- and long-axis dimensions inform on the eccentricity of the annulus. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5747,7 +6259,11 @@
       "items": [
         "landing-zone-and-sub-annular-calcium"
       ],
-      "ref": "ta-lz-def"
+      "ref": "ta-lz-def",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Landing zone calcium': annular (within the annular plane) and sub-annular (upper 4-5 mm of the LVOT, where the device makes contact) calcification. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5756,7 +6272,11 @@
       "items": [
         "landing-zone-and-sub-annular-calcium"
       ],
-      "ref": "ta-lz-grade"
+      "ref": "ta-lz-grade",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Landing zone calcium': graded none, mild, moderate, severe by circumferential extent, depth of extension into the LVOT and thickness. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5765,7 +6285,11 @@
       "items": [
         "landing-zone-and-sub-annular-calcium"
       ],
-      "ref": "ta-lz-car"
+      "ref": "ta-lz-car",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR part 2, PDF p5 (p506): report the extent (mild, moderate or severe) and location (in relation to which cusps) of subvalvular calcification. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5774,7 +6298,11 @@
       "items": [
         "landing-zone-and-sub-annular-calcium"
       ],
-      "ref": "ta-lz-shape"
+      "ref": "ta-lz-shape",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Landing zone calcium': calcification should be described as crescent/flat/adherent or protruding (and by its relation to the cusps, which the neighbouring line covers). Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5785,7 +6313,11 @@
         "B3-tavr-ct-15"
       ],
       "ref": "ta-lz-risk",
-      "was": "Eccentric or bulky calcification increases paravalvular leak and annular rupture risk."
+      "was": "Eccentric or bulky calcification increases paravalvular leak and annular rupture risk.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Modification of sizing based on root calcification': annular and sub-annular calcification, particularly when protruding into the lumen, can increase the risk of annular rupture and paravalvular regurgitation. Matches, 'can' kept."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5794,7 +6326,11 @@
       "items": [
         "landing-zone-and-sub-annular-calcium"
       ],
-      "ref": "ta-lz-ncc"
+      "ref": "ta-lz-ncc",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Modification of sizing based on root calcification': protruding landing zone calcification below the non-coronary cusp is most closely associated with annular injury. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5803,7 +6339,11 @@
       "items": [
         "landing-zone-and-sub-annular-calcium"
       ],
-      "ref": "ta-lz-nodules"
+      "ref": "ta-lz-nodules",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Landing zone calcium': large protruding nodules may increase the risk of annular rupture, particularly with balloon-expandable valves, and should be specifically mentioned in the report. Matches, 'may' kept."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5849,7 +6389,11 @@
         "B3-tavr-ct-15"
       ],
       "ref": "ta-sievers",
-      "was": "Note raphe type: Sievers 0 (no raphe), Sievers 1 (1 raphe), Sievers 2 (2 raphes)."
+      "was": "Note raphe type: Sievers 0 (no raphe), Sievers 1 (1 raphe), Sievers 2 (2 raphes).",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Valve morphology': the Sievers classification focuses on the number of raphes (0, 1 or 2 for the respective types). Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5895,7 +6439,11 @@
         "B3-tavr-ct-15"
       ],
       "ref": "ta-bav-eacvi",
-      "was": "CT calcium scoring and geometric assessment (eccentricity index, calcium distribution) are essential. Coronary occlusion risk may be higher due to cusp fusion patterns."
+      "was": "CT calcium scoring and geometric assessment (eccentricity index, calcium distribution) are essential. Coronary occlusion risk may be higher due to cusp fusion patterns.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read EACVI 2023, PDF p16 (e223): bicuspid stenosis is often associated with aortopathy, a larger and more oval annulus, heavily calcified leaflets, asymmetric calcium and unusual orientation of the coronary ostia. Matches, 'often' kept."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5916,7 +6464,11 @@
         "B3-tavr-ct-12"
       ],
       "ref": "ta-height-how",
-      "was": "Coronary ostial heights | LCA and RCA from annular plane | See coronary occlusion risk below; Measure coronary ostial height perpendicular to the annular plane."
+      "was": "Coronary ostial heights | LCA and RCA from annular plane | See coronary occlusion risk below; Measure coronary ostial height perpendicular to the annular plane.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), coronary height section and Table 9: height measured perpendicular to the annular plane, from the plane to the lower edge of the ostium; left main and RCA heights reported. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5926,7 +6478,11 @@
         "B3-tavr-ct-07"
       ],
       "ref": "ta-sov-how",
-      "was": "Sinus of Valsalva | Max width across each cusp (L, R, N) | Must accommodate device; typically 27–35 mm"
+      "was": "Sinus of Valsalva | Max width across each cusp (L, R, N) | Must accommodate device; typically 27–35 mm",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), coronary height section: sinus diameter measured cusp to commissure, parallel to the annular plane, with three calipers; for symmetric sinuses the three can be averaged. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5936,7 +6492,11 @@
         "B3-tavr-ct-08"
       ],
       "ref": "ta-stj-height-how",
-      "was": "Sinotubular junction (STJ) | Diameter | Narrow STJ constrains self-expanding devices"
+      "was": "Sinotubular junction (STJ) | Diameter | Narrow STJ constrains self-expanding devices",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Sinotubular junction': height measured perpendicular to the annular plane, from the plane to the lowest edge of the junction. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5955,7 +6515,11 @@
         "B3-tavr-ct-09"
       ],
       "ref": "ta-asc-how",
-      "was": "Ascending aorta | Max diameter | Sheath compatibility; ≥45 mm = surgical threshold (bicuspid)"
+      "was": "Ascending aorta | Max diameter | Sheath compatibility; ≥45 mm = surgical threshold (bicuspid)",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Ascending aorta': assess for aortopathy; dimensions on double-oblique multiplanar reformats. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5976,7 +6540,11 @@
         "B3-tavr-ct-14"
       ],
       "ref": "ta-stj-risk",
-      "was": "Narrow STJ constrains self-expanding devices"
+      "was": "Narrow STJ constrains self-expanding devices",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Sinotubular junction': in particular with balloon-expandable devices in low junction heights, compare the junction diameter with the planned valve; a junction smaller than the valve indicates increased risk of injury. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5986,7 +6554,11 @@
         "B3-tavr-ct-09"
       ],
       "ref": "ta-aorta-calc",
-      "was": "Sheath compatibility"
+      "was": "Sheath compatibility",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Vascular access: Aorta': note an ascending aortic aneurysm and the degree of ascending aortic calcification, the latter relevant for potential cross-clamping. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -5997,7 +6569,11 @@
         "B3-tavr-ct-11"
       ],
       "ref": "ta-be-choice",
-      "was": "Aortoventricular angle | LVOT-to-aorta angulation | Affects paravalvular leak risk and optimal fluoroscopic projection"
+      "was": "Aortoventricular angle | LVOT-to-aorta angulation | Affects paravalvular leak risk and optimal fluoroscopic projection",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR 2020 (text copy, no page numbers), 'Types of valvular devices and access sites': a balloon-expandable device can be considered with a dilated ascending aorta (>43 mm) or severely angulated aorta (aortoventricular angle >70°). Same numbers and hedge."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6007,7 +6583,11 @@
         "B3-tavr-ct-10"
       ],
       "ref": "ta-bav-45",
-      "was": "≥45 mm = surgical threshold (bicuspid)"
+      "was": "≥45 mm = surgical threshold (bicuspid)",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ACC/AHA 2020, PDF p40 (e111), section 5.1.2.1 recommendation 3 (class 2a): with a bicuspid valve, indications for SAVR and sinuses or ascending aorta ≥4.5 cm, replacement is reasonable if done at a Comprehensive Valve Center. Matches, edge ≥ kept."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6027,7 +6607,11 @@
         "B3-tavr-ct-19"
       ],
       "ref": "ta-sheath",
-      "was": "CFA (transfemoral) | ≥5.5–6.0 mm (device-dependent) | Preferred route — assess full iliofemoral runoff; Iliofemoral vessels | ≥5.5 mm | Assess tortuosity, calcification, occlusions"
+      "was": "CFA (transfemoral) | ≥5.5–6.0 mm (device-dependent) | Preferred route — assess full iliofemoral runoff; Iliofemoral vessels | ≥5.5 mm | Assess tortuosity, calcification, occlusions",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Vascular access: Overview': an external sheath diameter that exceeds the minimal artery diameter is a risk factor for vascular complications. The statement's comparison follows directly from that."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6037,7 +6621,11 @@
         "B3-tavr-ct-19"
       ],
       "ref": "ta-ratio",
-      "was": "sheath outer diameter vs vessel diameter ratio"
+      "was": "sheath outer diameter vs vessel diameter ratio",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Vascular access: Overview': early reports described increased risk at a sheath-to-artery ratio ≥1.05; more recent work on modern devices suggests a more liberal threshold of ≥1.12 can be safely used. Same numbers and wording."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6057,7 +6645,11 @@
         "B3-tavr-ct-16"
       ],
       "ref": "ta-escr-55",
-      "was": "CFA (transfemoral) | ≥5.5–6.0 mm (device-dependent) | Preferred route — assess full iliofemoral runoff; Iliofemoral vessels | ≥5.5 mm | Assess tortuosity, calcification, occlusions"
+      "was": "CFA (transfemoral) | ≥5.5–6.0 mm (device-dependent) | Preferred route — assess full iliofemoral runoff; Iliofemoral vessels | ≥5.5 mm | Assess tortuosity, calcification, occlusions",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR 2020 (text copy, no page numbers), section on access sites: depending on the delivery system and valve size, the minimal vessel diameter can be as low as 5.5 mm. Number and conditions match; 'typical' is the page's own lead-in word, not the source's."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6067,7 +6659,11 @@
         "B3-tavr-ct-16"
       ],
       "ref": "ta-eacvi-6",
-      "was": "CFA (transfemoral) | ≥5.5–6.0 mm (device-dependent) | Preferred route — assess full iliofemoral runoff; Iliofemoral vessels | ≥5.5 mm | Assess tortuosity, calcification, occlusions"
+      "was": "CFA (transfemoral) | ≥5.5–6.0 mm (device-dependent) | Preferred route — assess full iliofemoral runoff; Iliofemoral vessels | ≥5.5 mm | Assess tortuosity, calcification, occlusions",
+      "recheck": {
+        "agrees": true,
+        "note": "Read EACVI 2023, PDF p14 (e221): suggested peripheral vessel diameters at least 6 mm with little tortuosity, no severe stenosis or calcifications, to take delivery catheters of 14 to 20 French. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6078,7 +6674,11 @@
         "B3-tavr-ct-18"
       ],
       "ref": "ta-tf-pref",
-      "was": "Preferred route"
+      "was": "Preferred route",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR 2020 (text copy, no page numbers), access section: arterial transfemoral access remains the approach of preference for all devices. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6089,7 +6689,11 @@
         "B3-tavr-ct-16"
       ],
       "ref": "ta-mld",
-      "was": "Key measurements: Minimum luminal diameter at each level"
+      "was": "Key measurements: Minimum luminal diameter at each level",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Quantification of luminal dimensions' and Table 7: minimal diameter between the aortic valve and the right and left common femoral artery, with its anatomical location. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6144,7 +6748,11 @@
         "B3-tavr-ct-20"
       ],
       "ref": "ta-tort-vr",
-      "was": "iliofemoral angle >90° = higher vascular complication risk"
+      "was": "iliofemoral angle >90° = higher vascular complication risk",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Vascular access: Tortuosity': evaluation is facilitated by a volume-rendered display from multiple viewing angles; no numeric grade is given, so a description in words fits. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6181,7 +6789,11 @@
         "B3-tavr-ct-20"
       ],
       "ref": "ta-no-cutoff",
-      "was": "iliofemoral angle >90° = higher vascular complication risk"
+      "was": "iliofemoral angle >90° = higher vascular complication risk",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR 2020 (text copy, no page numbers), 'Endovascular approach': specific cut-offs for the degree of tortuosity or the extent of calcifications have not been established. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6191,7 +6803,11 @@
         "B3-tavr-ct-17"
       ],
       "ref": "ta-alt-car",
-      "was": "Subclavian / axillary | ≥6.0 mm (left preferred) | Alternative if femoral unfavorable"
+      "was": "Subclavian / axillary | ≥6.0 mm (left preferred) | Alternative if femoral unfavorable",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR part 2, PDF p6 (p507): if femoral access is unfavourable, similar measures of the right and left subclavian and carotid arteries should be included. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6201,7 +6817,11 @@
         "B3-tavr-ct-17"
       ],
       "ref": "ta-subclavian",
-      "was": "Subclavian / axillary | ≥6.0 mm (left preferred) | Alternative if femoral unfavorable"
+      "was": "Subclavian / axillary | ≥6.0 mm (left preferred) | Alternative if femoral unfavorable",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Vascular access: Alternate access': a left-sided approach is preferred for subclavian access because of more favourable angulation. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6211,7 +6831,11 @@
         "B3-tavr-ct-18"
       ],
       "ref": "ta-transaortic",
-      "was": "Transaortic | Direct ascending aorta access | Reserved for prohibitive femoral/subclavian anatomy"
+      "was": "Transaortic | Direct ascending aorta access | Reserved for prohibitive femoral/subclavian anatomy",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR 2020 (text copy, no page numbers), 'Non-endovascular approach': for a transaortic approach, document the amount and location of ascending aortic wall calcification, as extensive anterior wall calcification may compromise device passage. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6240,7 +6864,11 @@
         "B3-tavr-ct-11"
       ],
       "ref": "ta-transapical",
-      "was": "Transapical | Direct LV apex | Avoided when possible; only if all others unsuitable"
+      "was": "Transapical | Direct LV apex | Avoided when possible; only if all others unsuitable",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR 2020 (text copy, no page numbers), 'Non-endovascular approach': transapical access needs no abnormality of the regional chest wall or apical myocardium (e.g. apical infarct with thrombus); the apex-to-LVOT angle must be documented, as steeper angles may complicate rigid delivery systems and are associated with more paravalvular regurgitation. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6250,7 +6878,11 @@
         "B3-tavr-ct-18"
       ],
       "ref": "ta-surgical",
-      "was": "Transaortic … Reserved for prohibitive femoral/subclavian anatomy; Transapical … Avoided when possible; only if all others unsuitable"
+      "was": "Transaortic … Reserved for prohibitive femoral/subclavian anatomy; Transapical … Avoided when possible; only if all others unsuitable",
+      "recheck": {
+        "agrees": true,
+        "note": "Read EACVI 2023, PDF p15 (e222): the transaortic and transapical approaches require a surgical approach and are therefore less commonly used. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6260,7 +6892,11 @@
         "B3-tavr-ct-23"
       ],
       "ref": "ta-viv-model",
-      "was": "Also essential for valve-in-valve planning (inner diameter of implanted prosthesis, risk of coronary obstruction)."
+      "was": "Also essential for valve-in-valve planning (inner diameter of implanted prosthesis, risk of coronary obstruction).",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR part 2, PDF p6 (p507): it is essential to know the make and model of the surgical valve, from surgical records or, if necessary, from its CT appearance in most cases. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6270,7 +6906,11 @@
         "B3-tavr-ct-23"
       ],
       "ref": "ta-viv-size",
-      "was": "Also essential for valve-in-valve planning (inner diameter of implanted prosthesis, risk of coronary obstruction)."
+      "was": "Also essential for valve-in-valve planning (inner diameter of implanted prosthesis, risk of coronary obstruction).",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Valve-in-valve implantation: THV sizing': if unknown, size can be estimated from the internal area of the basal ring against published reference charts, following each chart's own measurement technique; the charts do not cover all surgical valves. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6325,7 +6965,11 @@
         "B3-cardiac-ct-ccta-24"
       ],
       "ref": "ta-report-phase",
-      "was": "Document annular measurements in correct cardiac phase"
+      "was": "Document annular measurements in correct cardiac phase",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), Table 9: 'When assessed (systole/diastole, reconstruction phase)' is listed under annular dimension. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6344,7 +6988,11 @@
         "B3-cardiac-ct-ccta-24"
       ],
       "ref": "ta-sides",
-      "was": "Assess vascular access route"
+      "was": "Assess vascular access route",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR 2020 (text copy, no page numbers), section on the standardised report: describe the important findings for each side separately and end with a recommendation of the preferred access route. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6354,7 +7002,11 @@
         "B3-cardiac-ct-ccta-24"
       ],
       "ref": "ta-incidental",
-      "was": "Note any incidental findings"
+      "was": "Note any incidental findings",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), Table 7 and 'Incidental non-cardiac non-vascular findings': CT images should be reviewed for incidental findings; all imaging obtained should be reviewed. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6373,7 +7025,11 @@
         "B3-tavr-ct-21"
       ],
       "ref": "ta-fluoro-consider",
-      "was": "CT can predict the optimal fluoroscopic working angle (coplanar view) by identifying the plane perpendicular to the aortic annulus."
+      "was": "CT can predict the optimal fluoroscopic working angle (coplanar view) by identifying the plane perpendicular to the aortic annulus.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), Table 6: provision of optimal fluoroscopic projection angulations based on CT should be considered. Matches, 'consider' kept."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6383,7 +7039,11 @@
         "B3-tavr-ct-21"
       ],
       "ref": "ta-fluoro-format",
-      "was": "Report LAO/RAO and cranial/caudal angulations to the interventional team."
+      "was": "Report LAO/RAO and cranial/caudal angulations to the interventional team.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Optimal projection curve': angulations should be reported as degrees LAO or RAO with the corresponding cranial or caudal angulation. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6419,7 +7079,11 @@
       "items": [
         "tavr-ct-acquisition"
       ],
-      "ref": "ta-t-gated"
+      "ref": "ta-t-gated",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), Table 3: the aortic root should be imaged with ECG-synchronized acquisition; the aorta and iliofemoral vessels can be imaged without ECG synchronization. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6430,7 +7094,11 @@
         "B3-cardiac-ct-ccta-24"
       ],
       "ref": "ta-t-fullcycle",
-      "was": "Confirm adequate phase coverage (retrospective full-cycle)"
+      "was": "Confirm adequate phase coverage (retrospective full-cycle)",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR part 2, PDF p5 (p506): 'Generally, a full cardiac cycle should be acquired.' Matches, 'generally' kept."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6440,7 +7108,11 @@
         "tavr-ct-acquisition",
         "B3-cardiac-ct-ccta-24"
       ],
-      "ref": "ta-t-systolic-only"
+      "ref": "ta-t-systolic-only",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR part 1, PDF p3 (p490), Table 1, TAVI/TAVR row: some institutions only perform systolic phase imaging of the aortic annulus. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6449,7 +7121,11 @@
       "items": [
         "tavr-ct-acquisition"
       ],
-      "ref": "ta-t-modulation"
+      "ref": "ta-t-modulation",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR part 2, PDF p5 (p506): ECG tube current modulation, limiting current outside the systolic phases (20%-40% of the R-R interval), should be considered. Same range and hedge."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6458,7 +7134,11 @@
       "items": [
         "tavr-ct-acquisition"
       ],
-      "ref": "ta-t-no-mod"
+      "ref": "ta-t-no-mod",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR part 1, PDF p3 (p490), Table 1, TAVI/TAVR row: consider no tube current modulation for better quality imaging. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6467,7 +7147,11 @@
       "items": [
         "tavr-ct-acquisition"
       ],
-      "ref": "ta-t-mod-scct"
+      "ref": "ta-t-mod-scct",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'ECG-synchronized CTA of the aortic root and heart': with dose modulation, tube current outside the peak window should be kept at a level that allows characterization of the annulus and valve. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6476,7 +7160,11 @@
       "items": [
         "tavr-ct-acquisition"
       ],
-      "ref": "ta-t-coverage"
+      "ref": "ta-t-coverage",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR part 2, PDF p5 (p506): imaging should include the subclavian arteries and extend caudally to the lesser trochanter/profunda femoris artery. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6485,7 +7173,11 @@
       "items": [
         "tavr-ct-acquisition"
       ],
-      "ref": "ta-t-slices"
+      "ref": "ta-t-slices",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), Table 3: reconstructed slice thickness ≤1 mm for the root and ≤1.5 mm for the peripheral vasculature. Same numbers and edges."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6494,7 +7186,11 @@
       "items": [
         "tavr-ct-acquisition"
       ],
-      "ref": "ta-t-recon"
+      "ref": "ta-t-recon",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Reconstruction Technique': multiphasic reconstruction at ≤10% intervals, or if available absolute reconstruction at 50 ms increments, which gives superior image quality with heart rate variability such as atrial fibrillation. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6503,7 +7199,11 @@
       "items": [
         "tavr-ct-acquisition"
       ],
-      "ref": "ta-t-contrast"
+      "ref": "ta-t-contrast",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Contrast administration': attenuation should exceed 250 HU; flow rates of 4 to 6 mL/s commonly suffice but should be adjusted to body habitus and iodine concentration; bolus tracking with a region of interest in the ascending aorta. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6512,7 +7212,11 @@
       "items": [
         "tavr-ct-acquisition"
       ],
-      "ref": "ta-t-volume"
+      "ref": "ta-t-volume",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Contrast administration' and Table 2: total contrast volume commonly varies between 50 and 100 cc. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6521,7 +7225,11 @@
       "items": [
         "tavr-ct-acquisition"
       ],
-      "ref": "ta-t-beta"
+      "ref": "ta-t-beta",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), Table 3: routine use of beta blockade is not recommended; it may be considered in selected cases and used cautiously with careful clinical oversight. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6530,7 +7238,11 @@
       "items": [
         "tavr-ct-acquisition"
       ],
-      "ref": "ta-t-ntg"
+      "ref": "ta-t-ntg",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), Table 3: use of nitroglycerin is contraindicated. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6539,7 +7251,11 @@
       "items": [
         "tavr-ct-acquisition"
       ],
-      "ref": "ta-t-kidney-low"
+      "ref": "ta-t-kidney-low",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), Table 3: with eGFR <30 mL/min/1.73 m², reduction of contrast volume and prehydration may be considered. Same threshold and hedge."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6548,7 +7264,11 @@
       "items": [
         "tavr-ct-acquisition"
       ],
-      "ref": "ta-t-kidney-ok"
+      "ref": "ta-t-kidney-ok",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), Table 3: with eGFR ≥30 mL/min/1.73 m², no prehydration is required. Same threshold and edge."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6558,7 +7278,11 @@
         "tavr-ct-acquisition",
         "B3-tavr-ct-23"
       ],
-      "ref": "ta-t-viv"
+      "ref": "ta-t-viv",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR part 2, PDF p6 (p507): the valve-in-valve protocol is the same as for native valves, except that annular dynamism is not an issue, so tube current modulation with full-cycle imaging is not always necessary. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6567,7 +7291,11 @@
       "items": [
         "tavr-ct-acquisition"
       ],
-      "ref": "ta-t-viv-stented"
+      "ref": "ta-t-viv-stented",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), valve-in-valve acquisition section: stented surgical valves need only a single ECG-synchronized frame; the entire cycle may be beneficial with motion or misregistration artefacts. Matches, 'may' kept."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6576,7 +7304,11 @@
       "items": [
         "tavr-ct-acquisition"
       ],
-      "ref": "ta-t-noncon"
+      "ref": "ta-t-noncon",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), 'Non-contrast cardiac CT': not an essential part of the work-up, may have utility when stenosis severity is uncertain (valve calcium score), and should not be used for annular sizing. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6586,7 +7318,11 @@
         "B3-tavr-ct-01"
       ],
       "ref": "ta-gold",
-      "was": "Pre-procedural CT is the essential imaging modality for TAVR candidate assessment."
+      "was": "Pre-procedural CT is the essential imaging modality for TAVR candidate assessment.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR part 2, PDF p5 (p506): ECG-gated cardiac CT is now considered the gold standard for selection of valve size and determining procedural risk. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6596,7 +7332,11 @@
         "B3-tavr-ct-24"
       ],
       "ref": "ta-scct-update",
-      "was": "Achenbach S, et al. … 2012 … Original landmark SCCT consensus; established CT as essential modality"
+      "was": "Achenbach S, et al. … 2012 … Original landmark SCCT consensus; established CT as essential modality",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT 2019 (accepted manuscript, no page numbers), Preamble/Introduction: it follows the society's first expert consensus document of 2012 and is described as the updated consensus statement. Matches."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6606,7 +7346,11 @@
         "B3-tavr-ct-24"
       ],
       "ref": "ta-src-scct",
-      "was": "Blanke P, et al. … JACC: Cardiovascular Imaging. 2019;12(1):1–24 … Primary reference — current SCCT consensus; annular sizing, protocol, structured reporting, HALT detection"
+      "was": "Blanke P, et al. … JACC: Cardiovascular Imaging. 2019;12(1):1–24 … Primary reference — current SCCT consensus; annular sizing, protocol, structured reporting, HALT detection",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the title page of the accepted manuscript: title and the first three authors match. The local copy carries no journal volume or page numbers, so those could not be checked against it; they agree with the site's own source register."
+      }
     },
     {
       "page": "tavr-ct",
@@ -6625,7 +7369,11 @@
         "B3-tavr-ct-24"
       ],
       "ref": "ta-src-francone",
-      "was": "Francone M, et al. … European Radiology. 2020;30(5):2627–2650 … Radiology-centric complement; protocol harmonization across scanner platforms; structured reporting for Heart Valve Team"
+      "was": "Francone M, et al. … European Radiology. 2020;30(5):2627–2650 … Radiology-centric complement; protocol harmonization across scanner platforms; structured reporting for Heart Valve Team",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the article's title and metadata (.xml): the first three authors, European Radiology, volume 30, issue 5, pages 2627-2650 and the DOI all match."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6663,7 +7411,11 @@
         "B3-tmvr-ct-09"
       ],
       "ref": "tm-nlvot-2",
-      "was": ">2.0 cm² | Lower risk | Proceed with standard planning; 1.7–2.0 cm² | Intermediate | Careful assessment; consider multiphase analysis; ≤1.7 cm² | High risk | Consider LAMPOON, alcohol septal ablation, or alternate therapy"
+      "was": ">2.0 cm² | Lower risk | Proceed with standard planning; 1.7–2.0 cm² | Intermediate | Careful assessment; consider multiphase analysis; ≤1.7 cm² | High risk | Consider LAMPOON, alcohol septal ablation, or alternate therapy",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p10: a predicted neo-LVOT area <2 cm² identifies patients at risk of significant LVOT obstruction. Same threshold and edge."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6674,7 +7426,11 @@
         "B3-tmvr-ct-09"
       ],
       "ref": "tm-nlvot-17",
-      "was": "Critical Threshold: ≤1.7 cm² = High Risk. Neo-LVOT area is the single most important CT-derived parameter for TMVR feasibility. A predicted neo-LVOT area ≤1.7 cm² (170 mm²) carries high risk for dynamic LVOT obstruction and hemodynamic compromise."
+      "was": "Critical Threshold: ≤1.7 cm² = High Risk. Neo-LVOT area is the single most important CT-derived parameter for TMVR feasibility. A predicted neo-LVOT area ≤1.7 cm² (170 mm²) carries high risk for dynamic LVOT obstruction and hemodynamic compromise.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p10: a neo-LVOT area <1.7 cm² predicts LVOT obstruction with 96.2% sensitivity and 92.3% specificity. Same numbers; the older '≤' is correctly replaced by '<'."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6715,7 +7471,11 @@
         "B3-tmvr-ct-09"
       ],
       "ref": "tm-debate",
-      "was": "Critical Threshold: ≤1.7 cm² = High Risk. Neo-LVOT area is the single most important CT-derived parameter for TMVR feasibility. A predicted neo-LVOT area ≤1.7 cm² (170 mm²) carries high risk for dynamic LVOT obstruction and hemodynamic compromise."
+      "was": "Critical Threshold: ≤1.7 cm² = High Risk. Neo-LVOT area is the single most important CT-derived parameter for TMVR feasibility. A predicted neo-LVOT area ≤1.7 cm² (170 mm²) carries high risk for dynamic LVOT obstruction and hemodynamic compromise.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p10: the cut-off is still a matter of debate and is considered device- and patient-specific. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6735,7 +7495,11 @@
         "B3-tmvr-ct-07"
       ],
       "ref": "tm-important",
-      "was": "Neo-LVOT area is the single most important CT-derived parameter for TMVR feasibility."
+      "was": "Neo-LVOT area is the single most important CT-derived parameter for TMVR feasibility.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the 2021 neo-LVOT expert recommendations, PDF p12 (p865), Conclusions: the neo-LVOT area remains one of the most important predictors for iatrogenic LVOT obstruction. Matches ('one of', not 'the single most')."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6755,7 +7519,11 @@
         "B3-tmvr-ct-08"
       ],
       "ref": "tm-phases",
-      "was": "1.7–2.0 cm² | Intermediate | Careful assessment; consider multiphase analysis"
+      "was": "1.7–2.0 cm² | Intermediate | Careful assessment; consider multiphase analysis",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p13: multiple systolic phases need to be investigated; the LVOT is smaller in end-systole and larger in early to mid-systole. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6765,7 +7533,11 @@
         "B3-tmvr-ct-09"
       ],
       "ref": "tm-skirt",
-      "was": "≤1.7 cm² | High risk | Consider LAMPOON, alcohol septal ablation, or alternate therapy"
+      "was": "≤1.7 cm² | High risk | Consider LAMPOON, alcohol septal ablation, or alternate therapy",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p13-14: if the predicted frame neo-LVOT is smaller than the cut-off, the next step is to measure the skirt neo-LVOT. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6775,7 +7547,11 @@
         "B3-tmvr-ct-09"
       ],
       "ref": "tm-lampoon",
-      "was": "Consider LAMPOON, alcohol septal ablation, or alternate therapy"
+      "was": "Consider LAMPOON, alcohol septal ablation, or alternate therapy",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p14: if the skirt neo-LVOT is of normal size, the patient is suitable for the LAMPOON procedure. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6785,7 +7561,11 @@
         "B3-tmvr-ct-09"
       ],
       "ref": "tm-lampoon",
-      "was": "Consider LAMPOON, alcohol septal ablation, or alternate therapy"
+      "was": "Consider LAMPOON, alcohol septal ablation, or alternate therapy",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p14: if the skirt neo-LVOT is also small, the patient may benefit from septal reduction, including septal scoring along the midline endocardium. Matches, 'may' kept."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6812,7 +7592,11 @@
         "B3-tmvr-ct-05"
       ],
       "ref": "tm-dshape-pref",
-      "was": "The mitral annulus is saddle-shaped and D-shaped — measure in end-systole when the annulus is smallest and most reproducible."
+      "was": "The mitral annulus is saddle-shaped and D-shaped — measure in end-systole when the annulus is smallest and most reproducible.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p12, Table 3: segmentation of the mitral annulus with D-shaped configuration is preferred. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6831,7 +7615,11 @@
         "B3-tmvr-ct-05"
       ],
       "ref": "tm-landmarks",
-      "was": "Annular perimeter | Trace the full hinge-point ring in systole using sagittal + coronal oblique planes"
+      "was": "Annular perimeter | Trace the full hinge-point ring in systole using sagittal + coronal oblique planes",
+      "recheck": {
+        "agrees": false,
+        "note": "Read ESCR/NASCI 2026, PDF p8, 'Annulus sizing'. The trigones-first step matches. But the source sentence says the two fibrous trigones are identified 'as the intersection of the left atrium and LV blood flow, commonly identified by the basal insertion points' of the leaflets; it does not there define the annulus as that intersection, as the statement does. The source wording is ambiguous and the page's reading goes beyond it."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6841,7 +7629,11 @@
         "B3-tmvr-ct-04"
       ],
       "ref": "tm-diastole",
-      "was": "The mitral annulus is saddle-shaped and D-shaped — measure in end-systole when the annulus is smallest and most reproducible. Acquisition box: end-systole for annulus; multiphase for neo-LVOT simulation."
+      "was": "The mitral annulus is saddle-shaped and D-shaped — measure in end-systole when the annulus is smallest and most reproducible. Acquisition box: end-systole for annulus; multiphase for neo-LVOT simulation.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p12, Table 3: diastolic phases, when the annular dimensions are larger, should be preferred for annulus sizing and device planning. Matches; the older 'end-systole' wording is correctly replaced."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6851,7 +7643,11 @@
         "B3-tmvr-ct-04"
       ],
       "ref": "tm-systole-repeat",
-      "was": "The mitral annulus is saddle-shaped and D-shaped — measure in end-systole when the annulus is smallest and most reproducible."
+      "was": "The mitral annulus is saddle-shaped and D-shaped — measure in end-systole when the annulus is smallest and most reproducible.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p9: segmentation is done when the annulus is larger, usually in mid- to late diastole, and repeated in mid- or end-systole, which serves as the landmark for virtual simulation. Matches, 'usually' kept."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6870,7 +7666,11 @@
         "B3-tmvr-ct-05"
       ],
       "ref": "tm-area",
-      "was": "Annular area | Planimetry in reformatted plane perpendicular to the annular ring"
+      "was": "Annular area | Planimetry in reformatted plane perpendicular to the annular ring",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p8: the D-shaped annulus gives the annular area among the key measurements. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6880,7 +7680,11 @@
         "B3-tmvr-ct-05"
       ],
       "ref": "tm-area-projection",
-      "was": "Annular area | Planimetry in reformatted plane perpendicular to the annular ring"
+      "was": "Annular area | Planimetry in reformatted plane perpendicular to the annular ring",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the 2015 TMVR imaging consensus paper, PDF p7 (p1197): two-dimensional measurements are derived from the 3D contour by defining a 2D plane (the annular plane), illustrated as projecting the 3D contour onto it. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6890,7 +7694,11 @@
         "B3-tmvr-ct-05"
       ],
       "ref": "tm-area",
-      "was": "Annular perimeter | Trace the full hinge-point ring in systole using sagittal + coronal oblique planes"
+      "was": "Annular perimeter | Trace the full hinge-point ring in systole using sagittal + coronal oblique planes",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p8: total perimeter is the posterior segment plus the trigone-to-trigone distance. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6909,7 +7717,11 @@
         "B3-tmvr-ct-05"
       ],
       "ref": "tm-ic",
-      "was": "Mediolateral (ML) diameter | Intercommissural distance"
+      "was": "Mediolateral (ML) diameter | Intercommissural distance",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p8: the intercommissural distance is the maximum annulus diameter parallel to the trigone-to-trigone distance and is the same for the saddle-shaped and D-shaped annulus. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6919,7 +7731,11 @@
         "B3-tmvr-ct-05"
       ],
       "ref": "tm-sl",
-      "was": "Anteroposterior (AP) diameter | Mid-point from anterior mitral valve leaflet (AMVL) to posterior mitral valve leaflet (PMVL) insertion"
+      "was": "Anteroposterior (AP) diameter | Mid-point from anterior mitral valve leaflet (AMVL) to posterior mitral valve leaflet (PMVL) insertion",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p8: the septal-lateral diameter is perpendicular to the intercommissural diameter and is larger for the saddle-shaped than for the D-shaped annulus. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6930,7 +7746,11 @@
         "B3-tmvr-ct-06"
       ],
       "ref": "tm-area-perim-use",
-      "was": "Perimeter- and area-derived sizing are preferred; 2D diameters alone underestimate true dimensions."
+      "was": "Perimeter- and area-derived sizing are preferred; 2D diameters alone underestimate true dimensions.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p8: area and perimeter are the most commonly used measurements for device sizing. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -6987,7 +7807,11 @@
         "B3-tmvr-ct-08"
       ],
       "ref": "tm-model",
-      "was": "1. Place a virtual device (cylinder matching prosthesis dimensions) at the annular plane on CT"
+      "was": "1. Place a virtual device (cylinder matching prosthesis dimensions) at the annular plane on CT",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p12: valve models range from simple cylinders (e.g. Sapien 3) to complex structures (e.g. Tendyne); the prosthesis axis is aligned with the central axis of the annulus and advanced to the intended seating position. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7006,7 +7830,11 @@
         "B3-tmvr-ct-08"
       ],
       "ref": "tm-border",
-      "was": "3. Measure the residual triangular orifice bounded by: virtual device body, AMVL, and interventricular septum (IVS)"
+      "was": "3. Measure the residual triangular orifice bounded by: virtual device body, AMVL, and interventricular septum (IVS)",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p10: the neo-LVOT is bordered by the displaced anterior leaflet, the prosthetic valve stent and the interventricular septum. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7016,7 +7844,11 @@
         "B3-tmvr-ct-08"
       ],
       "ref": "tm-mpr",
-      "was": "4. Report minimum neo-LVOT area"
+      "was": "4. Report minimum neo-LVOT area",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p13: neo-LVOT cross-sectional area has to be measured using multiplanar reconstruction and reported. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7026,7 +7858,11 @@
         "B3-tmvr-ct-08"
       ],
       "ref": "tm-centreline",
-      "was": "4. Report minimum neo-LVOT area"
+      "was": "4. Report minimum neo-LVOT area",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the 2021 neo-LVOT expert recommendations, PDF p3 (p856): the minimal cross-sectional area at the site of greatest encroachment is planimetered on a reformat plane orthogonal to a centerline through the LVOT. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7036,7 +7872,11 @@
         "B3-tmvr-ct-08"
       ],
       "ref": "tm-aml-not-modelled",
-      "was": "2. Reformat at end-systole — the phase when the AMVL reaches maximal systolic anterior motion"
+      "was": "2. Reformat at end-systole — the phase when the AMVL reaches maximal systolic anterior motion",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the 2021 neo-LVOT expert recommendations, PDF p6 (p859): currently available simulation software does not account for the residual anterior leaflet, which can protrude toward the neo-LVOT, causing dynamic obstruction. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7074,7 +7914,11 @@
         "B3-tmvr-ct-10"
       ],
       "ref": "tm-risk",
-      "was": "Aortic valve | Aortomitral continuity angle; anterior displacement risk"
+      "was": "Aortic valve | Aortomitral continuity angle; anterior displacement risk",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p10: aortomitral angle <90° is listed among the CT risk factors for LVOT obstruction. Same threshold and edge."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7120,7 +7964,11 @@
         "B3-tmvr-ct-12"
       ],
       "ref": "tm-angle-def",
-      "was": "Aortic valve | Aortomitral continuity angle; anterior displacement risk"
+      "was": "Aortic valve | Aortomitral continuity angle; anterior displacement risk",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p11: the aortomitral angle is the angle between the mitral annulus trajectory line and the LVOT long axis, measured on three-chamber views in end-systole. Matches plane and phase."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7130,7 +7978,11 @@
         "B3-tmvr-ct-12"
       ],
       "ref": "tm-angle-risk",
-      "was": "anterior displacement risk"
+      "was": "anterior displacement risk",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p11: considered protective when parallel (obtuse angle) between mitral and aortic annuli, while an acute (perpendicular-like) orientation poses greater risk. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7140,7 +7992,11 @@
         "B3-tmvr-ct-11"
       ],
       "ref": "tm-lcx",
-      "was": "Circumflex artery | Distance from annular plane; risk of compression by device"
+      "was": "Circumflex artery | Distance from annular plane; risk of compression by device",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p12, Table 3: the circumflex distance is measured in the short-axis plane at the posterolateral annulus, as the shortest distance from the external border of the annulus to the nearest part of the artery. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7150,7 +8006,11 @@
         "B3-tmvr-ct-11"
       ],
       "ref": "tm-lcx-compression",
-      "was": "risk of compression by device"
+      "was": "risk of compression by device",
+      "recheck": {
+        "agrees": true,
+        "note": "Read EACVI 2023, PDF p57 (e264), complications after valve implantation in the TMVR section: new wall motion abnormalities due to compression on the left circumflex coronary artery. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7160,7 +8020,11 @@
         "B3-tmvr-ct-12"
       ],
       "ref": "tm-laa",
-      "was": "Left atrial appendage | Relationship to device; LAA closure feasibility"
+      "was": "Left atrial appendage | Relationship to device; LAA closure feasibility",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p6: when peripheral access evaluation is not required and there is a filling defect of the left atrial appendage, a delayed scan covering it could be useful to rule out thrombus. Matches, 'could' kept."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7184,7 +8048,11 @@
         "B3-tmvr-ct-14"
       ],
       "ref": "tm-puncture",
-      "was": "Transseptal height above annular plane | 3.5–4.5 cm (device delivery trajectory)"
+      "was": "Transseptal height above annular plane | 3.5–4.5 cm (device delivery trajectory)",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p15: the best puncture site is typically infero-posterior or 3.5 to 4 cm above the mitral annulus, to facilitate a coaxial valve position. Same numbers; the older 3.5-4.5 cm is correctly replaced."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7195,7 +8063,11 @@
         "B3-tmvr-ct-15"
       ],
       "ref": "tm-distance",
-      "was": "Interatrial septum-to-annulus angle | Determines catheter trajectory and device alignment"
+      "was": "Interatrial septum-to-annulus angle | Determines catheter trajectory and device alignment",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p15: CT allows measurement of the potential distance from the puncture site to the mitral valve. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7205,7 +8077,11 @@
         "B3-tmvr-ct-13"
       ],
       "ref": "tm-distance",
-      "was": "Fossa ovalis thickness | <4 mm for unobstructed transseptal puncture"
+      "was": "Fossa ovalis thickness | <4 mm for unobstructed transseptal puncture",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p15: CT allows measurement of atrial septum thickness; the source gives no thickness threshold and the statement adds none. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7233,7 +8109,11 @@
         "B3-tmvr-ct-15"
       ],
       "ref": "tm-la-size",
-      "was": "Left atrial dimensions | Adequate chamber size for device delivery system"
+      "was": "Left atrial dimensions | Adequate chamber size for device delivery system",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p9: AltaValve additionally requires left atrial sizing. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7261,7 +8141,11 @@
         "B3-tmvr-ct-08"
       ],
       "ref": "tm-report-nlvot",
-      "was": "4. Report minimum neo-LVOT area"
+      "was": "4. Report minimum neo-LVOT area",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p12, Table 3: the neo-LVOT area in the systolic phase when it is narrowest should be reported, and the cardiac phase in which it is measured should be reported. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7281,7 +8165,11 @@
         "B3-tmvr-ct-16"
       ],
       "ref": "tm-fluoro",
-      "was": "CT-derived coplanar angle prediction: the plane perpendicular to the mitral annular plane defines the optimal fluoroscopic working view."
+      "was": "CT-derived coplanar angle prediction: the plane perpendicular to the mitral annular plane defines the optimal fluoroscopic working view.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p14: CT-guided angle prediction, using coronary sinus landmarks and simulated views such as septal-lateral and trigone-to-trigone, is critical for a coplanar projection of the mitral annulus. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7300,7 +8188,11 @@
         "B3-tmvr-ct-16"
       ],
       "ref": "tm-fluoro-curve",
-      "was": "Report LAO/RAO and cranial/caudal angulations."
+      "was": "Report LAO/RAO and cranial/caudal angulations.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the 2015 TMVR imaging consensus paper, PDF p12 (p1202): annular plane segmentation gives an optimal viewing curve, showing the corresponding cranial-caudal angulation for a given LAO/RAO angulation. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7319,7 +8211,11 @@
         "B3-tmvr-ct-02"
       ],
       "ref": "tm-t-cycle",
-      "was": "Retrospective ECG-gated full-cycle multiphase dataset required (typically 5–10% R-R intervals) to enable neo-LVOT assessment across cardiac phases and select the optimal sizing phase (end-systole for annulus; multiphase for neo-LVOT simulation)."
+      "was": "Retrospective ECG-gated full-cycle multiphase dataset required (typically 5–10% R-R intervals) to enable neo-LVOT assessment across cardiac phases and select the optimal sizing phase (end-systole for annulus; multiphase for neo-LVOT simulation).",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p6: the cardiac CTA should capture the full cardiac cycle using retrospective ECG-gated acquisition or prospective triggering for single-beat scanners. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7347,7 +8243,11 @@
         "B3-tmvr-ct-03"
       ],
       "ref": "tm-t-recon",
-      "was": "(typically 5–10% R-R intervals)"
+      "was": "(typically 5–10% R-R intervals)",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p9, Table 2: isotropic voxels ≤1.0 mm reconstructed at 5-10% intervals throughout the whole R-R cycle. Same numbers and edge."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7384,7 +8284,11 @@
         "B3-tmvr-ct-01"
       ],
       "ref": "tm-mandatory",
-      "was": "CT is central to TMVR candidate selection and procedure planning, with neo-LVOT area serving as the gatekeeper measurement for procedural feasibility."
+      "was": "CT is central to TMVR candidate selection and procedure planning, with neo-LVOT area serving as the gatekeeper measurement for procedural feasibility.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read EACVI 2023, PDF p55 (e262), key points: CT is mandatory to confirm the suitability and for the procedural planning. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7394,7 +8298,11 @@
         "B3-tmvr-ct-01"
       ],
       "ref": "tm-car-nlvot",
-      "was": "CT is central to TMVR candidate selection and procedure planning, with neo-LVOT area serving as the gatekeeper measurement for procedural feasibility."
+      "was": "CT is central to TMVR candidate selection and procedure planning, with neo-LVOT area serving as the gatekeeper measurement for procedural feasibility.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR part 2, PDF p7 (p508): determining the neo-LVOT size is essential in predicting the risk of subvalvular LVOT obstruction. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7404,7 +8312,11 @@
         "B3-tmvr-ct-06"
       ],
       "ref": "tm-saddle",
-      "was": "The mitral annulus has two high points (anteroseptal and posterolateral) and two low points (intercommissural)."
+      "was": "The mitral annulus has two high points (anteroseptal and posterolateral) and two low points (intercommissural).",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p3: the saddle-shaped annulus has a posterior peak at the posterior leaflet insertion, an anterior peak at the level of the aortic valve, and nadirs at the fibrous trigones. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7414,7 +8326,11 @@
         "B3-tmvr-ct-06"
       ],
       "ref": "tm-dshape-repro",
-      "was": "Perimeter- and area-derived sizing are preferred; 2D diameters alone underestimate true dimensions."
+      "was": "Perimeter- and area-derived sizing are preferred; 2D diameters alone underestimate true dimensions.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p3: the D-shaped annulus is limited anteriorly by the trigone-to-trigone distance, excluding the aortomitral continuity, and is more reproducible for device sizing. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7424,7 +8340,11 @@
         "B3-tmvr-ct-10"
       ],
       "ref": "tm-viv-rate",
-      "was": "Valve-in-valve (prior surgical bioprosthesis) | Generally lower — stented frame constrains leaflets"
+      "was": "Valve-in-valve (prior surgical bioprosthesis) | Generally lower — stented frame constrains leaflets",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the 2021 neo-LVOT expert recommendations, PDF p7 (p860): neo-LVOT obstruction in mitral valve-in-valve occurs in 2.2% to 2.6% of cases. Same figures."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7434,7 +8354,11 @@
         "B3-tmvr-ct-10"
       ],
       "ref": "tm-vir-rate",
-      "was": "Valve-in-ring (prior annuloplasty ring) | Higher — ring constrains annular dilatation, AMVL may be long"
+      "was": "Valve-in-ring (prior annuloplasty ring) | Higher — ring constrains annular dilatation, AMVL may be long",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the 2021 neo-LVOT expert recommendations, PDF p7 (p860): valve-in-ring has relatively higher rates of LVOT obstruction, in 5% to 8% of procedures. Same figures."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7444,7 +8368,11 @@
         "B3-tmvr-ct-10"
       ],
       "ref": "tm-vimac",
-      "was": "Valve-in-MAC (mitral annular calcification) | Often highest — calcium bulk displaces device anteriorly"
+      "was": "Valve-in-MAC (mitral annular calcification) | Often highest — calcium bulk displaces device anteriorly",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the 2021 neo-LVOT expert recommendations, PDF p9 (p862): LVOT obstruction is the most important and independent predictor of 30-day and 1-year mortality in valve-in-MAC; procedural mortality after it has been reported as high as 45%. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7454,7 +8382,11 @@
         "B3-tmvr-ct-10"
       ],
       "ref": "tm-risk",
-      "was": "Native TMVR | Variable; depends on AMVL length and IVS thickness"
+      "was": "Native TMVR | Variable; depends on AMVL length and IVS thickness",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESCR/NASCI 2026, PDF p10: the CT risk factors listed include anterior leaflet length >25 mm and basal septal hypertrophy >15 mm. The statement only points to that list and names two of its items; nothing is added."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7464,7 +8396,11 @@
         "B3-tmvr-ct-10"
       ],
       "ref": "tm-viv-posts",
-      "was": "Generally lower — stented frame constrains leaflets"
+      "was": "Generally lower — stented frame constrains leaflets",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the 2021 neo-LVOT expert recommendations, PDF p7 (p860): the failing leaflets extend at most to the tip of the original stent posts, so the height, rather than size, of the failing prosthesis is an important factor. Matches."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7483,7 +8419,11 @@
         "B3-tmvr-ct-10"
       ],
       "ref": "tm-vir-aml",
-      "was": "Higher — ring constrains annular dilatation, AMVL may be long"
+      "was": "Higher — ring constrains annular dilatation, AMVL may be long",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the 2021 neo-LVOT expert recommendations, PDF p7 (p860): valve-in-ring displaces the anterior leaflet toward the LVOT and septum, increasing risk; longer anterior leaflet length appears to be a particularly relevant anatomic risk factor. Matches, 'appears' kept."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7502,7 +8442,11 @@
         "B3-tmvr-ct-17"
       ],
       "ref": "tm-src-reid",
-      "was": "Blanke 2015 \"Foundational consensus\"; Reid 2021 \"… ≤1.7 cm² threshold …\"; Pulerwitz 2020 \"Most detailed published CT protocol guide\""
+      "was": "Blanke 2015 \"Foundational consensus\"; Reid 2021 \"… ≤1.7 cm² threshold …\"; Pulerwitz 2020 \"Most detailed published CT protocol guide\"",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the title page, PDF p1 (p854): the first three authors, JACC Cardiovascular Imaging 2021, volume 14, number 4 and pages 854-66 all match."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7512,7 +8456,11 @@
         "B3-tmvr-ct-17"
       ],
       "ref": "tm-src-blanke",
-      "was": "Blanke 2015 \"Foundational consensus\"; Reid 2021 \"… ≤1.7 cm² threshold …\"; Pulerwitz 2020 \"Most detailed published CT protocol guide\""
+      "was": "Blanke 2015 \"Foundational consensus\"; Reid 2021 \"… ≤1.7 cm² threshold …\"; Pulerwitz 2020 \"Most detailed published CT protocol guide\"",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the title page, PDF p1 (p1191): the first three authors, JACC Cardiovascular Imaging 2015, volume 8, number 10, pages 1191-208 and the DOI all match."
+      }
     },
     {
       "page": "tmvr-ct",
@@ -7547,7 +8495,11 @@
         "B3-ttvr-ct-04"
       ],
       "ref": "tt-hell-phases",
-      "was": "The tricuspid annulus is non-planar and highly dynamic — dimensions vary substantially across the cardiac cycle. Measure in end-systole for sizing."
+      "was": "The tricuspid annulus is non-planar and highly dynamic — dimensions vary substantially across the cardiac cycle. Measure in end-systole for sizing.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p602: the source says that, given the dynamic change in annular size, measurements should be made in both end-systole and mid-diastole. Same two phases."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7568,7 +8520,11 @@
         "B3-ttvr-ct-06"
       ],
       "ref": "tt-hell-table2",
-      "was": "Annular perimeter | Primary sizing metric; trace full hinge-point ring in systole. Anteroposterior (AP) diameter | Typically 40–55 mm; largest anterior-posterior dimension. Mediolateral (ML) diameter | Intercommissural (septal-to-lateral) distance. Annular area | Planimetry in best-fit plane perpendicular to annular ring"
+      "was": "Annular perimeter | Primary sizing metric; trace full hinge-point ring in systole. Anteroposterior (AP) diameter | Typically 40–55 mm; largest anterior-posterior dimension. Mediolateral (ML) diameter | Intercommissural (septal-to-lateral) distance. Annular area | Planimetry in best-fit plane perpendicular to annular ring",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 2 on journal p605: short-axis view at annular level; area, perimeter, anteroposterior and septolateral diameter. The table's phases (end-systole and mid-diastole) are not in this line but are stated in the line before it on the page."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7578,7 +8534,11 @@
         "B3-ttvr-ct-06"
       ],
       "ref": "tt-hell-3d",
-      "was": "Annular height / non-planarity | Saddle shape — measure deviation from flat plane"
+      "was": "Annular height / non-planarity | Saddle shape — measure deviation from flat plane",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal pp602-603 and Figure 1: 2D-derived annular parameters underestimate 3D ones, shown with semi-automated software in which the annulus is traced by selecting the hinge points. Matches."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7588,7 +8548,11 @@
         "B3-ttvr-ct-04"
       ],
       "ref": "tt-hell-device",
-      "was": "Annular perimeter | Primary sizing metric"
+      "was": "Annular perimeter | Primary sizing metric",
+      "recheck": {
+        "agrees": false,
+        "note": "Journal p606 says only that specific sizing measurements will be subject to the particular valve (Table 2 footnote, p605: other specific measurements may be required according to specific devices). It does not say the sizing phase is device-specific; the source's phases are end-systole and mid-diastole (p602). 'Phase' is added."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7598,7 +8562,11 @@
         "B3-ttvr-ct-07"
       ],
       "ref": "tt-fig9",
-      "was": "Coaptation gap | Distance between leaflet free edges in systole; relevant for edge-to-edge repair sizing"
+      "was": "Coaptation gap | Distance between leaflet free edges in systole; relevant for edge-to-edge repair sizing",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Figure 9 on journal p280 (as an image): 'Small septolateral coaptation gap ≤7 mm' sits under 'Favorable anatomy for T-TEER'. Same edge (≤) and number."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7635,7 +8603,11 @@
         "B3-ttvr-ct-08"
       ],
       "ref": "tt-hell-rca",
-      "was": "Right coronary artery (RCA) | Distance from annular plane — RCA runs in the AV groove adjacent to the tricuspid annulus; compression risk with annuloplasty devices and replacement prostheses"
+      "was": "Right coronary artery (RCA) | Distance from annular plane — RCA runs in the AV groove adjacent to the tricuspid annulus; compression risk with annuloplasty devices and replacement prostheses",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 2 on journal p605: RCA row gives short-axis view at annular level in end-systole and mid-diastole; sub-, trans- or supra-annular course; minimal distance to the annulus. Matches."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7645,7 +8617,11 @@
         "B3-ttvr-ct-08"
       ],
       "ref": "tt-hausl-pm",
-      "was": "Papillary muscles | Position and number of subvalvular papillary muscles; relevant for device anchoring and chordal preservation"
+      "was": "Papillary muscles | Position and number of subvalvular papillary muscles; relevant for device anchoring and chordal preservation",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p280: the distance of the papillary muscles or moderator band from the annulus is important in screening, and cut-offs depend on the specific valve design (and their projection into the right ventricle). Matches."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7664,7 +8640,11 @@
         "B3-ttvr-ct-08"
       ],
       "ref": "tt-hell-ra",
-      "was": "Right atrium | Dimensions and morphology; large RA common in severe TR"
+      "was": "Right atrium | Dimensions and morphology; large RA common in severe TR",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 2 on journal p605: right atrial and caval dimensions row lists 'Atrium: Area and diameter'. Matches."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7674,7 +8654,11 @@
         "B3-ttvr-ct-08"
       ],
       "ref": "tt-hausl-rv",
-      "was": "Right ventricle | RV volume (RVEDVi), wall thickness, systolic function; severely dilated RV may impair device anchoring"
+      "was": "Right ventricle | RV volume (RVEDVi), wall thickness, systolic function; severely dilated RV may impair device anchoring",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p272: cardiac CT can also evaluate right-sided heart function and dimensions. The page narrows 'right-sided heart' to the right ventricle; the meaning holds."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7684,7 +8668,11 @@
         "B3-ttvr-ct-08"
       ],
       "ref": "tt-pul-cs",
-      "was": "Coronary sinus | Position relative to annulus; relevant for annuloplasty ring and some replacement systems"
+      "was": "Coronary sinus | Position relative to annulus; relevant for annuloplasty ring and some replacement systems",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p837: additional challenges of tricuspid replacement include close proximity of the right coronary artery and coronary sinus. Matches."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7703,7 +8691,11 @@
         "B3-ttvr-ct-08"
       ],
       "ref": "tt-hell-avnode",
-      "was": "Atrioventricular node | Septal location — conduction risk with device implantation near the septum"
+      "was": "Atrioventricular node | Septal location — conduction risk with device implantation near the septum",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p606: the AV node in the triangle of Koch is a vulnerable area that imposes bradycardia and pacemaker dependency in a relevant single-digit percentage of patients. 'Can bring' keeps that meaning."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7713,7 +8705,11 @@
         "B3-ttvr-ct-08"
       ],
       "ref": "tt-hell-rca-risk",
-      "was": "compression risk with annuloplasty devices and replacement prostheses"
+      "was": "compression risk with annuloplasty devices and replacement prostheses",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p605: a major concern with annuloplasty devices is the risk of RCA spasm or injury as it runs closely to the tricuspid annulus. Matches."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7760,7 +8756,11 @@
         "B3-ttvr-ct-09"
       ],
       "ref": "tt-table1-routes",
-      "was": "Transfemoral (venous) … Most common; Transjugular … Used for some annuloplasty and replacement systems; Subclavian / axillary (venous) … Alternative venous access; Transatrial / direct RA … Surgical hybrid approach | Less common"
+      "was": "Transfemoral (venous) … Most common; Transjugular … Used for some annuloplasty and replacement systems; Subclavian / axillary (venous) … Alternative venous access; Transatrial / direct RA … Surgical hybrid approach | Less common",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 1 on journal p267 and the text on p266: systems are delivered by transfemoral or transjugular venous access; Lux-Valve Plus is listed as '(Transatrial or) Transjugular'. Matches."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7770,7 +8770,11 @@
         "B3-ttvr-ct-10"
       ],
       "ref": "tt-table1-fr",
-      "was": "Transfemoral (venous) | … | Most common; large-bore venous sheaths (24–36 Fr)"
+      "was": "Transfemoral (venous) | … | Most common; large-bore venous sheaths (24–36 Fr)",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 1 on journal p267: transfemoral systems are 28-F (two devices), 29-F, 32-F and 35-F (the 35-F one has a 29-F version under development). Range 28-35 F is right."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7780,7 +8784,11 @@
         "B3-ttvr-ct-09"
       ],
       "ref": "tt-offset",
-      "was": "Transfemoral (venous) | IVC diameter; IVC-to-annulus distance; IVC angulation"
+      "was": "Transfemoral (venous) | IVC diameter; IVC-to-annulus distance; IVC angulation",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p266: challenging access and deliverability caused by the frequent angulation between the IVC and the annulus, called 'IVC offset'. Matches."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7790,7 +8798,11 @@
         "B3-ttvr-ct-09"
       ],
       "ref": "tt-jugular",
-      "was": "Transjugular | Jugular-to-annulus distance; SVC-to-RA-to-annulus angle"
+      "was": "Transjugular | Jugular-to-annulus distance; SVC-to-RA-to-annulus angle",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p266: the transjugular route has less offset between the superior caval vein and the centre of the tricuspid annulus. Matches."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7800,7 +8812,11 @@
         "B3-ttvr-ct-09"
       ],
       "ref": "tt-hell-caval",
-      "was": "Measure IVC diameter at multiple levels; assess for IVC filter (may preclude femoral access); evaluate hepatic vein anatomy (relevant for caval valve implantation)."
+      "was": "Measure IVC diameter at multiple levels; assess for IVC filter (may preclude femoral access); evaluate hepatic vein anatomy (relevant for caval valve implantation).",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 2 on journal p605: IVC/SVC maximal and minimal diameter, in double-oblique planes at the IVC/atrium junction, the first hepatic vein/IVC, and the SVC. Matches."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7810,7 +8826,11 @@
         "B3-ttvr-ct-11"
       ],
       "ref": "tt-dev-teer",
-      "was": "Edge-to-edge repair (e.g., TRILUMINATE, CLASP) | Coaptation gap, leaflet length, annular dimensions, RV geometry"
+      "was": "Edge-to-edge repair (e.g., TRILUMINATE, CLASP) | Coaptation gap, leaflet length, annular dimensions, RV geometry",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal pp604-605: CT is not routinely performed for leaflet repair; if available, the coaptation defect and annulus should be assessed; a very anterior or shallow IVC entry challenges the operational distance between delivery system and leaflets. Both devices are named in the source."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7820,7 +8840,11 @@
         "B3-ttvr-ct-11"
       ],
       "ref": "tt-dev-annulo",
-      "was": "Annuloplasty devices | Annular perimeter, RCA proximity, coronary sinus position"
+      "was": "Annuloplasty devices | Annular perimeter, RCA proximity, coronary sinus position",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p605: RCA course and distance to the annulus are routinely assessed for annuloplasty devices, and leaflet tethering should be assessed; Cardioband is the source's example. Matches."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7831,7 +8855,11 @@
         "B3-ttvr-ct-09"
       ],
       "ref": "tt-dev-caval",
-      "was": "Caval valve implantation (e.g., TRICENTO, CAVI) | IVC and SVC diameters at multiple levels; hepatic vein anatomy"
+      "was": "Caval valve implantation (e.g., TRICENTO, CAVI) | IVC and SVC diameters at multiple levels; hepatic vein anatomy",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p606: IVC measured at the transition with the right atrium and at the first hepatic vein in mid-systole, plus the distance between them to avoid hepatic vein obstruction; right atrium also for the Tricento. Matches."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7841,7 +8869,11 @@
         "B3-ttvr-ct-11"
       ],
       "ref": "tt-dev-ortho",
-      "was": "Orthotopic replacement | Full annular sizing (perimeter, area, diameters), subvalvular anatomy, RV size, access route"
+      "was": "Orthotopic replacement | Full annular sizing (perimeter, area, diameters), subvalvular anatomy, RV size, access route",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p606: valvular and subvalvular morphology for prosthesis sizing, vascular access route, and prediction of an orthogonal fluoroscopic angulation are the key aspects. Matches."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7851,7 +8883,11 @@
         "B3-ttvr-ct-12"
       ],
       "ref": "tt-fluoro",
-      "was": "CT can predict the optimal coplanar fluoroscopic working angle perpendicular to the tricuspid annular plane. Report LAO/RAO and cranial/caudal angulations; the tricuspid annulus is typically viewed in a right anterior oblique projection."
+      "was": "CT can predict the optimal coplanar fluoroscopic working angle perpendicular to the tricuspid annular plane. Report LAO/RAO and cranial/caudal angulations; the tricuspid annulus is typically viewed in a right anterior oblique projection.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p606, Table 2 (p605) and Figure 7 (p608, as an image): prediction of an orthogonal fluoroscopic angulation is a key aspect and 'prediction of optimal projection angle' is a listed report item. The text does not spell out LAO/RAO; Figure 7C plots the angle on a cranial/caudal axis, so the wording is only the usual notation."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7879,7 +8915,11 @@
         "B3-ttvr-ct-02"
       ],
       "ref": "tt-protocol",
-      "was": "ECG-triggered multiphasic dataset: reconstruct at 5–10% R-R intervals with ≤1 mm slice thickness."
+      "was": "ECG-triggered multiphasic dataset: reconstruct at 5–10% R-R intervals with ≤1 mm slice thickness.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p272: dedicated protocols, typically ECG-triggered or 1-beat acquisitions of multiphasic data over the entire cardiac cycle in 5% to 10% intervals, thin-sliced reconstruction ≤1 mm. Same numbers and the 'typically' hedge."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7900,7 +8940,11 @@
         "B3-ttvr-ct-01"
       ],
       "ref": "tt-car2-timing",
-      "was": "Right-heart–optimized contrast protocol required — standard left-heart protocols produce inadequate opacification of the right atrium, annulus, and subvalvular apparatus. (CCTA page troubleshooting: Right heart opacification inadequate (structural CT) | Standard left-heart timing | Use longer contrast bolus add a delay phase)"
+      "was": "Right-heart–optimized contrast protocol required — standard left-heart protocols produce inadequate opacification of the right atrium, annulus, and subvalvular apparatus. (CCTA page troubleshooting: Right heart opacification inadequate (structural CT) | Standard left-heart timing | Use longer contrast bolus add a delay phase)",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR part 2, journal p508: for tricuspid interventions the acquisition technique requires different contrast timing to allow evaluation of the right atrium and right ventricle. Matches."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7920,7 +8964,11 @@
         "B3-cardiac-ct-ccta-16"
       ],
       "ref": "tt-pul-protocol",
-      "was": "Consider split-bolus or modified injection timing to simultaneously opacify right and left heart chambers."
+      "was": "Consider split-bolus or modified injection timing to simultaneously opacify right and left heart chambers.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p846: bolus tracking in the middle of the right ventricular cavity, a triphasic injection with a mixed contrast/saline approach is recommended, and a scan delay of 5 s is added after the threshold is reached. Matches."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7951,7 +8999,11 @@
         "B3-ttvr-ct-01"
       ],
       "ref": "tt-annulus-mitral",
-      "was": "CT planning for transcatheter tricuspid valve interventions is the least standardized of the three transcatheter valve domains. The tricuspid annulus is larger, more dynamic, more non-planar, and more anatomically variable than the mitral annulus"
+      "was": "CT planning for transcatheter tricuspid valve interventions is the least standardized of the three transcatheter valve domains. The tricuspid annulus is larger, more dynamic, more non-planar, and more anatomically variable than the mitral annulus",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p266: distinctions from the mitral valve include a 'larger, noncalcified native TV annulus'. Matches."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7979,7 +9031,11 @@
         "B3-ttvr-ct-14"
       ],
       "ref": "tt-hausl-consensus",
-      "was": "Most recent international expert consensus on orthotopic TTVR (Jan 2025) — dedicated CT workup section; ECG-triggered multiphasic protocol; annulus sizing; jugular/IVC measurements; post-procedural CT"
+      "was": "Most recent international expert consensus on orthotopic TTVR (Jan 2025) — dedicated CT workup section; ECG-triggered multiphasic protocol; annulus sizing; jugular/IVC measurements; post-procedural CT",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the title page and p266: labelled a JACC State-of-the-Art Review; the recommendations are based on a consensus among expert authors representing centres with large TTVR experience. Matches."
+      }
     },
     {
       "page": "ttvr-ct",
@@ -7989,7 +9045,11 @@
         "B3-ttvr-ct-13"
       ],
       "ref": "tt-hell-review",
-      "was": "Most widely cited dedicated review — CT acquisition protocols with right-heart optimization, annular measurements, RCA proximity, access route assessment, fluoroscopic projection; organized by device class"
+      "was": "Most widely cited dedicated review — CT acquisition protocols with right-heart optimization, annular measurements, RCA proximity, access route assessment, fluoroscopic projection; organized by device class",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal pp601-602: received 27 August 2020; a review of CT for transcatheter tricuspid repair and replacement, set out by device type, that sketches the available devices 'without any claim to completeness'. That sentence is on p602 (PDF page 2), not PDF page 1."
+      }
     },
     {
       "page": "laao-ct",
@@ -7999,7 +9059,11 @@
         "B3-laao-ct-01"
       ],
       "ref": "la-scope",
-      "was": "Pre-procedural CT for left atrial appendage occlusion (LAAO)."
+      "was": "Pre-procedural CT for left atrial appendage occlusion (LAAO).",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p280: pre-procedural CT aims to determine anatomic feasibility, give accurate sizing for device selection, support peri-procedural planning and exclude LAA thrombus. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8027,7 +9091,11 @@
         "B3-laao-ct-10"
       ],
       "ref": "la-ssed-contra",
-      "was": "Absence of fill-in on delayed phase = LAA thrombus → do NOT proceed to closure until resolved."
+      "was": "Absence of fill-in on delayed phase = LAA thrombus → do NOT proceed to closure until resolved.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the contraindications on p2: do not use either device if intracardiac thrombus is present. 'Until it has resolved' is the page's own way of saying 'while present'; the source does not discuss resolution."
+      }
     },
     {
       "page": "laao-ct",
@@ -8038,7 +9106,11 @@
         "B3-laao-ct-01"
       ],
       "ref": "la-maker-sizing",
-      "was": "Device size | Max ostium D + 3–6 mm (8–20% compression target); LAA ostium max D | … | Device size = ostium D + 3–6 mm"
+      "was": "Device size | Max ostium D + 3–6 mm (8–20% compression target); LAA ostium max D | … | Device size = ostium D + 3–6 mm",
+      "recheck": {
+        "agrees": true,
+        "note": "Journal p290 says each manufacturer has its own guidelines for choosing device size, and that sizing is currently based on the maximum landing-zone diameter with 3- to 6-mm device oversizing. The source does not say the choice is 'the implanters'', and the 3-6 mm oversizing that the older wording carried, and the source supports, is dropped. Integrator: the line follows the owner's ruling B3-laao-ct-13 (2026-11-27): 'the page gives the measurements only and leaves device choice to the implanters and the instructions for use … The ostium + 3–6 mm rule and the 8–20% compression target go'."
+      }
     },
     {
       "page": "laao-ct",
@@ -8049,7 +9121,11 @@
         "B3-laao-ct-12"
       ],
       "ref": "la-ssed-table1",
-      "was": "Max LAA ostium D ≤31.5 mm | Standard Watchman FLX; Max LAA ostium D >31.5 mm | Larger device or alternative"
+      "was": "Max LAA ostium D ≤31.5 mm | Standard Watchman FLX; Max LAA ostium D >31.5 mm | Larger device or alternative",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 1 on p4: FLX sizes 20-35 mm cover a maximum LAA ostium of 14.0-18.0 up to 24.5-31.5 mm; the FLX Pro has the same sizes plus 40 mm for 28.0-36.0 mm. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8080,7 +9156,11 @@
         "B3-laao-ct-05"
       ],
       "ref": "la-plane",
-      "was": "LAA ostium max D | Widest diameter at ostium"
+      "was": "LAA ostium max D | Widest diameter at ostium",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p289 and Figure 3 (p287): from a 2-chamber long-axis view the crosshairs go at the LAA base, aligned with the left upper pulmonary vein ridge and the circumflex artery, giving an en face view from which the ostium is measured. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8090,7 +9170,11 @@
         "B3-laao-ct-06"
       ],
       "ref": "la-lz-method",
-      "was": "Landing zone D | 1–2 cm from ostium | Where device sits"
+      "was": "Landing zone D | 1–2 cm from ostium | Where device sits",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal pp289-290: the landing zone is evaluated by the same procedure with the crosshairs at the intended position to give an en face view; its position and definition differ for each device. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8101,7 +9185,11 @@
         "B3-laao-ct-05"
       ],
       "ref": "la-diameters",
-      "was": "LAA ostium min D | Narrowest diameter | Elliptical — both dimensions needed; LAA ostium area | Planimetry | Alternative to diameters"
+      "was": "LAA ostium min D | Narrowest diameter | Elliptical — both dimensions needed; LAA ostium area | Planimetry | Alternative to diameters",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p290: at the landing zone the maximum and minimum diameter can be obtained, along with perimeter- and area-derived diameters. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8111,7 +9199,11 @@
         "B3-laao-ct-05"
       ],
       "ref": "la-oval",
-      "was": "Elliptical — both dimensions needed"
+      "was": "Elliptical — both dimensions needed",
+      "recheck": {
+        "agrees": true,
+        "note": "Read EACVI journal p386: the LAA has 'a well-defined, usually oval orifice (the ostium)'. Matches, hedge kept."
+      }
     },
     {
       "page": "laao-ct",
@@ -8122,7 +9214,11 @@
         "B3-laao-ct-13"
       ],
       "ref": "la-sizing-max",
-      "was": "LAA ostium area | Planimetry | Alternative to diameters"
+      "was": "LAA ostium area | Planimetry | Alternative to diameters",
+      "recheck": {
+        "agrees": true,
+        "note": "Journal p290 says sizing is currently based on the maximum landing-zone diameter 'with 3- to 6-mm device oversizing', and that studies are warranted on perimeter- or area-derived diameters. The line drops the 3-6 mm oversizing number, which appears nowhere else on the page. Integrator: the line follows the owner's ruling B3-laao-ct-13 (2026-11-27): 'the page gives the measurements only and leaves device choice to the implanters and the instructions for use … The ostium + 3–6 mm rule and the 8–20% compression target go'."
+      }
     },
     {
       "page": "laao-ct",
@@ -8132,7 +9228,11 @@
         "B3-laao-ct-07"
       ],
       "ref": "la-depth-def",
-      "was": "LAA depth | From ostium to tip (or first bend) | Must be ≥ device length"
+      "was": "LAA depth | From ostium to tip (or first bend) | Must be ≥ device length",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Table 4 footnote on journal p285: depth is from the ostium to the roof of the appendage in a perpendicular line from the ostium; length is from the predicted landing zone to the distal tip. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8142,7 +9242,11 @@
         "B3-laao-ct-07"
       ],
       "ref": "la-depth-maker",
-      "was": "Must be ≥ device length"
+      "was": "Must be ≥ device length",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p290: the minimal sufficient length and depth for implantation are indicated in the manufacturer guidelines. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8152,7 +9256,11 @@
         "B3-laao-ct-05"
       ],
       "ref": "la-interfere",
-      "was": "LAA to LSPV | Relationship — avoid impinging PV"
+      "was": "LAA to LSPV | Relationship — avoid impinging PV",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal pp1753-1754: although rare, devices have been described to interfere with the mitral valve, LUPV, pulmonary artery or circumflex artery; incidence unknown but mainly described with disc-lobe devices. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8163,7 +9271,11 @@
         "B3-laao-ct-07"
       ],
       "ref": "la-fig4-watchman",
-      "was": "Landing zone D | 1–2 cm from ostium | Where device sits; LAA depth | From ostium to tip (or first bend) | Must be ≥ device length"
+      "was": "Landing zone D | 1–2 cm from ostium | Where device sits; LAA depth | From ostium to tip (or first bend) | Must be ≥ device length",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Figure 4 on journal p288 (as an image), Watchman panel: landing zone is a line connecting the circumflex artery and a point 1-2 cm inside the LAA, measured from the left upper pulmonary ridge tip; length/depth is a line from the landing zone to the most distal tip. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8203,7 +9315,11 @@
         "B3-laao-ct-09"
       ],
       "ref": "la-slowflow",
-      "was": "Residual enhancement on delayed phase effectively excludes thrombus."
+      "was": "Residual enhancement on delayed phase effectively excludes thrombus.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p289: a filling defect visible in the early acquisition but not the late acquisition indicates slow flow. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8213,7 +9329,11 @@
         "B3-laao-ct-09"
       ],
       "ref": "la-persist",
-      "was": "Absence of fill-in on delayed phase = LAA thrombus"
+      "was": "Absence of fill-in on delayed phase = LAA thrombus",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p289: defects present in both early and delayed acquisitions 'most likely represent thrombus' and should trigger additional imaging (TEE, intracardiac echo). 'Consistent with' keeps the hedge; the additional-imaging step is not in this line but is a separate line two below it on the page."
+      }
     },
     {
       "page": "laao-ct",
@@ -8352,7 +9472,11 @@
       "items": [
         "laao-ct-acquisition-and-the-sizing-phase"
       ],
-      "ref": "la-prep"
+      "ref": "la-prep",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p281: patients arrive non-fasting and keep their regular daily oral fluid intake to mimic real-life LAA loading; 250 ml of water on arrival 'may be considered'. Matches, hedge kept."
+      }
     },
     {
       "page": "laao-ct",
@@ -8361,7 +9485,11 @@
       "items": [
         "laao-ct-acquisition-and-the-sizing-phase"
       ],
-      "ref": "la-gating"
+      "ref": "la-gating",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 1 on journal p280: prospective ECG-gated acquisition within 30%-60% of the R-R interval is recommended; a spiral acquisition may be performed with arrhythmia and on scanners with less temporal resolution. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8370,7 +9498,11 @@
       "items": [
         "laao-ct-acquisition-and-the-sizing-phase"
       ],
-      "ref": "la-bolus"
+      "ref": "la-bolus",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 1 on journal p280: bolus tracking monitors the left atrium or ascending aorta and triggers at the pre-defined level (100-150 HU) above baseline. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8379,7 +9511,11 @@
       "items": [
         "laao-ct-acquisition-and-the-sizing-phase"
       ],
-      "ref": "la-testbolus"
+      "ref": "la-testbolus",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p285: a test bolus 'is equally recommended, provided it does not expose patients with borderline renal function to increased contrast volumes'. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8388,7 +9524,11 @@
       "items": [
         "laao-ct-acquisition-and-the-sizing-phase"
       ],
-      "ref": "la-slice"
+      "ref": "la-slice",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p285: slice thickness should be between 0.5 and 1.0 mm. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8397,7 +9537,11 @@
       "items": [
         "laao-ct-acquisition-and-the-sizing-phase"
       ],
-      "ref": "la-contrast"
+      "ref": "la-contrast",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p285: 350 mg iodine/ml preferred, 40-100 ml depending on weight and renal function; biphasic protocol of 5-7 ml/s contrast then a 50 ml saline chaser at the same rate, and biphasic is the one recommended. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8406,7 +9550,11 @@
       "items": [
         "laao-ct-acquisition-and-the-sizing-phase"
       ],
-      "ref": "la-hr"
+      "ref": "la-hr",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal pp285-287: heart rate control is not a requirement with current scanners, may be considered for very high heart rates especially on older scanners; in general sublingual nitrates are not required. Matches, hedges kept."
+      }
     },
     {
       "page": "laao-ct",
@@ -8417,7 +9565,11 @@
         "laao-ct-acquisition-and-the-sizing-phase"
       ],
       "ref": "la-delayed",
-      "was": "Delayed Phase (60 s)"
+      "was": "Delayed Phase (60 s)",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal pp287-288 and Table 1: where CT is used to exclude LAA thrombus, delayed imaging is highly recommended; a 60-s delay from the contrast peak detected by bolus tracking is recommended; the delayed scan is ECG-gated and targeted on the LAA. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8426,7 +9578,11 @@
       "items": [
         "laao-ct-acquisition-and-the-sizing-phase"
       ],
-      "ref": "la-lowkv"
+      "ref": "la-lowkv",
+      "recheck": {
+        "agrees": true,
+        "note": "Read journal p288: the delayed scan can be performed using a lower tube voltage. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8436,7 +9592,11 @@
         "laao-ct-acquisition-and-the-sizing-phase",
         "B3-laao-ct-04"
       ],
-      "ref": "la-scai-phase"
+      "ref": "la-scai-phase",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the SCAI/HRS 2023 preprocedural imaging text: landing-zone measurements should be made at the level of the circumflex artery in the mid-to-late systolic phase to ensure maximal LAA contrast opacification. Matches that source; the circumflex level is given elsewhere on the page."
+      }
     },
     {
       "page": "laao-ct",
@@ -8446,7 +9606,11 @@
         "B3-laao-ct-08",
         "laao-ct-acquisition-and-the-sizing-phase"
       ],
-      "ref": "la-eacvi-mandatory"
+      "ref": "la-eacvi-mandatory",
+      "recheck": {
+        "agrees": true,
+        "note": "Read EACVI journal p393: an additional delayed scan is mandatory for ruling out LAA thrombus; timing varied in studies, most 30-180 s after the initial images. Matches that source."
+      }
     },
     {
       "page": "laao-ct",
@@ -8455,7 +9619,11 @@
       "items": [
         "laao-ct-acquisition-and-the-sizing-phase"
       ],
-      "ref": "la-car1"
+      "ref": "la-car1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR part 1 Table 1 on journal p490 (as an image): the LAA closure row is marked under retrospective ECG-gating only, with the comment that it can show the dynamic morphologic changes in the LAA that can help with sizing. Matches that source."
+      }
     },
     {
       "page": "laao-ct",
@@ -8474,7 +9642,11 @@
         "B3-laao-ct-02"
       ],
       "ref": "la-morph",
-      "was": "Windsock | Single dominant lobe | Common"
+      "was": "Windsock | Single dominant lobe | Common",
+      "recheck": {
+        "agrees": true,
+        "note": "Read EACVI journal p386: windsock is '(single central lobe)'. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8484,7 +9656,11 @@
         "B3-laao-ct-02"
       ],
       "ref": "la-morph",
-      "was": "Chicken wing | Sharp bend in proximal LAA | More protective against stroke?"
+      "was": "Chicken wing | Sharp bend in proximal LAA | More protective against stroke?",
+      "recheck": {
+        "agrees": true,
+        "note": "Read EACVI journal p386: chicken wing is '(bended central lobe)'. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8495,7 +9671,11 @@
         "B3-laao-ct-03"
       ],
       "ref": "la-morph",
-      "was": "Cauliflower | No dominant lobe, irregular | Highest stroke risk; most challenging"
+      "was": "Cauliflower | No dominant lobe, irregular | Highest stroke risk; most challenging",
+      "recheck": {
+        "agrees": true,
+        "note": "Read EACVI journal p386: cauliflower is a short central lobe and several lobes leading to a distal width larger than the proximal part. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8506,7 +9686,11 @@
         "B3-laao-ct-03"
       ],
       "ref": "la-morph",
-      "was": "Cactus | Multiple lobes off main trunk | Complex — larger device may be needed"
+      "was": "Cactus | Multiple lobes off main trunk | Complex — larger device may be needed",
+      "recheck": {
+        "agrees": true,
+        "note": "Read EACVI journal p386: cactus is a central lobe leading to several secondary lobes superiorly and inferiorly. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8526,7 +9710,11 @@
         "B3-laao-ct-02"
       ],
       "ref": "la-risk-marker",
-      "was": "Chicken wing | … | More protective against stroke?"
+      "was": "Chicken wing | … | More protective against stroke?",
+      "recheck": {
+        "agrees": true,
+        "note": "Read EACVI Table 8 on journal p399 with its column layout: 'LAA non-chicken wing morphology' is listed under TOE and under CCT. Matches."
+      }
     },
     {
       "page": "laao-ct",
@@ -8536,7 +9724,11 @@
         "B3-laao-ct-02"
       ],
       "ref": "la-risk-thrombus",
-      "was": "Cauliflower | … | Highest stroke risk"
+      "was": "Cauliflower | … | Highest stroke risk",
+      "recheck": {
+        "agrees": true,
+        "note": "Read EACVI journal p404: LAA size, three or more lobes, a large non-chicken-wing (cauliflower in particular) morphology and low-velocity flow 'are considered risk factors for thrombus formation'. Matches, hedge kept."
+      }
     },
     {
       "page": "laao-ct",
