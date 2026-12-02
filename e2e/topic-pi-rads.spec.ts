@@ -14,7 +14,7 @@ test('the Prostate MRI page shows its head, its sections in order and both Appli
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Prostate MRI');
   await expect(page.locator('.topic-head .crumb')).toHaveText('GU & pelvis');
   await expect(page.locator('.topic-meta')).toContainText('PI-RADS v2.1 · CAR prostate MRI 2022');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['applies-to', 'calculator', 'categories', 'management', 'measurement', 'reporting', 'technique', 'background', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Applies to', 'Calculator', 'Categories', 'Management', 'Measurement', 'Reporting', 'Technique', 'Background', 'Sources']);
   await expect(page.locator('.scope-use h3')).toHaveText('Use for');

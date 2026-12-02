@@ -14,7 +14,7 @@ test('the Breast biopsy page shows its head and its sections in order', async ({
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Breast biopsy: rad-path correlation and follow-up');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Breast');
   await expect(page.locator('.topic-meta')).toContainText('CAR breast intervention and biopsy guideline 2026');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['management', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Management', 'Sources']);
   await expect(page.locator('#management h3')).toHaveText([/^Follow-up by result/, /^After MRI-guided biopsy/]);

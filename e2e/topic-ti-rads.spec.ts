@@ -18,7 +18,7 @@ test('the Thyroid nodules page shows its head, its sections in order and both Ap
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Thyroid nodules');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Head & neck · Neuro');
   await expect(page.locator('.topic-meta')).toContainText('ACR TI-RADS 2017');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['applies-to', 'calculator', 'categories', 'measurement', 'reporting', 'differs', 'background', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Applies to', 'Calculator', 'Categories', 'Measurement', 'Reporting', 'Other guidelines differ', 'Background', 'Sources']);
   await expect(page.locator('.scope-use h3')).toHaveText('Use for');

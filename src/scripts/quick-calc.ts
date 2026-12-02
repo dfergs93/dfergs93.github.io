@@ -77,7 +77,8 @@ function numberField(rootId: string, field: NumberField): { row: HTMLElement; in
  */
 function choiceField(rootId: string, field: ChoiceField): { row: HTMLFieldSetElement; radios: HTMLInputElement[] } {
   const row = el('fieldset', 'quick-choice');
-  row.append(el('legend', 'quick-field-label', field.label));
+  // The quick view shows no hints, so a choose-all-that-apply field says so in its legend (final review, 1b).
+  row.append(el('legend', 'quick-field-label', field.multiple ? `${field.label} (all that apply)` : field.label));
   const options = el('div', 'quick-options');
   // An optional field gets a leading "None", ticked at the start: radios can't be unticked.
   const all = field.optional && !field.multiple ? [{ value: '', label: 'None' }, ...field.options] : field.options;
