@@ -328,8 +328,15 @@ describe('ACR 2017 incidental adrenal mass', () => {
       [ct, { unenh: 25, size: 2.5, enh: 80, delayed: 4000 }, 'The delayed value must be between −1000 and 1000 HU.'],
       [noUnenhanced, { size: 2.5, enh: 0, delayed: 0 }, 'For relative washout the enhanced value must be above 0 HU.'],
       [noUnenhanced, { size: 2.5, enh: -20, delayed: -30 }, 'For relative washout the enhanced value must be above 0 HU.'],
+      // A fall of 10 HU or more after contrast is a typing slip, not "no enhancement" (final review).
+      [ct, { unenh: 80, size: 2, enh: 30, delayed: 40 }, 'The enhanced value is 10 HU or more below the unenhanced value: check the numbers.'],
+      [ct, { unenh: 40, size: 2, enh: 30 }, 'The enhanced value is 10 HU or more below the unenhanced value: check the numbers.'],
     ] as [Choices, Values, string][])('%j %j', (choices, values, message) => {
       expect(run(choices, values)).toEqual({ status: 'invalid', message });
+    });
+
+    test('a fall under 10 HU is still no enhancement (the source: < 10 HU change)', () => {
+      expect(endOf(ct, { unenh: 40, size: 2, enh: 31 })).toBe('ct-no-enhancement');
     });
 
     test('30 cm is the largest size taken as centimetres', () => {

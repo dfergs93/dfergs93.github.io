@@ -63,7 +63,7 @@ test('no horizontal scroll at 320 px', async ({ page }) => {
 
 test.describe('the calculator', () => {
   const calc = (page: Page) => page.locator('.chart-calc');
-  const button = (page: Page, key: string, value: string) => calc(page).locator(`button[data-set="${key}"][data-val="${value}"]:not([data-branch])`); // the grid's button, not the flow's branch
+  const button = (page: Page, key: string, value: string) => calc(page).locator(`button[data-set="${key}"][data-val="${value}"]`).first(); // a flow choice is drawn as its branch (several nodes may ask the same field)
   const flow = (page: Page) => calc(page).locator('.chart-flow');
   const branch = (page: Page, id: string) => flow(page).locator(`button[data-branch="${id}"]`);
   const end = (page: Page, id: string) => flow(page).locator(`[data-end="${id}"]`);
@@ -76,7 +76,7 @@ test.describe('the calculator', () => {
     await button(page, 'features', 'none').click();
     await input(page, 'size').fill('2.5');
     await button(page, 'prior', 'none').click();
-    await button(page, 'cancer', 'no').click();
+    await branch(page, 'cancer-new-no').click(); // the question on this path (three nodes ask it)
     await expect(headline(page)).toHaveText('Consider adrenal CT now');
     await expect(calc(page).locator('.chart-result .subject')).toHaveText('No benign features, 2.5 cm, no prior imaging, no cancer history');
     await expect(end(page, 'adrenal-ct')).toHaveClass(/\bhit\b/);

@@ -545,6 +545,12 @@ function compute(values: Values, _changed?: string, choices: Choices = {}): Outc
     if (v !== undefined && (v < -1000 || v > 1000)) return { status: 'invalid', message: `The ${name} value must be between −1000 and 1000 HU.` };
   }
   const rawEnh = typed(enh);
+  const rawUnenh = typed(unenh);
+  // The source's "no enhancement" is a change under 10 HU; a fall of 10 HU or more after
+  // contrast is a typing slip (e.g. the two values swapped), not a cyst (final review).
+  if (picked.study === 'adrenal-ct' && rawEnh !== undefined && rawUnenh !== undefined && rawEnh - rawUnenh <= -10) {
+    return { status: 'invalid', message: 'The enhanced value is 10 HU or more below the unenhanced value: check the numbers.' };
+  }
   if (picked.study === 'no-unenhanced' && rawEnh !== undefined && rawEnh <= 0) {
     return { status: 'invalid', message: 'For relative washout the enhanced value must be above 0 HU.' };
   }

@@ -17,7 +17,10 @@ const chart = calc.chart;
 const fields = calc.groups.flatMap((g) => g.fields);
 const optional = fields.filter((f): f is ChoiceField => f.kind === 'choice' && f.optional === true);
 const tabs = chart.kind === 'tables' ? fields.find((f): f is ChoiceField => f.kind === 'choice' && f.key === chart.tabs) : undefined;
-const rest = fields.filter((f) => !optional.includes(f as ChoiceField) && f !== tabs);
+// A choice the flowchart asks is drawn once, as its branches (final review, 1a-ii); number
+// fields still need a box above the chart to type into.
+const asked = new Set(chart.kind === 'flow' ? chart.nodes.map((n) => n.key) : []);
+const rest = fields.filter((f) => !optional.includes(f as ChoiceField) && f !== tabs && !(f.kind === 'choice' && asked.has(f.key)));
 const isChoice = (f: Field): f is ChoiceField => f.kind === 'choice';
 const uid = (key: string) => `calc-${calc.id}-${key}`;
 // The group's name: what the chart is, then whose (e.g. "Solid, Fleischner Society 2017").
