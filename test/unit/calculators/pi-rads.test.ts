@@ -324,7 +324,7 @@ describe('PI-RADS v2.1', () => {
 
     test('the DCE hint gives v2.1’s three conditions for a positive (B2-pi-rads-13)', () => {
       expect(fields.find((f) => f.key === 'dce')?.hint).toBe(
-        'Positive: focal, early, and matching a suspicious T2W or DWI finding. X: inadequate or not done. Transition zone: used only when DWI is X.',
+        'Positive: focal, earlier than or at the same time as nearby normal tissue, and matching a suspicious T2W or DWI finding. X: inadequate or not done. Transition zone: used only when DWI is X.',
       );
     });
 

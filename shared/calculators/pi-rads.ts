@@ -68,7 +68,7 @@ const dce: ChoiceField = {
     { value: 'pos', label: 'Positive' },
     { value: 'x', label: 'X' },
   ],
-  hint: 'Positive: focal, early, and matching a suspicious T2W or DWI finding. X: inadequate or not done. Transition zone: used only when DWI is X.',
+  hint: 'Positive: focal, earlier than or at the same time as nearby normal tissue, and matching a suspicious T2W or DWI finding. X: inadequate or not done. Transition zone: used only when DWI is X.',
 };
 
 const psa: NumberField = {

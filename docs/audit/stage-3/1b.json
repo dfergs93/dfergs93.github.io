@@ -1538,7 +1538,7 @@
     {
       "page": "pi-rads",
       "section": "calculator",
-      "text": "DCE hint: positive: focal, early, and matching a suspicious T2W or DWI finding",
+      "text": "DCE hint: positive: focal, earlier than or at the same time as nearby normal tissue, and matching a suspicious T2W or DWI finding",
       "items": [
         "B2-pi-rads-05",
         "B2-pi-rads-13"
@@ -2305,7 +2305,7 @@
     {
       "page": "pi-rads",
       "section": "reporting",
-      "text": "Indication, PSA (value and date, when available), prior biopsies (type, date and results), prior therapy, and age.",
+      "text": "Indication, PSA (value and date, when available), prior biopsies (date and results), prior therapy, and age.",
       "items": [
         "B2-pi-rads-30",
         "B2-pi-rads-34"
@@ -4091,7 +4091,7 @@
     {
       "page": "ti-rads",
       "section": "background",
-      "text": "ACR publishes the chart and the lexicon atlas on its TI-RADS page (link)",
+      "text": "ACR's TI-RADS page (link)",
       "items": [
         "B2-ti-rads-01",
         "B2-ti-rads-36"
