@@ -14,7 +14,7 @@ test('the Fleischner page shows its head, its sections in order and both Applies
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Incidental pulmonary nodules');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Chest');
   await expect(page.locator('.topic-meta')).toContainText('Fleischner Society 2017');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-01');
   expect(await sectionIds(page)).toEqual(['applies-to', 'calculator', 'categories', 'measurement', 'differs', 'background', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Applies to', 'Calculator', 'Categories', 'Measurement', 'Other guidelines differ', 'Background', 'Sources']);
   await expect(page.locator('.scope-use h3')).toHaveText('Use for');

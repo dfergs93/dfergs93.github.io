@@ -93,8 +93,9 @@ which audit findings and gaps each section is written from.
 5. Point the registry row at the new page (and its title, if the layout retitles it).
    Redeploy the Worker only if ids were added.
 6. The owner reviews a preview on desktop and phone with `npm run review -- <batch>`, signs
-   off, and the page's `checked` becomes the sign-off date. `check:dist` (run by CI and the
-   deploy) refuses a page still at `pending`.
+   off, and the page's `checked` becomes the sign-off date, quoted (`checked: '2026-12-01'`;
+   YAML turns a bare date into a Date, which the schema refuses). `check:dist` (run by CI and
+   the deploy) refuses a page still at `pending`.
 7. After the merge, redirect each replaced old page in its own repo (`guidelines_manager`
    uses `mkdocs-redirects`), on the owner's go.
 
