@@ -188,6 +188,134 @@ describe('chartTarget for a table without a size', () => {
   });
 });
 
+// Rows picked by a number the module works out (TI-RADS's point total, from `derive`), and
+// bands whose ranges are in their field's own unit (cm), compared as entered.
+const BY_NUMBER: Extract<Chart, { kind: 'tables' }> = {
+  kind: 'tables',
+  tables: [
+    {
+      id: 'levels',
+      label: 'Level',
+      when: {},
+      bandKey: 'size',
+      columns: [{ id: 'advice', label: 'By size' }],
+      rows: [
+        { id: 'low', label: 'Low', choices: {}, range: { key: 'points', lte: 2 }, cells: [{ column: 'advice', text: 'None' }] },
+        {
+          id: 'high',
+          label: 'High',
+          choices: {},
+          range: { key: 'points', gt: 2 },
+          cells: [
+            {
+              column: 'advice',
+              text: 'By size',
+              bands: [
+                { id: 'big', label: '≥ 1.5 cm', text: 'FNA', range: { gte: 1.5 } },
+                { id: 'small', label: '< 1.5 cm', text: 'Watch', range: { lt: 1.5 } },
+              ],
+            },
+          ],
+        },
+        { id: 'odd', label: 'Odd', choices: { kind: 'odd' }, range: { key: 'points', gt: 2 }, cells: [{ column: 'advice', text: 'Odd' }] },
+      ],
+    },
+  ],
+};
+
+describe('rows picked by a number', () => {
+  it('keeps every row while the number is blank', () => {
+    expect(chartTarget(BY_NUMBER, {}, {})).toEqual({ table: 'levels', rows: ['low', 'high', 'odd'], column: 'advice' });
+  });
+
+  it('keeps the rows whose range holds the number, edges as written', () => {
+    const rows = (points: number) => chartTarget(BY_NUMBER, { kind: 'plain' }, { points }).rows;
+    expect([rows(0), rows(2), rows(2.5), rows(3)]).toEqual([['low'], ['low'], ['high'], ['high']]);
+  });
+
+  it('still needs the choices a row stands for', () => {
+    expect(chartTarget(BY_NUMBER, { kind: 'odd' }, { points: 1 }).rows).toEqual(['low']);
+    expect(chartTarget(BY_NUMBER, {}, { points: 5 }).rows).toEqual(['high', 'odd']);
+  });
+});
+
+describe('bands with a range in their own unit', () => {
+  const table = BY_NUMBER.tables[0]!;
+  const band = (size: number | undefined) => chartTarget(BY_NUMBER, { kind: 'plain' }, { points: 3, size }).band;
+
+  it('compares the size as entered, without rounding', () => {
+    expect([band(1.49), band(1.5), band(0.01), band(9)]).toEqual(['small', 'big', 'small', 'big']);
+    expect([bandFor(table, 'high', 'advice', 1.49), bandFor(table, 'high', 'advice', 1.5)]).toEqual(['small', 'big']);
+  });
+
+  it('matches nothing for a blank, zero or negative size, or a cell without bands', () => {
+    for (const size of [undefined, 0, -1]) {
+      expect(band(size)).toBeUndefined();
+      expect(bandFor(table, 'high', 'advice', size)).toBeUndefined();
+    }
+    expect(bandFor(table, 'low', 'advice', 1)).toBeUndefined();
+  });
+});
+
+// Tables whose `when` names more than the tab (PI-RADS: the zone, and DWI scored or X).
+const ZONES: Chart = {
+  kind: 'tables',
+  tabs: 'zone',
+  tables: [
+    {
+      id: 'pz',
+      label: 'Peripheral zone',
+      when: { zone: ['pz'], dwi: ['s1', 's2'] },
+      columns: [
+        { id: 'neg', label: 'DCE −', choices: { dce: 'neg' } },
+        { id: 'pos', label: 'DCE +', choices: { dce: 'pos' } },
+      ],
+      rows: [
+        { id: 's1', label: '1', choices: { dwi: 's1' }, cells: [] },
+        { id: 's2', label: '2', choices: { dwi: 's2' }, cells: [] },
+      ],
+    },
+    {
+      id: 'tz',
+      label: 'Transition zone',
+      when: { zone: ['tz'], dwi: ['s1', 's2'] },
+      columns: [
+        { id: 's1', label: 'DWI 1', choices: { dwi: 's1' } },
+        { id: 's2', label: 'DWI 2', choices: { dwi: 's2' } },
+      ],
+      rows: [
+        { id: 's1', label: '1', choices: { t2: 's1' }, cells: [] },
+        { id: 's2', label: '2', choices: { t2: 's2' }, cells: [] },
+      ],
+    },
+    {
+      id: 'nodwi',
+      label: 'Without DWI',
+      when: { zone: ['pz', 'tz'], dwi: ['x'] },
+      columns: [{ id: 'neg', label: 'DCE −', choices: { dce: 'neg' } }],
+      rows: [{ id: 's1', label: '1', choices: { t2: 's1' }, cells: [] }],
+    },
+  ],
+};
+
+describe('a table whose when names more than the tab', () => {
+  it('is shown while its other choices are unchosen: the first table that can still hold', () => {
+    expect(chartTarget(ZONES, { zone: 'tz' }, {})).toEqual({ table: 'tz', rows: ['s1', 's2'] });
+    expect(chartTarget(ZONES, { zone: 'tz', t2: 's2' }, {})).toEqual({ table: 'tz', rows: ['s2'] });
+    expect(chartTarget(ZONES, { zone: 'pz', dce: 'pos' }, {})).toEqual({ table: 'pz', rows: ['s1', 's2'], column: 'pos' });
+  });
+
+  it('gives way to the table whose when holds once they are chosen', () => {
+    expect(chartTarget(ZONES, { zone: 'tz', dwi: 'x' }, {}).table).toBe('nodwi');
+    expect(chartTarget(ZONES, { zone: 'tz', dwi: 's2' }, {}).table).toBe('tz');
+  });
+
+  it('shows no table for a choice no table can hold, or before the tab', () => {
+    expect(chartTarget(ZONES, { zone: 'pz', dwi: 'zz' }, {})).toEqual({ rows: [] });
+    expect(chartTarget(ZONES, { dwi: 's1' }, {})).toEqual({ rows: [] });
+  });
+});
+
 // An adrenal-like flowchart: a size (cm) with a gap at zero, a density (HU), then a choice.
 const FLOW: ChartFlow = {
   kind: 'flow',

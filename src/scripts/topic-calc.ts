@@ -8,11 +8,14 @@ import { fromAddress } from '../../shared/calculators/address.ts';
 import { bandFor, chartTarget, flowOpen, flowPath, flowRoute, inFlowRange, type FlowStep } from '../../shared/calculators/chart.ts';
 import {
   applies,
+  choiceList,
   parseField,
+  toggleChoice,
   type Calculator,
   type ChartFlow,
   type ChartTable,
   type ChartTables,
+  type ChoiceField,
   type Choices,
   type Field,
   type Outcome,
@@ -96,11 +99,13 @@ export function initTopicCalc(root: HTMLElement, calc: Calculator): void {
     const v = values();
     const picked = choices as Choices;
     const outcome = calc.compute(v, changed, picked);
-    // The buttons above the chart; a flowchart's branch buttons are the chart's own.
+    // The buttons above the chart; a flowchart's branch buttons are the chart's own. A button of
+    // a choose-all-that-apply field is pressed while its value is in the list.
     for (const b of root.querySelectorAll<HTMLButtonElement>('[data-set]:not([data-branch])')) {
       const key = b.dataset.set!;
-      b.setAttribute('aria-pressed', String(choices[key] === b.dataset.val));
       const field = fields.find((f) => f.key === key)!;
+      const on = field.kind === 'choice' && field.multiple ? choiceList(field, choices[key]).includes(b.dataset.val!) : choices[key] === b.dataset.val;
+      b.setAttribute('aria-pressed', String(on));
       b.disabled = !applies(field, picked);
     }
     for (const [key, input] of inputs) input.disabled = !applies(fields.find((f) => f.key === key)!, picked);
@@ -117,8 +122,10 @@ export function initTopicCalc(root: HTMLElement, calc: Calculator): void {
     const set = target.closest<HTMLButtonElement>('button[data-set]');
     if (set && !set.disabled) {
       const key = set.dataset.set!;
-      const isTab = key === tabs;
-      choices[key] = choices[key] === set.dataset.val && !isTab ? undefined : set.dataset.val;
+      // A tab stays chosen when pressed again (and is never choose-all-that-apply); any other
+      // button toggles its value (in or out of the list, for choose-all-that-apply).
+      const field = fields.find((f): f is ChoiceField => f.kind === 'choice' && f.key === key)!;
+      choices[key] = key === tabs ? set.dataset.val : toggleChoice(field, choices[key], set.dataset.val!);
       view.chose(key);
       update(key);
       return;
@@ -198,10 +205,12 @@ function tableView(page: Page, chart: ChartTables): ChartView {
         if (!cell.bands) hit = { table: table.id, row: oneRow, column };
         else if (band !== undefined) hit = { table: table.id, row: oneRow, column, band };
       }
+      // A table of one column is always in that column: tinting it would say nothing.
+      const tintColumn = table.columns.length > 1;
       for (const el of root.querySelectorAll<HTMLElement>(`[data-table="${table.id}"].cell, [data-table="${table.id}"].band, [data-table="${table.id}"].rl`)) {
         const isRowLabel = el.classList.contains('rl');
         const inRow = rows.includes(el.dataset.row!);
-        const inCol = !isRowLabel && column !== undefined && el.dataset.column === column;
+        const inCol = tintColumn && !isRowLabel && column !== undefined && el.dataset.column === column;
         const isHit =
           hit !== undefined && el.dataset.row === hit.row && el.dataset.column === hit.column &&
           (el.classList.contains('band') ? el.dataset.band === hit.band : !el.classList.contains('has-bands') && hit.band === undefined);

@@ -1,7 +1,7 @@
 // What a chart lights for the choices and sizes entered so far. Pure, so the topic page,
 // its tests and later the assistant agree on it.
 
-import type { ChartBand, ChartColumn, ChartFlow, ChartTable, ChartTables, Choices, FlowBranch, FlowNode, FlowRange, Values } from './types.ts';
+import type { ChartBand, ChartColumn, ChartFlow, ChartRow, ChartTable, ChartTables, Choices, FlowBranch, FlowNode, FlowRange, Values } from './types.ts';
 
 export type ChartTarget = { table?: string; rows: string[]; column?: string; band?: string };
 
@@ -11,9 +11,22 @@ const holds = (when: ChartTable['when'], choices: Choices) =>
     return chosen !== undefined && allowed.includes(chosen);
   });
 
+/** A table's `when` can still hold: each choice it names is unchosen or allowed. */
+const canHold = (when: ChartTable['when'], choices: Choices) =>
+  Object.entries(when).every(([key, allowed]) => {
+    const chosen = choices[key];
+    return chosen === undefined || allowed.includes(chosen);
+  });
+
 /** A row or column stays possible while each choice it stands for is unchosen or equal. */
 const possible = (stands: Readonly<Record<string, string>> | undefined, choices: Choices) =>
   Object.entries(stands ?? {}).every(([k, v]) => choices[k] === undefined || choices[k] === v);
+
+/** A row picked by a number stays possible while that number is blank or in its range. */
+const rowHolds = (row: ChartRow, values: Values) => {
+  const x = row.range === undefined ? undefined : values[row.range.key];
+  return x === undefined || inFlowRange(x, row.range!);
+};
 
 const inRange = (mm: number, r: Pick<ChartColumn | ChartBand, 'minMm' | 'maxMm'>) =>
   (r.minMm === undefined || mm >= r.minMm) && (r.maxMm === undefined || mm <= r.maxMm);
@@ -24,11 +37,23 @@ const isSizeRange = (c: ChartColumn) => c.minMm !== undefined || c.maxMm !== und
 const wholeMm = (raw: number | undefined, count: ChartTable['sizeCount'] = 'round') =>
   raw !== undefined && raw > 0 ? (count === 'floor' ? Math.floor(raw) : Math.round(raw)) : undefined;
 
+/**
+ * The band of `bands` a second size falls in: by its `range` as entered, or by whole mm. A
+ * blank, zero or negative size falls in none.
+ */
+const bandOf = (bands: readonly ChartBand[] | undefined, raw: number | undefined, count: ChartTable['sizeCount']) => {
+  const mm = wholeMm(raw, count);
+  if (!bands || mm === undefined) return undefined;
+  return bands.find((b) => (b.range ? inFlowRange(raw!, b.range) : inRange(mm, b)));
+};
+
 export function chartTarget(chart: ChartTables, choices: Choices, values: Values): ChartTarget {
   if (chart.tabs !== undefined && choices[chart.tabs] === undefined) return { rows: [] };
-  const table = chart.tables.find((t) => holds(t.when, choices));
+  // The table whose `when` holds; while some choice it names is unchosen (PI-RADS's DWI), the
+  // first that can still hold, so a tab shows its own table from the start.
+  const table = chart.tables.find((t) => holds(t.when, choices)) ?? chart.tables.find((t) => canHold(t.when, choices));
   if (!table) return { rows: [] };
-  const rows = table.rows.filter((r) => possible(r.choices, choices));
+  const rows = table.rows.filter((r) => possible(r.choices, choices) && rowHolds(r, values));
   const target: ChartTarget = { table: table.id, rows: rows.map((r) => r.id) };
   // The column: the one left once the choices it stands for and the size are counted. A
   // column that is a size range is picked only by a typed size.
@@ -39,17 +64,15 @@ export function chartTarget(chart: ChartTables, choices: Choices, values: Values
   target.column = column.id;
   if (rows.length !== 1 || table.bandKey === undefined) return target;
   const bands = rows[0]!.cells.find((c) => c.column === column.id)?.bands;
-  const part = wholeMm(values[table.bandKey], table.sizeCount);
-  const band = bands && part !== undefined ? bands.find((b) => inRange(part, b)) : undefined;
+  const band = bandOf(bands, values[table.bandKey], table.sizeCount);
   if (band) target.band = band.id;
   return target;
 }
 
 /** The band of one row's cell that a second size (e.g. the solid part) falls in. */
 export function bandFor(table: ChartTable, rowId: string, columnId: string, raw: number | undefined): string | undefined {
-  const mm = wholeMm(raw, table.sizeCount);
   const bands = table.rows.find((r) => r.id === rowId)?.cells.find((c) => c.column === columnId)?.bands;
-  return mm === undefined || !bands ? undefined : bands.find((b) => inRange(mm, b))?.id;
+  return bandOf(bands, raw, table.sizeCount)?.id;
 }
 
 // Flowcharts. A step is a question reached; its branch is the answer taken there, missing
