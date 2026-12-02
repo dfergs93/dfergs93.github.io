@@ -296,6 +296,9 @@ const solidRow = (id: string, label: string, choices: Record<string, string>, te
   cells: SOLID_COLUMNS.map((c, i) => ({ column: c.id, text: texts[i]! })),
 });
 
+// The line under each table (moved word for word from the page component, plan 1a-ii).
+const NOTE_SIZES = 'Sizes: average of the long and short axes, rounded to the nearest whole mm. Tap a cell to read it.';
+
 const CHART: Chart = {
   kind: 'tables',
   tabs: 'type',
@@ -312,6 +315,7 @@ const CHART: Chart = {
         solidRow('multiple-low', 'Multiple, low risk', { count: 'multiple', risk: 'low' }, [ADVICE.none, ADVICE.solidMultipleLow, ADVICE.solidMultipleLow]),
         solidRow('multiple-high', 'Multiple, high risk', { count: 'multiple', risk: 'high' }, [ADVICE.optional12, ADVICE.solidMultipleHigh, ADVICE.solidMultipleHigh]),
       ],
+      note: NOTE_SIZES,
     },
     {
       id: 'subsolid',
@@ -360,6 +364,7 @@ const CHART: Chart = {
           ],
         },
       ],
+      note: NOTE_SIZES,
     },
   ],
 };

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { bandFor, chartTarget } from '../../../shared/calculators/chart.ts';
-import type { Chart } from '../../../shared/calculators/types.ts';
+import { bandFor, chartTarget, flowOpen, flowPath, flowRoute } from '../../../shared/calculators/chart.ts';
+import type { Chart, ChartFlow } from '../../../shared/calculators/types.ts';
 
 // Two tables chosen by a tab, like Fleischner's solid and subsolid tables.
 const CHART: Chart = {
@@ -97,5 +97,273 @@ describe('bandFor', () => {
     expect(bandFor(sub, 'ps', 'lt6', 4)).toBeUndefined();
     expect(bandFor(sub, 'ps', 'ge6', undefined)).toBeUndefined();
     expect(bandFor(sub, 'ps', 'ge6', 0)).toBeUndefined();
+  });
+});
+
+// A table whose columns stand for a choice and a size range together, like LI-RADS's
+// "no APHE" and "nonrim APHE" columns, each split by size.
+const CHOICE_COLUMNS: Chart = {
+  kind: 'tables',
+  tables: [
+    {
+      id: 'diag',
+      label: 'Diagnostic table',
+      when: {},
+      sizeKey: 'size',
+      columns: [
+        { id: 'no-lt20', label: '< 20 mm', choices: { aphe: 'no' }, maxMm: 19 },
+        { id: 'no-ge20', label: '≥ 20 mm', choices: { aphe: 'no' }, minMm: 20 },
+        { id: 'yes-lt10', label: '< 10 mm', choices: { aphe: 'yes' }, maxMm: 9 },
+        { id: 'yes-10-19', label: '10–19 mm', choices: { aphe: 'yes' }, minMm: 10, maxMm: 19 },
+        { id: 'yes-ge20', label: '≥ 20 mm', choices: { aphe: 'yes' }, minMm: 20 },
+      ],
+      rows: [
+        { id: 'none', label: 'None', choices: { extra: '0' }, cells: [] },
+        { id: 'one', label: 'One', choices: { extra: '1' }, cells: [] },
+      ],
+    },
+  ],
+};
+
+// Tables without a size: columns picked by choices alone, or a single criteria column.
+const NO_SIZE: Chart = {
+  kind: 'tables',
+  tabs: 'kind',
+  tables: [
+    {
+      id: 'by-modality',
+      label: 'Classes',
+      when: { kind: ['modality'] },
+      columns: [
+        { id: 'ct', label: 'CT', choices: { modality: 'ct' } },
+        { id: 'mr', label: 'MRI', choices: { modality: 'mr' } },
+      ],
+      rows: [
+        { id: 'i', label: 'I', choices: { cls: 'i' }, cells: [] },
+        { id: 'ii', label: 'II', choices: { cls: 'ii' }, cells: [] },
+      ],
+    },
+    {
+      id: 'criteria',
+      label: 'Criteria',
+      when: { kind: ['criteria'] },
+      columns: [{ id: 'text', label: 'Features' }],
+      rows: [{ id: 'i', label: 'I', choices: { cls: 'i' }, cells: [] }],
+    },
+  ],
+};
+
+describe('chartTarget with columns that stand for choices', () => {
+  it('lights no column while the size fits columns of more than one choice', () => {
+    expect(chartTarget(CHOICE_COLUMNS, {}, { size: 15 }).column).toBeUndefined();
+  });
+
+  it('picks the column of the chosen value that the size falls in', () => {
+    const col = (aphe: string, size: number) => chartTarget(CHOICE_COLUMNS, { aphe }, { size }).column;
+    expect([col('yes', 9), col('yes', 10), col('yes', 19), col('yes', 20)]).toEqual(['yes-lt10', 'yes-10-19', 'yes-10-19', 'yes-ge20']);
+    expect([col('no', 19), col('no', 20)]).toEqual(['no-lt20', 'no-ge20']);
+  });
+
+  it('still needs the size to pick a column that is a size range', () => {
+    expect(chartTarget(CHOICE_COLUMNS, { aphe: 'yes' }, {}).column).toBeUndefined();
+  });
+
+  it('narrows the rows as before', () => {
+    expect(chartTarget(CHOICE_COLUMNS, { aphe: 'no', extra: '1' }, { size: 25 })).toEqual({ table: 'diag', rows: ['one'], column: 'no-ge20' });
+  });
+});
+
+describe('chartTarget for a table without a size', () => {
+  it('picks the column from the choices when exactly one is left', () => {
+    expect(chartTarget(NO_SIZE, { kind: 'modality' }, {}).column).toBeUndefined();
+    expect(chartTarget(NO_SIZE, { kind: 'modality', modality: 'mr', cls: 'ii' }, {})).toEqual({ table: 'by-modality', rows: ['ii'], column: 'mr' });
+  });
+
+  it('always lights a single column that stands for nothing', () => {
+    expect(chartTarget(NO_SIZE, { kind: 'criteria' }, {})).toEqual({ table: 'criteria', rows: ['i'], column: 'text' });
+  });
+
+  it('is not moved by typed numbers', () => {
+    expect(chartTarget(NO_SIZE, { kind: 'modality', modality: 'ct' }, { size: 30 }).column).toBe('ct');
+  });
+});
+
+// An adrenal-like flowchart: a size (cm) with a gap at zero, a density (HU), then a choice.
+const FLOW: ChartFlow = {
+  kind: 'flow',
+  id: 'mass',
+  label: 'Incidental mass',
+  start: 'size',
+  nodes: [
+    {
+      id: 'size',
+      text: 'Size?',
+      key: 'size',
+      branches: [
+        { id: 'small', label: '< 1 cm', range: { gt: 0, lt: 1 }, next: 'tiny' },
+        { id: 'mid', label: '1–4 cm', range: { gte: 1, lt: 4 }, next: 'hu' },
+        { id: 'big', label: '≥ 4 cm', range: { gte: 4 }, next: 'large' },
+      ],
+    },
+    {
+      id: 'hu',
+      text: 'Unenhanced attenuation?',
+      key: 'hu',
+      branches: [
+        { id: 'fat', label: '≤ 10 HU', range: { lte: 10 }, next: 'adenoma' },
+        { id: 'dense', label: '> 10 HU', range: { gt: 10 }, next: 'washout' },
+      ],
+    },
+    {
+      id: 'washout',
+      text: 'Washout?',
+      key: 'washout',
+      branches: [
+        { id: 'yes', label: 'Yes', value: 'yes', next: 'adenoma' },
+        { id: 'no', label: 'No', value: 'no', next: 'refer' },
+      ],
+    },
+  ],
+  ends: [
+    { id: 'tiny', text: 'No follow-up' },
+    { id: 'large', text: 'Resection' },
+    { id: 'adenoma', text: 'Adenoma: no follow-up' },
+    { id: 'refer', text: 'Further work-up' },
+  ],
+};
+
+describe('flowPath', () => {
+  it('stops at the first question when nothing is answered', () => {
+    expect(flowPath(FLOW, {}, {})).toEqual({ steps: [{ node: 'size' }] });
+  });
+
+  it('walks numbers and choices to an end', () => {
+    expect(flowPath(FLOW, { washout: 'yes' }, { size: 2, hu: 20 })).toEqual({
+      steps: [
+        { node: 'size', branch: 'mid' },
+        { node: 'hu', branch: 'dense' },
+        { node: 'washout', branch: 'yes' },
+      ],
+      end: 'adenoma',
+    });
+    expect(flowPath(FLOW, { washout: 'no' }, { size: 2, hu: 20 }).end).toBe('refer');
+  });
+
+  it('stops at the first question without an answer; that step has no branch', () => {
+    expect(flowPath(FLOW, { washout: 'yes' }, { size: 2 })).toEqual({ steps: [{ node: 'size', branch: 'mid' }, { node: 'hu' }] });
+    expect(flowPath(FLOW, {}, { size: 2, hu: 20 })).toEqual({
+      steps: [{ node: 'size', branch: 'mid' }, { node: 'hu', branch: 'dense' }, { node: 'washout' }],
+    });
+  });
+
+  it('honours each edge as written: lt and gte, lte and gt, on both sides', () => {
+    const size = (size: number) => flowPath(FLOW, {}, { size }).steps[0]!.branch;
+    expect([size(0.99), size(1), size(3.99), size(4)]).toEqual(['small', 'mid', 'mid', 'big']);
+    const hu = (hu: number) => flowPath(FLOW, {}, { size: 2, hu }).steps[1]!.branch;
+    expect([hu(-20), hu(10), hu(10.01)]).toEqual(['fat', 'fat', 'dense']);
+  });
+
+  it('reads the raw value, without rounding', () => {
+    expect(flowPath(FLOW, {}, { size: 2, hu: 10.4 }).steps[1]!.branch).toBe('dense');
+    expect(flowPath(FLOW, {}, { size: 0.6 }).end).toBe('tiny');
+  });
+
+  it('stops where a value fits no branch, without an end', () => {
+    expect(flowPath(FLOW, {}, { size: 0 })).toEqual({ steps: [{ node: 'size' }] });
+    expect(flowPath(FLOW, {}, { size: -2 })).toEqual({ steps: [{ node: 'size' }] });
+    expect(flowPath(FLOW, { washout: 'maybe' }, { size: 2, hu: 20 })).toEqual({
+      steps: [{ node: 'size', branch: 'mid' }, { node: 'hu', branch: 'dense' }, { node: 'washout' }],
+    });
+  });
+
+  it('ignores answers off the path', () => {
+    expect(flowPath(FLOW, { washout: 'no' }, { size: 5, hu: 0 })).toEqual({ steps: [{ node: 'size', branch: 'big' }], end: 'large' });
+  });
+
+  it('follows a tapped branch for a question left blank, and marks the step', () => {
+    expect(flowPath(FLOW, {}, { size: 2 }, { hu: 'fat' })).toEqual({
+      steps: [{ node: 'size', branch: 'mid' }, { node: 'hu', branch: 'fat', tapped: true }],
+      end: 'adenoma',
+    });
+  });
+
+  it('a typed value overrides a tapped number branch', () => {
+    expect(flowPath(FLOW, {}, { size: 2, hu: 30 }, { hu: 'fat' })).toEqual({
+      steps: [{ node: 'size', branch: 'mid' }, { node: 'hu', branch: 'dense' }, { node: 'washout' }],
+    });
+  });
+
+  it('ignores a tap that names no branch of its question', () => {
+    expect(flowPath(FLOW, {}, { size: 2 }, { hu: 'nonsense' })).toEqual({ steps: [{ node: 'size', branch: 'mid' }, { node: 'hu' }] });
+  });
+
+  it('throws on a malformed chart: a loop, or a next that is neither a question nor an end', () => {
+    const loop: ChartFlow = {
+      ...FLOW,
+      nodes: [
+        { id: 'a', text: 'A?', key: 'a', branches: [{ id: 'y', label: 'Yes', value: 'y', next: 'b' }] },
+        { id: 'b', text: 'B?', key: 'b', branches: [{ id: 'y', label: 'Yes', value: 'y', next: 'a' }] },
+      ],
+      start: 'a',
+    };
+    expect(() => flowPath(loop, { a: 'y', b: 'y' }, {})).toThrow(/loop|twice/i);
+    const lost: ChartFlow = { ...FLOW, nodes: [{ id: 'a', text: 'A?', key: 'a', branches: [{ id: 'y', label: 'Yes', value: 'y', next: 'nowhere' }] }], start: 'a' };
+    expect(() => flowPath(lost, { a: 'y' }, {})).toThrow(/nowhere/);
+  });
+});
+
+describe('flowOpen', () => {
+  it('keeps everything open before the first answer', () => {
+    expect([...flowOpen(FLOW, flowPath(FLOW, {}, {}))].sort()).toEqual(['adenoma', 'hu', 'large', 'refer', 'size', 'tiny', 'washout']);
+  });
+
+  it('keeps the path walked and what can still be reached from where it stopped', () => {
+    expect([...flowOpen(FLOW, flowPath(FLOW, {}, { size: 2 }))].sort()).toEqual(['adenoma', 'hu', 'refer', 'size', 'washout']);
+  });
+
+  it('keeps only the path and its end once an end is reached', () => {
+    expect([...flowOpen(FLOW, flowPath(FLOW, {}, { size: 2, hu: 5 }))].sort()).toEqual(['adenoma', 'hu', 'size']);
+  });
+});
+
+describe('flowRoute', () => {
+  // Two ways into the same question.
+  const JOIN: ChartFlow = {
+    kind: 'flow',
+    id: 'join',
+    label: 'Join',
+    start: 'kind',
+    nodes: [
+      {
+        id: 'kind',
+        text: 'Kind?',
+        key: 'kind',
+        branches: [
+          { id: 'a', label: 'A', value: 'a', next: 'x' },
+          { id: 'b', label: 'B', value: 'b', next: 'x' },
+          { id: 'c', label: 'C', value: 'c', next: 'done' },
+        ],
+      },
+      { id: 'x', text: 'X?', key: 'x', branches: [{ id: 'y', label: 'Y', value: 'y', next: 'done' }] },
+    ],
+    ends: [{ id: 'done', text: 'Done' }],
+  };
+
+  it('gives the branches that lead from the start to a question', () => {
+    expect(flowRoute(FLOW, 'washout', {}, {})).toEqual([
+      { node: 'size', branch: 'mid' },
+      { node: 'hu', branch: 'dense' },
+    ]);
+    expect(flowRoute(FLOW, 'size', {}, {})).toEqual([]);
+  });
+
+  it('keeps the answers already given where they lead there', () => {
+    expect(flowRoute(JOIN, 'x', {}, {})).toEqual([{ node: 'kind', branch: 'a' }]);
+    expect(flowRoute(JOIN, 'x', { kind: 'b' }, {})).toEqual([{ node: 'kind', branch: 'b' }]);
+    expect(flowRoute(JOIN, 'x', { kind: 'c' }, {})).toEqual([{ node: 'kind', branch: 'a' }]);
+  });
+
+  it('gives nothing for a question the start cannot reach', () => {
+    expect(flowRoute({ ...FLOW, start: 'washout' }, 'hu', {}, {})).toBeUndefined();
   });
 });

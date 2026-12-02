@@ -1,10 +1,11 @@
 ---
-// The guideline's table as the calculator (approved mockup B, 2026-11-30): optional
-// choices as toggle buttons, the table-picking choice as tabs, the other inputs on one
-// grid, the tables with their cells as buttons, and the result under them.
-// src/scripts/topic-calc.ts brings it to life; without it the tables are a static reference.
+// The guideline's table or flowchart as the calculator (approved mockup B, 2026-11-30):
+// optional choices as toggle buttons, the table-picking choice as tabs, the other inputs on
+// one grid, then the chart: tables with their cells as buttons, or a flowchart drawn as its
+// questions in order (each with its branches as buttons) and its ends. The result is under it.
+// src/scripts/topic-calc.ts brings it to life; without it the chart is a static reference.
 import { CALCULATORS } from '../../../shared/calculators/index.ts';
-import type { ChoiceField, Field, NumberField } from '../../../shared/calculators/types.ts';
+import type { ChartFlow, ChartTable, ChoiceField, Field, FlowBranch, NumberField } from '../../../shared/calculators/types.ts';
 
 interface Props {
   id: string;
@@ -13,13 +14,35 @@ interface Props {
 const calc = CALCULATORS.get(Astro.props.id);
 if (!calc?.chart) throw new Error(`no chart calculator ${Astro.props.id}`);
 const chart = calc.chart;
-if (chart.kind !== 'tables') throw new Error(`${calc.id}: flowcharts arrive with plan 1a-ii, Task 2`);
 const fields = calc.groups.flatMap((g) => g.fields);
 const optional = fields.filter((f): f is ChoiceField => f.kind === 'choice' && f.optional === true);
-const tabs = fields.find((f): f is ChoiceField => f.kind === 'choice' && f.key === chart.tabs);
+const tabs = chart.kind === 'tables' ? fields.find((f): f is ChoiceField => f.kind === 'choice' && f.key === chart.tabs) : undefined;
 const rest = fields.filter((f) => !optional.includes(f as ChoiceField) && f !== tabs);
 const isChoice = (f: Field): f is ChoiceField => f.kind === 'choice';
 const uid = (key: string) => `calc-${calc.id}-${key}`;
+// The group's name: what the chart is, then whose (e.g. "Solid, Fleischner Society 2017").
+const named = (label: string) => `${label}, ${calc.title}`;
+
+// Tables: each distinct line under them once, shown with the tables it belongs to.
+const tableNotes = (tables: readonly ChartTable[]) => {
+  const notes = new Map<string, string[]>();
+  for (const t of tables) if (t.note) notes.set(t.note, [...(notes.get(t.note) ?? []), t.id]);
+  return [...notes];
+};
+
+// Flowcharts: questions are numbered and ends lettered, so a branch says where it leads.
+const flowTags = (flow: ChartFlow) =>
+  new Map<string, string>([...flow.nodes.map((n, i): [string, string] => [n.id, String(i + 1)]), ...flow.ends.map((e, i): [string, string] => [e.id, String.fromCharCode(65 + i)])]);
+const leadsTo = (flow: ChartFlow, b: FlowBranch) => {
+  const end = flow.ends.find((e) => e.id === b.next);
+  if (end) return end.text;
+  const node = flow.nodes.find((n) => n.id === b.next);
+  if (!node) throw new Error(`${calc.id}: branch ${b.id} leads to ${b.next}, which is neither a question nor an end`);
+  return `then ${node.text}`;
+};
+const tables = chart.kind === 'tables' ? chart : undefined;
+const flow = chart.kind === 'flow' ? chart : undefined;
+const tag = flow ? flowTags(flow) : new Map<string, string>();
 ---
 <div class="chart-calc" data-calc={calc.id}>
   <div class="chart-controls">
@@ -59,37 +82,74 @@ const uid = (key: string) => `calc-${calc.id}-${key}`;
     </div>
   </div>
 
-  <div class="chart-tables">
-    {chart.tables.map((t) => (
-      <div class="chart-table" data-table={t.id} style={`--cols: ${t.columns.length}`} role="group" aria-label={`${t.label} nodules`}>
-        <div class="hd corner">{t.label}</div>
-        {t.columns.map((c, i) => <div class:list={['hd', { end: i === t.columns.length - 1 }]}>{c.label}{c.sub && <small>{c.sub}</small>}</div>)}
-        {t.rows.map((r) => (
-          <>
-            <div class="rl" data-table={t.id} data-row={r.id}>{r.label}</div>
-            {r.cells.map((cell, i) => {
-              const column = t.columns.find((c) => c.id === cell.column)!;
-              const end = i === r.cells.length - 1;
-              return cell.bands ? (
-                <div class:list={['cell', 'has-bands', { end }]} data-table={t.id} data-row={r.id} data-column={cell.column}>
-                  {cell.bands.map((b) => (
-                    <button type="button" class="band" data-table={t.id} data-row={r.id} data-column={cell.column} data-band={b.id} aria-label={`${r.label}, ${column.label}, ${b.label}: ${b.text}`}>
-                      <b>{b.label}</b>{b.text}
-                    </button>
-                  ))}
-                </div>
-              ) : (
-                <button type="button" class:list={['cell', { end }]} data-table={t.id} data-row={r.id} data-column={cell.column} aria-label={`${r.label}, ${column.label}: ${cell.text}`}>
-                  {cell.text}
+  {tables && (
+    <div class="chart-tables">
+      {tables.tables.map((t) => (
+        <div class="chart-table" data-table={t.id} style={`--cols: ${t.columns.length}`} role="group" aria-label={named(t.label)}>
+          <div class="hd corner">{t.label}</div>
+          {t.columns.map((c, i) => <div class:list={['hd', { end: i === t.columns.length - 1 }]}>{c.label}{c.sub && <small>{c.sub}</small>}</div>)}
+          {t.rows.map((r) => (
+            <>
+              <div class="rl" data-table={t.id} data-row={r.id}>{r.label}</div>
+              {r.cells.map((cell, i) => {
+                const column = t.columns.find((c) => c.id === cell.column)!;
+                const end = i === r.cells.length - 1;
+                return cell.bands ? (
+                  <div class:list={['cell', 'has-bands', { end }]} data-table={t.id} data-row={r.id} data-column={cell.column}>
+                    {cell.bands.map((b) => (
+                      <button type="button" class="band" data-table={t.id} data-row={r.id} data-column={cell.column} data-band={b.id} aria-label={`${r.label}, ${column.label}, ${b.label}: ${b.text}`}>
+                        <b>{b.label}</b>{b.text}
+                      </button>
+                    ))}
+                  </div>
+                ) : (
+                  <button type="button" class:list={['cell', { end }]} data-table={t.id} data-row={r.id} data-column={cell.column} aria-label={`${r.label}, ${column.label}: ${cell.text}`}>
+                    {cell.text}
+                  </button>
+                );
+              })}
+            </>
+          ))}
+        </div>
+      ))}
+      {tableNotes(tables.tables).map(([note, ids]) => <p class="note" data-note-for={ids.join(' ')}>{note}</p>)}
+    </div>
+  )}
+
+  {flow && (
+    <div class="chart-flow" data-flow={flow.id} role="group" aria-label={named(flow.label)}>
+      <ol class="flow-nodes">
+        {flow.nodes.map((n) => (
+          <li class="flow-node" data-node={n.id}>
+            <p class="flow-q" id={uid(`node-${n.id}`)}><span class="flow-tag">{tag.get(n.id)}</span><span>{n.text}</span></p>
+            <div class="flow-branches" role="group" aria-labelledby={uid(`node-${n.id}`)}>
+              {n.branches.map((b) => (
+                <button
+                  type="button"
+                  class="flow-branch"
+                  data-node={n.id}
+                  data-branch={b.id}
+                  data-set={b.value !== undefined ? n.key : undefined}
+                  data-val={b.value}
+                  aria-pressed="false"
+                  aria-label={`${b.label}: ${leadsTo(flow, b)}`}
+                >
+                  <span class="flow-label">{b.label}</span>
+                  <span class="flow-to">→ {tag.get(b.next)}</span>
                 </button>
-              );
-            })}
-          </>
+              ))}
+            </div>
+          </li>
         ))}
-      </div>
-    ))}
-    <p class="note">Sizes: average of the long and short axes, rounded to the nearest whole mm. Tap a cell to read it.</p>
-  </div>
+      </ol>
+      <ol class="flow-ends" aria-label="Outcomes">
+        {flow.ends.map((e) => (
+          <li class="flow-end" data-end={e.id}><span class="flow-tag">{tag.get(e.id)}</span><span>{e.text}</span></li>
+        ))}
+      </ol>
+      {flow.note && <p class="note">{flow.note}</p>}
+    </div>
+  )}
 
   <div class="chart-result" aria-live="polite">
     <p class="subject"></p>
