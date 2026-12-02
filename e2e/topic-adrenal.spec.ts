@@ -24,7 +24,7 @@ test('the adrenal page shows its head, its sections in order and both Applies to
   await expect(page.locator('.scope-use h3')).toHaveText('Use for');
   await expect(page.locator('.scope-not h3')).toHaveText('Not for');
   await expect(page.locator('.scope-not li')).toHaveText([
-    'Under 1 cm in short axis: need not be pursued',
+    'Under 1 cm in short axis: in general, need not be pursued',
     'Imaging for suspected adrenal disease',
     'Under 18',
     'Multiple metastases elsewhere: further workup unlikely to change management',

@@ -25,7 +25,7 @@ test('the Cystic renal masses page shows its head, its sections in order and bot
     'Necrotic solid masses',
     /^Solid masses: Incidental renal mass$/,
     /^Syndromes that predispose to RCC/,
-    'Previous RCC, or another cancer that could spread to the kidney',
+    'Another cancer that could spread to the kidney',
     'Under 18 (CAR 2019)',
     'Ultrasound, except to call a simple cyst Bosniak I',
   ]);

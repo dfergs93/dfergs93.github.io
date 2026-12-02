@@ -25,7 +25,7 @@ const III = 'Bosniak III: intermediate chance of cancer; consider urology consul
 const IIF = 'Bosniak IIF: generally imaging at 6 and 12 months, then yearly to 5 years';
 const II = 'Bosniak II: no follow-up';
 const I = 'Bosniak I: simple cyst, no follow-up';
-const MRI_FIRST = 'Heterogeneous at CT: MRI before a class';
+const MRI_FIRST = 'Heterogeneous at CT: may be best seen at MRI before a class';
 const NO_CLASS = 'No class on this study: renal mass CT or MRI';
 const MAY_IIF = 'Fits no class: may warrant IIF';
 
@@ -91,7 +91,7 @@ describe('Bosniak 2019', () => {
     test('−9 to 20 HU without contrast is II, not I: incompletely characterized (Table 2, class II type 4; highest class)', () => {
       expect(endOf({ ...CT, ct: 'homog', fluid: 'water-nc' })).toBe('ii');
     });
-    test('heterogeneous and non-enhancing at CT: MRI before a class (Table 2 footnote †; text after Fig 6)', () => {
+    test('heterogeneous and non-enhancing at CT: may be best seen at MRI before a class (Table 2 footnote †; text after Fig 6)', () => {
       expect(ok(run({ ...CT, ct: 'hetero' })).headline).toBe(MRI_FIRST);
     });
     test('at MRI, non-enhancing septa of any number are II; a non-enhancing thick wall fits no class (footnote *)', () => {

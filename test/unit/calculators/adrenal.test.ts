@@ -20,7 +20,7 @@ const fields = adrenal.groups.flatMap((g) => g.fields);
 // signs it off at the preview.
 const BENIGN = 'Benign, no follow-up';
 const ADENOMA = 'Benign adenoma, no follow-up';
-const SMALL = 'Need not be pursued (under 1 cm in short axis)';
+const SMALL = 'In general, need not be pursued (under 1 cm in short axis)';
 const RESECT = 'Consider resection (without biopsy)';
 const BIOPSY_OR_PET = 'Consider biopsy or PET/CT';
 const GROWING = 'Consider follow-up adrenal CT or resection';
@@ -126,7 +126,7 @@ describe('ACR 2017 incidental adrenal mass', () => {
 
   describe('every threshold edge, both sides', () => {
     const none = (extra: Choices) => mass('none', extra);
-    test('1 cm (principle 1: < 1 cm in short axis need not be pursued)', () => {
+    test('1 cm (principle 1: in general, < 1 cm in short axis need not be pursued)', () => {
       expect(endOf(none({}), { size: 0.99 })).toBe('small');
       expect(endOf(none({ prior: 'none', cancer: 'no' }), { size: 1 })).toBe('probably-benign');
     });
@@ -177,6 +177,56 @@ describe('ACR 2017 incidental adrenal mass', () => {
     });
   });
 
+  // The paper gives "60% or greater" and "40% or greater" (p5) and no rounding rule: the
+  // thresholds test the unrounded washout, and the number shown is rounded down to 0.1, so it
+  // never crosses a threshold the test didn't.
+  describe('washout is tested unrounded and shown rounded down to 0.1%', () => {
+    const subject = (c: Choices, v: Values) => ok(run(c, v)).subject;
+    test('absolute 59.97% is under 60%: indeterminate, shown as 59.9%', () => {
+      // 40 / 66.7 = 59.97% (unenhanced 20 HU, not 0: ≤ 10 HU would end at the adenoma before washout).
+      const v = { unenh: 20, size: 2.5, enh: 86.7, delayed: 46.7 };
+      expect(adrenalDerived(v).apw).toBeCloseTo(59.97, 2);
+      expect(endOf(ct, v)).toBe('apw-indeterminate');
+      expect(subject(ct, v)).toContain('absolute washout 59.9%');
+    });
+    test('absolute 60.04% is an adenoma, shown as 60.0%', () => {
+      const v = { unenh: 20, size: 2.5, enh: 120, delayed: 59.96 };
+      expect(endOf(ct, v)).toBe('apw-adenoma');
+      expect(subject(ct, v)).toContain('absolute washout 60.0%');
+    });
+    test('an exact 60% stays an adenoma, even when floating point lands just under it', () => {
+      expect(endOf(ct, { unenh: 40, size: 2.5, enh: 100, delayed: 64 })).toBe('apw-adenoma');
+      // 33 / 55 = 60% exactly; in floating point 59.99999999999999.
+      const v = { unenh: 10.1, size: 2.5, enh: 65.1, delayed: 32.1 };
+      expect(adrenalDerived(v).apw).toBe(60);
+      expect(endOf(ct, v)).toBe('apw-adenoma');
+      expect(subject(ct, v)).toContain('absolute washout 60.0%');
+    });
+    test('relative 39.96% is under 40%: indeterminate, shown as 39.9%', () => {
+      const v = { size: 2.5, enh: 100, delayed: 60.04 };
+      expect(adrenalDerived(v).rpw).toBeCloseTo(39.96, 6);
+      expect(endOf(noUnenhanced, v)).toBe('rpw-indeterminate');
+      expect(subject(noUnenhanced, v)).toContain('relative washout 39.9%');
+    });
+    test('an exact 40% relative washout stays an adenoma, even when floating point lands just under it', () => {
+      expect(endOf(noUnenhanced, { size: 2.5, enh: 100, delayed: 60 })).toBe('rpw-adenoma');
+      // 10.2 / 25.5 = 40% exactly; in floating point 39.99999999999999.
+      const v = { size: 2.5, enh: 25.5, delayed: 15.3 };
+      expect(adrenalDerived(v).rpw).toBe(40);
+      expect(endOf(noUnenhanced, v)).toBe('rpw-adenoma');
+      expect(subject(noUnenhanced, v)).toContain('relative washout 40.0%');
+    });
+    test('an exact 10 HU enhancement is enhancement, even when floating point lands just under it', () => {
+      // 20.4 − 10.4 = 10 HU; in floating point 9.999999999999998.
+      const v = { unenh: 10.4, size: 2.5, enh: 20.4, delayed: 20 };
+      expect(adrenalDerived(v).rise).toBe(10);
+      expect(endOf(ct, v)).toBe('apw-indeterminate');
+    });
+    test('an enhancement under 10 HU is shown rounded down too', () => {
+      expect(subject(ct, { unenh: 30, size: 2.5, enh: 39.99, delayed: 30 })).toContain('enhancement 9.9 HU');
+    });
+  });
+
   describe('benign features come first, at any size (B1-adrenal-10, -21)', () => {
     test('fat, no enhancement and calcification: benign, no follow-up, with no size needed', () => {
       for (const f of ['fat', 'no-enhancement', 'calcified']) {
@@ -207,7 +257,9 @@ describe('ACR 2017 incidental adrenal mass', () => {
   describe('relative washout only without an unenhanced value (B1-adrenal-04)', () => {
     test('with an unenhanced value, a relative washout over 40% does not make an adenoma', () => {
       const d = adrenalDerived({ unenh: 20, enh: 90, delayed: 50 });
-      expect(d).toEqual({ rise: 70, apw: 57.1, rpw: 44.4 });
+      expect(d.rise).toBe(70);
+      expect(d.apw).toBeCloseTo(57.142857, 6);
+      expect(d.rpw).toBeCloseTo(44.444444, 6);
       expect(endOf(ct, { unenh: 20, size: 2.5, enh: 90, delayed: 50 })).toBe('apw-indeterminate');
     });
     test('a blank unenhanced value is never read as 0 HU', () => {
@@ -221,10 +273,18 @@ describe('ACR 2017 incidental adrenal mass', () => {
   });
 
   test('washout values: the hand-worked examples (p5 formulas)', () => {
-    expect(adrenalDerived({ unenh: 40, enh: 100, delayed: 63 })).toEqual({ rise: 60, apw: 61.7, rpw: 37 });
-    expect(adrenalDerived({ unenh: 25, enh: 80, delayed: 40 })).toEqual({ rise: 55, apw: 72.7, rpw: 50 });
+    // Unrounded: the result shows them rounded down to 0.1.
+    const a = adrenalDerived({ unenh: 40, enh: 100, delayed: 63 });
+    expect(a.rise).toBe(60);
+    expect(a.apw).toBeCloseTo(61.666667, 6);
+    expect(a.rpw).toBe(37);
+    const b = adrenalDerived({ unenh: 25, enh: 80, delayed: 40 });
+    expect(b.rise).toBe(55);
+    expect(b.apw).toBeCloseTo(72.727273, 6);
+    expect(b.rpw).toBe(50);
     expect(adrenalDerived({ enh: 100, delayed: 70 })).toEqual({ rpw: 30 });
-    expect(adrenalDerived({ unenh: 30, enh: 39.9 })).toEqual({ rise: 9.9 });
+    expect(Object.keys(adrenalDerived({ unenh: 30, enh: 39.9 }))).toEqual(['rise']);
+    expect(adrenalDerived({ unenh: 30, enh: 39.9 }).rise).toBeCloseTo(9.9, 9);
   });
 
   describe('what is still needed, one question at a time along the path', () => {
@@ -293,7 +353,7 @@ describe('ACR 2017 incidental adrenal mass', () => {
       expect(subject(ct, { unenh: 30, size: 2.5, enh: 36, delayed: 31 })).toBe('Adrenal CT: unenhanced 30 HU, 2.5 cm, enhanced 36 HU, enhancement 6 HU');
       expect(subject(ct, { unenh: -5 })).toBe('Adrenal CT: unenhanced −5 HU');
       expect(subject(noUnenhanced, { size: 2.5, enh: 100, delayed: 70 })).toBe(
-        'Enhanced and delayed CT: 2.5 cm, enhanced 100 HU, delayed 70 HU, relative washout 30%',
+        'Enhanced and delayed CT: 2.5 cm, enhanced 100 HU, delayed 70 HU, relative washout 30.0%',
       );
     });
 
@@ -306,7 +366,7 @@ describe('ACR 2017 incidental adrenal mass', () => {
         'ACR 2017 incidental adrenal mass (adrenal CT: unenhanced 25 HU, 2.5 cm, enhanced 80 HU, delayed 40 HU, absolute washout 72.7%): Benign adenoma, no follow-up.',
       );
       expect(report(ct, { unenh: 35, size: 2.5, enh: 150, delayed: 60 })).toBe(
-        `ACR 2017 incidental adrenal mass (adrenal CT: unenhanced 35 HU, 2.5 cm, enhanced 150 HU, delayed 60 HU, absolute washout 78.3%): Benign adenoma, no follow-up. ${AVID}`,
+        `ACR 2017 incidental adrenal mass (adrenal CT: unenhanced 35 HU, 2.5 cm, enhanced 150 HU, delayed 60 HU, absolute washout 78.2%): Benign adenoma, no follow-up. ${AVID}`,
       );
     });
 
@@ -323,7 +383,7 @@ describe('ACR 2017 incidental adrenal mass', () => {
         'Chemical-shift MRI may be considered instead of adrenal CT.',
       ]);
       expect(notes(ct, { unenh: 40, size: 2.5, enh: 100, delayed: 65 })).toEqual([
-        'No cancer history: CT at 6–12 months or resection may be considered.',
+        'No cancer history: CT at 6–12 months or resection may be considered, depending on the clinical context.',
         'Cancer history: PET/CT or biopsy; the presumed diagnosis is metastasis.',
         'Before biopsy or resection, consider biochemical tests of function and exclude pheochromocytoma.',
       ]);

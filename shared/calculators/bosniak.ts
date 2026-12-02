@@ -196,8 +196,8 @@ const ENDS: readonly End[] = [
   { id: 'i', text: 'Bosniak I: simple cyst, no follow-up', notes: [] },
   {
     id: 'mri-first',
-    text: 'Heterogeneous at CT: MRI before a class',
-    notes: ['Heterogeneous non-enhancing masses at CT are incompletely characterized. Class the mass by its MRI features.'],
+    text: 'Heterogeneous at CT: may be best seen at MRI before a class',
+    notes: ['Heterogeneous non-enhancing masses at CT are incompletely characterized. Such masses might best be seen at MRI before a Bosniak class is assigned.'],
   },
   {
     id: 'no-class',

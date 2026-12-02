@@ -2018,7 +2018,7 @@
     {
       "page": "li-rads",
       "section": "calculator",
-      "text": "Result LR-NC: not categorizable; a major feature can’t be assessed because images are missing or degraded; repeat or alternative diagnostic imaging in ≤ 3 months; MDD if no alternative imaging is appropriate",
+      "text": "Result LR-NC: not categorizable; a major feature can’t be assessed because images are missing or degraded; repeat or alternative diagnostic imaging, usually in ≤ 3 months; MDD if no alternative imaging is appropriate",
       "items": [
         "B1-li-rads-05",
         "lr-nc-noncategorizable"
@@ -2037,7 +2037,7 @@
     {
       "page": "li-rads",
       "section": "calculator",
-      "text": "Result LR-1: definitely benign; 0% are HCC or malignant; return to surveillance in 6 months",
+      "text": "Result LR-1: definitely benign; 0% are HCC or malignant; return to surveillance, usually in 6 months",
       "items": [
         "B1-li-rads-06"
       ],
@@ -2442,7 +2442,7 @@
     {
       "page": "li-rads",
       "section": "categories",
-      "text": "Distinctive nodule (distinctive from background nodules; no major feature, no LR-M feature) < 20 mm, no ancillary feature or none applied: LR-2",
+      "text": "Distinctive nodule (distinctive from background nodules; no major feature, no LR-M feature) < 20 mm, no ancillary feature of malignancy: LR-2",
       "items": [
         "distinctive-nodules-20-mm-lr-2-vs-lr-3"
       ],
@@ -2888,7 +2888,7 @@
     {
       "page": "li-rads",
       "section": "management",
-      "text": "LR-NC: repeat or alternative diagnostic imaging in ≤ 3 months; MDD if no alternative imaging is appropriate",
+      "text": "LR-NC: repeat or alternative diagnostic imaging, usually in ≤ 3 months; MDD if no alternative imaging is appropriate",
       "items": [
         "lr-nc-noncategorizable"
       ],
@@ -2897,7 +2897,7 @@
     {
       "page": "li-rads",
       "section": "management",
-      "text": "LR-1: return to surveillance in 6 months",
+      "text": "LR-1: return to surveillance, usually in 6 months",
       "items": [
         "B1-li-rads-13"
       ],
@@ -3313,7 +3313,7 @@
     {
       "page": "adrenal",
       "section": "applies-to",
-      "text": "Not for: under 1 cm in short axis (need not be pursued)",
+      "text": "Not for: under 1 cm in short axis (in general, need not be pursued)",
       "items": [
         "B1-adrenal-18",
         "B1-adrenal-17"
@@ -3382,7 +3382,7 @@
     {
       "page": "adrenal",
       "section": "calculator",
-      "text": "No benign features, under 1 cm: Need not be pursued (under 1 cm in short axis)",
+      "text": "No benign features, under 1 cm: In general, need not be pursued (under 1 cm in short axis)",
       "items": [
         "B1-adrenal-08",
         "B1-adrenal-18"
@@ -3552,7 +3552,7 @@
     {
       "page": "adrenal",
       "section": "calculator",
-      "text": "Washout, rounded to 0.1%: absolute = (enhanced − delayed) ÷ (enhanced − unenhanced) × 100; relative = (enhanced − delayed) ÷ enhanced × 100, used only without an unenhanced value",
+      "text": "Washout: absolute = (enhanced − delayed) ÷ (enhanced − unenhanced) × 100; relative = (enhanced − delayed) ÷ enhanced × 100, used only without an unenhanced value; tested unrounded, shown to 0.1%, rounded down",
       "items": [
         "B1-adrenal-02",
         "B1-adrenal-04"
@@ -3599,7 +3599,7 @@
     {
       "page": "adrenal",
       "section": "calculator",
-      "text": "Size hint: under 1 cm in short axis, need not be pursued",
+      "text": "Size hint: under 1 cm in short axis, in general, need not be pursued",
       "items": [
         "B1-adrenal-08"
       ],
@@ -3609,7 +3609,7 @@
     {
       "page": "adrenal",
       "section": "calculator",
-      "text": "Prior imaging hint: any earlier study that shows the adrenals (chest CT, PET/CT, ultrasound, spine MRI)",
+      "text": "Prior imaging hint: any earlier study that shows the adrenals (chest CT, PET/CT, ultrasound, lumbar spine MRI)",
       "items": [
         "B1-adrenal-16"
       ],
@@ -3738,7 +3738,7 @@
     {
       "page": "adrenal",
       "section": "calculator",
-      "text": "Note (> 2 to < 4 cm): Not benign on adrenal CT: CT at 6–12 months or resection may be considered, depending on the clinical context.",
+      "text": "Note (> 2 to < 4 cm): No specific benign diagnosis on adrenal CT: CT at 6–12 months or resection may be considered, depending on the clinical context.",
       "items": [
         "B1-adrenal-12",
         "B1-adrenal-22"
@@ -3795,7 +3795,7 @@
     {
       "page": "adrenal",
       "section": "calculator",
-      "text": "Note (washout not diagnostic): No cancer history: CT at 6–12 months or resection may be considered.",
+      "text": "Note (washout not diagnostic): No cancer history: CT at 6–12 months or resection may be considered, depending on the clinical context.",
       "items": [
         "B1-adrenal-06"
       ],
@@ -3859,7 +3859,7 @@
     {
       "page": "adrenal",
       "section": "management",
-      "text": "Stability counts on any earlier study that shows the adrenals (chest CT, PET/CT, ultrasound, spine MRI), with or without a cancer history.",
+      "text": "Any earlier study that shows the adrenals (chest CT, PET/CT, ultrasound, lumbar spine MRI) can help show stability, with or without a cancer history.",
       "items": [
         "B1-adrenal-23",
         "B1-adrenal-16"
@@ -3907,7 +3907,7 @@
     {
       "page": "adrenal",
       "section": "management",
-      "text": "Not benign on adrenal CT, no cancer history: CT at 6–12 months or resection may be considered.",
+      "text": "No specific benign diagnosis on adrenal CT, no cancer history: CT at 6–12 months or resection may be considered, depending on the clinical context.",
       "items": [
         "B1-adrenal-22"
       ],
@@ -3917,7 +3917,7 @@
     {
       "page": "adrenal",
       "section": "management",
-      "text": "Not benign on adrenal CT, cancer history: PET/CT or biopsy; the presumed diagnosis is metastasis.",
+      "text": "No specific benign diagnosis on adrenal CT, cancer history: PET/CT or biopsy; the presumed diagnosis is metastasis.",
       "items": [
         "B1-adrenal-24"
       ],
@@ -3947,7 +3947,7 @@
     {
       "page": "adrenal",
       "section": "management",
-      "text": "Avid enhancement, over 120 HU on the enhanced phase: consider pheochromocytoma; serum catecholamines are recommended. The paper gives 110–120 HU.",
+      "text": "Avid enhancement, over 120 HU on the enhanced phase: consider pheochromocytoma; serum catecholamines are recommended. The paper gives over 110–120 HU without saying whether it means the enhanced value or the rise; this page uses the enhanced value, which flags at least as many masses.",
       "items": [
         "B1-adrenal-05"
       ],
@@ -4051,7 +4051,7 @@
     {
       "page": "adrenal",
       "section": "categories",
-      "text": "Size: < 1 cm in short axis (not pursued)",
+      "text": "Size: < 1 cm in short axis (in general, not pursued)",
       "items": [
         "B1-adrenal-19"
       ],
@@ -4457,7 +4457,7 @@
     {
       "page": "bosniak",
       "section": "applies-to",
-      "text": "Not for: syndromes that predispose to RCC: von Hippel-Lindau, hereditary leiomyomatosis and RCC, tuberous sclerosis, others",
+      "text": "Not for: syndromes that predispose to RCC: von Hippel-Lindau, hereditary leiomyomatosis and RCC, and other RCC syndromes",
       "items": [
         "B1-bosniak-23"
       ],
@@ -4467,7 +4467,7 @@
     {
       "page": "bosniak",
       "section": "applies-to",
-      "text": "Not for: previous RCC, or another cancer that could spread to the kidney",
+      "text": "Not for: another cancer that could spread to the kidney",
       "items": [
         "B1-bosniak-23"
       ],
@@ -4548,7 +4548,7 @@
     {
       "page": "bosniak",
       "section": "calculator",
-      "text": "CT, heterogeneous (e.g. non-enhancing: ≥ 4 septa, or septa or wall ≥ 3 mm): MRI before a class",
+      "text": "CT, heterogeneous (e.g. non-enhancing: ≥ 4 septa, or septa or wall ≥ 3 mm): may be best seen at MRI before a class",
       "items": [
         "B1-bosniak-08",
         "B1-bosniak-06"
@@ -4768,7 +4768,7 @@
     {
       "page": "bosniak",
       "section": "calculator",
-      "text": "Heterogeneous at CT: MRI before a class",
+      "text": "Heterogeneous at CT: may be best seen at MRI before a class",
       "items": [
         "B1-bosniak-08"
       ],
@@ -4862,7 +4862,7 @@
     {
       "page": "bosniak",
       "section": "calculator",
-      "text": "MRI before a class: heterogeneous non-enhancing masses at CT are incompletely characterized; class the mass by its MRI features.",
+      "text": "Heterogeneous at CT: heterogeneous non-enhancing masses at CT are incompletely characterized; such masses might best be seen at MRI before a Bosniak class is assigned.",
       "items": [
         "B1-bosniak-08"
       ],
@@ -5488,7 +5488,7 @@
     {
       "page": "bosniak",
       "section": "measurement",
-      "text": "Pseudoenhancement at CT: intrarenal masses under 1.5 cm beside avidly enhancing parenchyma. Don't upgrade on it alone.",
+      "text": "Pseudoenhancement at CT can affect intrarenal masses under 1.5 cm beside avidly enhancing parenchyma.",
       "items": [
         "B1-bosniak-21"
       ],
@@ -5703,7 +5703,7 @@
     {
       "page": "renal-mass",
       "section": "management",
-      "text": "Adults 18 and over, without a cancer elsewhere that could spread to the kidney or a syndrome that predisposes to renal cancer.",
+      "text": "Adults 18 and over, without a pre-existing condition (such as a cancer elsewhere that could spread to the kidney) or a genetic syndrome that predisposes to renal cancer.",
       "items": [
         "renal-mass-car-2019"
       ],
@@ -6005,7 +6005,7 @@
     {
       "page": "renal-mass",
       "section": "management",
-      "text": "ACR 2017: MRI or CT, with MRI preferred for smaller masses.",
+      "text": "ACR 2017: MRI or CT for a homogeneous mass over 20 HU on contrast-enhanced CT, with MRI preferred for smaller masses.",
       "items": [
         "renal-mass-car-2019"
       ],

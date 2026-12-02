@@ -68,7 +68,7 @@ const size: NumberField = {
   max: 30,
   step: 0.1,
   placeholder: '2.5',
-  hint: 'Under 1 cm in short axis: need not be pursued.',
+  hint: 'Under 1 cm in short axis: in general, need not be pursued.',
   when: { study: STUDIES },
 };
 
@@ -82,7 +82,7 @@ const prior: ChoiceField = {
     { value: 'stable', label: 'Stable ≥ 1 year' },
     { value: 'growing', label: 'New or enlarging' },
   ],
-  hint: 'Any earlier study that shows the adrenals: chest CT, PET/CT, ultrasound, spine MRI.',
+  hint: 'Any earlier study that shows the adrenals: chest CT, PET/CT, ultrasound, lumbar spine MRI.',
   when: { study: ['mass'] },
 };
 
@@ -139,19 +139,30 @@ const FIELDS: readonly Field[] = [study, features, size, prior, cancer, unenh, e
 
 const round1 = (x: number) => Math.round(x * 10) / 10;
 
+// The paper gives no rounding rule ("60% or greater", "40% or greater", p5), so the thresholds
+// test the unrounded value. EPS only absorbs floating-point noise: a value within it of a whole
+// number is that number (33 / 55 × 100 is 60, not 59.99999999999999), and the thresholds
+// (10 HU, 60%, 40%) are whole numbers.
+const EPS = 1e-9;
+const clean = (x: number) => (Math.abs(x - Math.round(x)) < EPS ? Math.round(x) : x);
+
+/** Rounded down to 0.1 for display, so a shown number never crosses a threshold the test didn't (59.97 → 59.9). */
+const down1 = (x: number) => Math.floor((x + EPS) * 10) / 10;
+
 /**
  * Values the flowchart reads that are worked out, not entered: the enhancement (enhanced −
- * unenhanced, HU) and the absolute and relative washout (%), each rounded to 0.1 so the
- * number shown is the number tested. The nodes `rise`, `apw` and `rpw` read them.
+ * unenhanced, HU) and the absolute and relative washout (%), unrounded (the paper gives no
+ * rounding); only floating-point noise next to a whole number is removed. The nodes `rise`,
+ * `apw` and `rpw` read them; the result shows them rounded down to 0.1.
  */
 export function adrenalDerived(values: Values): { rise?: number; apw?: number; rpw?: number } {
   const { unenh: u, enh: e, delayed: d } = values;
   const out: { rise?: number; apw?: number; rpw?: number } = {};
-  if (u !== undefined && e !== undefined) out.rise = round1(e - u);
+  if (u !== undefined && e !== undefined) out.rise = clean(e - u);
   // Absolute: (enhanced − delayed) / (enhanced − unenhanced) × 100 (p5).
-  if (u !== undefined && e !== undefined && d !== undefined && e !== u) out.apw = round1(((e - d) * 100) / (e - u));
+  if (u !== undefined && e !== undefined && d !== undefined && e !== u) out.apw = clean(((e - d) * 100) / (e - u));
   // Relative: (enhanced − delayed) / enhanced × 100, only without an unenhanced value (p5).
-  if (e !== undefined && d !== undefined && e > 0) out.rpw = round1(((e - d) * 100) / e);
+  if (e !== undefined && d !== undefined && e > 0) out.rpw = clean(((e - d) * 100) / e);
   return out;
 }
 
@@ -168,7 +179,7 @@ export const DERIVED_KEYS: Readonly<Record<'rise' | 'apw' | 'rpw', readonly stri
 const TEXT = {
   benign: 'Benign, no follow-up',
   adenoma: 'Benign adenoma, no follow-up',
-  small: 'Need not be pursued (under 1 cm in short axis)',
+  small: 'In general, need not be pursued (under 1 cm in short axis)',
   resect: 'Consider resection (without biopsy)',
   biopsyOrPet: 'Consider biopsy or PET/CT',
   growing: 'Consider follow-up adrenal CT or resection',
@@ -336,7 +347,7 @@ const CHART: ChartFlow = {
   start: 'study',
   nodes: NODES,
   ends: ENDS,
-  note: 'Washout, rounded to 0.1%: absolute = (enhanced − delayed) ÷ (enhanced − unenhanced) × 100; relative = (enhanced − delayed) ÷ enhanced × 100, used only without an unenhanced value.',
+  note: 'Washout: absolute = (enhanced − delayed) ÷ (enhanced − unenhanced) × 100; relative = (enhanced − delayed) ÷ enhanced × 100, used only without an unenhanced value. Tested unrounded; shown to 0.1%, rounded down.',
 };
 
 // Notes that qualify the advice at an end (page only), from the figure's footnotes and text.
@@ -352,13 +363,13 @@ const NOTE = {
   growingCancer: 'To exclude metastasis.',
   probablyBenign: 'The CT at 12 months documents stability.',
   adrenalCtNow: 'Done when the mass is found, to confirm it is benign.',
-  ctNotDiagnostic: 'Not benign on adrenal CT: CT at 6–12 months or resection may be considered, depending on the clinical context.',
+  ctNotDiagnostic: 'No specific benign diagnosis on adrenal CT: CT at 6–12 months or resection may be considered, depending on the clinical context.',
   isolated: 'Isolated: no other metastatic disease.',
   necrosis: 'Central necrosis: biopsy or PET/CT may be considered.',
   ctIndeterminateCancer: 'Indeterminate on adrenal CT: PET/CT or biopsy.',
   resect: 'To treat possible adrenal cortical carcinoma.',
   presumedMetastasis: 'The presumed diagnosis is metastasis.',
-  noCancer: 'No cancer history: CT at 6–12 months or resection may be considered.',
+  noCancer: 'No cancer history: CT at 6–12 months or resection may be considered, depending on the clinical context.',
   withCancer: 'Cancer history: PET/CT or biopsy; the presumed diagnosis is metastasis.',
   rpwOnly: 'Relative washout is used only when there is no unenhanced value.',
   // The owner's ruling (B1-adrenal-05): the paper's "> 110–120 HU", tested at > 120 HU on the
@@ -464,6 +475,9 @@ function walk(picked: Choices, values: Values): Walk {
 /** Numbers as typed: 2.5, 10.1, −3. */
 const num = (n: number) => String(n).replace('-', '−');
 
+/** A worked-out percentage, rounded down to 0.1 and always with its decimal: 59.9, 60.0. */
+const pct = (x: number) => down1(x).toFixed(1).replace('-', '−');
+
 function describe(steps: readonly Step[], picked: Choices, values: Values): string {
   const d = adrenalDerived(values);
   const parts: string[] = [];
@@ -493,13 +507,13 @@ function describe(steps: readonly Step[], picked: Choices, values: Values): stri
         break;
       case 'rise':
         parts.push(`enhanced ${num(values.enh!)} HU`);
-        if (branch.id === 'rise-lt10') parts.push(`enhancement ${num(d.rise!)} HU`);
+        if (branch.id === 'rise-lt10') parts.push(`enhancement ${num(down1(d.rise!))} HU`);
         break;
       case 'apw':
-        parts.push(`delayed ${num(values.delayed!)} HU`, `absolute washout ${num(d.apw!)}%`);
+        parts.push(`delayed ${num(values.delayed!)} HU`, `absolute washout ${pct(d.apw!)}%`);
         break;
       case 'rpw':
-        parts.push(`enhanced ${num(values.enh!)} HU`, `delayed ${num(values.delayed!)} HU`, `relative washout ${num(d.rpw!)}%`);
+        parts.push(`enhanced ${num(values.enh!)} HU`, `delayed ${num(values.delayed!)} HU`, `relative washout ${pct(d.rpw!)}%`);
         break;
     }
   }

@@ -110,8 +110,8 @@ const SHARE: Record<Category, string> = {
 };
 
 export const MANAGEMENT: Record<Category, string> = {
-  'LR-NC': 'Repeat or alternative diagnostic imaging in ≤ 3 months; MDD if no alternative imaging is appropriate.',
-  'LR-1': 'Return to surveillance in 6 months.',
+  'LR-NC': 'Repeat or alternative diagnostic imaging, usually in ≤ 3 months; MDD if no alternative imaging is appropriate.',
+  'LR-1': 'Return to surveillance, usually in 6 months.',
   'LR-2': 'Return to surveillance in 6 months; consider repeat diagnostic imaging in ≤ 6 months.',
   'LR-3': 'Repeat or alternative diagnostic imaging in 3–6 months; MDD if helpful.',
   'LR-4': 'MDD for tailored workup, which may include imaging, biopsy, or occasionally treatment without biopsy. If neither biopsy nor treatment is planned, repeat or alternative imaging in ≤ 3 months.',

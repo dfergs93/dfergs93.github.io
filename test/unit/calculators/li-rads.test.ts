@@ -223,10 +223,10 @@ describe('LI-RADS CT/MRI v2018', () => {
     test('management and the share of HCC for each (core p14; manual ch8, ch11)', () => {
       expect(exit('nc').notes?.slice(0, 2)).toEqual([
         'Not categorizable. A major feature can’t be assessed because images are missing or degraded.',
-        'Repeat or alternative diagnostic imaging in ≤ 3 months; MDD if no alternative imaging is appropriate.',
+        'Repeat or alternative diagnostic imaging, usually in ≤ 3 months; MDD if no alternative imaging is appropriate.',
       ]);
       expect(exit('tiv').notes).toContain('Report the likely cause: next to a targetoid mass, may be non-HCC malignancy; next to an LR-5 mass, definitely HCC; otherwise probably HCC.');
-      expect(exit('lr1').note).toBe('Return to surveillance in 6 months.');
+      expect(exit('lr1').note).toBe('Return to surveillance, usually in 6 months.');
       expect(exit('lr2').notes?.[0]).toBe('Probably benign. About 13% are HCC.');
       expect(exit('lr2').note).toBe('Return to surveillance in 6 months; consider repeat diagnostic imaging in ≤ 6 months.');
       expect(exit('targetoid').notes?.[0]).toBe('Probably or definitely malignant, not HCC-specific. About 36% are HCC; about 93% are malignant.');
