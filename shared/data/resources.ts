@@ -338,25 +338,25 @@ export const RESOURCE_DATA = [
   },
   {
     id: 'pi-rads',
-    title: 'PI-RADS',
+    title: 'Prostate MRI (PI-RADS)', // retitled for the topic (stage 3, plan 1b)
     area: 'gu-pelvis',
-    version: 'v2.1',
-    calculator: false, // switched off on the old page after the 2026-11-26 audit
-    summary: 'Prostate MRI scoring by zone (DWI peripheral, T2 transition) to an overall PI-RADS category.',
-    aliases: ['pirads', 'prostate', 'prostate mri', 'prostate cancer'],
-    url: `${G}genitourinary/pi_rads/`,
+    version: 'v2.1 · CAR prostate MRI 2022',
+    calculator: true, // the v2.1 zone tables (shared/calculators/pi-rads.ts)
+    summary: 'PI-RADS v2.1 categories by zone, worked on its own tables, with CAR\'s technique and reporting.',
+    aliases: ['pirads', 'prostate', 'prostate mri', 'prostate cancer', 'pi rads', 'pirads 2.1', 'psa density', 'psad', 'mpmri', 'bpmri', 'prostate cancer mri'],
+    url: 'https://dfergs93.github.io/guidelines/pi-rads/', // the rebuilt topic page (stage 3)
   },
 
   // Head & neck · Neuro
   {
     id: 'ti-rads',
-    title: 'TI-RADS',
+    title: 'Thyroid nodules', // retitled for the topic (stage 3, plan 1b)
     area: 'head-neck-neuro',
     version: 'ACR 2017',
-    calculator: false, // switched off on the old page after the 2026-11-26 audit
-    summary: 'Scores thyroid nodules on ultrasound, with size thresholds for FNA and follow-up.',
-    aliases: ['tirads', 'thyroid', 'thyroid nodule', 'nodule', 'fna'],
-    url: `${G}thyroid/tirads/`,
+    calculator: true, // ACR TI-RADS points and levels (shared/calculators/ti-rads.ts), several echogenic foci at once
+    summary: 'Scores thyroid nodules on ultrasound (ACR TI-RADS 2017, adults): level by points, FNA or follow-up by size.',
+    aliases: ['tirads', 'thyroid', 'thyroid nodule', 'nodule', 'fna', 'ti-rads', 'acr ti-rads', 'tirad', 'thyroid ultrasound', 'thyroid us', 'thyroid fna', 'thyroid biopsy', 'spongiform', 'taller-than-wide', 'punctate echogenic foci', 'tr3', 'tr4', 'tr5'],
+    url: 'https://dfergs93.github.io/guidelines/ti-rads/', // the rebuilt topic page (stage 3)
   },
 
   // Breast
@@ -369,6 +369,16 @@ export const RESOURCE_DATA = [
     summary: 'Assessment categories and descriptor lexicon for mammography, breast ultrasound and MRI.',
     aliases: ['birads', 'breast', 'mammogram', 'mammography', 'breast mri', 'breast ultrasound'],
     url: `${G}breast/bi_rads/`,
+  },
+  {
+    id: 'breast-biopsy',
+    title: 'Breast biopsy: rad-path correlation and follow-up', // new in stage 3 (plan 1b)
+    area: 'breast',
+    version: 'CAR 2026',
+    calculator: false,
+    summary: 'Rad-path concordance after breast biopsy and follow-up by result, from CAR 2026 (part V).',
+    aliases: ['breast biopsy', 'rad path', 'rad-path correlation', 'radiologic pathologic correlation', 'concordance', 'discordant biopsy', 'high-risk breast lesion', 'core biopsy'],
+    url: 'https://dfergs93.github.io/guidelines/breast-biopsy/', // the rebuilt topic page (stage 3)
   },
 
   // Contrast

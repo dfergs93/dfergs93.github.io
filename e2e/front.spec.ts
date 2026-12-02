@@ -28,10 +28,10 @@ test('a row shows its title, version, calc mark, area and summary', async ({ pag
   await expect(row.locator('.version')).toHaveText('2017');
   await expect(row.locator('.row-area')).toHaveText('Chest');
   await expect(row.locator('.summary')).toContainText('lung nodules');
-  // Fleischner's calculator is a module, so its mark is the quick-view button; TI-RADS's was
-  // switched off after the audit (docs/audit/batch-2.md), so it has no mark.
+  // Fleischner's calculator is a module, so its mark is the quick-view button; BI-RADS has no
+  // calculator, so it has no mark.
   await expect(row.locator('.calc-toggle')).toBeVisible();
-  await expect(page.locator('#list-popular li.row[data-id="ti-rads"] .calc')).toHaveCount(0);
+  await expect(page.locator('#list-popular li.row[data-id="bi-rads"] .calc')).toHaveCount(0);
   await expect(page.locator('#list-popular li.row[data-id="ecv"] .version')).toHaveCount(0);
 });
 
@@ -142,12 +142,12 @@ test('clicking a rail item during a search clears the search and selects that it
 test.describe('without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
 
-  test('every section is visible, stacked, and lists all 35 resources', async ({ page }) => {
+  test('every section is visible, stacked, and lists all 36 resources', async ({ page }) => {
     await page.goto('/');
     await expect(page.locator('#list-popular')).toBeVisible();
     await expect(page.locator('#all-resources')).toBeHidden();
     const areaRows = page.locator('section.list:not([data-list="popular"]):not([data-list="favorites"]):not([data-list="results"]) li.row');
-    await expect(areaRows).toHaveCount(35);
+    await expect(areaRows).toHaveCount(36);
     for (const row of await areaRows.all()) await expect(row).toBeVisible();
     await expect(page.locator('#list-favorites')).toBeHidden();
     await expect(page.locator('#list-results')).toBeHidden();
@@ -180,7 +180,7 @@ test.describe('when the front-page script is blocked (hospital proxy) or fails',
     await page.goto('/');
     await page.waitForLoadState('load');
     const areaRows = page.locator('section.list:not([data-list="popular"]):not([data-list="favorites"]):not([data-list="results"]) li.row');
-    await expect(areaRows).toHaveCount(35);
+    await expect(areaRows).toHaveCount(36);
     await expect(areaRows.last()).toBeVisible();
     await expect(page.locator('#list-popular')).toBeVisible();
     await expect(page.locator('.search')).toBeHidden();

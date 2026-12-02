@@ -24,6 +24,9 @@ test.each([
   ['aml', 'renal-mass'],
   ['washout', 'adrenal'],
   ['bosnaik', 'bosniak'],
+  ['concordance', 'breast-biopsy'],
+  ['psad', 'pi-rads'],
+  ['spongiform', 'ti-rads'],
 ])('%s finds %s first', (q, id) => expect(ids(q)[0]).toBe(id));
 
 test('qp qs finds the 4D flow page and the congenital flow protocol first', () =>
@@ -69,8 +72,6 @@ test('calculator alone gives exactly the calculators', () =>
 
 test.each([
   ['birads calculator', 'bi-rads'],
-  ['pirads calc', 'pi-rads'],
-  ['tirads calcu', 'ti-rads'],
 ])('a page without a calculator is still found first: %j finds %s', (q, id) => expect(ids(q)[0]).toBe(id));
 
 test('calculator lifts a calculator above a page that matches the other words as well', () => {

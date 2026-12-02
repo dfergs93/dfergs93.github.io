@@ -823,10 +823,10 @@ Findings recorded as not carried into any page: B1-lung-rads-39, B1-guidelines-s
 | adrenal | Incidental adrenal mass | /guidelines/adrenal/ | current |
 | bosniak | Cystic renal masses | /guidelines/bosniak/ | current |
 | renal-mass | Incidental renal mass | /guidelines/renal-mass/ | current |
-| pi-rads | Prostate MRI | /guidelines/pi-rads/ | current, retitled from "PI-RADS" |
-| ti-rads | Thyroid nodules | /guidelines/ti-rads/ | current, retitled from "TI-RADS" |
+| pi-rads | Prostate MRI | /guidelines/pi-rads/ | current, retitled from "Prostate MRI (PI-RADS)" |
+| ti-rads | Thyroid nodules | /guidelines/ti-rads/ | current |
 | bi-rads | Breast imaging (BI-RADS) | /guidelines/bi-rads/ | current, retitled from "BI-RADS" |
-| breast-biopsy | Breast biopsy: rad-path correlation and follow-up | /guidelines/breast-biopsy/ | new |
+| breast-biopsy | Breast biopsy: rad-path correlation and follow-up | /guidelines/breast-biopsy/ | current |
 | o-rads | Ovaries and adnexa | /guidelines/o-rads/ | new |
 | uterus | Uterus, endometrium and cervix | /guidelines/uterus/ | new |
 | obstetric-ultrasound | Obstetric ultrasound findings | /guidelines/obstetric-ultrasound/ | new |
