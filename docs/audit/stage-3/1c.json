@@ -1588,7 +1588,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-scope"
+      "ref": "or-us-scope",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Governing Concept 1 (US concepts p1): same scope (ovaries, lesions involving or suspected to involve ovary/tube, paraovarian cysts) and same purpose."
+      }
     },
     {
       "page": "o-rads",
@@ -1597,7 +1601,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-not"
+      "ref": "or-us-not",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 1 (US concepts p1) lists the same four exclusions with 'include (but are not limited to)'; 'among others' keeps that."
+      }
     },
     {
       "page": "o-rads",
@@ -1606,7 +1614,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-origin"
+      "ref": "or-us-origin",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 1 (US concepts p1): 'If the origin of a lesion is indeterminate, options include CT and MRI.' Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1615,7 +1627,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-0"
+      "ref": "or-us-0",
+      "recheck": {
+        "agrees": true,
+        "note": "Row 0 of the table (p1): incomplete evaluation, features cannot be accurately characterized due to technical factors. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1624,7 +1640,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-1"
+      "ref": "or-us-1",
+      "recheck": {
+        "agrees": true,
+        "note": "Row 1 (p1): no ovarian lesion; follicle (≤3 cm) or corpus luteum (typically ≤3 cm). Thresholds and 'typically' kept."
+      }
     },
     {
       "page": "o-rads",
@@ -1633,7 +1653,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-2"
+      "ref": "or-us-2",
+      "recheck": {
+        "agrees": true,
+        "note": "Row 2 (p1, image): <1%; simple cyst up to <10 cm with premenopausal ≤3 cm marked 'N/A (see follicle)'; non-simple unilocular and bilocular smooth cysts <10 cm; typical benign ovarian lesion <10 cm; extraovarian any size. All match."
+      }
     },
     {
       "page": "o-rads",
@@ -1642,7 +1666,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-3"
+      "ref": "or-us-3",
+      "recheck": {
+        "agrees": true,
+        "note": "Row 3 (p1): 1–<10%; all six descriptor lines match, including ≥10 cm, <10 cm with CS <4, CS 1 with or without shadowing, and shadowing CS 2–3."
+      }
     },
     {
       "page": "o-rads",
@@ -1651,7 +1679,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-4"
+      "ref": "or-us-4",
+      "recheck": {
+        "agrees": true,
+        "note": "Row 4 (p1, image): 10–<50%; each of the five lesion groups and its size/CS conditions match the table cells, including <4 pps or solid component not a pp."
+      }
     },
     {
       "page": "o-rads",
@@ -1660,7 +1692,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-5"
+      "ref": "or-us-5",
+      "recheck": {
+        "agrees": true,
+        "note": "Row 5 (p1): ≥50%; all five lines match, and footnote †† gives 'not due to other malignant or non-malignant etiologies'."
+      }
     },
     {
       "page": "o-rads",
@@ -1669,7 +1705,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-upgrade"
+      "ref": "or-us-upgrade",
+      "recheck": {
+        "agrees": true,
+        "note": "Caveat box on the algorithm (p1, image): ascites ± peritoneal nodules not due to other etiologies upgrades O-RADS 3 and 4 lesions to 5. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1678,7 +1718,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-ascites"
+      "ref": "or-us-ascites",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote †† (p1): 'must consider other etiologies of ascites in categories 1–2'. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1687,7 +1731,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-higher"
+      "ref": "or-us-higher",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 8 (US concepts p1): when uncertain about feature selection use the higher risk category; same examples."
+      }
     },
     {
       "page": "o-rads",
@@ -1696,7 +1744,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-size"
+      "ref": "or-us-size",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 7 (US concepts p1): single largest diameter is used for scoring and management. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1705,7 +1757,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-multiple"
+      "ref": "or-us-multiple",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 3 (US concepts p1): each lesion should be separately characterized. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1714,7 +1770,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-absent"
+      "ref": "or-us-absent",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 2 (US concepts p1): 'Most nonvisualized and all absent ovaries' are 'O-RADS: not applicable'. 'Most' and 'all' kept."
+      }
     },
     {
       "page": "o-rads",
@@ -1723,7 +1783,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-one-ovary"
+      "ref": "or-us-one-ovary",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 2 (US concepts p1): when only one ovary is visualized it 'may be assessed' to obtain a score. 'May' kept."
+      }
     },
     {
       "page": "o-rads",
@@ -1732,7 +1796,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-zero"
+      "ref": "or-us-zero",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 2 (US concepts p1): exam 'may be considered O-RADS 0' when visualization is expected from the indication but the ovary is not seen. Same, hedge kept."
+      }
     },
     {
       "page": "o-rads",
@@ -1741,7 +1809,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-postmeno"
+      "ref": "or-us-postmeno",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 4 (US concepts p1) and the p1 glossary: amenorrhea ≥1 year; early <5 years, late ≥5 years. Same edges."
+      }
     },
     {
       "page": "o-rads",
@@ -1750,7 +1822,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-us-age"
+      "ref": "or-us-age",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 4 (US concepts p1): if uncertain or uterus absent, manage as postmenopausal if age >50; early >50 but <55, late ≥55. Same edges."
+      }
     },
     {
       "page": "o-rads",
@@ -1759,7 +1835,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-cb-hemorrhagic"
+      "ref": "or-cb-hemorrhagic",
+      "recheck": {
+        "agrees": true,
+        "note": "Classic Benign Lesions table (p2), hemorrhagic cyst: unilocular, no internal vascularity, at least one of reticular pattern or retractile clot, with the same definitions."
+      }
     },
     {
       "page": "o-rads",
@@ -1768,7 +1848,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-cb-dermoid"
+      "ref": "or-cb-dermoid",
+      "recheck": {
+        "agrees": true,
+        "note": "Classic Benign Lesions (p2), dermoid: cystic, ≤3 locules, no internal vascularity, at least one of the same three features. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1777,7 +1861,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-cb-endometrioma"
+      "ref": "or-cb-endometrioma",
+      "recheck": {
+        "agrees": true,
+        "note": "Classic Benign Lesions (p2), endometrioma: ≤3 locules, no internal vascularity, homogeneous low-level/ground glass echoes, smooth inner walls/septations, ± peripheral punctate echogenic foci. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1786,7 +1874,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-cb-paraovarian"
+      "ref": "or-cb-paraovarian",
+      "recheck": {
+        "agrees": true,
+        "note": "Classic Benign Lesions (p2): 'Simple cyst separate from the ovary'. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1795,7 +1887,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-cb-pic"
+      "ref": "or-cb-pic",
+      "recheck": {
+        "agrees": true,
+        "note": "Classic Benign Lesions (p2), peritoneal inclusion cyst: fluid collection with ovary at margin or suspended within, conforming to adjacent organs, ± septations (adhesions). Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1804,7 +1900,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-cb-hydrosalpinx"
+      "ref": "or-cb-hydrosalpinx",
+      "recheck": {
+        "agrees": true,
+        "note": "Classic Benign Lesions (p2), hydrosalpinx: anechoic fluid-filled tubular structure, ± incomplete septations (folds), ± endosalpingeal folds (short round projections). Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1813,7 +1913,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-cb-site"
+      "ref": "or-cb-site",
+      "recheck": {
+        "agrees": true,
+        "note": "Algorithm (p1, image): the Extra-Ovarian box lists paraovarian cyst, peritoneal inclusion cyst and hydrosalpinx; the Ovarian box lists hemorrhagic cyst, dermoid and endometrioma. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1822,7 +1926,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-cb-vascularity"
+      "ref": "or-cb-vascularity",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote * (p2): 'Excludes vascularity in walls or intervening septation(s)'. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1831,7 +1939,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-cb-atypical"
+      "ref": "or-cb-atypical",
+      "recheck": {
+        "agrees": true,
+        "note": "Descriptors column heading (p2): for any atypical features on initial or follow-up exam, use other lexicon descriptors. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1840,7 +1952,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-term-smooth"
+      "ref": "or-term-smooth",
+      "recheck": {
+        "agrees": true,
+        "note": "Glossary (p1): smooth/irregular refer to inner walls/septations for cystic lesions and outer contour for solid lesions. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1849,7 +1965,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-term-irregular"
+      "ref": "or-term-irregular",
+      "recheck": {
+        "agrees": true,
+        "note": "Glossary (p1): 'irregular inner wall for cysts = <3 mm in height'. Same edge."
+      }
     },
     {
       "page": "o-rads",
@@ -1858,7 +1978,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-term-solid"
+      "ref": "or-term-solid",
+      "recheck": {
+        "agrees": true,
+        "note": "Glossary (p1): 'Solid: excludes blood products and dermoid contents'. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1867,7 +1991,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-term-solid-lesion"
+      "ref": "or-term-solid-lesion",
+      "recheck": {
+        "agrees": true,
+        "note": "Glossary (p1) and algorithm box: solid lesion = ≥80% solid. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1876,7 +2004,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-term-component"
+      "ref": "or-term-component",
+      "recheck": {
+        "agrees": true,
+        "note": "Glossary (p1): solid component protrudes ≥3 mm (height) into cyst lumen off wall or septation. Same edge."
+      }
     },
     {
       "page": "o-rads",
@@ -1885,7 +2017,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-term-pp"
+      "ref": "or-term-pp",
+      "recheck": {
+        "agrees": true,
+        "note": "Glossary (p1): pp is a subtype of solid component surrounded by fluid on 3 sides. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1894,7 +2030,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-term-locules"
+      "ref": "or-term-locules",
+      "recheck": {
+        "agrees": true,
+        "note": "Glossary (p1): bilocular = 2 locules; multilocular = ≥3 locules. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1903,7 +2043,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-term-shadowing"
+      "ref": "or-term-shadowing",
+      "recheck": {
+        "agrees": true,
+        "note": "Glossary (p1): shadowing must be diffuse or broad; excludes refractive artifact. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1912,7 +2056,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-term-cs"
+      "ref": "or-term-cs",
+      "recheck": {
+        "agrees": true,
+        "note": "Glossary (p1): CS is degree of intralesional vascularity; 1 none, 2 minimal, 3 moderate, 4 very strong flow. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1921,7 +2069,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-term-bilocular"
+      "ref": "or-term-bilocular",
+      "recheck": {
+        "agrees": true,
+        "note": "Glossary (p1): bilocular smooth cysts have a lower risk of malignancy, regardless of size or CS. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1930,7 +2082,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-mri-0"
+      "ref": "or-mri-0",
+      "recheck": {
+        "agrees": true,
+        "note": "MRI table (p1), row 0: Incomplete Evaluation, PPV N/A, lexicon description N/A. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1939,7 +2095,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-mri-1"
+      "ref": "or-mri-1",
+      "recheck": {
+        "agrees": true,
+        "note": "MRI table (p1, image), row 1: no ovarian lesion; follicle (simple cyst), hemorrhagic cyst, corpus luteum ± hemorrhage, each ≤3 cm in a premenopausal woman. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1948,7 +2108,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-mri-2"
+      "ref": "or-mri-2",
+      "recheck": {
+        "agrees": true,
+        "note": "MRI table (p1, image), row 2: <0.5%; all six entries match, including the unilocular cyst split by wall enhancement and fluid type, and the dilated tube with simple fluid and thin smooth enhancing wall/folds."
+      }
     },
     {
       "page": "o-rads",
@@ -1957,7 +2121,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-mri-3"
+      "ref": "or-mri-3",
+      "recheck": {
+        "agrees": true,
+        "note": "MRI table (p1, image), row 3: ~5%; all four entries match, including multilocular 'no lipid content' and the two dilated-tube variants (non-simple fluid with thin wall/folds, simple fluid with thick smooth wall/folds)."
+      }
     },
     {
       "page": "o-rads",
@@ -1966,7 +2134,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-mri-4"
+      "ref": "or-mri-4",
+      "recheck": {
+        "agrees": true,
+        "note": "MRI table (p1, image), row 4: ~50%; intermediate-risk curve on DCE, or solid tissue enhancing ≤ myometrium at 30–40 s on non-DCE MRI; lipid lesion with large volume enhancing solid tissue. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1975,7 +2147,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-mri-5"
+      "ref": "or-mri-5",
+      "recheck": {
+        "agrees": true,
+        "note": "MRI table (p1, image), row 5: ~90%; high-risk curve, or enhancing > myometrium at 30–40 s on non-DCE MRI; peritoneal, mesenteric or omental nodularity or irregular thickening with or without ascites. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1984,7 +2160,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-mri-ppv"
+      "ref": "or-mri-ppv",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote ^ (MRI p1): approximate PPV based on a 2020 study; applies to the score category overall, not individual characteristics; includes borderline tumors and invasive cancers. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -1993,7 +2173,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-mri-solid"
+      "ref": "or-mri-solid",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote * (MRI p1): solid tissue enhances and is a papillary projection, mural nodule, irregular septation/wall or other larger solid portion. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2002,7 +2186,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-mri-not-solid"
+      "ref": "or-mri-not-solid",
+      "recheck": {
+        "agrees": true,
+        "note": "MRI algorithm glossary (p1): 'Not solid tissue: Enhancing smooth septation(s), non-enhancing debris, fat, or Rokitansky nodule'. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2011,7 +2199,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-mri-tic"
+      "ref": "or-mri-tic",
+      "recheck": {
+        "agrees": true,
+        "note": "MRI algorithm glossary (p1): low risk (no shoulder), intermediate (shoulder; slope < myometrium), high (shoulder; slope > myometrium). Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2020,7 +2212,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-mri-no-dce"
+      "ref": "or-mri-no-dce",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote **** (MRI p1): 'Decreased accuracy of O-RADS MRI score when DCE is not utilized'. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2029,7 +2225,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-mri-dce"
+      "ref": "or-mri-dce",
+      "recheck": {
+        "agrees": true,
+        "note": "Abbreviations (MRI p1): DCE with a time resolution of 15 seconds or less. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2038,7 +2238,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-mri-dermoid"
+      "ref": "or-mri-dermoid",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 4 (MRI concepts p1): characteristic benign mature teratoma (cystic lesions that contain fat) 'may be scored' 2; septations or minimal enhancement of Rokitansky nodules do not upgrade to 4. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2047,7 +2251,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-mri-fatty"
+      "ref": "or-mri-fatty",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 4 (MRI concepts p1): fatty adnexal lesions with a large amount of enhancing soft tissue are score 4, due to risk of immature teratoma or other malignant tissue. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2056,7 +2264,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-mri-diagnosis"
+      "ref": "or-mri-diagnosis",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 5 (MRI concepts p1): same sentence and same five examples; 'e.g.' covers the source's 'etc.'."
+      }
     },
     {
       "page": "o-rads",
@@ -2065,7 +2277,11 @@
       "items": [
         "o-rads"
       ],
-      "ref": "or-mri-multiple"
+      "ref": "or-mri-multiple",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 3 (MRI concepts p1): each lesion separately characterized; management driven by the lesion with the highest score. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2075,7 +2291,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-guidance"
+      "ref": "or-guidance",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 9 (US concepts p1): guidance rather than requirements, based on average risk and no acute symptoms. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2085,7 +2305,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-modify"
+      "ref": "or-modify",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 9 (US concepts p1): same modifiers and examples, 'may be modified', 'regardless of the O-RADS score'. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2095,7 +2319,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-mri-clinical"
+      "ref": "or-mri-clinical",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 1 (MRI concepts p1): average-risk patient with no acute symptoms; management directed by the treating physician supersedes imaging-only recommendations. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2105,7 +2333,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-us-specialist"
+      "ref": "or-us-specialist",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 5 (US concepts p1): a physician whose practice includes a focus on US assessment of adnexal lesions; no mandated requirements or guidelines define one. Same meaning."
+      }
     },
     {
       "page": "o-rads",
@@ -2115,7 +2347,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-us-multiple-mgmt"
+      "ref": "or-us-multiple-mgmt",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 3 (US concepts p1): management driven by the lesion with the highest O-RADS score. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2125,7 +2361,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-us-separate"
+      "ref": "or-us-separate",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 3 (US concepts p1): separate recommendations should be provided when management of one lesion is independent of the other. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2135,7 +2375,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m-0"
+      "ref": "or-m-0",
+      "recheck": {
+        "agrees": true,
+        "note": "Row 0 management (p1): 'Repeat US study or MRI'. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2145,7 +2389,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m-1"
+      "ref": "or-m-1",
+      "recheck": {
+        "agrees": true,
+        "note": "Row 1 management (p1, image): 'None', spanning both menopausal columns. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2155,7 +2403,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m-2"
+      "ref": "or-m-2",
+      "recheck": {
+        "agrees": true,
+        "note": "Row 2 management (p1, image): cells differ by lesion type and size, some by menopausal status, and the typical benign lesions point to the Classic Benign Lesions table. The summary is consistent."
+      }
     },
     {
       "page": "o-rads",
@@ -2165,7 +2417,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m-3"
+      "ref": "or-m-3",
+      "recheck": {
+        "agrees": true,
+        "note": "Row 3 management (p1): if not surgically excised, consider follow-up US within 6 months; if solid, may consider US specialist (if available) or MRI with O-RADS MRI score; clinical gynecologist. Hedges kept."
+      }
     },
     {
       "page": "o-rads",
@@ -2175,7 +2431,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m-4"
+      "ref": "or-m-4",
+      "recheck": {
+        "agrees": true,
+        "note": "Row 4 management (p1): 'Options include' the same three imaging choices; clinical is gynecologist with gyn-oncologist consultation or solely gyn-oncologist. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2185,7 +2445,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m-5"
+      "ref": "or-m-5",
+      "recheck": {
+        "agrees": true,
+        "note": "Row 5 management (p1): imaging per gyn-oncologist protocol; clinical gyn-oncologist. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2195,7 +2459,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m-3-evidence"
+      "ref": "or-m-3-evidence",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote ** (p1): paucity of evidence for optimal duration or interval; shorter follow-up may be considered in some scenarios (eg, clinical factors). Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2205,7 +2473,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m-3-stable"
+      "ref": "or-m-3-stable",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote ** (p1): if stable, follow-up at 12 and 24 months from initial exam, then as clinically indicated. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2215,7 +2487,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m-3-morph"
+      "ref": "or-m-3-morph",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote ** (p1): for changing morphology, reassess using lexicon descriptors. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2225,7 +2501,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m-mri-contrast"
+      "ref": "or-m-mri-contrast",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote † (p1): MRI with contrast has higher specificity for solid lesions and cystic lesions with solid components. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2235,7 +2515,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m2-simple-3"
+      "ref": "or-m2-simple-3",
+      "recheck": {
+        "agrees": true,
+        "note": "Row 2, simple cyst ≤3 cm (p1, image): premenopausal 'N/A (see follicle)', postmenopausal 'None'. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2245,7 +2529,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m2-simple-5"
+      "ref": "or-m2-simple-5",
+      "recheck": {
+        "agrees": true,
+        "note": "Row 2, simple cyst >3 cm to 5 cm (p1, image): premenopausal 'None'; the postmenopausal cell 'Follow-up US in 12 months' spans this row and the next. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2255,7 +2543,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m2-simple-10"
+      "ref": "or-m2-simple-10",
+      "recheck": {
+        "agrees": true,
+        "note": "Row 2, simple cyst >5 cm but <10 cm (p1, image): follow-up US in 12 months in both columns. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2265,7 +2557,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m2-nonsimple-3"
+      "ref": "or-m2-nonsimple-3",
+      "recheck": {
+        "agrees": true,
+        "note": "Row 2, non-simple unilocular or bilocular smooth cyst ≤3 cm (p1, image): premenopausal 'None', postmenopausal 'Follow-up US in 12 months'. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2275,7 +2571,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m2-nonsimple-10"
+      "ref": "or-m2-nonsimple-10",
+      "recheck": {
+        "agrees": true,
+        "note": "Row 2, same cysts >3 cm but <10 cm (p1, image): 'Follow-up US in 6 months' spans both columns. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2285,7 +2585,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m2-shorter"
+      "ref": "or-m2-shorter",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote * (p1): shorter imaging follow-up may be considered in some scenarios (eg, clinical factors). Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2295,7 +2599,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m2-smaller"
+      "ref": "or-m2-smaller",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote * (p1): if smaller (≥10–15% decrease in average linear dimension), no further surveillance. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2305,7 +2613,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m2-stable"
+      "ref": "or-m2-stable",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote * (p1): if stable, follow-up US at 24 months from initial exam. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2315,7 +2627,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m2-enlarging"
+      "ref": "or-m2-enlarging",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote * (p1): if enlarging (≥10–15% increase), consider follow-up US at 12 and 24 months from initial exam, then management per gynecology. 'Consider' kept."
+      }
     },
     {
       "page": "o-rads",
@@ -2325,7 +2641,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m2-morph"
+      "ref": "or-m2-morph",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote * (p1): for changing morphology, reassess using lexicon descriptors. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2335,7 +2655,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m2-gyn"
+      "ref": "or-m2-gyn",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote * (p1): 'Clinical management with gynecology as needed'. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2345,7 +2669,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-m2-ald"
+      "ref": "or-m2-ald",
+      "recheck": {
+        "agrees": true,
+        "note": "Concept 7 (US concepts p1): three dimensions are helpful for interval change, for which average linear dimension ([L+W+H]/3) should be used. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2355,7 +2683,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-mcb-hemorrhagic-pre"
+      "ref": "or-mcb-hemorrhagic-pre",
+      "recheck": {
+        "agrees": true,
+        "note": "Classic Benign Lesions (p2), hemorrhagic cyst, premenopausal: ≤5 cm none; >5 cm but <10 cm follow-up US in 2–3 months. Same edges."
+      }
     },
     {
       "page": "o-rads",
@@ -2365,7 +2697,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-mcb-hemorrhagic-early"
+      "ref": "or-mcb-hemorrhagic-early",
+      "recheck": {
+        "agrees": true,
+        "note": "Classic Benign Lesions (p2), early postmenopausal (<5 years), <10 cm: options to confirm include the same three choices. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2375,7 +2711,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-mcb-hemorrhagic-late"
+      "ref": "or-mcb-hemorrhagic-late",
+      "recheck": {
+        "agrees": true,
+        "note": "Classic Benign Lesions (p2), late postmenopausal (≥5 years): should not occur; recategorize using other lexicon descriptors. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2385,7 +2725,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-mcb-dermoid-small"
+      "ref": "or-mcb-dermoid-small",
+      "recheck": {
+        "agrees": true,
+        "note": "Classic Benign Lesions (p2), dermoid ≤3 cm: 'May consider follow-up US in 12 months'. Hedge kept."
+      }
     },
     {
       "page": "o-rads",
@@ -2395,7 +2739,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-mcb-dermoid-large"
+      "ref": "or-mcb-dermoid-large",
+      "recheck": {
+        "agrees": true,
+        "note": "Classic Benign Lesions (p2), dermoid >3 cm but <10 cm: if not surgically excised, follow-up US in 12 months. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2405,7 +2753,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-mcb-endo-pre"
+      "ref": "or-mcb-endo-pre",
+      "recheck": {
+        "agrees": true,
+        "note": "Classic Benign Lesions (p2), endometrioma premenopausal <10 cm: if not surgically excised, follow-up US in 12 months. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2415,7 +2767,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-mcb-endo-post"
+      "ref": "or-mcb-endo-post",
+      "recheck": {
+        "agrees": true,
+        "note": "Classic Benign Lesions (p2), endometrioma postmenopausal: '<10 cm and initial exam, options to confirm include' the same three choices, then if not surgically excised follow-up US in 12 months. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2425,7 +2781,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-mcb-none"
+      "ref": "or-mcb-none",
+      "recheck": {
+        "agrees": true,
+        "note": "Classic Benign Lesions (p2): 'Imaging: None' for the paraovarian cyst and for the peritoneal inclusion cyst and hydrosalpinx rows. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2435,7 +2795,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-mcb-clinical"
+      "ref": "or-mcb-clinical",
+      "recheck": {
+        "agrees": true,
+        "note": "Classic Benign Lesions (p2): 'Clinical: Gynecologist**' on every row; footnote ** 'As needed for management of clinical issues'. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2445,7 +2809,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-mcb-uncertain"
+      "ref": "or-mcb-uncertain",
+      "recheck": {
+        "agrees": true,
+        "note": "Management column heading (p2): if features are only suggestive and overall assessment is uncertain, consider follow-up US within 3 months. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2455,7 +2823,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-mcb-evidence"
+      "ref": "or-mcb-evidence",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote † (p2), attached to the 12-month follow-ups: paucity of evidence for need, optimal duration or interval; if stable, consider US at 24 months from initial exam, then as clinically indicated. Same."
+      }
     },
     {
       "page": "o-rads",
@@ -2465,7 +2837,11 @@
         "o-rads",
         "adnexal-nonspecific"
       ],
-      "ref": "or-mcb-endo-risk"
+      "ref": "or-mcb-endo-risk",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote † (p2): evidence does support an increased risk of malignancy in endometriomas following menopause and those present greater than 10 years. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2474,7 +2850,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-act-urgent"
+      "ref": "ob-act-urgent",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p12 (printed 10): urgent report to the provider with a process to verify receipt. Same meaning."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2483,7 +2863,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-act-phone"
+      "ref": "ob-act-phone",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p14: communicate directly with the referring provider or representative by phone. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2492,7 +2876,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-act-alt"
+      "ref": "ob-act-alt",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p24: phone; if the provider cannot be reached, a report by fax, text or email is acceptable if receipt can be verified. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2501,7 +2889,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-act-hold"
+      "ref": "ob-act-hold",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p26: phone and await the provider's instructions before discharging the patient from the ultrasound unit. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2510,7 +2902,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-report-comm"
+      "ref": "ob-report-comm",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p7: the report summary must include documentation of communication with the provider for urgent findings. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2519,7 +2915,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-fds"
+      "ref": "ob-fds",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p17: referral to the Fetal Diagnosis Service or the maternal fetal medicine service depending on the patient's location. Same; site names left out."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2528,7 +2928,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-routine"
+      "ref": "ob-routine",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p6: two routine scans, dating (ideally 11-13 weeks) and detailed (19-21 weeks). Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2537,7 +2941,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-no-routine-3rd"
+      "ref": "ob-no-routine-3rd",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p27: routine third trimester ultrasound screening is not recommended. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2546,7 +2954,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-date-art"
+      "ref": "ob-date-art",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p8 rule 1: timed ovulation induction, IVF etc. are dated from that information. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2555,7 +2967,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-date-natural"
+      "ref": "ob-date-natural",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p8 rule 2: first ultrasound after 7wks 0d or CRL >=10 mm dates a natural conception. Same numbers and edges."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2564,7 +2980,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-date-multiple"
+      "ref": "ob-date-multiple",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p8 rule 3: the largest fetus sets the gestational age in a multiple pregnancy. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2573,7 +2993,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-date-crl"
+      "ref": "ob-date-crl",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p8: Corrected Robinson chart; average of 3 CRL measurements rounded to the nearest mm for pregnancies <14 weeks. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2582,7 +3006,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-date-after14"
+      "ref": "ob-date-after14",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p8: after 14 weeks, average gestational age of at least 3 measurements (HC, AC, FL), each converted to its 50th percentile gestation; the calculator named uses the WHO charts. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2591,7 +3019,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-date-robinson"
+      "ref": "ob-date-robinson",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p8: no Corrected Robinson dating when the first scan is after 14 weeks or CRL >84 mm. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2600,7 +3032,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-date-keep"
+      "ref": "ob-date-keep",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p8: an established due date remains unless there is compelling clinical evidence to reassign gestational age. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2609,7 +3045,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-biometry-report"
+      "ref": "ob-biometry-report",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p51 (Appendix E): HC, FL, AC in mm with percentiles for gestational age on the WHO standard; EFW in grams with percentile. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2618,7 +3058,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-who"
+      "ref": "ob-who",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p9: WHO charts are the reference for 14-40 weeks; fetal sex should not be factored in. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2627,7 +3071,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-bpd"
+      "ref": "ob-bpd",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p9: measuring and reporting the biparietal diameter is not required nor recommended in routine growth assessment. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2636,7 +3084,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-epl-crl"
+      "ref": "ob-epl-crl",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p12: CRL >=7 mm and no heartbeat is diagnostic of early pregnancy loss. Same edge."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2645,7 +3097,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-puv-crl"
+      "ref": "ob-puv-crl",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p13: CRL <7 mm and no heartbeat is uncertain viability. Same edge."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2654,7 +3110,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-epl-sac"
+      "ref": "ob-epl-sac",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p12: intrauterine gestational sac >=25 mm without an embryonic pole. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2663,7 +3123,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-puv-msd"
+      "ref": "ob-puv-msd",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p13: MSD 16-24 mm and no embryo is uncertain viability. Same. (The flowchart on the same page splits repeat timing at MSD <12 and 12-24 mm; that is a different question.)"
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2672,7 +3136,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-epl-noys"
+      "ref": "ob-epl-noys",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p12: no embryo with a heartbeat >=2 weeks after a scan showing a sac without a yolk sac. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2681,7 +3149,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-puv-noys"
+      "ref": "ob-puv-noys",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p13: no embryo with heartbeat 7-13 days after a scan showing a sac without a yolk sac. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2690,7 +3162,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-epl-ys"
+      "ref": "ob-epl-ys",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p12: no embryo with a heartbeat >=11 days after a scan showing a sac with a yolk sac. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2699,7 +3175,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-puv-ys"
+      "ref": "ob-puv-ys",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p13: no embryo with heartbeat 7-10 days after a scan showing a sac with a yolk sac. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2708,7 +3188,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-epl-any"
+      "ref": "ob-epl-any",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p12: findings via transvaginal ultrasonography, 'any of the following'. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2717,7 +3201,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-puv-def"
+      "ref": "ob-puv-def",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p13: intrauterine sac with no embryonic heartbeat, not meeting criteria for definite early pregnancy loss (defined on transvaginal scan; the page's table heading says transvaginal). Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2726,7 +3214,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-puv-other"
+      "ref": "ob-puv-other",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p13: no embryo >=6 weeks after the last period; empty amnion (amnion beside yolk sac, no visible embryo); yolk sac >=7 mm; <5 mm difference between MSD and CRL. All four match."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2735,7 +3227,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-act-urgent"
+      "ref": "ob-act-urgent",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p12: recommended action for early pregnancy loss is an urgent report with verified receipt. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2744,7 +3240,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-puv-action"
+      "ref": "ob-puv-action",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p13: urgent report; timing of the follow-up scan, to be ordered by the referring provider, is indicated per the flowchart. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2753,7 +3253,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-pul"
+      "ref": "ob-pul",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p14: definition (elevated beta-hCG, neither intra- nor extrauterine pregnancy on transvaginal scan), urgent report, gynecology involvement recommended, ectopic risk evaluated, next scan and timing decided by provider/gynecologist. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2762,7 +3266,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-ectopic"
+      "ref": "ob-ectopic",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p14: tubal pregnancy, phone; if symptomatic or unstable send to emergency with appropriate documentation; gynecology involvement recommended. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2771,7 +3279,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-mole"
+      "ref": "ob-mole",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p15: phone; if unstable (no 'symptomatic' here) send to emergency with documentation; correlate with beta-hCG and clinical findings; involve gynecology. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2780,7 +3292,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-mole-note"
+      "ref": "ob-mole-note",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p15 note: may be difficult to tell from a non-viable pregnancy; beta-hCG trend is often required. Same hedges."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2789,7 +3305,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-ectopic-rare"
+      "ref": "ob-ectopic-rare",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p14 note: the six uncommon ectopic types are outside the document's scope; diagnostic findings are in SOGC Guideline No. 414. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2798,7 +3318,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-ectopic-report"
+      "ref": "ob-ectopic-report",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p11: definite ectopic list is location, MSD, +/- yolk sac, +/- embryo with CRL, +/- cardiac activity, free fluid if applicable. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2807,7 +3331,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-ectopic-report"
+      "ref": "ob-ectopic-report",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p11: probable ectopic list is location and size of adnexal lesion, Doppler pattern, free fluid if applicable. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2816,7 +3344,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-flow-lt12"
+      "ref": "ob-flow-lt12",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the flowchart on PDF p13 as an image: MSD <12 mm, repeat in >=2 weeks; normal pole with heartbeat = normal IUP; MSD not doubled = loss; MSD doubled, repeat in >=7 days, then normal pole with heartbeat yes = normal IUP, no = loss. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2825,7 +3357,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-flow-12-24"
+      "ref": "ob-flow-12-24",
+      "recheck": {
+        "agrees": true,
+        "note": "Flowchart PDF p13: MSD 12-24 mm, repeat in >=7 days; normal pole with heartbeat yes = normal IUP, no = early pregnancy loss. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2834,7 +3370,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-flow-25"
+      "ref": "ob-flow-25",
+      "recheck": {
+        "agrees": true,
+        "note": "Flowchart PDF p13: MSD >=25 mm leads straight to early pregnancy loss. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2843,7 +3383,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-flow-ys"
+      "ref": "ob-flow-ys",
+      "recheck": {
+        "agrees": true,
+        "note": "Flowchart PDF p13: sac + yolk sac, repeat in >=11 days; normal pole with heartbeat yes = normal IUP, no = early pregnancy loss. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2852,7 +3396,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-flow-lt7"
+      "ref": "ob-flow-lt7",
+      "recheck": {
+        "agrees": true,
+        "note": "Flowchart PDF p13: fetal pole <7 mm, no heartbeat, repeat in >=7 days; yes = normal IUP, no = early pregnancy loss. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2861,7 +3409,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-flow-ge7"
+      "ref": "ob-flow-ge7",
+      "recheck": {
+        "agrees": true,
+        "note": "Flowchart PDF p13: fetal pole >=7 mm, no heartbeat leads straight to early pregnancy loss. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2870,7 +3422,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-1114-technical"
+      "ref": "ob-1114-technical",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p16: structure not well seen for technical factors with no suspicion of anomaly, follow-up at the 19-21 week detailed anatomy scan. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2879,7 +3435,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-1114-emergency"
+      "ref": "ob-1114-emergency",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p16: 11-14 week scan in an emergency with anatomy survey not completed due to limited expertise, recommend a follow-up routine 11-14 week scan. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2888,7 +3448,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-1114-anomaly"
+      "ref": "ob-1114-anomaly",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p17: urgent report with verified receipt; referral to FDS or the MFM service by patient location. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2897,7 +3461,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-nt-normal"
+      "ref": "ob-nt-normal",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p18: normal NT (<3 mm) reports faxed to the Prenatal Biochemistry Laboratory; NT within normal range, risk integrated with maternal age and first and second trimester blood tests; routine detailed scan at 19-21 weeks. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2906,7 +3474,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-nt-3"
+      "ref": "ob-nt-3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p18: NT >=3.0 mm, genetic counsellor called and report faxed the same day; immediate risk for Down syndrome and trisomy 18; positive screen (>=1/300) reported to the ordering provider. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2915,7 +3487,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-nt-35"
+      "ref": "ob-nt-35",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p18: NT >=3.5 mm, same call and fax, comment as for 3 mm plus risk factor for congenital heart defect or other genetic conditions, Medical Genetics referral, detailed scan and echocardiogram at 19-21 weeks at an MFM site. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2924,7 +3500,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-nt-report"
+      "ref": "ob-nt-report",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p18: NT in mm to one decimal and the FMF number of the person performing the measurement. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2933,7 +3513,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-anat-recall"
+      "ref": "ob-anat-recall",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p19: imaging providers arrange recall for incomplete assessments with no suspicion of anomaly; second attempt within 1-2 weeks; if still incomplete, MFM referral recommended. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2942,7 +3526,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-anat-early"
+      "ref": "ob-anat-early",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p26 (section 6.2): scans between 14wks 0d and 19wks 0d; when incomplete, follow-up at 19wks 0d to 21wks 0d to complete the survey. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2951,7 +3539,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-anat-anomaly"
+      "ref": "ob-anat-anomaly",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p25: anomaly suspected/identified, urgent report, referral to FDS or MFM by location. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2960,7 +3552,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-anat-skull"
+      "ref": "ob-anat-skull",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p59: abnormal skull shapes (lemon, strawberry, cloverleaf) should prompt referral. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2969,7 +3565,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-anat-stomach"
+      "ref": "ob-anat-stomach",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p60: abnormal stomach position, persistent non-visualization or 'double bubble' should prompt referral. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2978,7 +3578,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-anat-bladder"
+      "ref": "ob-anat-bladder",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p60: abnormally enlarged bladder or persistent failure to visualize the bladder should prompt referral. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2987,7 +3591,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-anat-tga"
+      "ref": "ob-anat-tga",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p61: outflow tracts arising in parallel should raise suspicion of transposition of the great arteries, necessitating specialist referral. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -2996,7 +3604,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-anat-3rd"
+      "ref": "ob-anat-3rd",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p28-29: starred items are head, 4-chamber view, outflow tracts, 3-vessel view, stomach, kidneys, urinary bladder; if not adequately seen and previously documented normal, no follow-up scan needed. Same list."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3005,7 +3617,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-anat-timing"
+      "ref": "ob-anat-timing",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p19: ideally after 19wks 0d and ideally before 21wks 0d; at a first scan later in gestation every attempt should be made to complete the survey then. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3014,7 +3630,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-anat-early-abnormal"
+      "ref": "ob-anat-early-abnormal",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p26: abnormal growth, structural or fluid findings at 14wks 0d-19wks 0d follow the actions of the second trimester anatomy survey. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3023,7 +3643,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-fhr"
+      "ref": "ob-fhr",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p57: heart rate consistently <110 or >160 bpm during the exam is considered abnormal. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3032,7 +3656,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-ventricle"
+      "ref": "ob-ventricle",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p59: width of the posterior horn, normal is <10 mm. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3041,7 +3669,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-cisterna"
+      "ref": "ob-cisterna",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p59: cisterna magna depth measured if it appears enlarged, normal <10 mm AP. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3050,7 +3682,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-nuchal-normal"
+      "ref": "ob-nuchal-normal",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p59: nuchal fold assessed between 18wks 0d and 22wks 6d, normal <6 mm. Same. Elsewhere Appendix H (p55) calls it increased when greater than 6 mm at 18 to 23wks 6d, so exactly 6 mm differs there."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3059,7 +3695,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-growth-ac"
+      "ref": "ob-growth-ac",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p30 (third trimester): UA Doppler performed, urgent report, GA <32wks 0d refer to MFM, GA >=32wks 0d local OBGYN or MFM per the small fetus pathway. Same. The second trimester page (p23) prints 'GA >32wks 0d' for the same rule, leaving 32wks 0d itself unassigned there."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3068,7 +3708,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-growth-hc"
+      "ref": "ob-growth-hc",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p23: isolated HC <10th centile, fetal intracranial anatomy is assessed. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3077,7 +3721,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-growth-hc-abn"
+      "ref": "ob-growth-hc-abn",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p23 (and p30): abnormal intracranial anatomy or HC below the 1st centile, urgent report, FDS or MFM by location. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3086,7 +3734,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-growth-hc-normal"
+      "ref": "ob-growth-hc-normal",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p30: normal intracranial anatomy, HC between 1st and 10th centile and GA <=32 weeks, HC interval growth in 3-4 weeks locally per the small fetal head pathway. Same; p23 gives the same action in the second trimester without the age limit, as the statement implies."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3095,7 +3747,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-growth-fl-2nd"
+      "ref": "ob-growth-fl-2nd",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p23: FL between 1st-5th centile with normal shape and mineralization, follow-up biometry at 28-32 weeks. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3104,7 +3760,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-growth-fl-3rd"
+      "ref": "ob-growth-fl-3rd",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p30: FL 1st-5th centile, normal shape and mineralization, GA <=32 weeks, follow-up biometry in 4-6 weeks. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3113,7 +3773,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-growth-fl-abn"
+      "ref": "ob-growth-fl-abn",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p23 (same on p30): FL <1st centile or abnormal shape or mineralization, urgent report, FDS or MFM by location. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3122,7 +3786,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-growth-interval"
+      "ref": "ob-growth-interval",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p27: growth assessments should not be performed at less than 14-day intervals. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3131,7 +3799,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-growth-late"
+      "ref": "ob-growth-late",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p27: clinical suspicion or significant risk factors for late onset growth restriction or macrosomia, growth best assessed between 32 and 37wks 0d. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3140,7 +3812,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-afv-oligo"
+      "ref": "ob-afv-oligo",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p10 (section for >=24 weeks): oligohydramnios is SDP <2.0 cm. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3149,7 +3825,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-afv-normal"
+      "ref": "ob-afv-normal",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p10: normal SDP between 2.0 and 8.0 cm; AFI less than 25.0 cm is reported normal regardless of SDP. Same. (The source leaves an AFI of exactly 25.0 cm in neither group.)"
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3158,7 +3838,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-afv-poly"
+      "ref": "ob-afv-poly",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p10: polyhydramnios AFI >25.0 cm; mild 25-29.9, moderate 30-34.9, severe greater than 35.0 cm, 'may be' categorized. Same as printed. The source's own edges do not line up (an AFI of exactly 35.0 cm falls in no grade), and p24 groups mild/moderate as 25.0-35.0 cm with mild 25-30 and moderate 30-35."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3167,7 +3851,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-afv-before24"
+      "ref": "ob-afv-before24",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p10 (4.1): fluid is subjectively assessed below 24 weeks; if it appears abnormal the SDP is measured and the >=24 week protocol followed. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3176,7 +3864,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-afv-afi"
+      "ref": "ob-afv-afi",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p10: AFI should only be measured if polyhydramnios is suspected on an SDP >=8.0 cm. Same. The Definitions two lines below say to measure AFI when SDP is >8.0 cm, so 8.0 cm exactly differs there."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3185,7 +3877,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-afv-repeat"
+      "ref": "ob-afv-repeat",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p10: abnormal measurements should not rest on a single measure but be confirmed by repeated measurement. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3194,7 +3890,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-fluid-oligo-early"
+      "ref": "ob-fluid-oligo-early",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p24: oligohydramnios (SDP <2.0 cm), new finding <24 weeks, urgent report, FDS or MFM by location. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3203,7 +3903,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-fluid-oligo-late"
+      "ref": "ob-fluid-oligo-late",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p24 (same on p31): SDP <2.0 cm new finding >24 weeks, phone or verified report, OBGYN referral recommended, consider MFM if clinically indicated. Same. The source prints <24 and >24, leaving exactly 24 weeks unassigned."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3212,7 +3916,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-fluid-poly-assoc"
+      "ref": "ob-fluid-poly-assoc",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p24: new AFI 25.0-35.0 cm with structural anomaly, small biometry/growth restriction or placental anomaly, urgent report, FDS or MFM by location. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3221,7 +3929,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-fluid-poly-isolated"
+      "ref": "ob-fluid-poly-isolated",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p24: isolated with normal growth or LGA, urgent report, OBGYN if mild (25-30 cm), MFM if moderate (30-35 cm), fluid reassessment in 1-2 weeks. Same as printed; p10 grades mild as 25-29.9 and moderate as 30-34.9."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3230,7 +3942,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-fluid-poly-severe"
+      "ref": "ob-fluid-poly-severe",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p24: severe polyhydramnios, new, AFI >35.0 cm, phone or verified report, FDS or MFM by location. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3239,7 +3955,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-plac-low"
+      "ref": "ob-plac-low",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p25: low lying placenta (lower edge <2 cm from the internal os) or previa, careful assessment of cord insertion for vasa previa risk, placental location follow-up at 32-34 weeks. Same. Appendix J (p58) defines low-lying as <=2 cm."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3248,7 +3968,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-plac-vasa"
+      "ref": "ob-plac-vasa",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p25: suspected vasa previa, referral to MFM center for image review +/- MFM consultation. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3257,7 +3981,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-plac-pas"
+      "ref": "ob-plac-pas",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p25: anterior previa with previous cesarean, or findings suspicious for placenta accreta spectrum, MFM center image review +/- consultation. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3266,7 +3994,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-plac-cord"
+      "ref": "ob-plac-cord",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p25: marginal <5 mm or velamentous cord insertion, careful assessment for vasa previa risk, growth follow-up at 32-34 weeks. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3275,7 +4007,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-plac-other"
+      "ref": "ob-plac-other",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p25: suspected placental anomaly excluding lakes, marginal or velamentous insertion, MFM center image review +/- consultation. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3284,7 +4020,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-plac-lakes"
+      "ref": "ob-plac-lakes",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p57: placental lakes at the routine detail scan are a normal finding; no further follow-up on this finding alone. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3293,7 +4033,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sua"
+      "ref": "ob-sua",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p25: single umbilical artery, follow-up ultrasound at 32 weeks to assess growth. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3302,7 +4046,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-plac-terms"
+      "ref": "ob-plac-terms",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p58: previa covers the cervical os; low-lying edge <=2 cm from the os (report the distance); normal edge >2 cm. Same. The second trimester page (p25) prints low lying as <2 cm."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3311,7 +4059,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-plac-tv"
+      "ref": "ob-plac-tv",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p58: previa or low-lying placenta should be assessed with transvaginal ultrasound. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3320,7 +4072,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-plac-previa-timing"
+      "ref": "ob-plac-previa-timing",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p58: previa should not be diagnosed before 18 weeks; a provisional diagnosis should be confirmed >32 weeks. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3329,7 +4085,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-plac-vasa-assess"
+      "ref": "ob-plac-vasa-assess",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p58: velamentous insertion, succenturiate lobe, low-lying placenta or previa, assess for possible vasa previa. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3338,7 +4098,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-plac-scar"
+      "ref": "ob-plac-scar",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p57: with a history of cesarean, document placental location in relation to the uterine scar. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3347,7 +4111,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-plac-pas-referral"
+      "ref": "ob-plac-pas-referral",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p57: if PAS is suspected, specialist referral to MFM or the PAS clinic is recommended based on local practice patterns. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3356,7 +4124,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-plac-thick"
+      "ref": "ob-plac-thick",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p57: uniformly >4 cm in thickness is abnormal. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3365,7 +4137,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-cx-15-25"
+      "ref": "ob-cx-15-25",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p26: cervical length >=15 mm and <25 mm, new <24 weeks, urgent report, referral to OBGYN or MFM. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3374,7 +4150,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-cx-lt15"
+      "ref": "ob-cx-lt15",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p26: cervical length <15 mm, new <24 weeks, phone and await instructions before discharge, urgent referral to OBGYN or MFM. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3383,7 +4163,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-cx-screen"
+      "ref": "ob-cx-screen",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p58: transabdominal screen if GA <32 weeks; transvaginal after emptying the bladder if funneling, cervix appears short, measures <3 cm or is not well seen. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3392,7 +4176,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-assess"
+      "ref": "ob-sm-assess",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p22: nuchal fold, echogenic bowel, pyelectasis, nasal bone and lateral ventricles are assessed regardless of screening choice. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3401,7 +4189,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-pgs"
+      "ref": "ob-sm-pgs",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p22: management follows the Prenatal Genetic Screening guideline; Appendix K gives the program's soft marker recommendations. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3410,7 +4202,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-cpc-def"
+      "ref": "ob-sm-cpc-def",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p55: a small fluid-filled structure within the choroid of the lateral ventricles measuring >=3 mm. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3419,7 +4215,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-cpc"
+      "ref": "ob-sm-cpc",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p65 item 6: Medical Genetics only if the cyst is with structural abnormalities or growth restriction; no further testing if isolated and screen negative for trisomy 18; Quad offered if no screening and less than 21 weeks 6 days. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3428,7 +4228,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-cpc-chart"
+      "ref": "ob-sm-cpc-chart",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the flowchart on PDF p66 as an image: choroid plexus cyst with 'IUGR or fetal abn present' = yes leads to 'Refer to FDS or Victoria MFM'. Same; the text on p65 names Medical Genetics for this case, which the page states separately."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3437,7 +4241,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-eif-def"
+      "ref": "ob-sm-eif-def",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p54: small (<6 mm) echogenic area in either ventricle, as bright or brighter than surrounding bone, seen in at least 2 separate planes; foci not as bright as bone should not be reported. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3446,7 +4254,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-minor"
+      "ref": "ob-sm-minor",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p65 item 5: isolated pyelectasis, short femur or EICF with a negative Down syndrome screen, no further prenatal testing; Quad offered if no screening and less than 21 weeks 6 days. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3455,7 +4267,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-pye-def"
+      "ref": "ob-sm-pye-def",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p54: renal pelvis >=5 mm and <10 mm on the maximum anterior-to-posterior measurement; <5 mm is normal and not reported. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3464,7 +4280,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-pye"
+      "ref": "ob-sm-pye",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p65: postnatal renal ultrasound between 5-30 days of age for pyelectasis. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3473,7 +4293,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-femur-def"
+      "ref": "ob-sm-femur-def",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p54: femur to foot ratio <=0.9 or femur length less than the 5th percentile. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3482,7 +4306,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-eb-def"
+      "ref": "ob-sm-eb-def",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p54: echogenicity equal to or greater than surrounding bone, typically the iliac wing; confirm with a <=5 MHz transducer, harmonics off, lower gain. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3491,7 +4319,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-eb-fds"
+      "ref": "ob-sm-eb-fds",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p65: with associated dilated bowel loops, referral to the Fetal Diagnosis Service is recommended. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3500,7 +4332,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-eb-serology"
+      "ref": "ob-sm-eb-serology",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p65: isolated echogenic bowel, recommend IgM and IgG serology for CMV, toxoplasmosis and parvovirus. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3509,16 +4345,24 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-eb-t21"
+      "ref": "ob-sm-eb-t21",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p65: negative NIPT, chance of Down syndrome remains low; SIPS/IPS/Quad or no screen, recalculate. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
       "section": "management",
-      "text": "Isolated echogenic bowel: offer CF carrier screening to the patient and partner if a Caucasian couple",
+      "text": "Isolated echogenic bowel: offer CF carrier screening to the patient and partner (the chance of CF is higher for Caucasian couples)",
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-eb-cf"
+      "ref": "ob-sm-eb-cf",
+      "recheck": {
+        "agrees": true,
+        "note": "First reading: PDF p65 says 'Chance of cystic fibrosis is increased for Caucasian couples. Offer CF carrier screening on patient and partner.' The source states the raised chance for Caucasian couples but does not itself limit the offer to them; 'if a Caucasian couple' makes the offer conditional, which the source does not say outright. Integrator, after the fix: read PDF p65 (Appendix K, echogenic bowel): 'Chance of cystic fibrosis is increased for Caucasian couples. Offer CF carrier screening on patient and partner'; the line now offers screening to the patient and partner and gives the higher chance for Caucasian couples as the reason, not a limit."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3527,7 +4371,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-eb-iugr"
+      "ref": "ob-sm-eb-iugr",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p65: risk of growth restriction in the third trimester is increased; follow-up ultrasound around 30-32 weeks recommended. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3536,7 +4384,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-nf-def"
+      "ref": "ob-sm-nf-def",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p64 (Appendix K): increased nuchal thickness >=6 mm. Same. Appendix H (p55) gives a different definition, which the page states separately."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3545,7 +4397,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-nf-nipt"
+      "ref": "ob-sm-nf-nipt",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p64: nuchal thickness 6-7 mm, normal cardiac views and negative NIPT, no further testing. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3554,7 +4410,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-nf-recalc"
+      "ref": "ob-sm-nf-recalc",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p64: 6-7 mm, normal cardiac views, SIPS/IPS/Quad or no screen, chance of Down syndrome recalculated. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3563,7 +4423,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-nf-views"
+      "ref": "ob-sm-nf-views",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p65: 6-7 mm with cardiac views not well seen, recalculation plus prompt reassessment of cardiac views, by referral to Medical Genetics or an MFM service depending on health region. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3572,7 +4436,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-nf-7"
+      "ref": "ob-sm-nf-7",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p65: nuchal thickness 7 mm or greater, referral to Medical Genetics recommended. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3581,7 +4449,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-nb-def"
+      "ref": "ob-sm-nb-def",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p55: true midsagittal view of the profile; nasal bone considered absent when not visualized. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3590,7 +4462,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-genetics"
+      "ref": "ob-sm-genetics",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p64 management item 1: absent nasal bone (second trimester), consult with or refer to Medical Genetics. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3599,7 +4475,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-arsa-def"
+      "ref": "ob-sm-arsa-def",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p64: aberrant right subclavian artery (not routinely looked for). Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3608,7 +4488,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-genetics"
+      "ref": "ob-sm-genetics",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p64 management item 1: aberrant right subclavian artery, consult with or refer to Medical Genetics. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3617,7 +4501,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-genetics"
+      "ref": "ob-sm-genetics",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p64 management item 1: more than one marker, consult with or refer to Medical Genetics. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3626,7 +4514,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-vm-def"
+      "ref": "ob-sm-vm-def",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p55: mild ventriculomegaly is a lateral ventricle diameter >=10 mm and <=15 mm. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3635,7 +4527,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-vm"
+      "ref": "ob-sm-vm",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p64 management item 2: ventriculomegaly, referral to the Fetal Diagnosis Service or the Victoria MFM service. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3644,7 +4540,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-nf-h"
+      "ref": "ob-sm-nf-h",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p55: >=5 mm between 15 and 17wks 6d and greater than 6 mm between 18 and 23wks 6d. Same edges."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3653,7 +4553,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-sm-eb-report"
+      "ref": "ob-sm-eb-report",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p60: report echogenic bowel only if as bright or brighter than bone, otherwise do not comment on bowel echogenicity. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3662,7 +4566,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-all"
+      "ref": "ob-tw-all",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p32: chorionicity and amnionicity must be reported; with funded trisomy 21 screening, NT scan between 11 weeks 0 days and 13 weeks 6 days regardless of maternal age. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3671,7 +4579,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-dc"
+      "ref": "ob-tw-dc",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p32: dichorionic, growth, anatomy and transvaginal cervical length at 19-21 weeks, then growth every 3-4 weeks, more frequently if clinically indicated; obstetrician referral if not currently involved. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3680,7 +4592,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-mc"
+      "ref": "ob-tw-mc",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p32: monochorionic, from 16 weeks growth, fluid, UA Doppler PI and MCA PSV and/or signs of advanced TAPS every 2 weeks until delivery; anatomy, extended heart views and transvaginal cervical length at 19-21 weeks; obstetrician referral if not involved. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3689,7 +4605,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-tri"
+      "ref": "ob-tw-tri",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p32: triplets or higher, MFM referral recommended; NT scan 11wks 0d to 13wks 6d regardless of maternal age if funded screening chosen. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3698,7 +4618,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-mcda-mfm"
+      "ref": "ob-tw-mcda-mfm",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p33: every 2 weeks from 16 weeks until delivery, ideally at an MFM center. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3707,7 +4631,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-heart"
+      "ref": "ob-tw-heart",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p33: referral to an MFM site for extended heart views in addition to anatomical screening views between 20-24 weeks. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3716,7 +4644,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-taps-local"
+      "ref": "ob-tw-taps-local",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p33: if TAPS screening is not possible locally, referral to an MFM site at 30-32 weeks for otherwise uncomplicated twins may be considered. Same hedge. (The source prints 'Monochorionic dichorionic', an evident slip for diamniotic.)"
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3725,7 +4657,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-travel"
+      "ref": "ob-tw-travel",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p33: if the patient is unable to travel, the provider can request MFM telehealth or image review consultation. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3734,7 +4670,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-cx"
+      "ref": "ob-tw-cx",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p33: endovaginal length at the anatomy scan; >=25 mm and less than 30 mm, follow up 3-4 weeks later; >30 mm, no repeat if cervix appears normal transabdominally later, with 'unless indicated by other risk factors' only in the dichorionic list. Same; exactly 30 mm is unassigned in the source."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3743,7 +4683,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-cx-short"
+      "ref": "ob-tw-cx-short",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p34: the multiples section repeats the singleton actions (>=15 and <25 mm urgent report and OBGYN/MFM referral; <15 mm phone and hold, urgent referral), both new <24 weeks. Same as p26."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3752,7 +4696,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-dc-abn"
+      "ref": "ob-tw-dc-abn",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p34: abnormal growth, fluid or structural anomaly in either or both dichorionic twins, urgent report, referral to MFM and/or FDS per singleton criteria. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3761,7 +4709,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-mc-anomaly"
+      "ref": "ob-tw-mc-anomaly",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p34: structural anomaly suspected/identified in one or both monochorionic twins, urgent report, FDS or MFM by location. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3770,7 +4722,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-complex"
+      "ref": "ob-tw-complex",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p35: complex monochorionic twins, phone or verified report, MFM referral for urgent consult and triage. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3779,7 +4735,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-ttts"
+      "ref": "ob-tw-ttts",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p35: SDP <2.0 cm in one twin AND SDP >8.0 cm in the other; phone and await instructions; MFM for urgent consult and triage. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3788,7 +4748,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-taps"
+      "ref": "ob-tw-taps",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p36: donor MCA-PSV >=1.5 MoM with recipient <=0.8 MoM, or PSV discordance >=1.0 MoM, or signs of advanced TAPS (the four listed); phone and hold; MFM for urgent consult and triage. Same. The MCA Doppler section (p38) prints >1.5 and <0.8 MoM for the same finding."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3797,7 +4761,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-trap"
+      "ref": "ob-tw-trap",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p36: TRAP sequence, urgent report, FDS or MFM by location. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3806,7 +4774,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-conjoined"
+      "ref": "ob-tw-conjoined",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p36: conjoined twins, urgent report, FDS or MFM by location. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3815,7 +4787,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-fgr"
+      "ref": "ob-tw-fgr",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p35: growth restriction of one or both twins defined as AC or EFW <10th centile. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3824,7 +4800,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-efw"
+      "ref": "ob-tw-efw",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p35: EFW discordance >20%, formula (largest - smallest)/largest x 100%. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3833,7 +4813,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-ua"
+      "ref": "ob-tw-ua",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p35: absent or reversed end-diastolic flow in the umbilical artery of either twin. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3842,7 +4826,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-tw-dvp"
+      "ref": "ob-tw-dvp",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p35: 16 to 19wks 6d, >4 cm absolute difference; 20 weeks 0 days and up, >6 cm difference, or pocket >10 cm in either twin. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3851,7 +4839,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-ua-singleton"
+      "ref": "ob-ua-singleton",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p37: singleton with AC or EFW <10th centile on the WHO chart at 18wks 0d and over. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3860,7 +4852,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-ua-dc"
+      "ref": "ob-ua-dc",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p37: dichorionic twins and higher order multiples, all fetuses when at least one has AC or EFW <10th centile at 18wks 0d and over. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3869,7 +4865,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-ua-mc"
+      "ref": "ob-ua-mc",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p37: all monochorionic twins, each fetus, at 16wks 0d and over. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3878,7 +4878,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-ua-htn"
+      "ref": "ob-ua-htn",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p37: pregnancy complicated by preeclampsia or gestational hypertension. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3887,7 +4891,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-ua-request"
+      "ref": "ob-ua-request",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p37: at the reporting physician's request in select cases, e.g. a drop >50 centiles in AC or EFW over serial assessment, or borderline biometry with clinical risk factors for growth restriction. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3896,7 +4904,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-ua-normal"
+      "ref": "ob-ua-normal",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p37: normal when flow is positive through the cycle and PI <95th centile for gestational age; reference named for a free loop of cord. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3905,7 +4917,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-ua-pi"
+      "ref": "ob-ua-pi",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p37: PI greater than the 95th centile, urgent report, follow-up per the provincial MFM small fetus pathway. Same. (Exactly the 95th centile is neither normal nor abnormal as printed.)"
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3914,7 +4930,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-ua-edf"
+      "ref": "ob-ua-edf",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p37: critical new finding of absent or reversed end-diastolic flow, phone and await instructions, urgent OB or MFM referral if not already involved. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3923,7 +4943,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-mca-where"
+      "ref": "ob-mca-where",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p38: only done when clinically indicated; usually ordered, performed and interpreted at MFM centers; studies at other sites usually reviewed by MFM. Same hedges."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3932,7 +4956,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-mca-pi"
+      "ref": "ob-mca-pi",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p38 item c: in the small/growth restricted fetus at 36 weeks or greater, MCA PI and the cerebroplacental ratio evaluated in the community only under guidance of an MFM physician. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3941,7 +4969,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-bpp-breathing"
+      "ref": "ob-bpp-breathing",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p39 table: breathing, at least one episode continuing more than 30 seconds. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3950,7 +4982,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-bpp-movement"
+      "ref": "ob-bpp-movement",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p39 table: at least 3 body or limb movements. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3959,7 +4995,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-bpp-tone"
+      "ref": "ob-bpp-tone",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p39 table: an episode of active extension with return to flexion of a limb or trunk, or opening and closing of the hand. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3968,7 +5008,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-bpp-afv"
+      "ref": "ob-bpp-afv",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p39 table: SDP >=2 cm x 1 cm with no cord or fetal parts present. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3977,7 +5021,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-bpp-nst"
+      "ref": "ob-bpp-nst",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p39 table: NST, normal classification. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3986,7 +5034,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-bpp-30"
+      "ref": "ob-bpp-30",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p39: observe continuously for at least 30 minutes before assigning 0 points for any acute parameter. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -3995,7 +5047,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-bpp-8"
+      "ref": "ob-bpp-8",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p39: if a score of 8 can be achieved with ultrasound alone, an NST is not necessary. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -4004,7 +5060,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-mbpp"
+      "ref": "ob-mbpp",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p40: modified profile uses the NST and amniotic fluid, assessed by SDP. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -4013,7 +5073,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-bpp-action"
+      "ref": "ob-bpp-action",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p39: if the ultrasound component is not 8 out of 8, phone and await instructions before discharge. Same."
+      }
     },
     {
       "page": "obstetric-ultrasound",
@@ -4022,7 +5086,11 @@
       "items": [
         "ob-us-findings"
       ],
-      "ref": "ob-mbpp-action"
+      "ref": "ob-mbpp-action",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p40: if SDP <2.0 cm, phone and await instructions before discharging the patient. Same."
+      }
     }
   ],
   "dropped": []
