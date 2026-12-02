@@ -1,0 +1,177 @@
+---
+title: TMVR planning CT
+area: cardiac
+lead: ESCR/NASCI TMVR recommendations
+version: '2026'
+sources: [escr-nasci-tmvr-2026, reid-neo-lvot-2021, blanke-tmvr-2015, car-cstr-cardiac-ct-2-2024, car-cstr-cardiac-ct-1-2024, eacvi-structural-2023]
+checked: '2026-12-02'
+description: "CT before transcatheter mitral valve replacement, from ESCR/NASCI 2026: D-shaped annulus sizing, neo-LVOT, LVOT obstruction risk and access."
+---
+
+<Section id="applies-to" refs={['tm-scope', 'tm-after']}>
+
+<Scope>
+<Use>
+
+- CT before TMVR in a native mitral valve, including one with severe calcification (valve-in-MAC)
+- CT before TMVR in a failed surgical bioprosthesis (valve-in-valve) or repair ring (valve-in-ring)
+
+</Use>
+<NotFor>
+
+- CT after TMVR: <Link to="ct-after-transcatheter-valves" section="categories">CT after transcatheter valve replacement</Link>
+
+</NotFor>
+</Scope>
+
+</Section>
+
+<Section id="categories" refs={['tm-nlvot-2', 'tm-nlvot-17', 'tm-nlvot-15', 'tm-device', 'tm-debate', 'tm-viv-less', 'tm-important', 'tm-not-sole']}>
+
+| Predicted neo-LVOT area | Meaning |
+|---|---|
+| &lt; 2 cm² | At risk of significant LVOT obstruction |
+| &lt; 1.7 cm² | Predicts LVOT obstruction (sensitivity 96.2%, specificity 92.3%) |
+| Near 1.5 cm² | Contraindicates TMVR, or needs adjunctive measures such as septal reduction |
+
+| Device | High risk of obstruction |
+|---|---|
+| Tendyne | &lt; 1.5 cm² |
+| Intrepid | &lt; 1.3 cm² |
+
+- The cut-off is still debated, and is considered device- and patient-specific.
+- In valve-in-valve, 1.7 cm² is less predictive, as there is no native anterior leaflet.
+- The neo-LVOT area remains one of the most important predictors of LVOT obstruction.
+- It is not the sole determinant: ventricular and device geometry, LV function and the anterior leaflet count too.
+
+</Section>
+
+<Section id="management" refs={['tm-phases', 'tm-skirt', 'tm-lampoon', 'tm-skirt-def', 'tm-after']}>
+
+- Examine several systolic phases: the LVOT is smaller at end-systole and larger in early to mid-systole.
+- If the predicted frame neo-LVOT is below the cut-off, measure the skirt neo-LVOT next.
+
+| Skirt neo-LVOT | Next |
+|---|---|
+| Normal size | Suitable for LAMPOON |
+| Also small | May benefit from septal reduction, including septal scoring along the midline endocardium |
+
+- Skirt neo-LVOT: the neo-LVOT at the level of the valve's fabric skirt. LAMPOON may not completely relieve obstruction caused by the skirt.
+- After the procedure: <Link to="ct-after-transcatheter-valves" section="categories">CT after transcatheter valve replacement</Link>.
+
+</Section>
+
+<Section id="measurement" refs={['tm-dshape-pref', 'tm-dshape', 'tm-landmarks', 'tm-diastole', 'tm-systole-repeat', 'tm-phase-report', 'tm-area', 'tm-area-projection', 'tm-tt', 'tm-ic', 'tm-sl', 'tm-area-perim-use', 'tm-no-algorithm', 'tm-mac-trace', 'tm-mac-sizing', 'tm-viv-inner', 'tm-ring-unreliable']}>
+
+### Annulus
+
+- Segmenting the D-shaped annulus is preferred.
+- The D-shaped annulus is limited anteriorly by the trigone-to-trigone (TT) line, leaving out the aortomitral continuity.
+- Identify the two fibrous trigones first, where left atrial and LV blood meet, commonly at the basal insertion points of the anterior and posterior leaflets.
+- Prefer diastolic phases for sizing and device planning, when the annulus is larger.
+- Segment it then, usually in mid to late diastole, and repeat in mid- or end-systole: the landmark for the virtual valve.
+- Report the sizing phase as a percentage of the R–R interval.
+
+| Measurement | Definition |
+|---|---|
+| Area | Of the D-shaped contour, projected onto the annular plane |
+| Perimeter | The posterior annulus plus the TT distance |
+| TT distance | Straight line between the trigones |
+| Intercommissural (IC) diameter | The largest annular diameter parallel to TT; the same in the saddle and D-shaped annulus |
+| Septal–lateral (SL) diameter | Perpendicular to IC; larger in the saddle than in the D-shaped annulus |
+
+- Area and perimeter are the measurements most used for device sizing.
+- There is no single sizing method: each device has the manufacturer's own.
+- Valve-in-MAC: trace the inner border of the calcium smoothly, ignoring small irregularities.
+- Valve-in-MAC: report all annular measurements, although sizing generally relies on area and average diameter rather than perimeter.
+- Valve-in-valve and valve-in-ring: measure the inner diameters in the least artefacted images, whatever the cardiac phase.
+- Valve-in-ring: the ring's dimensions from the manufacturer are not reliable for sizing, as surgery can change its shape.
+
+### Neo-LVOT simulation <Refs refs={['tm-model', 'tm-offset', 'tm-border', 'tm-mpr', 'tm-centreline', 'tm-aml-not-modelled']} />
+
+- Place a device model (from a simple cylinder, e.g. Sapien 3, to a complex shape, e.g. Tendyne) on the central axis of the annulus, and advance it to the intended seating position.
+- The device is placed with a 20% atrial offset. In valve-in-MAC with Sapien valves this lowers the risk of embolization, but raises the risk of LVOT obstruction.
+- The neo-LVOT is bordered by the displaced anterior leaflet, the valve frame and the septum.
+- Measure its cross-sectional area on multiplanar reformats.
+- Take the smallest area, at the site of greatest encroachment, on a plane at right angles to a centreline through the LVOT.
+- Current simulation software does not account for the residual anterior leaflet, which can protrude into the neo-LVOT and cause dynamic obstruction.
+
+### LVOT obstruction risk factors <Refs refs={['tm-risk', 'tm-risk-2', 'tm-angle-def', 'tm-angle-risk']} />
+
+| CT risk factor | Threshold |
+|---|---|
+| Anterior leaflet length | &gt; 25 mm |
+| Basal septal hypertrophy | &gt; 15 mm |
+| Myocardial hypertrophy (LV mass index) | &gt; 105 g/m² |
+| Aortomitral angle | &lt; 90° |
+| Small LV cavity (end-diastolic diameter) | &lt; 48 mm |
+| Small LV end-systolic volume | Present |
+| Calcium protruding into the LVOT or affecting the anterior leaflet | Present |
+| Preserved ejection fraction | Present |
+
+- Aortomitral angle: between the mitral annular trajectory line and the LVOT long axis, on an end-systolic three-chamber view.
+- Parallel mitral and aortic annuli (an obtuse angle) are considered protective; an acute, perpendicular-like orientation carries more risk.
+
+### Neighbouring structures <Refs refs={['tm-lcx', 'tm-lcx-compression', 'tm-laa']} />
+
+- Left circumflex artery: measure its distance from the annulus in short axis at the posterolateral annulus, the shortest distance from the outer border of the annulus to the artery.
+- After TMVR, compression of the circumflex can cause new wall-motion abnormalities.
+- Left atrial appendage: if no access scan is needed and the appendage has a filling defect, a delayed scan covering it could help rule out thrombus.
+
+### Transseptal access <Refs refs={['tm-venous', 'tm-venous-anatomy', 'tm-puncture', 'tm-distance', 'tm-septal-anomaly', 'tm-pfo', 'tm-la-size', 'tm-altavalve']} />
+
+- Report the patency of the venous access.
+- Report any abnormal anatomy or venous occlusion.
+- Puncture site: typically infero-posterior, or 3.5 to 4 cm above the mitral annulus, for a coaxial valve position.
+- Measure the distance from the puncture site to the mitral valve.
+- Measure the atrial septal thickness.
+- Report anomalies of the interatrial septum, such as a patent foramen ovale or a floppy septum, which can complicate the procedure.
+- Left atrial size: needed for AltaValve, which anchors in the left atrium.
+
+</Section>
+
+<Section id="reporting" refs={['tm-report-set', 'tm-report-nlvot', 'tm-report-predictors']}>
+
+- Report all standard annular measurements (area, perimeter, TT, IC and SL diameters, neo-LVOT), with the device-specific leaflet, subvalvular and atrial anatomy.
+- Report the neo-LVOT area in the systolic phase when it is narrowest, and that phase.
+- Report the predictors of LVOT obstruction (the table above).
+
+### Fluoroscopic projection <Refs refs={['tm-fluoro', 'tm-fluoro-software', 'tm-fluoro-curve', 'tm-fluoro-views']} />
+
+- CT angle prediction, with simulated views (such as SL and TT) and coronary sinus landmarks, is critical for a coplanar projection of the mitral annulus.
+- Dedicated software helps predict the angles.
+- The coplanar angles form a curve: a cranial or caudal angle for each LAO or RAO angle.
+- The SL (A2–P2) view is generally within practical C-arm angles; the TT view is not. A compromise view between them has proved effective.
+
+</Section>
+
+<Section id="technique" refs={['tm-t-cycle', 'tm-t-modulation', 'tm-t-no-mod', 'tm-t-recon', 'tm-t-af', 'tm-t-venous', 'tm-t-car-venous']}>
+
+| | |
+|---|---|
+| Cardiac CTA | Full cardiac cycle: retrospective ECG gating, or prospective triggering on single-beat scanners |
+| Tube current | Limit dose modulation. CAR part 1: consider no modulation, for better image quality |
+| Reconstruction | Isotropic voxels ≤ 1.0 mm, every 5–10% of the R–R cycle |
+| Atrial fibrillation or fast rates | Reconstruct at absolute delays, every 50 ms after the R peak |
+| Venous access | A venous phase of the chest and abdomen, to the iliac and common femoral veins, 60–90 s after contrast. CAR: delayed imaging of the abdomen and pelvis, to the femoral heads, is required |
+
+</Section>
+
+<Section id="background" refs={['tm-mandatory', 'tm-car-nlvot', 'tm-saddle', 'tm-dshape-repro', 'tm-viv-rate', 'tm-vir-rate', 'tm-vimac', 'tm-risk', 'tm-viv-posts', 'tm-viv-escr', 'tm-vir-aml']}>
+
+CT is mandatory to confirm suitability for TMVR and to plan it. The neo-LVOT size is essential in predicting the risk of LVOT obstruction.
+
+The annulus is saddle-shaped: its peaks are at the posterior leaflet insertion and at the level of the aortic valve, its low points at the fibrous trigones. The D-shaped annulus leaves out the aortomitral continuity and is more reproducible for device sizing.
+
+| Procedure | LVOT obstruction |
+|---|---|
+| Valve-in-valve | 2.2–2.6% of cases |
+| Valve-in-ring | 5–8% of procedures |
+| Valve-in-MAC | The most important independent predictor of 30-day and 1-year mortality; procedural mortality after it up to 45% |
+
+- Native valve: weigh the CT risk factors under Measurement, among them anterior leaflet length and basal septal hypertrophy.
+- Valve-in-valve: the failing leaflets reach at most the tips of the stent posts, so the prosthesis's height, rather than its size, matters.
+- Valve-in-valve: pericardial valves carry more risk than porcine ones; a prosthesis tilted toward the septum raises the risk.
+- Valve-in-ring: the valve displaces the anterior leaflet toward the LVOT and septum; a longer anterior leaflet appears to be a particularly relevant risk factor.
+
+</Section>

@@ -560,7 +560,8 @@
     "url": "https://doi.org/10.1177/08465371241233240",
     "access": "open",
     "reuse": "unknown",
-    "note": "Journal PDF (14 pages, print pp. 488-501; PDF page n = p. 487+n) downloaded from car.ca (car.ca/wp-content/uploads/2025/05/CAR-and-CSTR-Cardiac-Computed-Tomography-CT-Practice-Guidelines-Part-1-Coronary-CT-Angiography_2024.pdf) on 2026-11-27, with a .txt copy. Endorsed by NASCI. Crossref and OpenAlex list the licence as CC BY-NC 4.0; the PDF itself says only \"© The Author(s) 2024\" and points to SAGE reuse guidelines (same situation as car-cstr-lcs-2025). No tables reproduced until the owner rules."
+    "note": "Journal PDF (14 pages, print pp. 488-501; PDF page n = p. 487+n) downloaded from car.ca (car.ca/wp-content/uploads/2025/05/CAR-and-CSTR-Cardiac-Computed-Tomography-CT-Practice-Guidelines-Part-1-Coronary-CT-Angiography_2024.pdf) on 2026-11-27, with a .txt copy. Endorsed by NASCI. Crossref and OpenAlex list the licence as CC BY-NC 4.0; the PDF itself says only \"© The Author(s) 2024\" and points to SAGE reuse guidelines (same situation as car-cstr-lcs-2025). No tables reproduced until the owner rules.",
+    "short": "CAR/CSTR cardiac CT 2024, part 1"
   },
   {
     "id": "car-cstr-cardiac-ct-2-2024",
@@ -571,7 +572,8 @@
     "url": "https://doi.org/10.1177/08465371241233228",
     "access": "open",
     "reuse": "unknown",
-    "note": "Online-first journal PDF (16 pages numbered 1-16; print pp. 502-517, so print page = PDF page + 501) downloaded from car.ca (car.ca/wp-content/uploads/2025/05/CAR_CSTR-Cardiac-Computed-Tomography-CT-Practice-Guidelines_-Part-2-Non-Coronary-Imaging_2024.pdf) on 2026-11-27, with a .txt copy. SAGE's own PDF answered 403 behind a Cloudflare check. Crossref lists the licence as CC BY-NC 4.0; the PDF says only \"© The Author(s) 2024\" with SAGE reuse guidelines. No tables in the document."
+    "note": "Online-first journal PDF (16 pages numbered 1-16; print pp. 502-517, so print page = PDF page + 501) downloaded from car.ca (car.ca/wp-content/uploads/2025/05/CAR_CSTR-Cardiac-Computed-Tomography-CT-Practice-Guidelines_-Part-2-Non-Coronary-Imaging_2024.pdf) on 2026-11-27, with a .txt copy. SAGE's own PDF answered 403 behind a Cloudflare check. Crossref lists the licence as CC BY-NC 4.0; the PDF says only \"© The Author(s) 2024\" with SAGE reuse guidelines. No tables in the document.",
+    "short": "CAR/CSTR cardiac CT 2024, part 2"
   },
   {
     "id": "car-cardiovascular-referral-2024",
@@ -604,7 +606,8 @@
     "url": "https://doi.org/10.1148/ryct.220183",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "The RSNA published PDF as deposited in UCLA's eScholarship repository (escholarship.org/uc/item/3rd3s4t9; 24 pages = 1 cover + article pages 1-23, so printed page = PDF page - 1), downloaded 2026-11-27 with a .txt copy. PMC9627235 itself answers curl with a reCAPTCHA page, its XML is not released by the publisher, and the RSNA, JCCT and JACC sites answered 403 (Cloudflare); not circumvented. The PDF says \"© 2022 Society of Cardiovascular Computed Tomography. Published by RSNA with permission\" and \"This copy is for personal use only\", so restate and link. Still current: the SCCT 2026 reporting update (scct-ccta-reporting-2026) reports by CAD-RADS 2.0."
+    "note": "The RSNA published PDF as deposited in UCLA's eScholarship repository (escholarship.org/uc/item/3rd3s4t9; 24 pages = 1 cover + article pages 1-23, so printed page = PDF page - 1), downloaded 2026-11-27 with a .txt copy. PMC9627235 itself answers curl with a reCAPTCHA page, its XML is not released by the publisher, and the RSNA, JCCT and JACC sites answered 403 (Cloudflare); not circumvented. The PDF says \"© 2022 Society of Cardiovascular Computed Tomography. Published by RSNA with permission\" and \"This copy is for personal use only\", so restate and link. Still current: the SCCT 2026 reporting update (scct-ccta-reporting-2026) reports by CAD-RADS 2.0.",
+    "short": "CAD-RADS 2.0"
   },
   {
     "id": "scct-ccta-reporting-2026",
@@ -615,7 +618,8 @@
     "url": "https://doi.org/10.1016/j.jcct.2026.08.014",
     "access": "open",
     "reuse": "reproduce",
-    "note": "Publisher's PDF as posted in the University of Zurich repository (ZORA, zora.uzh.ch/handle/20.500.14742/251366; 25 pages = 1 cover + pp. 459-482, so printed page = PDF page + 457), downloaded 2026-11-27 with a .txt copy. The article states \"This is an open access article under the CC BY license\" (CC BY 4.0): may be reproduced with attribution. Not cited by the page; found as the current SCCT reporting document."
+    "note": "Publisher's PDF as posted in the University of Zurich repository (ZORA, zora.uzh.ch/handle/20.500.14742/251366; 25 pages = 1 cover + pp. 459-482, so printed page = PDF page + 457), downloaded 2026-11-27 with a .txt copy. The article states \"This is an open access article under the CC BY license\" (CC BY 4.0): may be reproduced with attribution. Not cited by the page; found as the current SCCT reporting document.",
+    "short": "SCCT CCTA reporting 2026"
   },
   {
     "id": "scct-ccta-acquisition-2016",
@@ -626,7 +630,8 @@
     "url": "https://doi.org/10.1016/j.jcct.2016.10.002",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Read 2026-11-28 from the full text posted at cdn-corpweb.heartflow.com/assets/docs/SCCT_guidelines_for_the_perf/SCCT_guidelines_for_the_perf.html, an HTML conversion of the publisher's PDF (all 15 pages, pp. 435-449, page numbers from its running headers), saved with a text copy; no reprint permission is shown there, and the owner approved using it (in chat, 2026-11-28). '© 2016 Society of Cardiovascular Computed Tomography. Published by Elsevier Inc. All rights reserved': restate and link only. CAR Part 1 cites it (ref 9) for contrast and heart-rate technique; it is the SCCT acquisition reference behind the CCTA page's troubleshooting tables. Earlier (2026-11-27): closed access per Crossref/OpenAlex and the journal site behind a Cloudflare check (not circumvented)."
+    "note": "Read 2026-11-28 from the full text posted at cdn-corpweb.heartflow.com/assets/docs/SCCT_guidelines_for_the_perf/SCCT_guidelines_for_the_perf.html, an HTML conversion of the publisher's PDF (all 15 pages, pp. 435-449, page numbers from its running headers), saved with a text copy; no reprint permission is shown there, and the owner approved using it (in chat, 2026-11-28). '© 2016 Society of Cardiovascular Computed Tomography. Published by Elsevier Inc. All rights reserved': restate and link only. CAR Part 1 cites it (ref 9) for contrast and heart-rate technique; it is the SCCT acquisition reference behind the CCTA page's troubleshooting tables. Earlier (2026-11-27): closed access per Crossref/OpenAlex and the journal site behind a Cloudflare check (not circumvented).",
+    "short": "SCCT CCTA acquisition 2016"
   },
   {
     "id": "scct-tavi-2019",
@@ -637,7 +642,8 @@
     "url": "https://doi.org/10.1016/j.jcct.2018.11.008",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Accepted manuscript (Word file 'TAVR Guideline_Revision 21OCT2018_CORRECTION_AFTER_JCCT_PROOFS_JWM.docx') from the University of Cambridge repository (handle 1810/288905, rioxx version AM, licence all-rights-reserved), fetched through the repository's API (api.repository.cam.ac.uk) on 2026-11-27 because the handle page answered 503; saved as scct-tavi-2019.docx with a textutil .txt copy. No page numbers: locate by section and table. The JACC Cardiovasc Imaging co-publication (the one tavr.md cites) is free on jacc.org/ScienceDirect but both answered 403 (Cloudflare); not circumvented."
+    "note": "Accepted manuscript (Word file 'TAVR Guideline_Revision 21OCT2018_CORRECTION_AFTER_JCCT_PROOFS_JWM.docx') from the University of Cambridge repository (handle 1810/288905, rioxx version AM, licence all-rights-reserved), fetched through the repository's API (api.repository.cam.ac.uk) on 2026-11-27 because the handle page answered 503; saved as scct-tavi-2019.docx with a textutil .txt copy. No page numbers: locate by section and table. The JACC Cardiovasc Imaging co-publication (the one tavr.md cites) is free on jacc.org/ScienceDirect but both answered 403 (Cloudflare); not circumvented.",
+    "short": "SCCT TAVR 2019"
   },
   {
     "id": "scct-tavi-2012",
@@ -659,7 +665,8 @@
     "url": "https://doi.org/10.1007/s00330-019-06357-8",
     "access": "open",
     "reuse": "reproduce",
-    "note": "Full text from Europe PMC (PMC7160220, fullTextXML) saved 2026-11-27 as francone-escr-tavi-2020.xml with a text copy (tables kept row by row). No print page numbers in the XML: locate by section and table. Springer's own PDF answered with a JavaScript 'Client Challenge' (not circumvented). CC BY 4.0: may be reproduced with attribution."
+    "note": "Full text from Europe PMC (PMC7160220, fullTextXML) saved 2026-11-27 as francone-escr-tavi-2020.xml with a text copy (tables kept row by row). No print page numbers in the XML: locate by section and table. Springer's own PDF answered with a JavaScript 'Client Challenge' (not circumvented). CC BY 4.0: may be reproduced with attribution.",
+    "short": "ESCR TAVI 2020"
   },
   {
     "id": "scct-prosthetic-valves-2025",
@@ -670,7 +677,8 @@
     "url": "https://doi.org/10.1016/j.jcct.2025.04.007",
     "access": "open",
     "reuse": "reproduce",
-    "note": "Publisher's PDF (21 pages, pp. 366-386; printed page = PDF page + 365) from the University of Antwerp repository (repository.uantwerpen.be/docstore/d:irua:31406), downloaded 2026-11-27 with a .txt copy. The article states it is open access under CC BY-NC-ND 4.0: verbatim, non-commercial, attributed reproduction only, no adapted versions. Not cited by the pages; found as the current SCCT document on post-implant valve CT."
+    "note": "Publisher's PDF (21 pages, pp. 366-386; printed page = PDF page + 365) from the University of Antwerp repository (repository.uantwerpen.be/docstore/d:irua:31406), downloaded 2026-11-27 with a .txt copy. The article states it is open access under CC BY-NC-ND 4.0: verbatim, non-commercial, attributed reproduction only, no adapted versions. Not cited by the pages; found as the current SCCT document on post-implant valve CT.",
+    "short": "SCCT prosthetic valves 2025"
   },
   {
     "id": "blanke-tmvr-2015",
@@ -681,7 +689,8 @@
     "url": "https://doi.org/10.1016/j.jcmg.2015.08.004",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "Cited by tmvr.md as its foundational consensus (the page's year, 2015, is right). Read 2026-11-29 from the owner's copy of the publisher's PDF (18 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "Cited by tmvr.md as its foundational consensus (the page's year, 2015, is right). Read 2026-11-29 from the owner's copy of the publisher's PDF (18 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Blanke 2015, TMVR imaging"
   },
   {
     "id": "reid-neo-lvot-2021",
@@ -692,7 +701,8 @@
     "url": "https://doi.org/10.1016/j.jcmg.2020.09.027",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "Cited by tmvr.md for the neo-LVOT simulation method and the <=1.7 cm2 threshold. Read 2026-11-29 from the owner's copy of the publisher's PDF (13 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "Cited by tmvr.md for the neo-LVOT simulation method and the <=1.7 cm2 threshold. Read 2026-11-29 from the owner's copy of the publisher's PDF (13 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Reid 2021, neo-LVOT"
   },
   {
     "id": "pulerwitz-mv-tv-ct-2020",
@@ -703,7 +713,8 @@
     "url": "https://doi.org/10.1016/j.jcmg.2019.01.041",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "Cited by tmvr.md for CT protocol. Read 2026-11-29 from the owner's copy of the publisher's PDF (15 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "Cited by tmvr.md for CT protocol. Read 2026-11-29 from the owner's copy of the publisher's PDF (15 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Pulerwitz 2020"
   },
   {
     "id": "escr-nasci-tmvr-2026",
@@ -714,7 +725,8 @@
     "url": "https://doi.org/10.1007/s00330-026-12955-0",
     "access": "open",
     "reuse": "reproduce",
-    "note": "Newest society document on CT for TMVR (found by PubMed search; not cited by the page); leads TMVR CT by the owner's ruling (B3-tmvr-ct-17). Open access under CC BY 4.0 (p. 1). Read 2026-11-29 from the publisher's PDF (23 pages, online first), which the owner supplied; link.springer.com had answered automated requests with a 'Client Challenge' page on 2026-11-27. Its own tables may be reproduced with attribution and a link to the licence; third-party images keep their own terms."
+    "note": "Newest society document on CT for TMVR (found by PubMed search; not cited by the page); leads TMVR CT by the owner's ruling (B3-tmvr-ct-17). Open access under CC BY 4.0 (p. 1). Read 2026-11-29 from the publisher's PDF (23 pages, online first), which the owner supplied; link.springer.com had answered automated requests with a 'Client Challenge' page on 2026-11-27. Its own tables may be reproduced with attribution and a link to the licence; third-party images keep their own terms.",
+    "short": "ESCR/NASCI TMVR 2026"
   },
   {
     "id": "eacvi-structural-2023",
@@ -725,7 +737,8 @@
     "url": "https://doi.org/10.1093/ehjci/jead096",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Publisher's PDF from Leiden University's repository (handle 1887/3762046; 61 pages = 1 cover + e209-e268, so page = e(PDF page + 207)), downloaded 2026-11-27 with a .txt copy. The repository labels it CC BY 4.0, but the article itself says \"© The Author(s) 2023 ... All rights reserved\" (OUP), so restate and link. Not cited by the pages."
+    "note": "Publisher's PDF from Leiden University's repository (handle 1887/3762046; 61 pages = 1 cover + e209-e268, so page = e(PDF page + 207)), downloaded 2026-11-27 with a .txt copy. The repository labels it CC BY 4.0, but the article itself says \"© The Author(s) 2023 ... All rights reserved\" (OUP), so restate and link. Not cited by the pages.",
+    "short": "EACVI structural 2023"
   },
   {
     "id": "hell-ttvi-ct-2021",
@@ -736,7 +749,8 @@
     "url": "https://doi.org/10.1093/ehjci/jeaa308",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "Cited by ttvr.md (citation correct). Read 2026-11-29 from the owner's copy of the publisher's PDF (10 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "Cited by ttvr.md (citation correct). Read 2026-11-29 from the owner's copy of the publisher's PDF (10 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Hell 2021"
   },
   {
     "id": "hausleiter-ttvr-2025",
@@ -747,7 +761,8 @@
     "url": "https://doi.org/10.1016/j.jacc.2024.10.071",
     "access": "open",
     "reuse": "reproduce",
-    "note": "Publisher's PDF (27 pages, pp. 265-291; printed page = PDF page + 264) from IRIS, the San Raffaele University repository (iris.unisr.it, handle 20.500.11768/190562), downloaded 2026-11-27 with a .txt copy. Open access under CC BY-NC-ND 4.0 (stated on p. 265): verbatim, non-commercial, attributed reproduction only. Labelled 'JACC State-of-the-Art Review'; its abstract calls itself a consensus document (ttvr.md calls it an international expert consensus)."
+    "note": "Publisher's PDF (27 pages, pp. 265-291; printed page = PDF page + 264) from IRIS, the San Raffaele University repository (iris.unisr.it, handle 20.500.11768/190562), downloaded 2026-11-27 with a .txt copy. Open access under CC BY-NC-ND 4.0 (stated on p. 265): verbatim, non-commercial, attributed reproduction only. Labelled 'JACC State-of-the-Art Review'; its abstract calls itself a consensus document (ttvr.md calls it an international expert consensus).",
+    "short": "Hausleiter 2025"
   },
   {
     "id": "yang-ttvi-ct-2024",
@@ -769,7 +784,8 @@
     "url": "https://doi.org/10.1016/j.jcin.2019.08.054",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "laao.md has no references at all; this is the expert CT document for its planning content. Read 2026-11-29 from the owner's copy of the publisher's PDF (16 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "laao.md has no references at all; this is the expert CT document for its planning content. Read 2026-11-29 from the owner's copy of the publisher's PDF (16 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Korsholm 2020"
   },
   {
     "id": "korsholm-laao-post-ct-2024",
@@ -780,7 +796,8 @@
     "url": "https://doi.org/10.1016/j.jcin.2024.04.050",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "The expert CT document for imaging after LAA occlusion (not cited by laao.md). Read 2026-11-29 from the owner's copy of the publisher's PDF (18 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "The expert CT document for imaging after LAA occlusion (not cited by laao.md). Read 2026-11-29 from the owner's copy of the publisher's PDF (18 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Korsholm 2024"
   },
   {
     "id": "eacvi-la-laa-2025",
@@ -791,7 +808,8 @@
     "url": "https://doi.org/10.1093/ehjci/jeaf014",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Publisher's PDF from Leiden University's repository (handle 1887/4301233; 30 pages = 1 cover + pp. 385-413, so printed page = PDF page + 383), downloaded 2026-11-27 with a .txt copy (HAL's copy sits behind a bot check; not used). OUP permissions statement: reproduction needs permission, so restate and link. Not cited by the pages; the one readable society document on LAA imaging for laao.md."
+    "note": "Publisher's PDF from Leiden University's repository (handle 1887/4301233; 30 pages = 1 cover + pp. 385-413, so printed page = PDF page + 383), downloaded 2026-11-27 with a .txt copy (HAL's copy sits behind a bot check; not used). OUP permissions statement: reproduction needs permission, so restate and link. Not cited by the pages; the one readable society document on LAA imaging for laao.md.",
+    "short": "EACVI 2025, LA and LAA"
   },
   {
     "id": "elaacc-laac-2026",
@@ -813,7 +831,8 @@
     "url": "https://doi.org/10.1016/j.echo.2017.02.009",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Journal PDF (21 pages, pp. 372-392; printed page = PDF page + 371) from asecho.org's guideline page (www.asecho.org/guideline/update-of-aortic-valve-stenosis/), downloaded 2026-11-27 with a .txt copy. Copyright ASE/EACVI, so restate and link."
+    "note": "Journal PDF (21 pages, pp. 372-392; printed page = PDF page + 371) from asecho.org's guideline page (www.asecho.org/guideline/update-of-aortic-valve-stenosis/), downloaded 2026-11-27 with a .txt copy. Copyright ASE/EACVI, so restate and link.",
+    "short": "ASE/EACVI 2017"
   },
   {
     "id": "eae-ase-valve-stenosis-2009",
@@ -824,7 +843,8 @@
     "url": "https://doi.org/10.1016/j.echo.2008.11.029",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Journal PDF (23 pages = pp. 1-23) from asecho.org (www.asecho.org/guideline/valve-stenosis/, file '2009_Echo-Assessment-of-Valve-Stenosis_note_added.pdf'), downloaded 2026-11-27 with a .txt copy. ASE has added a note on p. 1: since this guideline ASE endorsed the 2014 AHA/ACC VHD guideline, and the 2014 AHA/ACC stages of mitral stenosis and valve areas \"should be used instead of the descriptions and values for mitral stenosis in ASE's 2009 guideline\". Republished with permission from the ESC; copyright held, so restate and link."
+    "note": "Journal PDF (23 pages = pp. 1-23) from asecho.org (www.asecho.org/guideline/valve-stenosis/, file '2009_Echo-Assessment-of-Valve-Stenosis_note_added.pdf'), downloaded 2026-11-27 with a .txt copy. ASE has added a note on p. 1: since this guideline ASE endorsed the 2014 AHA/ACC VHD guideline, and the 2014 AHA/ACC stages of mitral stenosis and valve areas \"should be used instead of the descriptions and values for mitral stenosis in ASE's 2009 guideline\". Republished with permission from the ESC; copyright held, so restate and link.",
+    "short": "EAE/ASE 2009"
   },
   {
     "id": "ase-scmr-regurgitation-2017",
@@ -835,7 +855,8 @@
     "url": "https://doi.org/10.1016/j.echo.2017.01.007",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Journal PDF (69 pages, pp. 303-371; printed page = PDF page + 302) from asecho.org (www.asecho.org/guideline/native-valvular-regurgitation/), downloaded 2026-11-27 with a .txt copy. Copyright 2017 ASE, so restate and link. Still ASE's current regurgitation guideline: ASE's October 2026 AR quick guide cites it."
+    "note": "Journal PDF (69 pages, pp. 303-371; printed page = PDF page + 302) from asecho.org (www.asecho.org/guideline/native-valvular-regurgitation/), downloaded 2026-11-27 with a .txt copy. Copyright 2017 ASE, so restate and link. Still ASE's current regurgitation guideline: ASE's October 2026 AR quick guide cites it.",
+    "short": "ASE/SCMR 2017"
   },
   {
     "id": "acc-aha-vhd-2020",
@@ -846,7 +867,8 @@
     "url": "https://doi.org/10.1161/CIR.0000000000000923",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Circulation PDF (156 pages = e72-e227; page = e(PDF page + 71)) hosted by the Society of Thoracic Surgeons, an endorsing society (sts.org/sites/default/files/Endorsed Guidelines/2020 Guideline Valvular Heart Disease.pdf), downloaded 2026-11-27 with a .txt copy. ahajournals.org and jacc.org answered 403 (Cloudflare). © 2020 ACC and AHA; reuse by permission only, so restate and link."
+    "note": "Circulation PDF (156 pages = e72-e227; page = e(PDF page + 71)) hosted by the Society of Thoracic Surgeons, an endorsing society (sts.org/sites/default/files/Endorsed Guidelines/2020 Guideline Valvular Heart Disease.pdf), downloaded 2026-11-27 with a .txt copy. ahajournals.org and jacc.org answered 403 (Cloudflare). © 2020 ACC and AHA; reuse by permission only, so restate and link.",
+    "short": "ACC/AHA valve 2020"
   },
   {
     "id": "esc-eacts-vhd-2025",
@@ -857,7 +879,8 @@
     "url": "https://doi.org/10.1093/eurheartj/ehaf194",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "The European Journal of Cardio-Thoracic Surgery co-publication (identical text; 109 pages numbered 1-109), the publisher's PDF as deposited in IRIS, the San Raffaele University repository (iris.unisr.it, handle 20.500.11768/200606), downloaded 2026-11-27 with a .txt copy. Locations are EJCTS pages, not EHJ pages. academic.oup.com and Amsterdam UMC's copy answered Cloudflare checks (not circumvented). \"Published for personal and educational use only ... may not be reproduced ... without written permission\", so restate and link."
+    "note": "The European Journal of Cardio-Thoracic Surgery co-publication (identical text; 109 pages numbered 1-109), the publisher's PDF as deposited in IRIS, the San Raffaele University repository (iris.unisr.it, handle 20.500.11768/200606), downloaded 2026-11-27 with a .txt copy. Locations are EJCTS pages, not EHJ pages. academic.oup.com and Amsterdam UMC's copy answered Cloudflare checks (not circumvented). \"Published for personal and educational use only ... may not be reproduced ... without written permission\", so restate and link.",
+    "short": "ESC/EACTS 2025"
   },
   {
     "id": "acc-ecdp-tr-2025",
@@ -868,7 +891,8 @@
     "url": "https://doi.org/10.1016/j.jacc.2025.07.002",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "valves/index.md relies on it for the 5-grade TR scheme and the referral advice. Read 2026-11-29 from the owner's copy of the publisher's PDF (40 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "valves/index.md relies on it for the 5-grade TR scheme and the referral advice. Read 2026-11-29 from the owner's copy of the publisher's PDF (40 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "ACC TR pathway 2025"
   },
   {
     "id": "myerson-ar-cmr-2012",
@@ -879,7 +903,8 @@
     "url": "https://doi.org/10.1161/CIRCULATIONAHA.111.083600",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "Primary paper for the page's 'RF >33%: 85% vs 8% progression to surgery (Myerson)'. Read 2026-11-29 from the owner's copy of the publisher's PDF (9 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "Primary paper for the page's 'RF >33%: 85% vs 8% progression to surgery (Myerson)'. Read 2026-11-29 from the owner's copy of the publisher's PDF (9 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Myerson 2012"
   },
   {
     "id": "myerson-mr-cmr-2016",
@@ -890,7 +915,8 @@
     "url": "https://doi.org/10.1161/CIRCULATIONAHA.115.017888",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Accepted manuscript as published ahead of print by Circulation (32 pages; manuscript pagination, no journal page numbers), from White Rose Research Online (eprints.whiterose.ac.uk/100181, 'Version: Accepted Version'), downloaded 2026-11-27 with a .txt copy (the <= sign drops out of the text copy). Copyright 2016 AHA, all rights reserved, so restate and link."
+    "note": "Accepted manuscript as published ahead of print by Circulation (32 pages; manuscript pagination, no journal page numbers), from White Rose Research Online (eprints.whiterose.ac.uk/100181, 'Version: Accepted Version'), downloaded 2026-11-27 with a .txt copy (the <= sign drops out of the text copy). Copyright 2016 AHA, all rights reserved, so restate and link.",
+    "short": "Myerson 2016"
   },
   {
     "id": "malahfji-ar-cmr-2023",
@@ -901,7 +927,8 @@
     "url": "https://doi.org/10.1016/j.jacc.2023.03.001",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Primary paper for the page's Malahfji rows. Full text read 2026-11-28 from the NSF Public Access Repository (par.nsf.gov/biblio/10445583, labelled 'Accepted Manuscript' but the file is the publisher's typeset article plus the supplemental appendix): 33 PDF pages, PDF pp. 1-14 = journal pp. 1885-1898 (journal page = PDF page + 1884), supplement from PDF p. 15. '© 2023 by the American College of Cardiology Foundation. Published by Elsevier': restate and link. 458 asymptomatic patients, 4 centres, moderate or severe AR by CMR (RVol >=30 mL or RF >=30%), LVEF >=50%; primary outcome a composite of AR symptoms, LVEF <50%, guideline LV-dilation referral for AVR, or death under medical management (p. 1887). Supersedes malahfji-ar-cmr-2023-abstract."
+    "note": "Primary paper for the page's Malahfji rows. Full text read 2026-11-28 from the NSF Public Access Repository (par.nsf.gov/biblio/10445583, labelled 'Accepted Manuscript' but the file is the publisher's typeset article plus the supplemental appendix): 33 PDF pages, PDF pp. 1-14 = journal pp. 1885-1898 (journal page = PDF page + 1884), supplement from PDF p. 15. '© 2023 by the American College of Cardiology Foundation. Published by Elsevier': restate and link. 458 asymptomatic patients, 4 centres, moderate or severe AR by CMR (RVol >=30 mL or RF >=30%), LVEF >=50%; primary outcome a composite of AR symptoms, LVEF <50%, guideline LV-dilation referral for AVR, or death under medical management (p. 1887). Supersedes malahfji-ar-cmr-2023-abstract.",
+    "short": "Malahfji 2023"
   },
   {
     "id": "kammerlander-ar-cmr-2019",
@@ -934,7 +961,8 @@
     "url": "https://doi.org/10.1001/jamacardio.2022.2108",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "The likely primary paper for the page's 'RF >=32-35%' and 'LVESVi >=45 mL/m2' rows (the page cites only the reviews). Read 2026-11-29 from the owner's copy of the publisher's PDF (10 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "The likely primary paper for the page's 'RF >=32-35%' and 'LVESVi >=45 mL/m2' rows (the page cites only the reviews). Read 2026-11-29 from the owner's copy of the publisher's PDF (10 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Hashimoto 2022"
   },
   {
     "id": "ranard-ar-imaging-2023",
@@ -945,7 +973,8 @@
     "url": "https://doi.org/10.1016/j.jacc.2023.08.051",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "valves/index.md AR reference 1 (citation correct). A review: per README its thresholds are traced to the papers it cites. Read 2026-11-29 from the owner's copy of the publisher's PDF (14 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "valves/index.md AR reference 1 (citation correct). A review: per README its thresholds are traced to the papers it cites. Read 2026-11-29 from the owner's copy of the publisher's PDF (14 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Ranard 2023 (review)"
   },
   {
     "id": "pawar-ar-review-2026",
@@ -956,7 +985,8 @@
     "url": "https://doi.org/10.1016/j.jacc.2025.10.026",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "valves/index.md AR reference 2 (citation correct). Read 2026-11-29 from the owner's copy of the publisher's PDF (29 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "valves/index.md AR reference 2 (citation correct). Read 2026-11-29 from the owner's copy of the publisher's PDF (29 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Pawar 2026 (review)"
   },
   {
     "id": "hahn-tr-grading-2017",
@@ -1022,7 +1052,8 @@
     "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130013S074B.pdf",
     "access": "open",
     "reuse": "unknown",
-    "note": "FDA PDF (41 pages) downloaded 2026-11-27 to audit-sources/watchman-flx-ssed-2025.pdf with a .txt copy; page numbers are the PDF's own (\"Page n\" footers). Contraindications p. 2; device description p. 3 (FLX in 20–35 mm, FLX Pro adds 40 mm; sizing by CT or TEE before the procedure); Table 1 device sizing p. 4. The newest FDA document with the sizing table; the full current instructions for use are not posted by the FDA."
+    "note": "FDA PDF (41 pages) downloaded 2026-11-27 to audit-sources/watchman-flx-ssed-2025.pdf with a .txt copy; page numbers are the PDF's own (\"Page n\" footers). Contraindications p. 2; device description p. 3 (FLX in 20–35 mm, FLX Pro adds 40 mm; sizing by CT or TEE before the procedure); Table 1 device sizing p. 4. The newest FDA document with the sizing table; the full current instructions for use are not posted by the FDA.",
+    "short": "Watchman FLX FDA summary 2025"
   },
   {
     "id": "watchman-flx-ifu-2020",
@@ -1033,7 +1064,8 @@
     "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130013S035C.pdf",
     "access": "open",
     "reuse": "unknown",
-    "note": "FDA-posted labeling PDF (61 pages) downloaded 2026-11-27 to audit-sources/watchman-flx-ifu-2020.pdf with a .txt copy; locations are PDF pages. PDF pp. 1–30 are the older WATCHMAN instructions (contraindications p. 1; device selection Table 45 and the depth rule p. 26; deployed diameter 80–92%, Table 46, p. 28); pp. 31–61 are the WATCHMAN FLX instructions (contraindications p. 31; 14.0–31.5 mm ostium p. 56; Table 45 and the depth rule p. 57; release criteria p. 58). Sizing tables are TEE-based. The 2025 SSED (watchman-flx-ssed-2025) repeats the FLX ranges unchanged."
+    "note": "FDA-posted labeling PDF (61 pages) downloaded 2026-11-27 to audit-sources/watchman-flx-ifu-2020.pdf with a .txt copy; locations are PDF pages. PDF pp. 1–30 are the older WATCHMAN instructions (contraindications p. 1; device selection Table 45 and the depth rule p. 26; deployed diameter 80–92%, Table 46, p. 28); pp. 31–61 are the WATCHMAN FLX instructions (contraindications p. 31; 14.0–31.5 mm ostium p. 56; Table 45 and the depth rule p. 57; release criteria p. 58). Sizing tables are TEE-based. The 2025 SSED (watchman-flx-ssed-2025) repeats the FLX ranges unchanged.",
+    "short": "Watchman FLX instructions 2020"
   },
   {
     "id": "scai-hrs-laac-2023",
@@ -1044,7 +1076,8 @@
     "url": "https://doi.org/10.1016/j.jscai.2022.100577",
     "access": "open",
     "reuse": "reproduce",
-    "note": "Found by PubMed search on 2026-11-27; not cited by the pages. Full text from Europe PMC (PMC11307869, fullTextXML) saved as audit-sources/scai-hrs-laac-2023.xml with a text copy; no page numbers, so locations are section, recommendation number and figure. Endorsed by the ACC and SCCT. CC BY-NC-ND 4.0 (stated in the article's permissions): verbatim, non-commercial, attributed reproduction only."
+    "note": "Found by PubMed search on 2026-11-27; not cited by the pages. Full text from Europe PMC (PMC11307869, fullTextXML) saved as audit-sources/scai-hrs-laac-2023.xml with a text copy; no page numbers, so locations are section, recommendation number and figure. Endorsed by the ACC and SCCT. CC BY-NC-ND 4.0 (stated in the article's permissions): verbatim, non-commercial, attributed reproduction only.",
+    "short": "SCAI/HRS 2023"
   },
   {
     "id": "scai-hrs-laao-2025",
@@ -1066,7 +1099,8 @@
     "url": "https://doi.org/10.1016/j.echo.2014.10.003",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Journal PDF (53 pages: pp. 1-39 plus online appendix; printed page = PDF page) from asecho.org's guideline page (www.asecho.org/wp-content/uploads/2025/04/2015_ChamberQuantificationREV.pdf), downloaded 2026-11-27 with a .txt copy. 'Copyright 2015 by the American Society of Echocardiography', so restate and link. Used for valves/index.md's aortic root normal values (Table 14, p. 32)."
+    "note": "Journal PDF (53 pages: pp. 1-39 plus online appendix; printed page = PDF page) from asecho.org's guideline page (www.asecho.org/wp-content/uploads/2025/04/2015_ChamberQuantificationREV.pdf), downloaded 2026-11-27 with a .txt copy. 'Copyright 2015 by the American Society of Echocardiography', so restate and link. Used for valves/index.md's aortic root normal values (Table 14, p. 32).",
+    "short": "ASE/EACVI chamber quantification 2015"
   },
   {
     "id": "ase-right-heart-2025",
@@ -1077,7 +1111,8 @@
     "url": "https://doi.org/10.1016/j.echo.2025.01.006",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Journal PDF (46 pages, pp. 141-186; printed page = PDF page + 140) from asecho.org (www.asecho.org/wp-content/uploads/2025/03/PIIS0894731725000379.pdf), downloaded 2026-11-27 with a .txt copy. 'Copyright 2025 Published by Elsevier Inc. on behalf of the American Society of Echocardiography', so restate and link. Used for valves/index.md's RVSP formula and RAP estimates (p. 160)."
+    "note": "Journal PDF (46 pages, pp. 141-186; printed page = PDF page + 140) from asecho.org (www.asecho.org/wp-content/uploads/2025/03/PIIS0894731725000379.pdf), downloaded 2026-11-27 with a .txt copy. 'Copyright 2025 Published by Elsevier Inc. on behalf of the American Society of Echocardiography', so restate and link. Used for valves/index.md's RVSP formula and RAP estimates (p. 160).",
+    "short": "ASE right heart 2025"
   },
   {
     "id": "myerson-ar-cmr-2012-abstract",
@@ -1110,7 +1145,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/30448117/",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "The authors' own abstract of kammerlander-ar-cmr-2019 (full text not readable), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/kammerlander-ar-cmr-2019-abstract.txt. Abstract only. 'Copyright © 2019 American College of Cardiology Foundation ... All rights reserved.'"
+    "note": "The authors' own abstract of kammerlander-ar-cmr-2019 (full text not readable), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/kammerlander-ar-cmr-2019-abstract.txt. Abstract only. 'Copyright © 2019 American College of Cardiology Foundation ... All rights reserved.'",
+    "short": "Kammerlander 2019 (abstract)"
   },
   {
     "id": "senapati-ar-fibrosis-2021-abstract",
@@ -1121,7 +1157,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/34274265/",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "The authors' own abstract of senapati-ar-fibrosis-2021 (full text not readable), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/senapati-ar-fibrosis-2021-abstract.txt. Abstract only. 'Copyright © 2021 American College of Cardiology Foundation ... All rights reserved.'"
+    "note": "The authors' own abstract of senapati-ar-fibrosis-2021 (full text not readable), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/senapati-ar-fibrosis-2021-abstract.txt. Abstract only. 'Copyright © 2021 American College of Cardiology Foundation ... All rights reserved.'",
+    "short": "Senapati 2021 (abstract)"
   },
   {
     "id": "hashimoto-ar-cmr-2022-abstract",
@@ -1143,7 +1180,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/41177341/",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "The authors' own abstract of benzoni-tr-vca-2026 (full text not readable), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/benzoni-tr-vca-2026-abstract.txt. Abstract only. 'Copyright © 2025 American Society of Echocardiography. Published by Elsevier Inc. All rights reserved.'"
+    "note": "The authors' own abstract of benzoni-tr-vca-2026 (full text not readable), fetched from NCBI E-utilities on 2026-11-27 and saved as audit-sources/benzoni-tr-vca-2026-abstract.txt. Abstract only. 'Copyright © 2025 American Society of Echocardiography. Published by Elsevier Inc. All rights reserved.'",
+    "short": "Benzoni 2026 (abstract)"
   },
   {
     "id": "faber-ar-cmr-2021",
@@ -1154,7 +1192,8 @@
     "url": "https://doi.org/10.1007/s10554-021-02255-7",
     "access": "owner-supplied",
     "reuse": "reproduce",
-    "note": "Primary paper Ranard 2023 (ref. 22) cites for the CMR regurgitant fraction (32%) that predicts the need for aortic valve surgery (B3-valve-grading-11). Read 2026-11-29 from the owner's copy of the publisher's PDF (9 pages). Open access under CC BY 4.0, so its tables may be reproduced with attribution and a link to the licence."
+    "note": "Primary paper Ranard 2023 (ref. 22) cites for the CMR regurgitant fraction (32%) that predicts the need for aortic valve surgery (B3-valve-grading-11). Read 2026-11-29 from the owner's copy of the publisher's PDF (9 pages). Open access under CC BY 4.0, so its tables may be reproduced with attribution and a link to the licence.",
+    "short": "Faber 2021"
   },
   {
     "id": "vejpongsa-ar-remodelling-2022",
@@ -1165,7 +1204,8 @@
     "url": "https://doi.org/10.1016/j.jcmg.2022.05.006",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "Primary paper Ranard 2023 (ref. 23) cites for the 35% regurgitant fraction (B3-valve-grading-11, -16). Read 2026-11-29 from the owner's copy of the publisher's PDF (12 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "Primary paper Ranard 2023 (ref. 23) cites for the 35% regurgitant fraction (B3-valve-grading-11, -16). Read 2026-11-29 from the owner's copy of the publisher's PDF (12 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Vejpongsa 2022"
   },
   {
     "id": "seldrum-lv-remodelling-2019",
@@ -1176,7 +1216,8 @@
     "url": "https://doi.org/10.1053/j.jvca.2018.11.013",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "Primary paper Ranard 2023 (ref. 56) cites for LVEDVi >155 mL/m2 (B3-valve-grading-20). Read 2026-11-29 from the owner's copy of the publisher's PDF (11 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "Primary paper Ranard 2023 (ref. 56) cites for LVEDVi >155 mL/m2 (B3-valve-grading-20). Read 2026-11-29 from the owner's copy of the publisher's PDF (11 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Seldrum 2019"
   },
   {
     "id": "fernandez-golfin-ar-strain-2021",
@@ -1187,7 +1228,8 @@
     "url": "https://doi.org/10.1007/s00330-020-07651-6",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "Primary paper Ranard 2023 (ref. 59) and Pawar 2026 (ref. 67) cite for the CMR global longitudinal strain figure (B3-valve-grading-21). Read 2026-11-29 from the owner's copy of the publisher's PDF (10 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced."
+    "note": "Primary paper Ranard 2023 (ref. 59) and Pawar 2026 (ref. 67) cite for the CMR global longitudinal strain figure (B3-valve-grading-21). Read 2026-11-29 from the owner's copy of the publisher's PDF (10 pages). Copyright, with no reprint permission shown, so its tables are restated and linked, not reproduced.",
+    "short": "Fernández-Golfín 2021"
   },
   {
     "id": "tvarc-tr-2023",
@@ -1198,7 +1240,8 @@
     "url": "https://doi.org/10.1093/eurheartj/ehad653",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "Academic research consortium definitions; the ACC 2025 TR pathway credits its Table 2 five-grade TR scale to it (B3-valve-grading-41). Read 2026-11-29 from the owner's copy of the publisher's PDF (25 pages). Open access under CC BY-NC-ND 4.0: it may be shared unchanged, non-commercially, with attribution, but not adapted, so its tables are restated and linked."
+    "note": "Academic research consortium definitions; the ACC 2025 TR pathway credits its Table 2 five-grade TR scale to it (B3-valve-grading-41). Read 2026-11-29 from the owner's copy of the publisher's PDF (25 pages). Open access under CC BY-NC-ND 4.0: it may be shared unchanged, non-commercially, with attribution, but not adapted, so its tables are restated and linked.",
+    "short": "TVARC 2023"
   },
   {
     "id": "scmr-protocols-2020",

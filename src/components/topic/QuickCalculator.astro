@@ -1,0 +1,24 @@
+---
+// A calculator without a chart on its topic page: the front page's quick view itself, so the
+// page and the quick view can't disagree (Bernoulli on Valve disease, plan 1e: a velocity
+// converter can't honestly light a valve's grading table). Without JavaScript nothing shows;
+// the page's tables carry the thresholds.
+import { CALCULATORS } from '../../../shared/calculators/index.ts';
+
+interface Props {
+  id: string;
+}
+
+if (!CALCULATORS.has(Astro.props.id)) throw new Error(`no calculator ${Astro.props.id}`);
+---
+<div class="topic-quick" data-quick={Astro.props.id}></div>
+
+<script>
+  import { CALCULATORS } from '../../../shared/calculators/index.ts';
+  import { createQuickCalc } from '../../scripts/quick-calc.ts';
+
+  for (const box of document.querySelectorAll<HTMLElement>('.topic-quick')) {
+    const calc = CALCULATORS.get(box.dataset.quick ?? '');
+    if (calc) box.append(createQuickCalc(calc, location.pathname, { fullLink: false }));
+  }
+</script>

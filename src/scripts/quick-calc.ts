@@ -96,8 +96,11 @@ function choiceField(rootId: string, field: ChoiceField): { row: HTMLFieldSetEle
   return { row, radios };
 }
 
-/** A quick view for `calc`; `fullUrl` is the resource's full page. */
-export function createQuickCalc(calc: Calculator, fullUrl: string): HTMLElement {
+/**
+ * A quick view for `calc`; `fullUrl` is the resource's full page. On that page itself (a topic
+ * page whose calculator has no chart) `fullLink: false` leaves the link out.
+ */
+export function createQuickCalc(calc: Calculator, fullUrl: string, opts: { fullLink?: boolean } = {}): HTMLElement {
   const root = el('div', 'quick-calc');
   root.id = `quick-${calc.id}-${++serial}`;
   root.setAttribute('role', 'group');
@@ -145,7 +148,8 @@ export function createQuickCalc(calc: Calculator, fullUrl: string): HTMLElement 
   // A rebuilt topic page opens at its Calculator section.
   full.href = calc.link?.href ?? calculatorLink(fullUrl);
   const actions = el('span', 'quick-actions');
-  actions.append(copy, full);
+  actions.append(copy);
+  if (opts.fullLink !== false) actions.append(full);
   const foot = el('div', 'quick-foot');
   foot.append(source, actions);
 

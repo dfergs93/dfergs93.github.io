@@ -4,6 +4,7 @@
 import { render, type CollectionEntry } from 'astro:content';
 import Base from './Base.astro';
 import ChartCalculator from '../components/topic/ChartCalculator.astro';
+import QuickCalculator from '../components/topic/QuickCalculator.astro';
 import Link from '../components/topic/Link.astro';
 import NotFor from '../components/topic/NotFor.astro';
 import Refs from '../components/topic/Refs.astro';
@@ -12,6 +13,7 @@ import Section from '../components/topic/Section.astro';
 import Sources from '../components/topic/Sources.astro';
 import Use from '../components/topic/Use.astro';
 import '../styles/topic.css';
+import '../styles/quick.css';
 import { areaLabel } from '../../shared/areas.ts';
 import { SITE } from '../../shared/site.ts';
 import { sectionTags } from '../../shared/topics/mdx.ts';
@@ -41,7 +43,7 @@ const jumps = [...sectionTags(entry.body ?? '').map((t) => t.id), 'sources'] as 
     <nav class="jumps" aria-label="On this page">
       {jumps.map((id) => <a href={`#${id}`}>{sectionTitle(id)}</a>)}
     </nav>
-    <Content components={{ Section, Scope, Use, NotFor, Link, ChartCalculator, Refs }} />
+    <Content components={{ Section, Scope, Use, NotFor, Link, ChartCalculator, QuickCalculator, Refs }} />
     <Sources sources={sources} checked={checked} updated={updated} />
   </article>
 </Base>
