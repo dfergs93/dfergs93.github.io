@@ -71,8 +71,9 @@ test.each([
 ])('a page without a calculator is still found first: %j finds %s', (q, id) => expect(ids(q)[0]).toBe(id));
 
 test('calculator lifts a calculator above a page that matches the other words as well', () => {
-  expect(ids('nodules')[0]).toBe('adrenal');
-  expect(ids('nodules calculator')[0]).toBe('fleischner');
+  // "nodules" now finds Incidental pulmonary nodules first by its title (stage 3 retitle).
+  expect(ids('nodule')[0]).toBe('adrenal');
+  expect(ids('nodule calculator')[0]).toBe('fleischner');
 });
 
 test('a word that only starts like calculator is searched as itself', () =>
@@ -81,3 +82,7 @@ test('a word that only starts like calculator is searched as itself', () =>
 test('words that match nothing at all still give nothing', () => expect(search('zzzz qqqq')).toEqual([]));
 
 test('a query of only common words gives nothing', () => expect(search('the of and')).toEqual([]));
+
+test('"fleischner" still finds Incidental pulmonary nodules first after the retitle', () => {
+  expect(ids('fleischner')[0]).toBe('fleischner');
+});

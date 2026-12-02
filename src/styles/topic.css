@@ -1,0 +1,141 @@
+/* Topic pages (stage 3). Approved look: docs/superpowers/mockups/2026-11-30-topic-page-b.html.
+   Colours come from tokens.css only, and the site rules (CLAUDE.md) hold: flat, no shadows. */
+
+.topic { max-width: 760px; padding: 8px 0 48px; }
+
+.topic-head .crumb { margin: 0 0 6px; font-size: 0.85rem; color: var(--muted); }
+.topic-head h1 { margin: 0; font-size: 2rem; line-height: 1.2; letter-spacing: -0.01em; text-wrap: balance; }
+.topic-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 8px 0 14px; font-size: 0.88rem; color: var(--muted); }
+.topic-meta .mono { color: var(--ink); }
+
+.jumps { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 18px; }
+.jumps a { white-space: nowrap; font-size: 0.85rem; color: var(--muted); text-decoration: none; border: 1px solid var(--line); border-radius: 4px; padding: 2px 8px; }
+.jumps a:hover { color: var(--ink); transition-delay: var(--hover-delay); }
+
+/* Headings step down by at least 1.2 each level, as on the old guidelines site (owner,
+   2026-12-01): title 2rem, section 1.5rem, sub-heading 1.2rem, text 1rem. */
+.topic-section { padding: 28px 0 22px; border-top: 1px solid var(--line); }
+.topic-section:first-of-type { border-top: 0; }
+.topic-section h2 { margin: 0 0 14px; font-size: 1.5rem; letter-spacing: -0.005em; scroll-margin-top: 16px; }
+.topic-section h3 { margin: 28px 0 10px; position: relative; font-size: 1.2rem; }
+.topic-section h3:first-child { margin-top: 0; }
+.topic-section p { margin: 0 0 10px; max-width: 68ch; }
+.topic-section ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; max-width: 68ch; }
+.topic-section a { text-decoration-color: var(--line); }
+.topic-section a:hover { text-decoration-color: currentColor; }
+.topic-section .note, .topic-section table + p { font-size: 0.85rem; color: var(--muted); margin-top: 8px; }
+
+/* Applies to: two tinted panels. */
+.scope { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.scope-use, .scope-not { padding: 12px 14px; border-radius: var(--radius); background: var(--yes-bg); }
+.scope-not { background: var(--no-bg); }
+.scope-use h3 { color: var(--yes-ink); }
+.scope-not h3 { color: var(--no-ink); }
+.scope ul { list-style: none; padding: 0; }
+.scope a { color: var(--accent); }
+@media (max-width: 520px) { .scope { grid-template-columns: minmax(0, 1fr); } }
+
+/* Reference markers and their pop-ups. */
+.ref { position: relative; display: inline-block; margin-left: 6px; vertical-align: super; font-size: 0.68rem; font-weight: 400; line-height: 1; }
+.ref-mark { font-family: var(--mono); color: var(--muted); text-decoration: none; padding: 1px 3px; border-radius: 3px; }
+.ref-mark:hover, .ref-mark[aria-expanded="true"] { color: var(--ink); transition-delay: var(--hover-delay); }
+.ref-pop {
+  position: absolute; top: calc(100% + 6px); z-index: 10;
+  display: grid; gap: 4px; width: max-content; max-width: min(320px, calc(100vw - 16px));
+  padding: 8px 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel);
+  font-size: 0.8rem; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--ink); line-height: 1.4; vertical-align: baseline;
+  opacity: 0; transform: translateY(-2px); transition: opacity 120ms ease, transform 120ms ease;
+}
+.ref-pop.is-open { opacity: 1; transform: none; }
+/* Bridges the gap under the marker, so a pointer on its way to "Open" stays inside (final review). */
+.ref-pop::before { content: ''; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
+.ref-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
+.ref-head a { color: var(--accent); }
+.ref-name { font-weight: 600; }
+.ref-place { display: flex; flex-wrap: wrap; gap: 2px 10px; color: var(--muted); }
+.ref-place a { color: var(--accent); }
+
+/* Tables written in the pages (Categories and the like). */
+.topic-section table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.topic-section th, .topic-section td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.topic-section thead th { color: var(--muted); font-size: 0.8rem; font-weight: 600; }
+.topic-section tbody td:first-child { font-weight: 600; font-size: 0.86rem; }
+/* On a phone a row's label becomes a band across the row. */
+@media (max-width: 600px) {
+  .topic-section table, .topic-section thead, .topic-section tbody { display: block; }
+  .topic-section tr { display: flex; flex-wrap: wrap; }
+  .topic-section th, .topic-section td { flex: 1 1 0; min-width: 0; padding: 7px 6px; font-size: 0.84rem; }
+  .topic-section thead th:first-child { display: none; }
+  .topic-section tbody td:first-child { flex-basis: 100%; background: var(--panel); padding-block: 5px; }
+}
+
+/* Sources. */
+.sources { margin: 0; padding-left: 1.4em; display: grid; gap: 8px; font-size: 0.85rem; }
+.sources .cite { font-family: var(--mono); font-size: 0.8rem; }
+.sources a { color: var(--accent); word-break: break-all; }
+.checked { margin-top: 12px; font-size: 0.85rem; color: var(--muted); }
+
+@media (prefers-reduced-motion: reduce) { .ref-pop { transition: none; } }
+
+/* The chart calculator. Without its script the tables stay as a reference and the inputs hide. */
+.chart-calc:not(.is-live) .chart-controls, .chart-calc:not(.is-live) .chart-result { display: none; }
+.chart-calc .field { display: grid; gap: 5px; align-content: start; }
+.chart-calc .flabel { font-size: 0.85rem; color: var(--muted); }
+.chart-calc .fhint { font-size: 0.8rem; color: var(--muted); }
+.chart-optional { margin-bottom: 12px; }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg button, .copy {
+  border: 1px solid var(--line); background: transparent; border-radius: 4px; padding: 6px 12px; min-height: 36px; cursor: pointer;
+}
+.seg button:hover:not(:disabled), .copy:hover:not(:disabled) { background: var(--panel); transition-delay: var(--hover-delay); }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--ground); border-color: var(--accent); }
+.seg button:disabled, .copy:disabled { opacity: 0.4; cursor: not-allowed; }
+.chart-tabs { display: flex; flex-wrap: wrap; border-bottom: 1px solid var(--line); }
+.chart-tabs button { background: none; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; padding: 8px 12px; cursor: pointer; color: var(--muted); }
+.chart-tabs button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; }
+/* One grid for the inputs: labels on a line, controls on the next, hints under (owner, 2026-11-30). */
+.chart-fields { display: grid; grid-template-columns: repeat(4, max-content); gap: 14px 24px; align-items: start; margin: 12px 0; }
+@media (max-width: 600px) { .chart-fields { grid-template-columns: repeat(2, minmax(0, max-content)); gap: 12px 20px; } }
+@media (max-width: 360px) { .chart-fields { grid-template-columns: minmax(0, 1fr); } }
+.num { display: flex; align-items: center; gap: 8px; }
+.num input { width: 6.5rem; min-height: 36px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 4px; background: var(--ground); color: var(--ink); font: inherit; font-variant-numeric: tabular-nums; }
+.num input:disabled { opacity: 0.4; }
+.num .unit { font-size: 0.9rem; color: var(--muted); }
+
+.chart-table { display: grid; grid-template-columns: minmax(7.5rem, 0.9fr) repeat(var(--cols), minmax(0, 1.3fr)); border-top: 1px solid var(--line); font-size: 0.9rem; }
+.chart-table > * { padding: 8px 10px; border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); min-width: 0; }
+.chart-table > .end { border-right: 0; }
+.chart-table .hd { color: var(--muted); font-size: 0.8rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.chart-table .hd small { display: block; font-family: var(--mono); font-size: 0.72rem; font-weight: 400; }
+.chart-table .rl { font-size: 0.86rem; font-weight: 600; }
+.chart-table button.cell, .chart-table .band {
+  display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start;
+  width: 100%; text-align: left; font: inherit; color: inherit; background: transparent; border: 0; cursor: pointer;
+}
+.chart-table .has-bands { display: grid; gap: 6px; }
+.chart-table .band { padding: 4px 6px; border-radius: 3px; height: auto; }
+.chart-table .band b { display: block; font-family: var(--mono); font-size: 0.78rem; font-weight: 400; color: var(--muted); }
+.chart-table :is(.cell, .band):hover { background: var(--panel); transition-delay: var(--hover-delay); }
+.chart-table :is(.cell, .band, .rl):is(.on-row, .on-col) { background: var(--panel); }
+/* The lit cell: the accent as the selected item, with an outline (no shadows on this site). */
+.chart-table :is(.cell, .band).hit, .chart-table :is(.cell, .band).hit:hover { background: var(--hit); outline: 2px solid var(--accent); outline-offset: -2px; }
+/* A lit band's label is read on --hit, where --muted is too faint (final review). */
+.chart-table .band.hit b { color: var(--ink); }
+.chart-tables.is-dim .chart-table { opacity: 0.45; }
+@media (max-width: 600px) {
+  .chart-table { grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); }
+  .chart-table .corner { display: none; }
+  .chart-table .rl { grid-column: 1 / -1; background: var(--panel); border-right: 0; padding-block: 5px; }
+  .chart-table > * { font-size: 0.84rem; padding: 7px 6px; }
+  .chart-table > .cell:not(.end), .chart-table > .hd:not(.end):not(.corner) { border-right: 1px solid var(--line); }
+}
+
+.chart-result { display: grid; gap: 6px; align-content: start; min-height: 7rem; margin-top: 14px; padding: 14px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.chart-result p { margin: 0; }
+.chart-result .subject { font-size: 0.88rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.chart-result .headline { font-size: 1.12rem; font-weight: 600; line-height: 1.35; }
+.chart-result .headline.pending { font-size: 1rem; font-weight: 400; color: var(--muted); }
+.chart-result .notes { margin: 0; padding-left: 1.1em; display: grid; gap: 4px; font-size: 0.9rem; color: var(--muted); }
+.copyrow { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 4px; }
+.copy { padding: 4px 10px; min-height: 32px; font-size: 0.88rem; }
+.copied { font-size: 0.85rem; color: var(--accent); }

@@ -84,7 +84,7 @@ describe('validateRegistry', () => {
 
 // The 34 resources with real content on 2026-11-24 (see the Task 2 ruling in the plan ledger).
 const TABLE: [id: string, area: string, url: string][] = [
-  ['fleischner', 'chest', 'guidelines_manager/pulmonary/fleischner/'],
+  ['fleischner', 'chest', 'guidelines/fleischner/'], // rebuilt as a topic page (stage 3)
   ['lung-rads', 'chest', 'guidelines_manager/pulmonary/lung_rads/'],
   ['ecv', 'cardiac', 'cardiac-imaging-resources/calculators/ecv/'],
   ['flow-4d', 'cardiac', 'cardiac-imaging-resources/calculators/flow/'],
@@ -172,5 +172,12 @@ describe('the real registry', () => {
 
   test('Popular is the seeded draft, every id resolvable', () => {
     expect(POPULAR).toEqual(['fleischner', 'li-rads', 'bosniak', 'adrenal', 'lung-rads', 'contrast-safety', 'ecv', 'ti-rads', 'pi-rads', 'bi-rads']);
+  });
+});
+
+test('fleischner points at its topic page, retitled for the topic (stage 3)', () => {
+  expect(byId('fleischner')).toMatchObject({
+    title: 'Incidental pulmonary nodules',
+    url: 'https://dfergs93.github.io/guidelines/fleischner/',
   });
 });

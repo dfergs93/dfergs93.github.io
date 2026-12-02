@@ -1,0 +1,54 @@
+---
+// A topic page (stage 3): the head, "On this page", the MDX sections in template order,
+// then Sources. Approved look: docs/superpowers/mockups/2026-11-30-topic-page-b.html.
+import { render, type CollectionEntry } from 'astro:content';
+import Base from './Base.astro';
+import ChartCalculator from '../components/topic/ChartCalculator.astro';
+import Link from '../components/topic/Link.astro';
+import NotFor from '../components/topic/NotFor.astro';
+import Refs from '../components/topic/Refs.astro';
+import Scope from '../components/topic/Scope.astro';
+import Section from '../components/topic/Section.astro';
+import Sources from '../components/topic/Sources.astro';
+import Use from '../components/topic/Use.astro';
+import '../styles/topic.css';
+import { areaLabel } from '../../shared/areas.ts';
+import { SITE } from '../../shared/site.ts';
+import { sectionTags } from '../../shared/topics/mdx.ts';
+import { sectionTitle, type SectionId } from '../../shared/topics/sections.ts';
+
+interface Props {
+  entry: CollectionEntry<'topics'>;
+}
+
+const { entry } = Astro.props;
+const { title, area, lead, version, sources, checked, updated, description } = entry.data;
+// The markers number their sources by the page's order (read by RefMarker).
+Astro.locals.topicSources = sources;
+const { Content } = await render(entry);
+const jumps = [...sectionTags(entry.body ?? '').map((t) => t.id), 'sources'] as SectionId[];
+---
+<Base title={`${title} · ${SITE.name}`} description={description}>
+  <article class="topic" data-checked={checked}>
+    <header class="topic-head">
+      <p class="crumb">{areaLabel(area)}</p>
+      <h1>{title}</h1>
+      <p class="topic-meta">
+        <span>{lead} <span class="mono">{version}</span></span>
+        <span>{checked === 'pending' ? 'Checked: pending' : <>Checked <span class="mono">{checked}</span></>}{updated && <> · updated <span class="mono">{updated}</span></>}</span>
+      </p>
+    </header>
+    <nav class="jumps" aria-label="On this page">
+      {jumps.map((id) => <a href={`#${id}`}>{sectionTitle(id)}</a>)}
+    </nav>
+    <Content components={{ Section, Scope, Use, NotFor, Link, ChartCalculator, Refs }} />
+    <Sources sources={sources} checked={checked} updated={updated} />
+  </article>
+</Base>
+
+<script>
+  import { initRefs } from '../scripts/refs.ts';
+
+  const root = document.querySelector<HTMLElement>('.topic');
+  if (root) initRefs(root);
+</script>

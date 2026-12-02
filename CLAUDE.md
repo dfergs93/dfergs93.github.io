@@ -59,7 +59,45 @@ module's fields). To add one:
 2. Register it in `shared/calculators/index.ts`.
 3. Test it with a hand-worked example, every band edge, every invalid case, and a
    parity table against the page it replaces (`test/unit/calculators/`).
-The guideline calculators wait for the stage 2 audit before they get modules.
+A guideline whose table or flowchart is the calculator on its topic page also declares a
+`chart` (plain data: tables, rows that stand for choices, size columns, bands), and each
+`ok` outcome names the cell it comes from in `at`, or an `exit` for answers outside the
+table. Test that every cell is reachable and says what `compute` says there (see
+`fleischner.test.ts`). A choice that may stay unchosen is `optional` (the quick view adds
+"None"; the page draws toggle buttons).
+
+## Adding a topic page (stage 3)
+
+Design: `docs/superpowers/specs/2026-11-30-topic-pages-design.md`; approved look:
+`docs/superpowers/mockups/2026-11-30-topic-page-b.html`. The plan of record is
+`docs/audit/layout.json` (rendered as `content-plan.md`): which pages, which sections, and
+which audit findings and gaps each section is written from.
+1. Write `src/content/topics/<slug>.mdx` (the slug is the page's first registry id). The
+   frontmatter: `title` and `area` as in layout.json, `lead`, `version`, `sources` (ids in
+   `docs/audit/sources.json`, each with a `short` name; a marker's number is its place in
+   this list), `checked: pending`, `description`.
+2. One `<Section id="…" refs={[…]}>` per section the layout gives the page this round, one
+   per line with `id` first, in template order (`shared/topics/sections.ts`). A Calculator
+   that is the guideline's management table names it: `also={['management']}`. Use
+   `<Scope><Use>…</Use><NotFor>…</NotFor></Scope>` for Applies to, `<Link to="id">` for
+   other pages, `<ChartCalculator id="…" />` for the calculator.
+3. Writing rules (owner, 2026-11-30): short lines, one fact each; tables for categories,
+   thresholds and intervals; only what is specific to this guideline; shortening never
+   drops a condition, number or hedge.
+4. Trace every clinical statement in `docs/audit/stage-3/<batch>.json`: the findings and
+   gaps it carries, the ref (source, label, the owner's PDF page, a short quote), `was`
+   when it shortens older wording. New and shortened statements get a fresh reader's
+   `recheck` against the source before the owner sees them.
+   `test/unit/topics/conformance.test.ts` fails until the page matches its layout and
+   every planned item is written or ruled out.
+5. Point the registry row at the new page (and its title, if the layout retitles it).
+   Redeploy the Worker only if ids were added.
+6. The owner reviews a preview on desktop and phone with `npm run review -- <batch>`, signs
+   off, and the page's `checked` becomes the sign-off date, quoted (`checked: '2026-12-01'`;
+   YAML turns a bare date into a Date, which the schema refuses). `check:dist` (run by CI and
+   the deploy) refuses a page still at `pending`.
+7. After the merge, redirect each replaced old page in its own repo (`guidelines_manager`
+   uses `mkdocs-redirects`), on the owner's go.
 
 Popular is `shared/data/popular.ts`, chosen and ordered by the owner. Within an area,
 entries with `areaRank` come first, then the rest alphabetically. Areas with no entries
@@ -74,7 +112,8 @@ npm test                   # unit tests + Worker tests (workerd + D1)
 npm run e2e                # Playwright, desktop + 360 px phone (builds first)
 npm run typecheck          # astro check + the Worker's tsconfig
 npm run check:dist         # after a build: ORCA hashes, required pages, foreign paths
-npm run check:links        # every registry url answers 200 (live network)
+npm run check:links        # every registry url answers 200 (live network; own topic pages in dist/)
+npm run review -- <batch>  # the owner's review page, 127.0.0.1:4330 (local only; pages as images need poppler)
 npm run worker:dev         # Worker on localhost:8787 (after npm run db:migrate:local)
 npm run worker:deploy      # deploy the Worker (owner's go-ahead)
 npm run db:migrate:remote  # apply D1 migrations in Cloudflare (owner's go-ahead)
@@ -92,6 +131,9 @@ with `npx astro preview stop`.
 - Design: `docs/superpowers/specs/2026-11-24-radiology-reference-site-design.md` (stages 1–4).
 - Stage 1 plan: `docs/superpowers/plans/2026-11-24-radiology-site-stage-1.md`.
 - Stage 2 input: `docs/audit-notes.md` (version gaps, inconsistencies, placeholder pages).
+- Stage 3: design `docs/superpowers/specs/2026-11-30-topic-pages-design.md`, plans in
+  `docs/superpowers/plans/` (first: `2026-11-30-topic-pages-1a-i.md`), traces in
+  `docs/audit/stage-3/`, pages in `src/content/topics/`.
 - `shared/`: registry, areas, ordering, search (used by pages, browser and Worker).
 - `src/`: Astro pages, components, styles and the browser scripts (`src/scripts/front.ts`).
 - `worker/`: the `radref` Worker, its D1 migrations and `sql/counts.sql`.
@@ -102,7 +144,13 @@ with `npx astro preview stop`.
   header switch (`radref:theme`). Never use `prefers-color-scheme`.
 - Raw colours only in `src/styles/tokens.css`; every text colour ≥ 4.5:1 on `--ground`
   and `--panel` (tested). No gradients, box-shadows, `backdrop-filter`, emoji or card grids.
-- One accent colour, for the calculator mark, the selected item and focus only.
+- One accent colour, for the calculator mark, the selected item and focus only. On topic
+  pages the lit table cell is the selected item: `--hit` with a 2 px accent outline.
+- Applies to panels are tinted (`--yes-bg`/`--no-bg`, headings `--yes-ink`/`--no-ink`; owner,
+  2026-11-30): colour, not ticks or crosses.
+- Topic-page headings step down by at least 1.2 each level, as on the old guidelines site
+  (owner, 2026-12-01): title 2rem, section 1.5rem, sub-heading 1.2rem in the text colour,
+  text 1rem, with room above each sub-heading. No small grey capitals for headings (tested).
 - Hover effects wait 100 ms (`--hover-delay`); leaving is immediate. No coloured edge stripes.
 - IBM Plex Sans 400/600 and Plex Mono 400, self-hosted; tabular numerals on counts and versions.
 - No cookies or accounts. Local storage holds only `radref:favorites` and `radref:theme`

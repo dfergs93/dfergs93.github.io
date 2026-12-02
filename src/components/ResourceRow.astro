@@ -3,6 +3,7 @@
 import { areaLabel } from '../../shared/areas.ts';
 import { CALCULATORS } from '../../shared/calculators/index.ts';
 import type { Resource } from '../../shared/schema.ts';
+import { localHref } from '../../shared/topics/urls.ts';
 import StarIcon from './StarIcon.astro';
 
 interface Props {
@@ -16,7 +17,7 @@ const quick = CALCULATORS.has(r.id);
 <li class="row" data-id={r.id}>
   <button class="star" type="button" data-id={r.id} aria-pressed="false" aria-label="Add to favorites" hidden><StarIcon /></button>
   <div class="row-line">
-    <a class="row-link" href={r.url}>
+    <a class="row-link" href={localHref(r.url)}>
       <span class="row-title">{r.title}</span>
       {r.version !== 'none' && <span class="version">{r.version}</span>}
     </a>

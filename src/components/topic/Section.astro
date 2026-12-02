@@ -1,0 +1,27 @@
+---
+// A template section: its fixed heading, the reference markers, then the content.
+// `also` names sections this one carries (Calculator carries Management when the chart is
+// the management table); the page shows one heading, the layout record keeps both.
+import { refById } from '../../lib/audit.ts';
+import { sectionTitle, type SectionId } from '../../../shared/topics/sections.ts';
+import RefMarker from './RefMarker.astro';
+
+interface Props {
+  id: SectionId;
+  refs?: string[];
+  also?: SectionId[];
+}
+
+const { id, refs = [] } = Astro.props;
+// One marker per source, in the order the refs are listed.
+const bySource = new Map<string, string[]>();
+for (const r of refs) {
+  const source = refById(r).source;
+  if (!bySource.has(source)) bySource.set(source, []);
+  bySource.get(source)!.push(r);
+}
+---
+<section class="topic-section" id={id}>
+  <h2>{sectionTitle(id)}{[...bySource.values()].map((group) => <RefMarker refs={group} />)}</h2>
+  <slot />
+</section>

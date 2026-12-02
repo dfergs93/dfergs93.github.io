@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { layoutProblems, parseLayout, renderContentPlan, sectionFromHome, type LayoutContext } from '../../../scripts/audit/layout.ts';
+import { dueSections, layoutProblems, parseLayout, renderContentPlan, sectionFromHome, type LayoutContext } from '../../../scripts/audit/layout.ts';
 
 const G = 'https://dfergs93.github.io/guidelines_manager/';
 const C = 'https://dfergs93.github.io/cardiac-imaging-resources/';
@@ -107,6 +107,27 @@ describe('sectionFromHome', () => {
     expect(sectionFromHome('Other guidelines differ')).toBe('differs');
     expect(sectionFromHome('Applies to')).toBe('applies-to');
     expect(sectionFromHome('Miscellany')).toBeUndefined();
+  });
+});
+
+describe('dueSections', () => {
+  const layout = parseLayout(structuredClone(LAYOUT));
+  const ids = (pageId: string, round: 1 | 2 | 3) => dueSections(layout, CTX, pageId, round).map((s) => s.id);
+
+  it("lists a page's sections for a round: findings and links now, a gap in its priority's round, Sources always", () => {
+    expect(ids('asd', 1)).toEqual(['management', 'measurement', 'sources']);
+    expect(ids('shunt-closure', 1)).toEqual(['sources']);
+    expect(ids('shunt-closure', 2)).toEqual(['management', 'sources']);
+  });
+
+  it('says what each section is written from', () => {
+    const measurement = dueSections(layout, CTX, 'asd', 1).find((s) => s.id === 'measurement')!;
+    expect(measurement.findings).toEqual(['B5-asd-01', 'B5-asd-02']);
+    expect(dueSections(layout, CTX, 'shunt-closure', 2)[0]!.gaps).toEqual(['shunt-pah']);
+  });
+
+  it('throws for an unknown page', () => {
+    expect(() => dueSections(layout, CTX, 'nope', 1)).toThrow('unknown page nope');
   });
 });
 

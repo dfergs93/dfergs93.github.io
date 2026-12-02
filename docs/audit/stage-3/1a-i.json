@@ -1,0 +1,808 @@
+{
+  "batch": "1a-i",
+  "refs": {
+    "fl-scope": {
+      "source": "fleischner-2017",
+      "label": "Implications for Patient Care, journal p229",
+      "pdfPage": 2,
+      "quote": "These guidelines do not apply to patients younger than 35 years, immunocompromised patients, or patients with cancer."
+    },
+    "fl-scope-note": {
+      "source": "fleischner-2017",
+      "label": "Table, note, journal p230",
+      "pdfPage": 3,
+      "quote": "These recommendations do not apply to lung cancer screening, patients with immunosuppression, or patients with known primary cancer."
+    },
+    "fl-risk": {
+      "source": "fleischner-2017",
+      "label": "Risk Estimation and Tobacco, journal p239",
+      "pdfPage": 12,
+      "quote": "Low risk, which corresponds to an estimated risk of cancer of less than 5%, is associated with young age, less smoking, smaller nodule size, regular margins, and location in an area other than the upper lobe."
+    },
+    "fl-risk-factors": {
+      "source": "fleischner-2017",
+      "label": "Risk Factors for Malignancy, journal pp237–239",
+      "pdfPage": 12,
+      "quote": "it is important to consider additional clinical risk factors, including smoking, exposure to other carcinogens, emphysema, fibrosis, upper lobe location, family history of lung cancer, age, and sex"
+    },
+    "fl-subsolid-risk": {
+      "source": "fleischner-2017",
+      "label": "Tobacco and Other Inhaled Carcinogens, journal p239",
+      "pdfPage": 12,
+      "quote": "our recommendations for management of subsolid nodules are independent of customary risk categories"
+    },
+    "fl-measure": {
+      "source": "fleischner-2017",
+      "label": "General Recommendations, journal pp231–232",
+      "pdfPage": 4,
+      "quote": "manual nodule measurements should be based on the average of long- and short-axis diameters, both of which should be obtained on the same transverse, coronal, or sagittal reconstructed images"
+    },
+    "fl-solid-part": {
+      "source": "fleischner-2017",
+      "label": "Subsolid Nodules, journal p238",
+      "pdfPage": 11,
+      "quote": "best evaluated subjectively by using a lung window setting and an edge-enhancing (sharp) filter to judge the presence and extent of solid components"
+    },
+    "fl-part-solid-table": {
+      "source": "fleischner-2017",
+      "label": "Table, part solid, journal p230",
+      "pdfPage": 3,
+      "quote": "CT at 3–6 months to confirm persistence. If unchanged and solid component remains <6 mm, annual CT should be performed for 5 years."
+    },
+    "fl-volume": {
+      "source": "fleischner-2017",
+      "label": "General Recommendations and Nodule Growth Rate, journal pp232 and 238",
+      "pdfPage": 5,
+      "quote": "Volume thresholds of 100 and 250 mm3 are used for volumetry instead of the 6- and 8-mm thresholds used for linear measurements."
+    },
+    "fl-earliest": {
+      "source": "fleischner-2017",
+      "label": "General Recommendations, journal p232",
+      "pdfPage": 5,
+      "quote": "should include the earliest available study and more recent studies"
+    },
+    "fl-abstract": {
+      "source": "fleischner-2017",
+      "label": "Abstract, journal p228",
+      "pdfPage": 1,
+      "quote": "The minimum threshold size for routine follow-up has been increased, and recommended follow-up intervals are now given as a range rather than as a precise time period"
+    },
+    "fl-doi": {
+      "source": "fleischner-2017",
+      "label": "Title page and DOI, journal pp228–229",
+      "pdfPage": 1,
+      "quote": "Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images: From the Fleischner Society 2017"
+    },
+    "bc-protocol": {
+      "source": "bc-lung-screening-2026",
+      "label": "§5.1, p15",
+      "pdfPage": 15,
+      "quote": "using the Pan Can Lung nodule management protocol for the baseline (first) LDCT"
+    },
+    "fl-table": {
+      "source": "fleischner-2017",
+      "label": "Table, journal p230",
+      "pdfPage": 3,
+      "quote": "Single Low risk No routine follow-up CT at 6–12 months, then consider CT at 18–24 months Consider CT at 3 months, PET/CT, or tissue sampling"
+    },
+    "fl-table-note": {
+      "source": "fleischner-2017",
+      "label": "Table, footnote, journal p230",
+      "pdfPage": 3,
+      "quote": "Dimensions are average of long and short axes, rounded to the nearest millimeter."
+    },
+    "fl-table-comments": {
+      "source": "fleischner-2017",
+      "label": "Table, comments, journal p230",
+      "pdfPage": 3,
+      "quote": "Use most suspicious nodule as guide to management."
+    },
+    "fl-fig1": {
+      "source": "fleischner-2017",
+      "label": "Figure 1, journal p231",
+      "pdfPage": 4,
+      "quote": "internal fat and calcification, consistent with a hamartoma. No further CT follow-up is recommended for such findings."
+    },
+    "fl-fig2": {
+      "source": "fleischner-2017",
+      "label": "Figure 2, journal p231",
+      "pdfPage": 4,
+      "quote": "central calcification, typical of a healed granuloma. No further CT follow-up is recommended for such nodules."
+    },
+    "fl-perifissural": {
+      "source": "fleischner-2017",
+      "label": "Perifissural Nodules and Figure 5, journal pp240 and 233",
+      "pdfPage": 13,
+      "quote": "follow-up CT is not recommended, even if the average dimension exceeds 6 mm"
+    },
+    "fl-apical": {
+      "source": "fleischner-2017",
+      "label": "Apical Scarring, journal p240",
+      "pdfPage": 13,
+      "quote": "Certain features are suggestive of a scar, including a pleural-based configuration, an elongated shape, straight or concave margins, and the presence of similar adjacent opacities."
+    },
+    "fl-stability": {
+      "source": "fleischner-2017",
+      "label": "Solid nodules, stability, journal p233",
+      "pdfPage": 6,
+      "quote": "we recommend optionally discontinuing follow-up of well-defined solid nodules with benign morphology at 12–18 months if the nodule is accurately measurable and unequivocally stable"
+    },
+    "fl-incomplete": {
+      "source": "fleischner-2017",
+      "label": "Incomplete Thoracic CT Scans, journal p240",
+      "pdfPage": 13,
+      "quote": "For intermediate-size (6–8-mm) nodules, we recommend follow-up CT of the complete chest after an appropriate interval (3–12 months depending on clinical risk)"
+    },
+    "fl-partial": {
+      "source": "fleischner-2017",
+      "label": "Partial Thoracic CT Scans, journal p240",
+      "pdfPage": 13,
+      "quote": "We do not recommend use of partial thoracic scans"
+    },
+    "fl-table-ps": {
+      "source": "fleischner-2017",
+      "label": "Table, part solid comment, journal p230",
+      "pdfPage": 3,
+      "quote": "Persistent part-solid nodules with solid components ≥6 mm should be considered highly suspicious"
+    },
+    "fl-table-multi": {
+      "source": "fleischner-2017",
+      "label": "Table, multiple subsolid comment, journal p230",
+      "pdfPage": 3,
+      "quote": "Multiple <6 mm pure ground-glass nodules are usually benign, but consider follow-up in selected patients at high risk at 2 and 4 years"
+    },
+    "fl-rec3": {
+      "source": "fleischner-2017",
+      "label": "Recommendation 3, journal pp235–236",
+      "pdfPage": 9,
+      "quote": "These include larger lesion size, especially diameter greater than 10 mm, and the presence of bubbly lucencies"
+    },
+    "fl-rec4-small": {
+      "source": "fleischner-2017",
+      "label": "Recommendation 4, journal p236",
+      "pdfPage": 9,
+      "quote": "they should be treated similar to the way in which pure ground-glass lesions of equivalent size are treated"
+    },
+    "fl-rec4": {
+      "source": "fleischner-2017",
+      "label": "Recommendation 4, journal p237",
+      "pdfPage": 10,
+      "quote": "For nodules with particularly suspicious morphology (ie, lobulated margins or cystic components), a growing solid component, or a solid component larger than 8 mm, PET/CT, biopsy, or resection are recommended"
+    },
+    "fl-rec4-transient": {
+      "source": "fleischner-2017",
+      "label": "Recommendation 4, journal p237",
+      "pdfPage": 10,
+      "quote": "a short-term follow-up CT scan at 3–6 months should be considered to evaluate for persistence"
+    },
+    "fl-table-ggn": {
+      "source": "fleischner-2017",
+      "label": "Table, ground glass row, journal p230",
+      "pdfPage": 3,
+      "quote": "CT at 6–12 months to confirm persistence, then CT every 2 years until 5 years"
+    },
+    "fl-table-multi-small": {
+      "source": "fleischner-2017",
+      "label": "Table, multiple subsolid row, journal p230",
+      "pdfPage": 3,
+      "quote": "CT at 3–6 months. If stable, consider CT at 2 and 4 years."
+    },
+    "fl-table-multi-large": {
+      "source": "fleischner-2017",
+      "label": "Table, multiple subsolid row, journal p230",
+      "pdfPage": 3,
+      "quote": "CT at 3–6 months. Subsequent management based on the most suspicious nodule(s)."
+    },
+    "fl-table-high-risk": {
+      "source": "fleischner-2017",
+      "label": "Table, high risk comment, journal p230",
+      "pdfPage": 3,
+      "quote": "Certain patients at high risk with suspicious nodule morphology, upper lobe location, or both may warrant 12-month follow-up"
+    },
+    "fl-table-ggn-comment": {
+      "source": "fleischner-2017",
+      "label": "Table, ground glass comment, journal p230",
+      "pdfPage": 3,
+      "quote": "In certain suspicious nodules <6 mm, consider follow-up at 2 and 4 years. If solid component(s) or growth develops, consider resection."
+    },
+    "fl-table-ps-comment": {
+      "source": "fleischner-2017",
+      "label": "Table, part solid comment, journal p230",
+      "pdfPage": 3,
+      "quote": "In practice, part-solid nodules cannot be defined as such until ≥6 mm"
+    },
+    "fl-incomplete-small": {
+      "source": "fleischner-2017",
+      "label": "Incomplete Thoracic CT Scans, journal p240",
+      "pdfPage": 13,
+      "quote": "For most small nodules (<6 mm), we do not recommend any further investigation"
+    },
+    "fl-incomplete-large": {
+      "source": "fleischner-2017",
+      "label": "Incomplete Thoracic CT Scans, journal p240",
+      "pdfPage": 13,
+      "quote": "In the case of a large or very suspicious nodule, we recommend proceeding with a complete thoracic CT examination for further evaluation."
+    },
+    "fl-table-multi-solid": {
+      "source": "fleischner-2017",
+      "label": "Table, multiple solid rows, journal p230",
+      "pdfPage": 3,
+      "quote": "Multiple Low risk No routine follow-up CT at 3–6 months, then consider CT at 18–24 months CT at 3–6 months, then consider CT at 18–24 months"
+    }
+  },
+  "statements": [
+    {
+      "page": "fleischner",
+      "section": "applies-to",
+      "text": "Use for: incidental lung nodules on CT",
+      "items": [
+        "B1-fleischner-20"
+      ],
+      "ref": "fl-scope"
+    },
+    {
+      "page": "fleischner",
+      "section": "applies-to",
+      "text": "Use for: adults 35 and over",
+      "items": [
+        "B1-fleischner-06"
+      ],
+      "ref": "fl-scope"
+    },
+    {
+      "page": "fleischner",
+      "section": "applies-to",
+      "text": "Not for: lung cancer screening CT (go to Lung cancer screening)",
+      "items": [
+        "B1-fleischner-06",
+        "B1-fleischner-21"
+      ],
+      "ref": "fl-scope-note"
+    },
+    {
+      "page": "fleischner",
+      "section": "applies-to",
+      "text": "Not for: known primary cancer",
+      "items": [
+        "B1-fleischner-06"
+      ],
+      "ref": "fl-scope-note"
+    },
+    {
+      "page": "fleischner",
+      "section": "applies-to",
+      "text": "Not for: immunosuppression",
+      "items": [
+        "B1-fleischner-06"
+      ],
+      "ref": "fl-scope-note"
+    },
+    {
+      "page": "fleischner",
+      "section": "applies-to",
+      "text": "Not for: under 35",
+      "items": [
+        "B1-fleischner-06"
+      ],
+      "ref": "fl-scope"
+    },
+    {
+      "page": "fleischner",
+      "section": "categories",
+      "text": "Cancer risk: low < 5%, high ≥ 5%",
+      "items": [
+        "B1-fleischner-15"
+      ],
+      "ref": "fl-risk"
+    },
+    {
+      "page": "fleischner",
+      "section": "categories",
+      "text": "Low risk: younger, little or no smoking; smaller, smooth margin, not upper lobe",
+      "items": [
+        "B1-fleischner-15"
+      ],
+      "ref": "fl-risk"
+    },
+    {
+      "page": "fleischner",
+      "section": "categories",
+      "text": "High risk: older, ≥ 30 pack-years and quit < 15 years ago, emphysema or fibrosis, family history, asbestos, radon or uranium; larger, irregular or spiculated, upper lobe",
+      "items": [
+        "B1-fleischner-15"
+      ],
+      "ref": "fl-risk-factors"
+    },
+    {
+      "page": "fleischner",
+      "section": "categories",
+      "text": "Solid nodules only. The subsolid table doesn’t use risk.",
+      "items": [
+        "B1-fleischner-15"
+      ],
+      "ref": "fl-subsolid-risk"
+    },
+    {
+      "page": "fleischner",
+      "section": "measurement",
+      "text": "Average of the long and short axes, on the image (any plane) where the nodule is largest; nearest whole mm.",
+      "items": [
+        "B1-fleischner-16"
+      ],
+      "ref": "fl-measure"
+    },
+    {
+      "page": "fleischner",
+      "section": "measurement",
+      "text": "Lung window; the solid part with a sharp kernel.",
+      "items": [
+        "B1-fleischner-17"
+      ],
+      "ref": "fl-solid-part"
+    },
+    {
+      "page": "fleischner",
+      "section": "measurement",
+      "text": "Part solid: the whole nodule picks the column, the solid part the management.",
+      "items": [
+        "B1-fleischner-18"
+      ],
+      "ref": "fl-part-solid-table"
+    },
+    {
+      "page": "fleischner",
+      "section": "measurement",
+      "text": "Volume may replace diameter (100 mm³ ≈ 6 mm, 250 mm³ ≈ 8 mm), with the same software version each time; diameter stays the standard.",
+      "items": [
+        "B1-fleischner-19"
+      ],
+      "ref": "fl-volume"
+    },
+    {
+      "page": "fleischner",
+      "section": "measurement",
+      "text": "Growth: compare with the earliest prior CT, not just the last.",
+      "items": [
+        "reporting-incidental-nodules-always-give-a-recom"
+      ],
+      "ref": "fl-earliest",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches p232: 'Comparisons should include the earliest available study and more recent studies.' Quote found on PDF p5."
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "differs",
+      "text": "Screening CT follows the BC Lung Screening Protocol: Lung cancer screening.",
+      "items": [
+        "B1-fleischner-22",
+        "B1-fleischner-21"
+      ],
+      "ref": "bc-protocol"
+    },
+    {
+      "page": "fleischner",
+      "section": "background",
+      "text": "The 2017 update joins the 2005 solid and 2013 subsolid guidelines in one table, raises the threshold for routine follow-up to 6 mm, and gives intervals as ranges, to suit risk and preference.",
+      "items": [
+        "B1-fleischner-01"
+      ],
+      "ref": "fl-abstract"
+    },
+    {
+      "page": "fleischner",
+      "section": "background",
+      "text": "The society's site: fleischnersociety.org",
+      "items": [
+        "B1-fleischner-23"
+      ],
+      "ref": "fl-doi"
+    },
+    {
+      "page": "fleischner",
+      "section": "sources",
+      "text": "MacMahon H, Naidich DP, Goo JM, et al. Radiology 2017;284(1):228–243, with its DOI link.",
+      "items": [
+        "B1-fleischner-01",
+        "B1-fleischner-23"
+      ],
+      "ref": "fl-doi"
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Solid, single: < 6 mm no routine follow-up (low risk) or optional CT at 12 months (high risk); 6–8 mm CT at 6–12 months, then (consider) CT at 18–24 months; > 8 mm consider CT at 3 months, PET/CT, or tissue sampling",
+      "items": [
+        "B1-fleischner-07"
+      ],
+      "ref": "fl-table"
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Solid, multiple: < 6 mm no routine follow-up (low risk) or optional CT at 12 months (high risk); 6–8 mm and > 8 mm CT at 3–6 months, then (consider) CT at 18–24 months",
+      "items": [
+        "B1-fleischner-09",
+        "B1-fleischner-10",
+        "B1-fleischner-04"
+      ],
+      "ref": "fl-table-multi-solid"
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Sizes: average of the long and short axes, rounded to the nearest whole mm (the calculator rounds before choosing the column)",
+      "items": [
+        "B1-fleischner-02",
+        "B1-fleischner-03"
+      ],
+      "ref": "fl-table-note"
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Single ground glass ≥ 6 mm: CT at 6–12 months; if it persists, CT every 2 years to 5 years",
+      "items": [
+        "B1-fleischner-12"
+      ],
+      "ref": "fl-table-ggn",
+      "was": "CT at 6–12 months to confirm persistence, then CT every 2 years until 5 years",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches the table's ground glass row, >=6 mm: 'CT at 6-12 months to confirm persistence, then CT every 2 years until 5 years' (and Rec 3, p235); meaning of the replaced text kept. Quote problem: the quote is in the table but is the solid single low-risk row, not this row; use the wording above. (Quote corrected to that wording.)"
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Single part solid ≥ 6 mm, solid part < 6 mm: CT at 3–6 months; if unchanged, yearly CT for 5 years",
+      "items": [
+        "B1-fleischner-05",
+        "B1-fleischner-14"
+      ],
+      "ref": "fl-part-solid-table",
+      "was": "CT at 3–6 months to confirm persistence. If unchanged and solid component remains < 6 mm, annual CT should be performed for 5 years.",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches the table's part solid row: 'CT at 3-6 months to confirm persistence. If unchanged and solid component remains <6 mm, annual CT should be performed for 5 years' ('if unchanged' covers the solid part staying < 6 mm; Rec 4 text says 'a minimum of 5 years'). Quote problem: the quote is the solid single low-risk row, not this row. (Quote corrected to that wording.)"
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Single part solid, solid part 6–8 mm: Consider CT at 3–6 months; if it persists, highly suspicious",
+      "items": [
+        "B1-fleischner-05",
+        "B1-fleischner-14"
+      ],
+      "ref": "fl-table-ps",
+      "was": "Consider CT at 3–6 months to assess persistence; a persistent part-solid nodule with a solid component ≥ 6 mm is highly suspicious.",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches Rec 4 p237 ('solid component 6 mm or larger, a short-term follow-up CT scan at 3-6 months should be considered to evaluate for persistence') and the table comment; 'consider' kept. The 6-8 mm band is the paper's >=6 mm less its > 8 mm rule. Quote found on PDF p3."
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Single part solid, solid part > 8 mm: PET/CT, biopsy or resection",
+      "items": [
+        "B1-fleischner-05"
+      ],
+      "ref": "fl-rec4",
+      "was": "PET/CT, biopsy, or resection recommended.",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches Rec 4 p237: solid component larger than 8 mm, 'PET/CT, biopsy, or resection are recommended'. Quote found on PDF p10."
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Multiple subsolid < 6 mm: CT at 3–6 months; if stable, consider CT at 2 and 4 years",
+      "items": [
+        "B1-fleischner-12"
+      ],
+      "ref": "fl-table-multi-small",
+      "was": "CT at 3–6 months. If stable, consider CT at 2 and 4 years.",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches the table's multiple subsolid row, <6 mm: 'CT at 3-6 months. If stable, consider CT at 2 and 4 years.' 'Consider' kept. Quote problem: the quote is the solid single low-risk row, not this row. (Quote corrected to that wording.)"
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Multiple subsolid ≥ 6 mm: CT at 3–6 months, then manage by the most suspicious nodule",
+      "items": [
+        "B1-fleischner-12"
+      ],
+      "ref": "fl-table-multi-large",
+      "was": "CT at 3–6 months. Subsequent management based on the most suspicious nodule(s).",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches the table's multiple subsolid row, >=6 mm: 'CT at 3-6 months. Subsequent management based on the most suspicious nodule(s).' Quote problem: the quote is the solid single low-risk row, not this row. (Quote corrected to that wording.)"
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Consider CT at 12 months if the morphology is suspicious or it is in an upper lobe.",
+      "items": [
+        "B1-fleischner-08"
+      ],
+      "ref": "fl-table-high-risk",
+      "was": "May warrant CT at 12 months with suspicious morphology, upper lobe location, or both.",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches the high-risk comment: 'Certain patients at high risk with suspicious nodule morphology, upper lobe location, or both may warrant 12-month follow-up' (p233: 'follow-up at 12 months may be considered'). 'Certain patients at high risk' is carried by where the note shows (single, high risk, < 6 mm). Quote problem: the quote is the multiple-nodule comment, not this one. (Quote corrected to that wording.)"
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Manage by the most suspicious nodule.",
+      "items": [
+        "B1-fleischner-09"
+      ],
+      "ref": "fl-table-comments",
+      "was": "Use the most suspicious nodule as a guide to management.",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches the table comment 'Use most suspicious nodule as guide to management.' Quote found on PDF p3."
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Perifissural or juxtapleural with lymph-node morphology: no follow-up, even over 6 mm. Consider CT at 6–12 months if spiculated, displacing the fissure, or with a cancer history.",
+      "items": [
+        "B1-fleischner-11"
+      ],
+      "ref": "fl-perifissural",
+      "was": "A perifissural or juxtapleural nodule with lymph-node morphology needs no follow-up, even over 6 mm; consider CT at 6–12 months if its border is spiculated, the fissure is displaced, or there is a history of cancer.",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches p240: 'follow-up CT is not recommended, even if the average dimension exceeds 6 mm'; 'A spiculated border, displacement of the adjacent fissure, or a history of cancer ... a follow-up examination in 6-12 months should be considered'. The paper says 'small nodules' and 'solid'; the replaced text left those out too. Quote found on PDF p13."
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "If suspicious, consider CT at 2 and 4 years. New solid part or growth: consider resection.",
+      "items": [
+        "B1-fleischner-13"
+      ],
+      "ref": "fl-table-ggn-comment",
+      "was": "< 6 mm and suspicious: consider CT at 2 and 4 years. If a solid component or growth develops, consider resection.",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches the ground glass comment: 'In certain suspicious nodules <6 mm, consider follow-up at 2 and 4 years. If solid component(s) or growth develops, consider resection.' The dropped '< 6 mm' is carried by where the note shows (ground glass under 6 mm only). Quote problem: the quote is the multiple solid comment, not this one. (Quote corrected to that wording.)"
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "First CT at 6 months, especially if over 10 mm or with bubbly lucencies.",
+      "items": [
+        "B1-fleischner-12"
+      ],
+      "ref": "fl-rec3",
+      "was": "Make the first scan at 6 months, especially over 10 mm or with bubbly lucencies.",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches Rec 3 p236: 'initial follow-up at 6 months is still recommended, particularly in those nodules with ... larger lesion size, especially diameter greater than 10 mm, and the presence of bubbly lucencies'. Quote found on PDF p9 (the source has citation numbers '(7,35-38)' inside it)."
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "New solid part or growth: consider resection.",
+      "items": [
+        "B1-fleischner-13"
+      ],
+      "ref": "fl-table-ggn-comment",
+      "was": "If a solid component or growth develops, consider resection.",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches the ground glass comment: 'If solid component(s) or growth develops, consider resection.' 'Consider' kept. Quote problem: the quote is the multiple solid comment, not this one. (Quote corrected to that wording.)"
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Lobulated, cystic, or a growing solid part: PET/CT, biopsy or resection.",
+      "items": [
+        "B1-fleischner-14"
+      ],
+      "ref": "fl-rec4",
+      "was": "PET/CT, biopsy or resection if the morphology is suspicious (lobulated margins, cystic components) or the solid component grows.",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches Rec 4 p237: 'particularly suspicious morphology (ie, lobulated margins or cystic components), a growing solid component ... PET/CT, biopsy, or resection are recommended'. Quote found on PDF p10."
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Consider CT at 3–6 months to check it persists: nodules that resolve can also have large solid parts.",
+      "items": [
+        "B1-fleischner-14"
+      ],
+      "ref": "fl-rec4-transient",
+      "was": "A CT at 3–6 months to confirm it persists may be considered first; large solid components are also seen in nodules that clear up.",
+      "recheck": {
+        "agrees": true,
+        "note": "Fixed after the fresh reader, who found: Softens the hedge. Source p237: for a solid component 6 mm or larger 'a short-term follow-up CT scan at 3-6 months should be considered to evaluate for persistence'; the page says 'May first consider'. The reason given is right ('a large solid component can also be seen in transient part-solid nodules'), and 'first' is the page's reading, not the paper's word. Fix: 'Consider CT at 3-6 months to check it persists: nodules that resolve can also have large solid parts.' Quote found on PDF p10."
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Under 6 mm a nodule can’t be called part solid.",
+      "items": [
+        "B1-fleischner-05"
+      ],
+      "ref": "fl-table-ps-comment",
+      "was": "Part-solid nodules can't be defined as such until 6 mm.",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches the part solid comment: 'In practice, part-solid nodules cannot be defined as such until >=6 mm' (Rec 4: 'discrete solid components cannot be reliably defined in such small nodules'). Quote problem: the quote is the multiple solid comment, not this one. (Quote corrected to that wording.)"
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Manage as ground glass: if suspicious, consider CT at 2 and 4 years.",
+      "items": [
+        "B1-fleischner-05"
+      ],
+      "ref": "fl-rec4-small",
+      "was": "Managed like a ground-glass nodule of the same size: if suspicious, consider CT at 2 and 4 years.",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches Rec 4 p236 ('treated similar to the way in which pure ground-glass lesions of equivalent size are treated') and the ground glass comment (suspicious < 6 mm: consider 2 and 4 years). 'Of the same size' is carried by where the note shows (part solid under 6 mm). Quote found on PDF p9."
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Usually benign. Selected high-risk patients: consider CT at 2 and 4 years.",
+      "items": [
+        "B1-fleischner-12"
+      ],
+      "ref": "fl-table-multi",
+      "was": "Usually benign; in selected high-risk patients consider CT at 2 and 4 years.",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches the table comment: 'Multiple <6 mm pure ground-glass nodules are usually benign, but consider follow-up in selected patients at high risk at 2 and 4 years'. The paper says 'usually benign' of pure ground-glass nodules; the note shows for any multiple subsolid < 6 mm, as did the replaced text (under 6 mm the paper does not separate part solid). Quote found on PDF p3."
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "No follow-up needed if: benign calcification (central or laminar, typical of a healed granuloma)",
+      "items": [
+        "nodules-that-need-no-follow-up-benign-calcificat"
+      ],
+      "ref": "fl-fig2",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches Figure 2 p231: central and laminar calcification, 'typical of a healed granuloma. No further CT follow-up is recommended'. Quote found on PDF p4."
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "No follow-up needed if: fat (internal fat, as in a hamartoma)",
+      "items": [
+        "nodules-that-need-no-follow-up-benign-calcificat"
+      ],
+      "ref": "fl-fig1",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches Figure 1 p231: 'internal fat and calcification, consistent with a hamartoma. No further CT follow-up is recommended for such findings.' The figure's nodule has fat and calcification; p233 names fat alone as diagnostic. Quote found on PDF p4."
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "No follow-up needed if: typical lymph node (perifissural or juxtapleural, triangular or oval, with a thin line to the pleura); consider CT at 6–12 months if spiculated, displacing the fissure, or with a cancer history",
+      "items": [
+        "nodules-that-need-no-follow-up-benign-calcificat",
+        "B1-fleischner-11"
+      ],
+      "ref": "fl-perifissural",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches p240 ('triangular or oval on transverse images ... a fine linear septal extension to the pleura'; 'follow-up CT is not recommended'; spiculated border, displaced fissure or cancer history: 'follow-up examination in 6-12 months should be considered') and Figure 5. Quote found on PDF p13."
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Solid, well defined, benign-looking, accurately measurable and unequivocally stable: follow-up may stop at 12–18 months. Subsolid nodules need longer.",
+      "items": [
+        "nodules-that-need-no-follow-up-benign-calcificat"
+      ],
+      "ref": "fl-stability",
+      "recheck": {
+        "agrees": true,
+        "note": "Fixed after the fresh reader, who found: Drops a condition. Source p233: 'optionally discontinuing follow-up of well-defined solid nodules with benign morphology at 12-18 months if the nodule is accurately measurable and unequivocally stable'. 'Accurately measurable' is missing. Fix: 'Solid, well defined, benign-looking, accurately measurable and unequivocally stable: follow-up may stop at 12-18 months. Subsolid nodules need longer.' The rest matches ('For subsolid nodules, longer-term follow-up is recommended'). Quote found on PDF p6."
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Apical scarring can look nodular: pleural-based, elongated, straight or concave margins, similar opacities nearby. Coronal and sagittal images help.",
+      "items": [
+        "nodules-that-need-no-follow-up-benign-calcificat"
+      ],
+      "ref": "fl-apical",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches p240: scars 'may have a nodular appearance'; 'a pleural-based configuration, an elongated shape, straight or concave margins, and the presence of similar adjacent opacities'; coronal or sagittal review 'can be helpful'. Quote found on PDF p13."
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "On a partial chest CT (neck, heart, abdomen): < 6 mm, usually nothing further",
+      "items": [
+        "nodules-on-incomplete-thoracic-ct-neck-cardiac-a"
+      ],
+      "ref": "fl-incomplete-small",
+      "recheck": {
+        "agrees": true,
+        "note": "Fixed after the fresh reader, who found: Drops the hedge 'most'. Source p240: 'For most small nodules (<6 mm), we do not recommend any further investigation'. Fix: 'On a partial chest CT (neck, heart, abdomen): < 6 mm, usually nothing further'. 'Neck, heart, and abdomen' is in the source. Quote problem: the quote is the 6-8 mm sentence, not this one."
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "On a partial chest CT: 6–8 mm, CT of the whole chest at 3–12 months, by risk; a prior study showing it stable may suffice",
+      "items": [
+        "nodules-on-incomplete-thoracic-ct-neck-cardiac-a"
+      ],
+      "ref": "fl-incomplete",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches p240: 6-8 mm, 'follow-up CT of the complete chest after an appropriate interval (3-12 months depending on clinical risk)'; 'If nodule stability can be demonstrated on the basis of retrospective comparison with a previous study, that may suffice.' Quote found on PDF p13."
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "On a partial chest CT: large or very suspicious, CT of the whole chest",
+      "items": [
+        "nodules-on-incomplete-thoracic-ct-neck-cardiac-a"
+      ],
+      "ref": "fl-incomplete-large",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches p240: 'In the case of a large or very suspicious nodule, we recommend proceeding with a complete thoracic CT examination for further evaluation.' Quote problem: the quote is the 6-8 mm sentence, not this one. (Quote corrected to that wording.)"
+      }
+    },
+    {
+      "page": "fleischner",
+      "section": "calculator",
+      "text": "Follow-up CTs cover the whole chest, not part of it.",
+      "items": [
+        "nodules-on-incomplete-thoracic-ct-neck-cardiac-a"
+      ],
+      "ref": "fl-partial",
+      "recheck": {
+        "agrees": true,
+        "note": "Matches p240, Partial Thoracic CT Scans for Nodule Follow-up: 'We do not recommend use of partial thoracic scans'. Quote found on PDF p13."
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "item": "B1-fleischner-24",
+      "why": "Carried out on the front-page row, not on the page: its summary names the exclusions (shared/data/resources.ts).",
+      "ruling": "Owner, 2026-11-25: name the exclusions. Live since 2026-11-25."
+    }
+  ]
+}

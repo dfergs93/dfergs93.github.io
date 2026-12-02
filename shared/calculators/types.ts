@@ -36,6 +36,11 @@ export type ChoiceField = {
   key: string;
   label: string;
   options: readonly ChoiceOption[];
+  /**
+   * May be left unchosen (e.g. Fleischner's benign features). The quick view, whose radios
+   * can't be unticked, adds a leading "None"; the topic page draws toggle buttons.
+   */
+  optional?: boolean;
   /** As for a number field: for the full page and the assistant, not the quick view. */
   hint?: string;
   when?: When;
@@ -74,7 +79,36 @@ export type Outcome =
       report?: string;
       /** Values to write into other fields (two-way converters). */
       fill?: Readonly<Record<string, string>>;
+      /** The chart cell (and band) this advice comes from, for the page to light. */
+      at?: { table: string; row: string; column: string; band?: string };
+      /** An answer that is not a cell of the chart (e.g. 'benign'). */
+      exit?: string;
     };
+
+/** A size column; min and max are inclusive whole millimetres after rounding; a missing one is open. */
+export type ChartColumn = { id: string; label: string; sub?: string; minMm?: number; maxMm?: number };
+/** A band inside a cell, set by a second size (Fleischner's solid part). */
+export type ChartBand = { id: string; label: string; text: string; minMm?: number; maxMm?: number };
+export type ChartCell = { column: string; text: string; bands?: readonly ChartBand[] };
+/** A row stands for the choices it names; tapping it sets them. */
+export type ChartRow = { id: string; label: string; choices: Readonly<Record<string, string>>; cells: readonly ChartCell[] };
+export type ChartTable = {
+  id: string;
+  label: string;
+  when: When;
+  /** The number field whose size picks the column. */
+  sizeKey: string;
+  /** The number field whose size picks a band inside a cell. */
+  bandKey?: string;
+  columns: readonly ChartColumn[];
+  rows: readonly ChartRow[];
+};
+/**
+ * The guideline's own table(s), as plain data: the topic page draws it and lights it, the
+ * quick view ignores it, the assistant can cite it. `tabs` names the choice field whose
+ * options pick the table. Flowcharts join as another kind with their first page.
+ */
+export type Chart = { kind: 'tables'; tabs?: string; tables: readonly ChartTable[] };
 
 export type Calculator = {
   /** The registry id of the resource this calculator belongs to. */
@@ -87,6 +121,7 @@ export type Calculator = {
   /** Replaces the quick view's "Full calculator →" link, e.g. when the resource's page has none. */
   link?: { text: string; href: string };
   groups: readonly FieldGroup[];
+  chart?: Chart;
   /**
    * Pure: no DOM. `changed` is the key of the field just changed, when it matters.
    * `choices` comes last so number-only calculators can ignore it.

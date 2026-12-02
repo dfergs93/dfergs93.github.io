@@ -6,6 +6,7 @@
 // which belong on the page; and it keeps its shape as you use it, so fields that
 // don't apply are disabled in place, not hidden.
 
+import { calculatorLink } from '../../shared/topics/urls.ts';
 import { applies, parseField, type Calculator, type ChoiceField, type Choices, type Field, type NumberField, type Outcome, type Values } from '../../shared/calculators/types.ts';
 
 let serial = 0;
@@ -75,10 +76,13 @@ function choiceField(rootId: string, field: ChoiceField): { row: HTMLFieldSetEle
   const row = el('fieldset', 'quick-choice');
   row.append(el('legend', 'quick-field-label', field.label));
   const options = el('div', 'quick-options');
-  const radios = field.options.map((option) => {
+  // An optional field gets a leading "None", ticked at the start: radios can't be unticked.
+  const all = field.optional ? [{ value: '', label: 'None' }, ...field.options] : field.options;
+  const radios = all.map((option) => {
     const radio = el('input', '');
     Object.assign(radio, { type: 'radio', name: `${rootId}-${field.key}`, value: option.value });
     radio.dataset.key = field.key;
+    if (field.optional && option.value === '') radio.checked = true;
     const label = el('label', 'quick-option');
     label.append(radio, el('span', '', option.label));
     options.append(label);
@@ -131,7 +135,8 @@ export function createQuickCalc(calc: Calculator, fullUrl: string): HTMLElement 
   // Hidden by visibility, not `hidden`, so it keeps its place and the foot doesn't reflow.
   copy.classList.add('is-idle');
   const full = el('a', 'quick-full', calc.link?.text ?? 'Full calculator →');
-  full.href = calc.link?.href ?? fullUrl;
+  // A rebuilt topic page opens at its Calculator section.
+  full.href = calc.link?.href ?? calculatorLink(fullUrl);
   const actions = el('span', 'quick-actions');
   actions.append(copy, full);
   const foot = el('div', 'quick-foot');
@@ -149,7 +154,7 @@ export function createQuickCalc(calc: Calculator, fullUrl: string): HTMLElement 
   root.append(result, foot);
 
   const choices = (): Choices =>
-    Object.fromEntries([...radios].map(([key, group]) => [key, group.find((r) => r.checked)?.value]));
+    Object.fromEntries([...radios].map(([key, group]) => [key, group.find((r) => r.checked)?.value || undefined]));
 
   // Disable what doesn't apply, in place, and clear it, so a choice that no longer applies
   // is never reused silently. Choices can depend on earlier choices, so repeat until

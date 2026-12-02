@@ -8,3 +8,6 @@ playwright-report/
 
 # Source documents read for the content audit (copyrighted; never committed)
 audit-sources/
+
+# The owner's review page (npm run review) is served locally, never committed
+/review/

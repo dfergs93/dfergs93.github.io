@@ -201,7 +201,6 @@ test('on a phone, inputs are at least 16px so iOS does not zoom the page on focu
 });
 
 test.describe('Fleischner', () => {
-  const DOI = 'https://doi.org/10.1148/radiol.2017161659';
   const fl = (page: Page) => panel(page, 'popular', 'fleischner');
   const group = (page: Page, name: string) => fl(page).getByRole('group', { name, exact: true });
   const radio = (page: Page, name: string, option: string) => group(page, name).getByRole('radio', { name: option, exact: true });
@@ -215,15 +214,17 @@ test.describe('Fleischner', () => {
 
   test('solid, single, low, 5.6 mm gives the 6–8 mm advice', async ({ page }) => {
     await open(page);
-    await expect(radio(page, 'Nodule type', 'Solid')).toBeFocused();
-    await expect(fl(page).locator('input[type="radio"]:checked')).toHaveCount(0);
+    // The optional benign row comes first and starts on None; nothing else is chosen.
+    await expect(radio(page, 'No follow-up needed if', 'None')).toBeFocused();
+    await expect(fl(page).locator('input[type="radio"]:checked')).toHaveCount(1);
+    await expect(radio(page, 'No follow-up needed if', 'None')).toBeChecked();
     await expect(fl(page).locator('.quick-result')).toHaveText('Still needed: nodule type, number, average diameter.');
     await choose(page, { 'Nodule type': 'Solid', Number: 'Single', Risk: 'Low' });
     await fl(page).getByRole('spinbutton', { name: 'Average diameter' }).fill('5.6');
     await expect(fl(page).locator('.quick-headline')).toHaveText('CT at 6–12 months, then consider CT at 18–24 months');
     await expect(fl(page).locator('.quick-subject')).toHaveText('Single solid nodule, 6 mm, low risk');
-    await expect(fl(page).locator('.quick-full')).toHaveText('Guideline →');
-    await expect(fl(page).locator('.quick-full')).toHaveAttribute('href', DOI);
+    await expect(fl(page).locator('.quick-full')).toHaveText('Full calculator →');
+    await expect(fl(page).locator('.quick-full')).toHaveAttribute('href', '/guidelines/fleischner/#calculator');
   });
 
   test('no explanatory text: no intro, hints, notes or working lines (owner, 2026-11-25)', async ({ page }) => {
@@ -267,7 +268,9 @@ test.describe('Fleischner', () => {
     const phone = testInfo.project.name === 'phone';
     const layout = () =>
       fl(page).evaluate((view, phone) => {
-        const fields = [...view.querySelectorAll('.quick-item')].map((item) => Math.round(item.getBoundingClientRect().top));
+        // Measured from the quick view's top, so a page scroll (a shorter page clamping it) isn't counted as a move.
+        const top = view.getBoundingClientRect().top;
+        const fields = [...view.querySelectorAll('.quick-item')].map((item) => Math.round(item.getBoundingClientRect().top - top));
         return phone ? { fields } : { fields, height: Math.round(view.getBoundingClientRect().height) };
       }, phone);
     const start = await layout();
@@ -288,7 +291,7 @@ test.describe('Fleischner', () => {
     }
     // The two longest advice sentences may add a line; the fields still don't move.
     await fl(page).locator('input[name="solid"]').fill('4');
-    await expect(fl(page).locator('.quick-headline')).toContainText('annual CT');
+    await expect(fl(page).locator('.quick-headline')).toContainText('yearly CT');
     expect((await layout()).fields).toEqual(start.fields);
   });
 
@@ -301,7 +304,7 @@ test.describe('Fleischner', () => {
     await choose(page, { 'Nodule type': 'Ground glass' });
     await choose(page, { 'Nodule type': 'Part solid' });
     await expect(fl(page).locator('input[name="solid"]')).toHaveValue('');
-    await expect(fl(page).locator('.quick-result')).toHaveText('Still needed: solid component.');
+    await expect(fl(page).locator('.quick-result')).toHaveText('Still needed: solid part.');
     await choose(page, { 'Nodule type': 'Solid', Risk: 'High' });
     await choose(page, { 'Nodule type': 'Ground glass' });
     await choose(page, { 'Nodule type': 'Solid' });
@@ -311,6 +314,8 @@ test.describe('Fleischner', () => {
 
   test('keyboard through the groups; Esc from a radio closes', async ({ page }) => {
     await open(page);
+    await expect(radio(page, 'No follow-up needed if', 'None')).toBeFocused();
+    await page.keyboard.press('Tab');
     await expect(radio(page, 'Nodule type', 'Solid')).toBeFocused();
     await page.keyboard.press('ArrowRight');
     await expect(radio(page, 'Nodule type', 'Ground glass')).toBeChecked();
@@ -319,6 +324,15 @@ test.describe('Fleischner', () => {
     await page.keyboard.press('Escape');
     await expect(fl(page)).toHaveCount(0);
     await expect(toggle(page, 'popular', 'fleischner')).toBeFocused();
+  });
+
+  test("the quick view's benign row starts on None and gives No follow-up", async ({ page }) => {
+    await open(page);
+    await choose(page, { 'No follow-up needed if': 'Fat' });
+    await expect(fl(page).locator('.quick-headline')).toHaveText('No follow-up');
+    await expect(fl(page).locator('.quick-subject')).toHaveText('Fat');
+    await choose(page, { 'No follow-up needed if': 'None' });
+    await expect(fl(page).locator('.quick-result')).toHaveText('Still needed: nodule type, number, average diameter.');
   });
 
   test('Copy gives the report line', async ({ page, context }) => {
@@ -339,7 +353,7 @@ test.describe('Fleischner', () => {
     await choose(page, { 'Nodule type': 'Part solid', Number: 'Single' });
     await fl(page).locator('input[name="size"]').fill('12');
     await fl(page).locator('input[name="solid"]').fill('4');
-    await expect(fl(page).locator('.quick-headline')).toContainText('annual CT');
+    await expect(fl(page).locator('.quick-headline')).toContainText('yearly CT');
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
     const heights = await fl(page).locator('label.quick-option:visible').evaluateAll((els) => els.map((el) => el.getBoundingClientRect().height));
     expect(Math.min(...heights)).toBeGreaterThanOrEqual(32);

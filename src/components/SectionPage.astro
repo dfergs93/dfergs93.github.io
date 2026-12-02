@@ -1,0 +1,36 @@
+---
+// /guidelines/ and /cardiac/: every resource in the section's areas, by area, with the
+// front page's rows. A row links to its rebuilt page once live, else to its current page.
+// No page script: stars and quick views stay on the front page (stage 3 plan 1a-i).
+import ResourceSection from './ResourceSection.astro';
+import Base from '../layouts/Base.astro';
+import '../styles/front.css';
+import { AREAS } from '../../shared/areas.ts';
+import { areaList } from '../../shared/order.ts';
+import { RESOURCES } from '../../shared/registry.ts';
+import { SITE } from '../../shared/site.ts';
+import { sectionForArea } from '../../shared/topics/urls.ts';
+
+interface Props {
+  section: 'guidelines' | 'cardiac';
+  heading: string;
+  description: string;
+}
+
+const { section, heading, description } = Astro.props;
+const areas = AREAS.filter((a) => sectionForArea(a.id) === section)
+  .map((a) => ({ id: a.id, label: a.label, rows: areaList(RESOURCES, a.id) }))
+  .filter((a) => a.rows.length > 0);
+---
+<Base title={`${heading} · ${SITE.name}`} description={description}>
+  <div class="section-page">
+    <h1>{heading}</h1>
+    {areas.map((a) => <ResourceSection list={a.id} heading={a.label} resources={a.rows} current />)}
+  </div>
+</Base>
+
+<style>
+  .section-page { max-width: 760px; padding: 8px 0 48px; }
+  .section-page h1 { font-size: 1.6rem; margin: 8px 0 16px; }
+  .section-page :global(.list) { margin-bottom: 24px; }
+</style>

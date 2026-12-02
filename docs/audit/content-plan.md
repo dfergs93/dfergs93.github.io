@@ -58,8 +58,7 @@ Area: Chest · Lead: Fleischner Society 2017 · Front-page ids: fleischner · Re
 | Calculator | **M** B1-fleischner-03, **M** B1-fleischner-04, **M** B1-fleischner-05, B1-fleischner-02 |
 | Categories | **M** B1-fleischner-15 |
 | Management | **M** B1-fleischner-08, **M** B1-fleischner-10, **M** B1-fleischner-11, **M** B1-fleischner-13, **M** B1-fleischner-14, B1-fleischner-07, B1-fleischner-09, B1-fleischner-12; nodules-that-need-no-follow-up-benign-calcificat (now), nodules-on-incomplete-thoracic-ct-neck-cardiac-a (now) |
-| Measurement | **M** B1-fleischner-16, **M** B1-fleischner-18, B1-fleischner-17, B1-fleischner-19 |
-| Reporting | reporting-incidental-nodules-always-give-a-recom (now) |
+| Measurement | **M** B1-fleischner-16, **M** B1-fleischner-18, B1-fleischner-17, B1-fleischner-19; reporting-incidental-nodules-always-give-a-recom (now) |
 | Technique | ct-technique-for-nodules-thin-sections-reformats (soon) |
 | Other guidelines differ | B1-fleischner-22; → /guidelines/lung-rads/#calculator |
 | Background | B1-fleischner-01, B1-fleischner-23, B1-fleischner-24 |
@@ -818,7 +817,7 @@ Findings recorded as not carried into any page: B1-lung-rads-39, B1-guidelines-s
 
 | Id | Page | Address | |
 |---|---|---|---|
-| fleischner | Incidental pulmonary nodules | /guidelines/fleischner/ | current, retitled from "Fleischner Society" |
+| fleischner | Incidental pulmonary nodules | /guidelines/fleischner/ | current |
 | lung-rads | Lung cancer screening | /guidelines/lung-rads/ | current, retitled from "Lung-RADS" |
 | li-rads | LI-RADS | /guidelines/li-rads/ | current |
 | adrenal | Incidental adrenal mass | /guidelines/adrenal/ | current, retitled from "Adrenal nodule" |

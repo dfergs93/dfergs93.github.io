@@ -9,8 +9,10 @@ let dir: string;
 beforeEach(() => {
   dir = mkdtempSync(join(tmpdir(), 'radref-dist-'));
   cpSync('public', dir, { recursive: true });
-  mkdirSync(join(dir, 'about'));
-  for (const page of ['index.html', 'about/index.html', '404.html']) writeFileSync(join(dir, page), '<!doctype html>');
+  for (const d of ['about', 'guidelines/fleischner', 'cardiac']) mkdirSync(join(dir, d), { recursive: true });
+  for (const page of ['index.html', 'about/index.html', '404.html', 'guidelines/index.html', 'cardiac/index.html', 'guidelines/fleischner/index.html']) {
+    writeFileSync(join(dir, page), '<!doctype html><article class="topic" data-checked="2026-12-01">');
+  }
 });
 
 afterEach(() => rmSync(dir, { recursive: true, force: true }));
@@ -40,4 +42,20 @@ test('a path that belongs to another repo is reported', () => {
 test('a missing page is reported', () => {
   rmSync(join(dir, 'about/index.html'));
   expect(checkDist(dir)).toEqual([expect.stringMatching(/about\/index\.html/)]);
+});
+
+test('the section pages and the Fleischner page are required', () => {
+  rmSync(join(dir, 'cardiac/index.html'));
+  rmSync(join(dir, 'guidelines/fleischner/index.html'));
+  expect(checkDist(dir)).toEqual([expect.stringMatching(/cardiac\/index\.html is missing/), expect.stringMatching(/guidelines\/fleischner\/index\.html is missing/)]);
+});
+
+test('a page not yet signed off fails the check', () => {
+  writeFileSync(join(dir, 'guidelines/fleischner/index.html'), '<!doctype html><article class="topic" data-checked="pending">');
+  expect(checkDist(dir)).toEqual(['guidelines/fleischner/index.html is not signed off (checked: pending)']);
+});
+
+test('a review folder fails the check: the review page and its PDFs are never published', () => {
+  mkdirSync(join(dir, 'review'));
+  expect(checkDist(dir)).toEqual([expect.stringMatching(/review\/ must not exist/)]);
 });

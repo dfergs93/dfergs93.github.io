@@ -143,9 +143,6 @@
           "id": "measurement"
         },
         {
-          "id": "reporting"
-        },
-        {
           "id": "technique"
         },
         {
@@ -2310,7 +2307,7 @@
     "ct-technique-for-nodules-thin-sections-reformats": "fleischner#technique",
     "nodules-that-need-no-follow-up-benign-calcificat": "fleischner#management",
     "nodules-on-incomplete-thoracic-ct-neck-cardiac-a": "fleischner#management",
-    "reporting-incidental-nodules-always-give-a-recom": "fleischner#reporting",
+    "reporting-incidental-nodules-always-give-a-recom": "fleischner#measurement",
     "prostate-mri-after-treatment-suspected-local-rec": "pi-rads#categories",
     "prostate-mri-in-active-surveillance": "pi-rads#management",
     "prostate-mri-image-quality-pi-qual": "pi-rads#technique",

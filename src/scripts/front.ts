@@ -107,7 +107,8 @@ export function initFront(root: HTMLElement): void {
     const link = row?.querySelector<HTMLAnchorElement>('.row-link');
     if (!row || !id || !calc || !link) return;
     closeQuick();
-    const panel = createQuickCalc(calc, link.href);
+    // The row's own href: a path for this site's topic pages, so the quick view's link stays on this host.
+    const panel = createQuickCalc(calc, link.getAttribute('href') ?? link.href);
     row.querySelector('.summary')!.after(panel);
     toggle.setAttribute('aria-expanded', 'true');
     toggle.setAttribute('aria-controls', panel.id);

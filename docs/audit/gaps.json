@@ -746,7 +746,7 @@
     ],
     "car": "yes",
     "today": "Not on the site: the old Fleischner page has no reporting guidance and the front-page calculator gives one report sentence (fleischner.ts line 221). Fleischner 2017 says to compare with the earliest available study (journal p232); the always-recommend rule is Choosing Wisely Canada's (abstract only). The earliest-prior point is also in ct-technique-for-nodules-thin-sections-reformats and is written once, here.",
-    "home": "Incidental pulmonary nodules › Reporting",
+    "home": "Incidental pulmonary nodules › Measurement (compare with the earliest prior CT)",
     "proposed": {
       "priority": "now",
       "why": "Every nodule report: compare with the earliest scan and state the follow-up, even when none is needed."
