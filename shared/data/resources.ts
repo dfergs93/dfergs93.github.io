@@ -337,6 +337,17 @@ export const RESOURCE_DATA = [
     url: 'https://dfergs93.github.io/guidelines/renal-mass/', // the rebuilt topic page (stage 3)
   },
   {
+    id: 'o-rads',
+    title: 'Ovaries and adnexa', // new in stage 3 (plan 1c)
+    area: 'gu-pelvis',
+    version: 'US v2022 · MRI 2024',
+    calculator: false,
+    summary: 'O-RADS US v2022 and MRI risk categories for adnexal lesions, with management by score, size and menopause.', // 106 chars
+    aliases: ['O-RADS', 'ORADS', 'ovary', 'ovarian cyst', 'ovarian mass', 'adnexal mass', 'adnexal cyst', 'adnexal lesion', 'dermoid', 'endometrioma', 'hemorrhagic cyst', 'hydrosalpinx', 'paraovarian cyst'],
+    url: 'https://dfergs93.github.io/guidelines/o-rads/',
+  },
+
+  {
     id: 'pi-rads',
     title: 'Prostate MRI (PI-RADS)', // retitled for the topic (stage 3, plan 1b)
     area: 'gu-pelvis',
@@ -345,6 +356,18 @@ export const RESOURCE_DATA = [
     summary: 'PI-RADS v2.1 categories by zone, worked on its own tables, with CAR\'s technique and reporting.',
     aliases: ['pirads', 'prostate', 'prostate mri', 'prostate cancer', 'pi rads', 'pirads 2.1', 'psa density', 'psad', 'mpmri', 'bpmri', 'prostate cancer mri'],
     url: 'https://dfergs93.github.io/guidelines/pi-rads/', // the rebuilt topic page (stage 3)
+  },
+
+  // Obstetrics
+  {
+    id: 'obstetric-ultrasound',
+    title: 'Obstetric ultrasound findings', // new in stage 3 (plan 1c)
+    area: 'obstetrics',
+    version: 'PSBC November 2025 v.2',
+    calculator: false,
+    summary: 'What to do about obstetric ultrasound findings: who to tell, when to rescan, where to refer (PSBC 2025).', // 104 chars
+    aliases: ['ob ultrasound', 'obstetric', 'pregnancy ultrasound', 'psbc', 'early pregnancy loss', 'miscarriage', 'nuchal translucency', 'soft markers', 'polyhydramnios', 'oligohydramnios', 'placenta previa', 'cervical length', 'twins'],
+    url: 'https://dfergs93.github.io/guidelines/obstetric-ultrasound/',
   },
 
   // Head & neck · Neuro

@@ -1946,7 +1946,8 @@
     "url": "https://www.psbchealthhub.ca/clinical-guidance",
     "access": "owner-supplied",
     "reuse": "restate-and-link",
-    "note": "The owner's copy (68 pages), supplied 2026-11-30; it replaces the 2015 standards. All rights reserved (no reproduction for commercial purposes without permission), so its tables are restated and linked. The link is PSBC's guidance hub, where it is published (the hub refuses automated access). Read so far: the cover, citation page, contents and introduction; stage 3 reads it in full."
+    "note": "The owner's copy (68 pages), supplied 2026-11-30; it replaces the 2015 standards. All rights reserved (no reproduction for commercial purposes without permission), so its tables are restated and linked. The link is PSBC's guidance hub, where it is published (the hub refuses automated access). Read in full for stage 3 (2026-12-02). Printed page = PDF page − 2.",
+    "short": "PSBC OB ultrasound 2025"
   },
   {
     "id": "li-rads-tra-nonradiation-2024",
@@ -1971,5 +1972,89 @@
     "reuse": "restate-and-link",
     "note": "ACR core, 20 pages (© 2024 ACR, all rights reserved), from the PDF the ACR LI-RADS page links (edge.sitecorecloud.io/…/LI-RADS/LI-RADS-CTMR-Radiation-TRA-v2024-Core.pdf), fetched 2026-12-01. Printed page n is PDF page n+3; the algorithm page is unnumbered (PDF p2). Adds LR-TR Nonprogressing for SBRT and TARE.",
     "short": "LI-RADS TRA v2024 radiation"
+  },
+  {
+    "id": "o-rads-us-2022",
+    "title": "O-RADS US v2022: Assessment Categories; Classic Benign Lesions",
+    "citation": "American College of Radiology. O-RADS US v2022: Assessment Categories and Classic Benign Lesions. Reston, VA: American College of Radiology; released November 2022.",
+    "version": "v2022 (released November 2022)",
+    "year": 2022,
+    "url": "https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/O-RADS/O-RADS--Ultrasound-v2022-Assessment-Categories.pdf",
+    "access": "open",
+    "reuse": "restate-and-link",
+    "note": "ACR's free 2-page table, linked from its O-RADS Ultrasound page as the current release (read 2026-12-02): p1 assessment categories with management, glossary and footnotes; p2 classic benign lesions with management. Footer: © 2023 ACR, all rights reserved, so restated and linked. The Radiology 2023 paper describing v2022 (doi 10.1148/radiol.230685) is not openly readable and was not needed.",
+    "short": "O-RADS US v2022"
+  },
+  {
+    "id": "o-rads-us-2022-concepts",
+    "title": "O-RADS Ultrasound v2022: Governing Concepts",
+    "citation": "American College of Radiology. O-RADS Ultrasound v2022: Governing Concepts. Reston, VA: American College of Radiology; released November 2022.",
+    "version": "v2022 (released November 2022)",
+    "year": 2022,
+    "url": "https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/O-RADS/O-RADS-Ultrasound-v2022-Governing-Concepts.pdf",
+    "access": "open",
+    "reuse": "restate-and-link",
+    "note": "ACR's free 1-page list of nine governing concepts (scope, nonvisualized ovaries, multiple lesions, menopausal status, US specialist, technique, measurement, feature selection, management as guidance), linked from its O-RADS Ultrasound page; read 2026-12-02. © 2023 ACR.",
+    "short": "O-RADS US v2022, governing concepts"
+  },
+  {
+    "id": "o-rads-us-2022-algorithm",
+    "title": "O-RADS Ultrasound v2022: Assessment Categories Algorithm",
+    "citation": "American College of Radiology. O-RADS Ultrasound v2022: Assessment Categories Algorithm. Reston, VA: American College of Radiology; released November 2022.",
+    "version": "v2022 (released November 2022)",
+    "year": 2022,
+    "url": "https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/O-RADS/O-RADS-Ultrasound-v2022-Assessment-Categories-Algorithm.pdf",
+    "access": "open",
+    "reuse": "restate-and-link",
+    "note": "ACR's free 1-page flowchart of the v2022 categories, linked from its O-RADS Ultrasound page; read 2026-12-02. Used for two things the table doesn't say outright: which classic benign lesions are ovarian and which extraovarian, and the caveat that ascites not due to another cause upgrades O-RADS 3 and 4 lesions to 5. © 2023 ACR.",
+    "short": "O-RADS US v2022, algorithm"
+  },
+  {
+    "id": "o-rads-mri-2024",
+    "title": "O-RADS MRI Risk Stratification and Management System (risk score table)",
+    "citation": "American College of Radiology. O-RADS MRI Risk Stratification and Management System. Reston, VA: American College of Radiology; 2024.",
+    "version": "2024 (no version number; © 2024)",
+    "year": 2024,
+    "url": "https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/O-RADS/O-RADS-MRI-Risk-Score-Assessment.pdf",
+    "access": "open",
+    "reuse": "restate-and-link",
+    "note": "ACR's free 1-page risk score table, linked from its O-RADS MRI page as the current release (read 2026-12-02). It has risk categories, PPVs and lexicon descriptions but no management column. Its footnote markers don't match (the table's '*****' on the non-DCE line, the footnote's '****'). The guide paper (Sadowski et al., Radiology 2022;303(1):35-47, doi 10.1148/radiol.204371) is open on PMC (PMC8962917) but was not needed. © 2024 ACR.",
+    "short": "O-RADS MRI risk score"
+  },
+  {
+    "id": "o-rads-mri-2024-concepts",
+    "title": "O-RADS MRI Risk Score: Governing Concepts",
+    "citation": "American College of Radiology. O-RADS MRI Risk Score Governing Concepts. Reston, VA: American College of Radiology; revised May 2024.",
+    "version": "Revised May 2024",
+    "year": 2024,
+    "url": "https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/O-RADS/O-RADS-MRI-Risk-Score-Governing-Concepts.pdf",
+    "access": "open",
+    "reuse": "restate-and-link",
+    "note": "ACR's free 1-page governing concepts, with the minimum MRI protocol table (not used: the layout gives the page no Technique section); linked from its O-RADS MRI page; read 2026-12-02. © 2024 ACR.",
+    "short": "O-RADS MRI, governing concepts"
+  },
+  {
+    "id": "o-rads-mri-2024-algorithm",
+    "title": "O-RADS MRI Assessment Categories (algorithm)",
+    "citation": "American College of Radiology. O-RADS MRI Assessment Categories [algorithm]. Reston, VA: American College of Radiology; released February 2024.",
+    "version": "Released February 2024",
+    "year": 2024,
+    "url": "https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/O-RADS/O-RADS-MRI-Assessment-Categories-Algorithm.pdf",
+    "access": "open",
+    "reuse": "restate-and-link",
+    "note": "ACR's free 1-page flowchart with a glossary, linked from its O-RADS MRI page; read 2026-12-02. Used for its glossary: what is not solid tissue, and the time-intensity curve definitions. Release date February 2024; footer © 2023 ACR.",
+    "short": "O-RADS MRI, algorithm"
+  },
+  {
+    "id": "acr-adnexal-ct-mri-2020",
+    "title": "Management of Incidental Adnexal Findings on CT and MRI: A White Paper of the ACR Incidental Findings Committee",
+    "citation": "Patel MD, Ascher SM, Horrow MM, et al. Management of incidental adnexal findings on CT and MRI: a white paper of the ACR Incidental Findings Committee. J Am Coll Radiol. 2020;17(2):248-254.",
+    "version": "2020",
+    "year": 2020,
+    "url": "https://doi.org/10.1016/j.jacr.2019.10.008",
+    "access": "not-readable",
+    "reuse": "restate-and-link",
+    "note": "Not openly readable (checked 2026-12-02): jacr.org answers 403, not in PMC, Unpaywall 'closed'. The owner's copy is needed (audit-sources/acr-adnexal-ct-mri-2020.pdf).",
+    "short": "ACR incidental adnexal findings 2020"
   }
 ]

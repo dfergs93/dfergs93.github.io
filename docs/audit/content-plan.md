@@ -827,9 +827,9 @@ Findings recorded as not carried into any page: B1-lung-rads-39, B1-guidelines-s
 | ti-rads | Thyroid nodules | /guidelines/ti-rads/ | current |
 | bi-rads | Breast imaging (BI-RADS) | /guidelines/bi-rads/ | current, retitled from "BI-RADS" |
 | breast-biopsy | Breast biopsy: rad-path correlation and follow-up | /guidelines/breast-biopsy/ | current |
-| o-rads | Ovaries and adnexa | /guidelines/o-rads/ | new |
+| o-rads | Ovaries and adnexa | /guidelines/o-rads/ | current |
 | uterus | Uterus, endometrium and cervix | /guidelines/uterus/ | new |
-| obstetric-ultrasound | Obstetric ultrasound findings | /guidelines/obstetric-ultrasound/ | new |
+| obstetric-ultrasound | Obstetric ultrasound findings | /guidelines/obstetric-ultrasound/ | current |
 | soft-tissue-us | Superficial soft-tissue lesions on ultrasound | /guidelines/soft-tissue-us/ | new |
 | venous-thrombosis | Venous thrombosis: DVT and superficial vein thrombosis | /guidelines/venous-thrombosis/ | new |
 | contrast-safety | Contrast safety | /guidelines/contrast-safety/ | current |

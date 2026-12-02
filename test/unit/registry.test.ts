@@ -116,6 +116,8 @@ const TABLE: [id: string, area: string, url: string][] = [
   ['bosniak', 'gu-pelvis', 'guidelines/bosniak/'],
   ['renal-mass', 'gu-pelvis', 'guidelines/renal-mass/'],
   ['breast-biopsy', 'breast', 'guidelines/breast-biopsy/'],
+  ['o-rads', 'gu-pelvis', 'guidelines/o-rads/'],
+  ['obstetric-ultrasound', 'obstetrics', 'guidelines/obstetric-ultrasound/'],
   ['pi-rads', 'gu-pelvis', 'guidelines/pi-rads/'],
   ['ti-rads', 'head-neck-neuro', 'guidelines/ti-rads/'],
   ['bi-rads', 'breast', 'guidelines_manager/breast/bi_rads/'],
@@ -152,15 +154,16 @@ describe('the real registry', () => {
   // (docs/audit/batch-4.md, 2026-11-30), so their rows carry no calc mark.
   // Fleischner's was rebuilt as a module (the front page's quick view), then adrenal, LI-RADS
   // and Bosniak with their topic pages (stage 3, plan 1a-ii), which also added renal-mass, then
-  // PI-RADS and TI-RADS (plan 1b), which also added breast-biopsy.
-  test('has 36 entries, 8 calculators and these area counts', () => {
-    expect(RESOURCES).toHaveLength(36);
+  // PI-RADS and TI-RADS (plan 1b), which also added breast-biopsy; plan 1c added o-rads and
+  // obstetric-ultrasound (and the Obstetrics and Vascular areas).
+  test('has 38 entries, 8 calculators and these area counts', () => {
+    expect(RESOURCES).toHaveLength(38);
     expect(RESOURCES.filter((r) => r.calculator).map((r) => r.id).sort()).toEqual(
       ['adrenal', 'bernoulli', 'bosniak', 'ecv', 'fleischner', 'li-rads', 'pi-rads', 'ti-rads'],
     );
     expect(areaCounts(RESOURCES)).toEqual({
-      chest: 2, cardiac: 14, congenital: 11, abdomen: 2, 'gu-pelvis': 3,
-      'head-neck-neuro': 1, msk: 0, breast: 2, oncology: 0, contrast: 1,
+      chest: 2, cardiac: 14, congenital: 11, abdomen: 2, 'gu-pelvis': 4, obstetrics: 1,
+      'head-neck-neuro': 1, msk: 0, breast: 2, vascular: 0, oncology: 0, contrast: 1,
     });
   });
 

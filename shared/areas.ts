@@ -5,9 +5,11 @@ export const AREAS = [
   { id: 'congenital', label: 'Congenital heart' },
   { id: 'abdomen', label: 'Abdomen' },
   { id: 'gu-pelvis', label: 'GU & pelvis' },
+  { id: 'obstetrics', label: 'Obstetrics' },
   { id: 'head-neck-neuro', label: 'Head & neck · Neuro' },
   { id: 'msk', label: 'MSK' },
   { id: 'breast', label: 'Breast' },
+  { id: 'vascular', label: 'Vascular' },
   { id: 'oncology', label: 'Oncology' },
   { id: 'contrast', label: 'Contrast' },
 ] as const;
