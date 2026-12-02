@@ -20,6 +20,10 @@ test.each([
   ['Bosniak', 'bosniak'],
   ['thyroid', 'ti-rads'],
   ['acr contrast', 'contrast-safety'],
+  ['angiomyolipoma', 'renal-mass'],
+  ['aml', 'renal-mass'],
+  ['washout', 'adrenal'],
+  ['bosnaik', 'bosniak'],
 ])('%s finds %s first', (q, id) => expect(ids(q)[0]).toBe(id));
 
 test('qp qs finds the 4D flow page and the congenital flow protocol first', () =>
@@ -65,15 +69,14 @@ test('calculator alone gives exactly the calculators', () =>
 
 test.each([
   ['birads calculator', 'bi-rads'],
-  ['bosniak calc', 'bosniak'],
-  ['lirads calcu', 'li-rads'],
-  ['adrenal calculators', 'adrenal'],
+  ['pirads calc', 'pi-rads'],
+  ['tirads calcu', 'ti-rads'],
 ])('a page without a calculator is still found first: %j finds %s', (q, id) => expect(ids(q)[0]).toBe(id));
 
 test('calculator lifts a calculator above a page that matches the other words as well', () => {
-  // "nodules" now finds Incidental pulmonary nodules first by its title (stage 3 retitle).
-  expect(ids('nodule')[0]).toBe('adrenal');
-  expect(ids('nodule calculator')[0]).toBe('fleischner');
+  // "renal" finds Incidental renal mass first by its title; Bosniak has the calculator (1a-ii).
+  expect(ids('renal')[0]).toBe('renal-mass');
+  expect(ids('renal calculator')[0]).toBe('bosniak');
 });
 
 test('a word that only starts like calculator is searched as itself', () =>

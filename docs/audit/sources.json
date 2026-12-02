@@ -75,7 +75,8 @@
     "url": "https://doi.org/10.1016/j.jacr.2017.05.001",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Read from the in-press PDF (copy hosted by the UW Radiology wiki)."
+    "note": "Read from the in-press PDF (copy hosted by the UW Radiology wiki).",
+    "short": "ACR adrenal 2017"
   },
   {
     "id": "acr-renal-2017",
@@ -86,7 +87,8 @@
     "url": "https://doi.org/10.1016/j.jacr.2017.04.028",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Read from the in-press PDF (copy hosted by the UW Radiology wiki)."
+    "note": "Read from the in-press PDF (copy hosted by the UW Radiology wiki).",
+    "short": "ACR renal 2017"
   },
   {
     "id": "car-renal-2019",
@@ -97,7 +99,8 @@
     "url": "https://doi.org/10.1016/j.carj.2019.03.002",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "PDF from car.ca."
+    "note": "PDF from car.ca.",
+    "short": "CAR renal 2019"
   },
   {
     "id": "bosniak-2019",
@@ -108,7 +111,8 @@
     "url": "https://doi.org/10.1148/radiol.2019182646",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Article text read from PMC6677285; Tables 1-4 read as the images PMC serves (no print page numbers, so locations are by section and table)."
+    "note": "Article text read from PMC6677285; Tables 1-4 read as the images PMC serves (no print page numbers, so locations are by section and table).",
+    "short": "Bosniak 2019"
   },
   {
     "id": "li-rads-2018-core",
@@ -119,7 +123,8 @@
     "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/LI-RADS",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "Still the current CT/MRI diagnostic version on the ACR site (2026-11-25); the 2024 CT/MRI cores are treatment response only."
+    "note": "Still the current CT/MRI diagnostic version on the ACR site (2026-11-25); the 2024 CT/MRI cores are treatment response only.",
+    "short": "LI-RADS v2018 core"
   },
   {
     "id": "li-rads-2018-manual-ch8",
@@ -129,7 +134,8 @@
     "year": 2018,
     "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/LI-RADS",
     "access": "open",
-    "reuse": "unknown"
+    "reuse": "unknown",
+    "short": "LI-RADS manual ch. 8"
   },
   {
     "id": "li-rads-2018-manual-ch11",
@@ -139,7 +145,8 @@
     "year": 2018,
     "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/LI-RADS",
     "access": "open",
-    "reuse": "unknown"
+    "reuse": "unknown",
+    "short": "LI-RADS manual ch. 11"
   },
   {
     "id": "uspstf-lung-2021",
@@ -161,7 +168,8 @@
     "url": "https://doi.org/10.5489/cuaj.8248",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "PDF downloaded from cuaj.ca (article 8248) to audit-sources/cua-adrenal-2023.pdf with a .txt copy; the earlier audit-sources/cua-adrenal-2023.xml is a Europe PMC 500 error page, not the guideline."
+    "note": "PDF downloaded from cuaj.ca (article 8248) to audit-sources/cua-adrenal-2023.pdf with a .txt copy; the earlier audit-sources/cua-adrenal-2023.xml is a Europe PMC 500 error page, not the guideline.",
+    "short": "CUA adrenal 2023"
   },
   {
     "id": "cua-cystic-renal-2023",
@@ -194,7 +202,8 @@
     "url": "https://doi.org/10.1016/j.jhep.2025.10.020",
     "access": "not-readable",
     "reuse": "unknown",
-    "note": "Journal site returns a bot check (403) and the University of Milan repository copy is restricted access (2026-11-25); not circumvented."
+    "note": "Journal site returns a bot check (403) and the University of Milan repository copy is restricted access (2026-11-25); not circumvented.",
+    "short": "BCLC 2026"
   },
   {
     "id": "lung-rads-1-0",
@@ -1922,5 +1931,29 @@
     "access": "owner-supplied",
     "reuse": "restate-and-link",
     "note": "The owner's copy (68 pages), supplied 2026-11-30; it replaces the 2015 standards. All rights reserved (no reproduction for commercial purposes without permission), so its tables are restated and linked. The link is PSBC's guidance hub, where it is published (the hub refuses automated access). Read so far: the cover, citation page, contents and introduction; stage 3 reads it in full."
+  },
+  {
+    "id": "li-rads-tra-nonradiation-2024",
+    "title": "LI-RADS CT/MRI Nonradiation TRA v2024 Core",
+    "citation": "American College of Radiology. LI-RADS CT/MRI nonradiation treatment response assessment (TRA) v2024 core. 2024.",
+    "version": "v2024",
+    "year": 2024,
+    "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/LI-RADS",
+    "access": "open",
+    "reuse": "restate-and-link",
+    "note": "ACR core, 17 pages (© 2024 ACR, all rights reserved), from the PDF the ACR LI-RADS page links (edge.sitecorecloud.io/…/LI-RADS/LI-RADS-CTMR-Nonradiation-TRA-v2024-Core.pdf), fetched 2026-12-01. Printed page n is PDF page n+3; the algorithm page is unnumbered (PDF p2). With the radiation core it replaces v2018's single treatment response algorithm. The Radiology 2024 review named as the gap's lead (doi 10.1148/radiol.232408) describes these cores; not read.",
+    "short": "LI-RADS TRA v2024 nonradiation"
+  },
+  {
+    "id": "li-rads-tra-radiation-2024",
+    "title": "LI-RADS CT/MRI Radiation TRA v2024 Core",
+    "citation": "American College of Radiology. LI-RADS CT/MRI radiation treatment response assessment (TRA) v2024 core. 2024.",
+    "version": "v2024",
+    "year": 2024,
+    "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/LI-RADS",
+    "access": "open",
+    "reuse": "restate-and-link",
+    "note": "ACR core, 20 pages (© 2024 ACR, all rights reserved), from the PDF the ACR LI-RADS page links (edge.sitecorecloud.io/…/LI-RADS/LI-RADS-CTMR-Radiation-TRA-v2024-Core.pdf), fetched 2026-12-01. Printed page n is PDF page n+3; the algorithm page is unnumbered (PDF p2). Adds LR-TR Nonprogressing for SBRT and TARE.",
+    "short": "LI-RADS TRA v2024 radiation"
   }
 ]

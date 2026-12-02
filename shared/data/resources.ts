@@ -296,35 +296,45 @@ export const RESOURCE_DATA = [
   // Abdomen
   {
     id: 'adrenal',
-    title: 'Adrenal nodule',
+    title: 'Incidental adrenal mass', // retitled for the topic (stage 3, plan 1a-ii)
     area: 'abdomen',
     version: 'ACR 2017',
-    calculator: false, // switched off on the old page after the 2026-11-25 audit
-    summary: 'Workup of incidental adrenal masses on CT, with washout and management calculators.',
-    aliases: ['adrenal', 'adrenal mass', 'incidentaloma', 'washout', 'nodule', 'adrenal nodule'],
-    url: `${G}adrenal/adrenal_nodule_acr_2017/`,
+    calculator: true, // the ACR 2017 flowchart (shared/calculators/adrenal.ts)
+    summary: 'ACR 2017 workup of incidental adrenal masses in adults: flowchart with washout, and where CUA 2023 differs.',
+    aliases: ['adrenal', 'adrenal mass', 'incidentaloma', 'washout', 'nodule', 'adrenal nodule', 'adrenal incidentaloma', 'incidental adrenal mass', 'adrenal washout', 'absolute washout', 'relative washout', 'apw', 'rpw', 'adrenal adenoma', 'myelolipoma', 'adrenal ct'],
+    url: 'https://dfergs93.github.io/guidelines/adrenal/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'li-rads',
     title: 'LI-RADS',
     area: 'abdomen',
-    version: 'v2018',
-    calculator: false, // switched off on the old page after the 2026-11-25 audit
-    summary: 'CT/MRI categories for liver observations in patients at risk of hepatocellular carcinoma.',
-    aliases: ['lirads', 'hcc', 'hepatocellular carcinoma', 'liver lesion', 'liver', 'cirrhosis'],
-    url: `${G}hepatobiliary/li_rads/`,
+    version: 'v2018 · treatment response v2024',
+    calculator: true, // the CT/MRI v2018 diagnostic table (shared/calculators/li-rads.ts)
+    summary: 'CT/MRI categories for liver observations in patients at high risk of HCC, and treatment response.',
+    aliases: ['lirads', 'hcc', 'hepatocellular carcinoma', 'liver lesion', 'liver', 'cirrhosis', 'lr-5', 'lr-tr', 'treatment response', 'aphe', 'washout'],
+    url: 'https://dfergs93.github.io/guidelines/li-rads/', // the rebuilt topic page (stage 3)
   },
 
   // GU & pelvis
   {
     id: 'bosniak',
-    title: 'Bosniak',
+    title: 'Cystic renal masses', // retitled for the topic (stage 3, plan 1a-ii)
     area: 'gu-pelvis',
     version: 'v2019',
-    calculator: false, // switched off on the old page after the 2026-11-25 audit
-    summary: 'Classifies cystic renal masses on CT and MRI, with management for each class.',
-    aliases: ['kidney cyst', 'renal cyst', 'cystic renal mass', 'complex cyst', 'renal mass'],
-    url: `${G}genitourinary/bosniak/`,
+    calculator: true, // the v2019 classes as a flowchart (shared/calculators/bosniak.ts)
+    summary: 'Bosniak v2019 classes of cystic renal masses on CT and MRI, worked as a flowchart, with management by class.',
+    aliases: ['kidney cyst', 'renal cyst', 'cystic renal mass', 'complex cyst', 'bosniak', 'bosniak 2019', 'bosniak classification', 'bosnaik', 'iif', 'complex renal cyst'],
+    url: 'https://dfergs93.github.io/guidelines/bosniak/', // the rebuilt topic page (stage 3)
+  },
+  {
+    id: 'renal-mass',
+    title: 'Incidental renal mass', // new in stage 3 (plan 1a-ii): CAR 2019, replacing two old pages
+    area: 'gu-pelvis',
+    version: 'CAR 2019',
+    calculator: false,
+    summary: 'Workup of incidental renal masses in adults by CAR 2019: solid, too small to characterize, fat-containing.',
+    aliases: ['renal mass', 'kidney mass', 'renal lesion', 'kidney lesion', 'incidental renal mass', 'angiomyolipoma', 'aml', 'solid renal mass', 'renal incidentaloma'],
+    url: 'https://dfergs93.github.io/guidelines/renal-mass/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'pi-rads',

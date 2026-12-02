@@ -2,7 +2,8 @@ import { expect, test } from 'vitest';
 import { CALCULATORS } from '../../../shared/calculators/index.ts';
 import { byId } from '../../../shared/registry.ts';
 
-test('ECV, Simplified Bernoulli and Fleischner have modules', () => expect([...CALCULATORS.keys()]).toEqual(['ecv', 'bernoulli', 'fleischner']));
+test('ECV, Simplified Bernoulli, Fleischner, adrenal, LI-RADS and Bosniak have modules', () =>
+  expect([...CALCULATORS.keys()]).toEqual(['ecv', 'bernoulli', 'fleischner', 'adrenal', 'li-rads', 'bosniak']));
 
 test.each([...CALCULATORS.entries()])('%s belongs to a calculator in the registry', (key, calc) => {
   expect(calc.id).toBe(key);
