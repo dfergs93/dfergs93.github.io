@@ -63,7 +63,8 @@
     "access": "open",
     "reuse": "unknown",
     "note": "Text layer does not extract; read page images.",
-    "short": "BC Lung Screening 2026"
+    "short": "BC Lung Screening 2026",
+    "file": "bc-lung-standards.pdf"
   },
   {
     "id": "acr-adrenal-2017",

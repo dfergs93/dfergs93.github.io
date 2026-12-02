@@ -42,6 +42,10 @@ describe('sources', () => {
     expect(parseSources([{ ...SOURCE, short: 'Fleischner 2017' }])[0]!.short).toBe('Fleischner 2017');
     expect(() => parseSources([{ ...SOURCE, short: '' }])).toThrow(/short/);
   });
+  it("may name the owner's local copy when it is not <id>.pdf, as a plain file name only", () => {
+    expect(parseSources([{ ...SOURCE, file: 'bc-lung-standards.pdf' }])[0]!.file).toBe('bc-lung-standards.pdf');
+    for (const bad of ['../x.pdf', 'sub/x.pdf', 'x.txt', '']) expect(() => parseSources([{ ...SOURCE, file: bad }])).toThrow(/file/);
+  });
 });
 const parse = (...findings: object[]) => parseBatch(batch(...findings), sources);
 const wrong = { ...FINDING, verdict: 'wrong', fix: 'Correct the cut-off to 6 mm.' };

@@ -9,15 +9,52 @@ import { refHref } from '../../shared/topics/refs.ts';
 import { sectionTitle } from '../../shared/topics/sections.ts';
 import type { Trace } from '../../shared/topics/trace.ts';
 
-export type ReviewSource = { id: string; short?: string | undefined; citation: string; url: string };
+export type ReviewSource = { id: string; short?: string | undefined; citation: string; url: string; file?: string | undefined };
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 
-/** The owner's local PDF for a source id, or undefined: only known ids, only plain names. */
-export function pdfPathFor(id: string, sourceIds: ReadonlySet<string>, dir: string): string | undefined {
-  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id) || !sourceIds.has(id)) return undefined;
-  const path = join(dir, `${id}.pdf`);
+const PLAIN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+
+/**
+ * The owner's local PDF for a source id, or undefined: only known ids, only plain names.
+ * `files` maps each source id to its file name (`file` in sources.json, else <id>.pdf).
+ */
+export function pdfPathFor(id: string, files: ReadonlyMap<string, string>, dir: string): string | undefined {
+  const name = files.get(id);
+  if (!PLAIN.test(id) || name === undefined || !PLAIN.test(name.replace(/\.pdf$/, '')) || !name.endsWith('.pdf')) return undefined;
+  const path = join(dir, name);
   return existsSync(path) ? path : undefined;
+}
+
+/**
+ * One page of the owner's copy, as an image the review server renders (pdftoppm), with the
+ * pages either side a tap away. A PDF link downloaded the file on every tap on the owner's
+ * phone (owner, 2026-12-01); an image reads the same on any browser.
+ */
+export function viewerHtml(v: { id: string; name: string; page: number; pages: number }): string {
+  const view = (n: number) => `/view/${v.id}/${n}`;
+  const prev = v.page > 1 ? `<a href="${view(v.page - 1)}">‹ Page ${v.page - 1}</a>` : '<span></span>';
+  const next = v.page < v.pages ? `<a href="${view(v.page + 1)}">Page ${v.page + 1} ›</a>` : '<span></span>';
+  const title = `${esc(v.name)} · page ${v.page} of ${v.pages}`;
+  return `<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${title}</title>
+<style>
+  :root { --ground: #0c0f14; --line: #202733; --ink: #e6eaf0; --muted: #8a94a3; --accent: #5fc2b0; color-scheme: dark; }
+  body { margin: 0; background: var(--ground); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 12px 16px 32px; }
+  h1 { font-size: 1rem; margin: 0 0 8px; } a { color: var(--accent); }
+  nav { display: flex; justify-content: space-between; gap: 12px; margin: 8px 0; font-size: 0.95rem; }
+  img { display: block; width: 100%; height: auto; border-radius: 4px; }
+  .whole { font-size: 0.85rem; color: var(--muted); }
+</style></head>
+<body><main>
+<h1>${title}</h1>
+<nav>${prev}${next}</nav>
+<img src="/page/${v.id}/${v.page}.png" alt="Page ${v.page} of ${esc(v.name)}">
+<nav>${prev}${next}</nav>
+<p class="whole"><a href="/pdf/${v.id}.pdf#page=${v.page}">Whole PDF</a> (may download on a phone)</p>
+</main></body></html>`;
 }
 
 export function reviewHtml(
@@ -31,7 +68,7 @@ export function reviewHtml(
     const ref = trace.refs[s.ref]!;
     const source = byId.get(ref.source);
     const open = opts.localPdfs.has(ref.source)
-      ? `/pdf/${ref.source}.pdf${ref.pdfPage ? `#page=${ref.pdfPage}` : ''}`
+      ? `/view/${ref.source}/${ref.pdfPage ?? 1}`
       : source
         ? refHref(source, ref)
         : '#';

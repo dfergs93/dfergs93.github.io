@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { pdfPathFor, reviewHtml } from '../../scripts/review/build.ts';
+import { pdfPathFor, reviewHtml, viewerHtml } from '../../scripts/review/build.ts';
 import { parseTrace } from '../../shared/topics/trace.ts';
 
 const SOURCES = [
@@ -39,12 +39,30 @@ describe('reviewHtml', () => {
     expect(html).toContain('Matches the table.');
   });
 
-  it("opens the owner's PDF at the ref's page", () => {
-    expect(html).toContain('href="/pdf/fleischner-2017.pdf#page=3"');
+  it("opens the owner's copy at the ref's page as a page to read, not a PDF to download (owner, 2026-12-01)", () => {
+    expect(html).toContain('href="/view/fleischner-2017/3"');
+    expect(html).not.toContain('href="/pdf/');
   });
 
   it('links the source online when there is no local PDF', () => {
     expect(html).toContain('href="https://example.org/protocol.pdf#page=15"');
+  });
+});
+
+describe('viewerHtml', () => {
+  const page = (n: number) => viewerHtml({ id: 'fleischner-2017', name: 'Fleischner <2017>', page: n, pages: 16 });
+
+  it('shows the page as an image, with the whole PDF a link away', () => {
+    expect(page(3)).toContain('src="/page/fleischner-2017/3.png"');
+    expect(page(3)).toContain('href="/pdf/fleischner-2017.pdf#page=3"');
+    expect(page(3)).toContain('Fleischner &lt;2017&gt; · page 3 of 16');
+  });
+
+  it('steps to the pages either side, within the document', () => {
+    expect(page(3)).toContain('href="/view/fleischner-2017/2"');
+    expect(page(3)).toContain('href="/view/fleischner-2017/4"');
+    expect(page(1)).not.toContain('href="/view/fleischner-2017/0"');
+    expect(page(16)).not.toContain('href="/view/fleischner-2017/17"');
   });
 });
 
@@ -53,18 +71,25 @@ describe('pdfPathFor', () => {
   beforeEach(() => {
     dir = mkdtempSync(join(tmpdir(), 'radref-review-'));
     writeFileSync(join(dir, 'fleischner-2017.pdf'), '%PDF');
+    writeFileSync(join(dir, 'bc-lung-standards.pdf'), '%PDF');
     mkdirSync(join(dir, 'sub'));
   });
   afterEach(() => rmSync(dir, { recursive: true, force: true }));
-  const ids = new Set(['fleischner-2017', 'missing-2020']);
+  const files = new Map([
+    ['fleischner-2017', 'fleischner-2017.pdf'],
+    ['missing-2020', 'missing-2020.pdf'],
+    ['bc-lung-screening-2026', 'bc-lung-standards.pdf'],
+  ]);
 
-  it("gives a known source's local PDF", () => {
-    expect(pdfPathFor('fleischner-2017', ids, dir)).toBe(join(dir, 'fleischner-2017.pdf'));
+  it("gives a known source's local PDF, under its own file name when it has one", () => {
+    expect(pdfPathFor('fleischner-2017', files, dir)).toBe(join(dir, 'fleischner-2017.pdf'));
+    expect(pdfPathFor('bc-lung-screening-2026', files, dir)).toBe(join(dir, 'bc-lung-standards.pdf'));
   });
 
   it('refuses unknown ids, missing files and anything that looks like a path', () => {
-    expect(pdfPathFor('missing-2020', ids, dir)).toBeUndefined();
-    expect(pdfPathFor('nope', ids, dir)).toBeUndefined();
-    for (const bad of ['../package', 'sub/x', 'a\\b', '..']) expect(pdfPathFor(bad, new Set([bad]), dir)).toBeUndefined();
+    expect(pdfPathFor('missing-2020', files, dir)).toBeUndefined();
+    expect(pdfPathFor('nope', files, dir)).toBeUndefined();
+    for (const bad of ['../package', 'sub/x', 'a\\b', '..']) expect(pdfPathFor(bad, new Map([[bad, `${bad}.pdf`]]), dir)).toBeUndefined();
+    expect(pdfPathFor('x', new Map([['x', '../package.json']]), dir)).toBeUndefined();
   });
 });

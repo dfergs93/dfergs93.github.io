@@ -60,6 +60,8 @@ const sourceSchema = z.strictObject({
   note: text.optional(),
   /** The name a topic page shows in its reference pop-ups ("Fleischner 2017"), stage 3. */
   short: text.optional(),
+  /** The owner's local copy in audit-sources/, when it is not named <id>.pdf (the review page opens it). */
+  file: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*\.pdf$/, 'must be a plain .pdf file name').optional(),
 });
 
 const sourceRefSchema = z.strictObject({ source: slug, location: text });

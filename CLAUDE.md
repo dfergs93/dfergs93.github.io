@@ -112,7 +112,7 @@ npm run e2e                # Playwright, desktop + 360 px phone (builds first)
 npm run typecheck          # astro check + the Worker's tsconfig
 npm run check:dist         # after a build: ORCA hashes, required pages, foreign paths
 npm run check:links        # every registry url answers 200 (live network; own topic pages in dist/)
-npm run review -- <batch>  # the owner's review page with their PDFs, 127.0.0.1:4330 (local only)
+npm run review -- <batch>  # the owner's review page, 127.0.0.1:4330 (local only; pages as images need poppler)
 npm run worker:dev         # Worker on localhost:8787 (after npm run db:migrate:local)
 npm run worker:deploy      # deploy the Worker (owner's go-ahead)
 npm run db:migrate:remote  # apply D1 migrations in Cloudflare (owner's go-ahead)
