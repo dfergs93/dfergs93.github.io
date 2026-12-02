@@ -65,6 +65,14 @@ A guideline whose table or flowchart is the calculator on its topic page also de
 table. Test that every cell is reachable and says what `compute` says there (see
 `fleischner.test.ts`). A choice that may stay unchosen is `optional` (the quick view adds
 "None"; the page draws toggle buttons).
+A guideline drawn as a flowchart declares `kind: 'flow'` instead (adrenal, Bosniak): nodes
+ask one field each; a branch stands for a choice `value` or an explicit `range`
+(`gt`/`gte`/`lt`/`lte`, edges as the source words them); ends hold the advice, and `at` is
+`{ flow, end }`. The contract test runs `flowProblems` on every flow (one of value or range,
+no dangling `next`, no loops, all reachable). A choice a flow asks is drawn only as its
+branches. Values a flow asks about that the module works out (adrenal washout) come from
+`derive`. A table counts sizes to whole mm by `round` unless it says `sizeCount: 'floor'`
+(LI-RADS, which sets no rounding rule).
 
 ## Adding a topic page (stage 3)
 

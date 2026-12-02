@@ -14,7 +14,7 @@ test('the Cystic renal masses page shows its head, its sections in order and bot
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Cystic renal masses');
   await expect(page.locator('.topic-head .crumb')).toHaveText('GU & pelvis');
   await expect(page.locator('.topic-meta')).toContainText('Bosniak classification v2019');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['applies-to', 'calculator', 'categories', 'management', 'measurement', 'background', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Applies to', 'Calculator', 'Categories', 'Management', 'Measurement', 'Background', 'Sources']);
   await expect(page.locator('.scope-use h3')).toHaveText('Use for');

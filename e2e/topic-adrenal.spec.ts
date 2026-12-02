@@ -18,7 +18,7 @@ test('the adrenal page shows its head, its sections in order and both Applies to
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Incidental adrenal mass');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Abdomen');
   await expect(page.locator('.topic-meta')).toContainText('ACR white paper 2017');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['applies-to', 'calculator', 'categories', 'technique', 'background', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Applies to', 'Calculator', 'Categories', 'Technique', 'Background', 'Sources']);
   await expect(page.locator('.scope-use h3')).toHaveText('Use for');

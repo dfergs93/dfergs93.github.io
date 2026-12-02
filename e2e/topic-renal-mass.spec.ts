@@ -14,7 +14,7 @@ test('the Incidental renal mass page shows its head and its sections in order', 
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Incidental renal mass');
   await expect(page.locator('.topic-head .crumb')).toHaveText('GU & pelvis');
   await expect(page.locator('.topic-meta')).toContainText('CAR incidental renal mass recommendations 2019');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['categories', 'management', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Categories', 'Management', 'Sources']);
   await expect(page.locator('#management h3')).toHaveText([

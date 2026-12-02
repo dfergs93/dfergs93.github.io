@@ -14,7 +14,7 @@ test('the LI-RADS page shows its head, its sections in order and both Applies to
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('LI-RADS');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Abdomen');
   await expect(page.locator('.topic-meta')).toContainText('LI-RADS CT/MRI v2018 · treatment response v2024');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['applies-to', 'calculator', 'categories', 'management', 'measurement', 'technique', 'background', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Applies to', 'Calculator', 'Categories', 'Management', 'Measurement', 'Technique', 'Background', 'Sources']);
   await expect(page.locator('.scope-use h3')).toHaveText('Use for');
