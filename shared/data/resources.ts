@@ -132,53 +132,63 @@ export const RESOURCE_DATA = [
   },
   {
     id: 'cardiac-ct-ccta',
-    title: 'Coronary CT angiography and CAD-RADS',
+    title: 'Coronary CT angiography', // retitled/pointed at the topic page (stage 3, plan 1e)
     area: 'cardiac',
-    version: 'CAD-RADS 2.0',
+    version: 'CAR/CSTR 2024 · CAD-RADS 2.0',
     calculator: false,
-    summary: 'CCTA reporting with CAD-RADS 2.0 categories, troubleshooting and a reporting checklist.',
-    aliases: ['ccta', 'cad-rads', 'cadrads', 'coronary', 'coronary cta', 'coronary artery disease'],
-    url: `${C}cardiac_ct/`,
+    summary: 'CAD-RADS 2.0 categories, plaque burden and modifiers; stable and acute chest pain; reporting and technique.',
+    aliases: ['ccta', 'cad-rads', 'cadrads', 'coronary', 'coronary cta', 'coronary artery disease', 'cardiac ct', 'coronary ct angiography', 'ctca', 'plaque burden', 'high-risk plaque'],
+    url: 'https://dfergs93.github.io/cardiac/cardiac-ct-ccta/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'laao-ct',
-    title: 'LAAO planning CT',
+    title: 'LAAO planning CT', // retitled/pointed at the topic page (stage 3, plan 1e)
     area: 'cardiac',
-    version: 'none',
+    version: 'Korsholm 2020',
     calculator: false,
-    summary: 'Left atrial appendage anatomy, measurements, thrombus imaging and Watchman sizing.',
-    aliases: ['laa', 'left atrial appendage', 'appendage occlusion', 'watchman', 'device planning'],
-    url: `${C}cardiac_ct/device_planning/laao/`,
+    summary: 'Ostium and landing-zone measurements, delayed-phase thrombus check, protocol and report before LAA occlusion.',
+    aliases: ['laa', 'left atrial appendage', 'appendage occlusion', 'watchman', 'device planning', 'laac', 'appendage closure', 'amulet', 'laa thrombus'],
+    url: 'https://dfergs93.github.io/cardiac/laao-ct/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'tavr-ct',
-    title: 'TAVR planning CT',
+    title: 'TAVR planning CT', // retitled/pointed at the topic page (stage 3, plan 1e)
     area: 'cardiac',
-    version: 'none',
+    version: 'SCCT 2019 · CAR/CSTR 2024 part 2',
     calculator: false,
-    summary: 'Annulus sizing, root measurements, coronary risk, access and projections before TAVR.',
-    aliases: ['tavi', 'aortic annulus', 'transcatheter aortic valve', 'device planning'],
-    url: `${C}cardiac_ct/device_planning/tavr/`,
+    summary: 'Annulus, aortic root, landing-zone calcium, coronary occlusion risk and access on CT before TAVI/TAVR.',
+    aliases: ['tavi', 'aortic annulus', 'transcatheter aortic valve', 'device planning', 'structural heart', 'tavr', 'valve-in-valve', 'coronary height', 'landing zone calcium'],
+    url: 'https://dfergs93.github.io/cardiac/tavr-ct/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'tmvr-ct',
-    title: 'TMVR planning CT',
+    title: 'TMVR planning CT', // retitled/pointed at the topic page (stage 3, plan 1e)
     area: 'cardiac',
-    version: 'none',
+    version: 'ESCR/NASCI 2026',
     calculator: false,
-    summary: 'Mitral annulus sizing and neo-LVOT assessment before transcatheter mitral valve replacement.',
-    aliases: ['neo-lvot', 'neolvot', 'mitral annulus', 'transcatheter mitral valve', 'device planning'],
-    url: `${C}cardiac_ct/device_planning/tmvr/`,
+    summary: 'D-shaped mitral annulus, neo-LVOT and LVOT obstruction risk, and transseptal access before TMVR.',
+    aliases: ['neo-lvot', 'neolvot', 'mitral annulus', 'transcatheter mitral valve', 'device planning', 'tmvr', 'lampoon', 'valve-in-mac', 'mitral annular calcification', 'skirt neo-lvot'],
+    url: 'https://dfergs93.github.io/cardiac/tmvr-ct/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'ttvr-ct',
-    title: 'TTVR planning CT',
+    title: 'TTVR planning CT', // retitled/pointed at the topic page (stage 3, plan 1e)
     area: 'cardiac',
-    version: 'none',
+    version: 'Hausleiter 2025',
     calculator: false,
-    summary: 'Tricuspid annulus sizing, adjacent structures and access before transcatheter tricuspid procedures.',
-    aliases: ['ttvi', 'tricuspid annulus', 'transcatheter tricuspid valve', 'device planning'],
-    url: `${C}cardiac_ct/device_planning/ttvr/`,
+    summary: 'Tricuspid annulus in systole and diastole, nearby structures, access and right-heart CT protocol before TTVR.',
+    aliases: ['ttvi', 'tricuspid annulus', 'transcatheter tricuspid valve', 'device planning', 'evoque', 'caval valve', 'coaptation gap'],
+    url: 'https://dfergs93.github.io/cardiac/ttvr-ct/', // the rebuilt topic page (stage 3)
+  },
+  {
+    id: 'ct-after-transcatheter-valves',
+    title: 'CT after transcatheter valve replacement', // new in stage 3 (plan 1e)
+    area: 'cardiac',
+    version: 'SCCT 2019/2025',
+    calculator: false,
+    summary: 'Leaflet thickening (HALT) and leaflet motion on CT after TAVR: when to scan, how, and the 4-tier HALT grade.',
+    aliases: ['halt', 'hypoattenuated leaflet thickening', 'leaflet thrombosis', 'valve thrombosis', 'post tavr ct', 'post tavi ct', 'relm'],
+    url: 'https://dfergs93.github.io/cardiac/ct-after-transcatheter-valves/', // the rebuilt topic page (stage 3)
   },
 
   // Congenital heart

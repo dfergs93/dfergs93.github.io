@@ -95,11 +95,11 @@ const TABLE: [id: string, area: string, url: string][] = [
   ['cmr-cardiomyopathy', 'cardiac', 'cardiac-imaging-resources/cardiac_mri/protocols/cardiomyopathy/'],
   ['cmr-congenital-4d-flow', 'cardiac', 'cardiac-imaging-resources/cardiac_mri/protocols/congenital_4dflow/'],
   ['cmr-stress-perfusion', 'cardiac', 'cardiac-imaging-resources/cardiac_mri/protocols/stress_perfusion/'],
-  ['cardiac-ct-ccta', 'cardiac', 'cardiac-imaging-resources/cardiac_ct/'],
-  ['laao-ct', 'cardiac', 'cardiac-imaging-resources/cardiac_ct/device_planning/laao/'],
-  ['tavr-ct', 'cardiac', 'cardiac-imaging-resources/cardiac_ct/device_planning/tavr/'],
-  ['tmvr-ct', 'cardiac', 'cardiac-imaging-resources/cardiac_ct/device_planning/tmvr/'],
-  ['ttvr-ct', 'cardiac', 'cardiac-imaging-resources/cardiac_ct/device_planning/ttvr/'],
+  ['cardiac-ct-ccta', 'cardiac', 'cardiac/cardiac-ct-ccta/'],
+  ['laao-ct', 'cardiac', 'cardiac/laao-ct/'],
+  ['tavr-ct', 'cardiac', 'cardiac/tavr-ct/'],
+  ['tmvr-ct', 'cardiac', 'cardiac/tmvr-ct/'],
+  ['ttvr-ct', 'cardiac', 'cardiac/ttvr-ct/'],
   ['chd-overview', 'congenital', 'cardiac-imaging-resources/congenital/'],
   ['asd', 'congenital', 'cardiac-imaging-resources/congenital/asd/'],
   ['avsd', 'congenital', 'cardiac-imaging-resources/congenital/avsd/'],
@@ -116,6 +116,7 @@ const TABLE: [id: string, area: string, url: string][] = [
   ['bosniak', 'gu-pelvis', 'guidelines/bosniak/'],
   ['renal-mass', 'gu-pelvis', 'guidelines/renal-mass/'],
   ['breast-biopsy', 'breast', 'guidelines/breast-biopsy/'],
+  ['ct-after-transcatheter-valves', 'cardiac', 'cardiac/ct-after-transcatheter-valves/'],
   ['o-rads', 'gu-pelvis', 'guidelines/o-rads/'],
   ['obstetric-ultrasound', 'obstetrics', 'guidelines/obstetric-ultrasound/'],
   ['pi-rads', 'gu-pelvis', 'guidelines/pi-rads/'],
@@ -155,14 +156,14 @@ describe('the real registry', () => {
   // Fleischner's was rebuilt as a module (the front page's quick view), then adrenal, LI-RADS
   // and Bosniak with their topic pages (stage 3, plan 1a-ii), which also added renal-mass, then
   // PI-RADS and TI-RADS (plan 1b), which also added breast-biopsy; plan 1c added o-rads and
-  // obstetric-ultrasound (and the Obstetrics and Vascular areas).
-  test('has 38 entries, 8 calculators and these area counts', () => {
-    expect(RESOURCES).toHaveLength(38);
+  // obstetric-ultrasound (and the Obstetrics and Vascular areas); 1e added ct-after-transcatheter-valves.
+  test('has 39 entries, 8 calculators and these area counts', () => {
+    expect(RESOURCES).toHaveLength(39);
     expect(RESOURCES.filter((r) => r.calculator).map((r) => r.id).sort()).toEqual(
       ['adrenal', 'bernoulli', 'bosniak', 'ecv', 'fleischner', 'li-rads', 'pi-rads', 'ti-rads'],
     );
     expect(areaCounts(RESOURCES)).toEqual({
-      chest: 2, cardiac: 14, congenital: 11, abdomen: 2, 'gu-pelvis': 4, obstetrics: 1,
+      chest: 2, cardiac: 15, congenital: 11, abdomen: 2, 'gu-pelvis': 4, obstetrics: 1,
       'head-neck-neuro': 1, msk: 0, breast: 2, vascular: 0, oncology: 0, contrast: 1,
     });
   });

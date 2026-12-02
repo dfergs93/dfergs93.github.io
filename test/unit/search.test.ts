@@ -25,6 +25,7 @@ test.each([
   ['washout', 'adrenal'],
   ['bosnaik', 'bosniak'],
   ['concordance', 'breast-biopsy'],
+  ['halt', 'ct-after-transcatheter-valves'],
   ['ovarian cyst', 'o-rads'],
   ['adnexal mass', 'o-rads'],
   ['nuchal translucency', 'obstetric-ultrasound'],

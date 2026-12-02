@@ -2,12 +2,14 @@ import { expect, test } from '@playwright/test';
 
 // Every topic page, whatever its calculator (final review of plan 1a-ii).
 const PAGES = ['fleischner', 'li-rads', 'adrenal', 'bosniak', 'renal-mass', 'pi-rads', 'ti-rads', 'breast-biopsy', 'o-rads', 'obstetric-ultrasound'];
+// Cardiac pages live under /cardiac/ (plan 1e).
+const CARDIAC = ['cardiac-ct-ccta', 'ct-after-transcatheter-valves', 'tavr-ct', 'tmvr-ct', 'ttvr-ct', 'laao-ct'];
 
 for (const width of [1280, 768]) {
-  for (const id of PAGES) {
+  for (const id of [...PAGES, ...CARDIAC]) {
     test(`${id}: no horizontal scroll at ${width} px`, async ({ page }) => {
       await page.setViewportSize({ width, height: 900 });
-      await page.goto(`/guidelines/${id}/`);
+      await page.goto(`/${CARDIAC.includes(id) ? 'cardiac' : 'guidelines'}/${id}/`);
       expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
     });
   }

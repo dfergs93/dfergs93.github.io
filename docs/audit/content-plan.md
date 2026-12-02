@@ -833,7 +833,7 @@ Findings recorded as not carried into any page: B1-lung-rads-39, B1-guidelines-s
 | soft-tissue-us | Superficial soft-tissue lesions on ultrasound | /guidelines/soft-tissue-us/ | new |
 | venous-thrombosis | Venous thrombosis: DVT and superficial vein thrombosis | /guidelines/venous-thrombosis/ | new |
 | contrast-safety | Contrast safety | /guidelines/contrast-safety/ | current |
-| cardiac-ct-ccta | Coronary CT angiography | /cardiac/cardiac-ct-ccta/ | current, retitled from "Coronary CT angiography and CAD-RADS" |
+| cardiac-ct-ccta | Coronary CT angiography | /cardiac/cardiac-ct-ccta/ | current |
 | tavr-ct | TAVR planning CT | /cardiac/tavr-ct/ | current |
 | tmvr-ct | TMVR planning CT | /cardiac/tmvr-ct/ | current |
 | ttvr-ct | TTVR planning CT | /cardiac/ttvr-ct/ | current |
@@ -878,7 +878,7 @@ Findings recorded as not carried into any page: B1-lung-rads-39, B1-guidelines-s
 | pituitary | Incidental pituitary findings | /guidelines/pituitary/ | new |
 | rectal-cancer-staging | Rectal cancer MRI staging | /guidelines/rectal-cancer-staging/ | new |
 | thyroid-nodules-children | Thyroid nodules in children | /guidelines/thyroid-nodules-children/ | new |
-| ct-after-transcatheter-valves | CT after transcatheter valve replacement | /cardiac/ct-after-transcatheter-valves/ | new |
+| ct-after-transcatheter-valves | CT after transcatheter valve replacement | /cardiac/ct-after-transcatheter-valves/ | current |
 | tpvr-ct | Transcatheter pulmonary valve planning CT | /cardiac/tpvr-ct/ | new |
 
 ## Redirect map
