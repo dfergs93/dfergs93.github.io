@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 
-const ECV_URL = 'https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/';
+const ECV_URL = '/cardiac/ecv/#calculator'; // the topic page's calculator (stage 3, plan 1f)
 const row = (page: Page, list: string, id: string) => page.locator(`#list-${list} li.row[data-id="${id}"]`);
 const toggle = (page: Page, list: string, id: string) => row(page, list, id).locator('.calc-toggle');
 const panel = (page: Page, list: string, id: string) => row(page, list, id).locator('.quick-calc');
@@ -146,7 +146,7 @@ test.describe('without JavaScript', () => {
 });
 
 test.describe('Copy', () => {
-  const REPORT = 'T1 Mapping / ECV:\n  Hematocrit: 40%\n  T1 Pre (myocardium) = 1000 ms\n  ECV: 26.7% (Normal)';
+  const REPORT = 'T1 Mapping / ECV:\n  Hematocrit: 40%\n  Pre-contrast T1: myocardium 1000 ms, blood pool 1700 ms\n  Post-contrast T1: myocardium 450 ms, blood pool 300 ms\n  ECV: 26.7% (Normal, local bands)';
 
   test('appears once ECV has a result and copies the report text', async ({ page, context }) => {
     await context.grantPermissions(['clipboard-read', 'clipboard-write']);

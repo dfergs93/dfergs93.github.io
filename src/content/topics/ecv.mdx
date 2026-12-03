@@ -1,0 +1,81 @@
+---
+title: Extracellular volume (ECV)
+area: cardiac
+lead: SCMR/EACVI mapping consensus
+version: '2017 · bands: local practice'
+sources: [messroghli-mapping-2017, scmr-postprocessing-2020, scmr-protocols-2020, kawel-boehm-normals-2025, dorbala-amyloid-imaging-1-2021, esc-amyloid-position-2021]
+checked: pending
+description: Myocardial extracellular volume from native and post-contrast T1 and hematocrit by the SCMR/EACVI 2017 formula, with the calculator and local bands.
+---
+
+<Section id="calculator" refs={['ev-formula', 'ev-percent', 'ev-shortening', 'ev-bands-local', 'ev-elevated', 'ev-above-40', 'ev-reporting']}>
+
+{/* Plan 1f: the front page's ECV quick view, shown on the page (notes/ecv.md §5): the module gives a number, and the bands it falls in are local practice, drawn once in Categories. */}
+<QuickCalculator id="ecv" />
+
+### Notes <Refs refs={['ev-formula', 'ev-percent']} />
+
+- ECV (%) = ΔR1 myocardium ÷ ΔR1 blood × (100 − hematocrit), where ΔR1 = 1/T1 post-contrast − 1/T1 native and hematocrit is in %.
+- ECV is given in %: 25%, not 0.25. The calculator shows it to 0.1%.
+
+</Section>
+
+<Section id="categories" refs={['ev-bands-local', 'ev-local-range', 'ev-ecv-literature']}>
+
+### ECV bands (Local practice) <Refs refs={['ev-bands-local', 'ev-elevated', 'ev-above-40']} />
+
+| ECV | Band | Meaning |
+|---|---|---|
+| &lt; 30% | Normal | Normal extracellular matrix |
+| 30–32% | Borderline | Correlate with clinical context |
+| > 32–40% | Elevated | Consistent with diffuse fibrosis or edema |
+| > 40% | Markedly elevated | Suggests amyloid (diffuse fibrosis rarely exceeds 40%); also seen over scar or necrosis |
+
+- Local practice: these bands are not from the consensus.
+- They apply to the ECV as shown, to 0.1%: 29.96% shows as 30.0%, Borderline. **Local practice**
+- Use a local reference range first; published ranges are a benchmark.
+- For ECV, published ranges from the same scanner and pulse sequence may be acceptable.
+
+### Above 40% <Refs refs={['ev-dorbala', 'ev-esc']} />
+
+- Amyloid imaging consensus (Dorbala 2021): ECV > 0.40 is highly suggestive of cardiac amyloidosis.
+- ESC 2021: for cardiac amyloidosis, ECV ≥ 0.40 is strongly supportive, but not essential or diagnostic.
+
+</Section>
+
+<Section id="measurement" refs={['ev-roi-septum', 'ev-roi-blood', 'ev-native-t1']}>
+
+- Myocardium, for global assessment and diffuse disease: one ROI in the septum on the mid-cavity short-axis maps.
+- Blood: an ROI in the centre of the blood pool (LV cavity) on the native and post-contrast maps, excluding papillary muscles and trabeculae.
+- Native T1 depends on field strength, vendor and sequence: use your scanner’s local reference range.
+
+</Section>
+
+<Section id="reporting" refs={['ev-reporting', 'ev-reporting-values']}>
+
+- Quote the pulse sequence, the reference range, and the gadolinium agent and dose.
+- Give the ECV, its Z-score if available, and the normal reference range.
+- Copy gives the hematocrit, all four T1 values and the ECV with its band, marked “local bands”. Add the sequence, contrast and reference range.
+
+</Section>
+
+<Section id="technique" refs={['ev-slices-consensus', 'ev-same-slices', 'ev-dose', 'ev-timing', 'ev-split', 'ev-hct', 'ev-synthetic']}>
+
+Sequences and the full mapping protocol: <Link to="cardiac-mri-sequences" section="technique">Cardiac MRI technique</Link>.
+
+- Maps at base, mid and apex, before and after contrast. **Local practice**
+- Same slice positions, scan parameters and cardiac phase before and after contrast; the T1 sampling scheme may change.
+- Gadolinium 0.1–0.2 mmol/kg.
+- Post-contrast map 10–30 min after the contrast.
+- Split-dose protocols (e.g. adenosine perfusion) can be used for ECV: time from the last dose.
+- Hematocrit immediately before the scan if possible, otherwise within 24 h.
+- A point-of-care hematocrit is accepted. **Local practice**
+- Without a same-day hematocrit, it may be estimated from native blood-pool T1 (synthetic ECV).
+
+</Section>
+
+<Section id="background" refs={['ev-method', 'ev-sequence', 'ev-formula']}>
+
+ECV is the extracellular volume fraction of the myocardium. It comes from the change in R1 (1/T1) of myocardium and blood after an extracellular gadolinium agent, corrected for hematocrit. It needs native and post-contrast T1 maps (MOLLI, ShMOLLI or equivalent) and a hematocrit. The formula and method follow the SCMR/EACVI 2017 mapping consensus and SCMR’s 2020 protocols and post-processing; the bands are local practice.
+
+</Section>

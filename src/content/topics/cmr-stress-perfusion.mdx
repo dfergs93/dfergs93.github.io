@@ -1,0 +1,214 @@
+---
+title: Stress perfusion CMR
+area: cardiac
+lead: SCMR CMR protocols
+version: '2020 · regadenoson and adenosine labels'
+sources: [scmr-protocols-2020, fda-lexiscan-label-2018, fda-adenoscan-label-2014, scmr-postprocessing-2020, scmr-reporting-2022, chiribiri-quant-perfusion-2025, cerqueira-segmentation-2002, kim-lge-viability-2000, aha-acc-chest-pain-2021, aha-acc-ccd-2023, scmr-indications-2020, esc-ccs-2024]
+checked: pending
+description: "Vasodilator stress perfusion CMR by SCMR 2020, with agent safety from the prescribing information: indications, agents, preparation, protocol, reading."
+---
+
+<Section id="applies-to" refs={['sp-cp-stable', 'sp-cp-acute', 'sp-cp-known', 'sp-ccd-test', 'sp-ind-cad', 'sp-ccd-routine', 'sp-esc-cmr']}>
+
+<Scope>
+<Use>
+
+- Stable chest pain, no known CAD, intermediate-high risk: diagnosing myocardial ischemia and estimating the risk of MACE (ACC/AHA 2021, class 1)
+- Acute chest pain, no known CAD, intermediate risk: diagnosing myocardial ischemia (ACC/AHA 2021, class 1)
+- Acute chest pain, known CAD, intermediate risk, with new or worsening symptoms: stress imaging is reasonable (ACC/AHA 2021, class 2a)
+- Chronic coronary disease with a change in symptoms or functional capacity that persists despite GDMT: detecting ischemia and its extent, estimating the risk of MACE and guiding treatment (ACC/AHA 2023, class 1)
+- Symptomatic known or suspected stable CAD: delineating ischemic myocardium, which can guide revascularization towards relief of symptoms (SCMR indications 2020)
+
+</Use>
+<NotFor>
+
+- Chronic coronary disease without a change in clinical or functional status on optimized GDMT: routine periodic stress testing is not recommended (ACC/AHA 2023, class 3: no benefit)
+
+</NotFor>
+</Scope>
+
+In these ACC/AHA recommendations, stress CMR is one option beside stress echocardiography and PET/SPECT MPI.
+
+ESC 2024 differs: it selects by pre-test likelihood. If available, stress CMR is recommended as an option in suspected chronic coronary syndrome with a moderate or high (&gt; 15–85%) pre-test likelihood of obstructive CAD, or in known chronic coronary syndrome, particularly if more information on cardiac function and tissue characterization is wanted.
+
+</Section>
+
+<Section id="reporting" refs={['sp-pp-stress-rest', 'sp-pp-scar', 'sp-rep-17', 'sp-rep-perf', 'sp-pp-extent', 'sp-rep-vitals']}>
+
+- Stress images alone may be enough to diagnose an inducible defect. If they are unclear, compare them with the rest images, if acquired.
+- Identify scar on LGE, not on perfusion images.
+- Report on the 17-segment model, as a chart, table or polar map (SCMR 2022).
+- Give the number of segments involved and the suspected cause of the defects (SCMR 2022).
+- For each inducible defect: its location and extent on the AHA segment model, its transmurality, and its extent relative to any scar on LGE.
+- Report vital signs, medications and the contrast given (SCMR 2022).
+
+### Defect or dark-banding artifact <Refs refs={['sp-pp-defect', 'sp-pp-defect-2', 'sp-pp-dark', 'sp-pp-dark-signal', 'sp-pp-dark-roi', 'sp-pp-dark-rest', 'sp-pp-dark-caveat']} />
+
+| Feature | Inducible perfusion defect | Dark-banding artifact |
+|---|---|---|
+| Timing | Appears as contrast reaches the LV myocardium; persists beyond peak myocardial enhancement, for several RR intervals | Most prominent as contrast reaches the LV blood pool; transient, before peak myocardial enhancement |
+| Signal | No fall below the baseline myocardial signal | Falls below the baseline myocardial signal |
+| Width | More than 2 pixels | About 1 pixel |
+| Distribution | <span class="cell-item">Usually most prominent subendocardially</span><span class="cell-item">Often a transmural gradient, densest at the endocardium</span><span class="cell-item">Fits the territory of one or more coronary arteries</span> | Mainly in the phase-encoding direction |
+| Over time | Regresses from the subepicardium towards the subendocardium | – |
+| Stress and rest | At stress, not at rest | At stress and at rest, with no matching scar on LGE |
+
+- The fall below baseline can be hard to see: an ROI around the suspected artifact, with its signal-time curve, can help.
+- Heart rate and baseline contrast can change dark banding between stress and rest: typical banding at stress that is absent at rest is not, on its own, diagnostic of an inducible defect.
+
+### Pitfall: balanced ischemia <Refs refs={['sp-pp-balanced']} />
+
+- In theory, balanced multivessel disease can make most or all of a section look hypoperfused and give a false negative. In practice, truly balanced ischemia is rare.
+- In multivessel disease the defects are usually most marked around the centers of the coronary territories, with an endocardial-to-epicardial gradient.
+
+### Coronary territories <Refs refs={['sp-cq-lad', 'sp-cq-rca', 'sp-cq-lcx', 'sp-cq-names', 'sp-cq-apex', 'sp-cq-variab', 'sp-cq-inferior', 'sp-qp-territory']} />
+
+| Artery | AHA segments |
+|---|---|
+| LAD | <span class="cell-item">Basal and mid anterior and anteroseptal (1, 2, 7, 8)</span><span class="cell-item">Apical anterior and apical septal (13, 14)</span><span class="cell-item">Apex (17)</span> |
+| RCA, when it is dominant | <span class="cell-item">Basal and mid inferoseptal and inferior (3, 4, 9, 10)</span><span class="cell-item">Apical inferior (15)</span> |
+| LCx (generally) | <span class="cell-item">Basal and mid inferolateral and anterolateral (5, 6, 11, 12)</span><span class="cell-item">Apical lateral (16)</span> |
+
+- Coronary supply to the segments varies; it varies most at the apex (17), which any of the three arteries can supply.
+- Say "inferior", not "posterior" (AHA).
+- Many sectors can belong to more than one coronary territory; consider the patient's own anatomy (SCMR 2025).
+
+### Perfusion and LGE together <Refs refs={['sp-pp-extent', 'sp-pp-inadequate', 'sp-pp-lge-cine', 'sp-esc-stun', 'sp-ccd-revasc', 'sp-esc-highrisk']} />
+
+| Stress perfusion | LGE | Report |
+|---|---|---|
+| Defect | None | Inducible ischemia, with its segments and transmurality |
+| Defect | Present | The defect's extent relative to the scar, including any part beyond it; the scar's transmurality per segment (below) |
+| No defect | None | No inducible ischemia and no scar, provided the stress response was adequate (Technique) |
+
+- Compare LGE with the cine and perfusion images to categorize ischemia and viability (SCMR post-processing).
+- Stunning and hibernation describe viable myocardium that is dysfunctional (ESC 2024), so they need dysfunction on cine: a perfusion defect alone doesn't show them.
+- ACC/AHA 2023 recommends revascularization to improve symptoms in lifestyle-limiting angina despite GDMT, with significant stenoses amenable to it (class 1).
+- ACC/AHA 2023 recommends CABG with medical therapy to improve survival in significant left main disease or multivessel disease with severe LV dysfunction (LVEF ≤&nbsp;35%) (class 1).
+- ESC 2024 differs: on stress CMR, ≥&nbsp;2 of 16 segments with stress perfusion defects, or ≥&nbsp;3 dobutamine-induced dysfunctional segments, identify high risk of adverse events.
+
+### LGE transmurality and recovery of function <Refs refs={['sp-pp-lge-bands', 'sp-kim-fig4', 'sp-kim-viable', 'sp-esc-stich', 'sp-esc-revived']} />
+
+| LGE transmural extent | Dysfunctional segments whose contraction improved after revascularization (Kim 2000) |
+|---|---|
+| 0% | 78% (256 of 329) |
+| 1–25% | 60% (109 of 183) |
+| 26–50% | 42% (46 of 110) |
+| 51–75% | 10% (13 of 124) |
+| 76–100% | 2% (1 of 58) |
+
+- Grade LGE transmurality in each segment in these bands (SCMR post-processing).
+- LGE in more than 50% of the wall: the segment's function is unlikely to recover after revascularization.
+- Kim called a segment with LGE in no more than 25% of it predominantly viable.
+- Kim measured recovery of segmental contraction, not benefit to the patient.
+- In STICH, viability did not interact with the benefit of CABG over GDMT; in REVIVED-BCIS2, the extent of viability did not correlate with outcomes (ESC 2024).
+
+</Section>
+
+<Section id="technique" refs={['sp-lx-indic', 'sp-ad-indic', 'sp-pr-agents']}>
+
+- Both prescribing labels are for nuclear myocardial perfusion imaging, not CMR. This page takes doses and timing from SCMR 2020, and contraindications, warnings and hold times from the labels, with SCMR's differences beside them.
+- Vasodilator stress perfusion is done more often than dobutamine stress function testing (SCMR).
+
+### Stress agents <Refs refs={['sp-pr-adeno', 'sp-pr-adeno-gbca', 'sp-ad-dose', 'sp-ad-alt', 'sp-pr-rega', 'sp-pr-rega-gbca', 'sp-lx-dose', 'sp-pr-dobu', 'sp-pr-dobu-steps', 'sp-pr-dobu-cine', 'sp-pr-dobu-atropine', 'sp-pr-dobu-stop']} />
+
+| Agent | Dose (SCMR 2020) | Contrast or imaging | Prescribing information |
+|---|---|---|---|
+| Adenosine | 140 µg/kg/min for 2–4 min | Contrast in the last minute of the infusion | <span class="cell-item">The same rate (0.14 mg/kg/min) for 6 min (total 0.84 mg/kg), with thallium-201 injected at the midpoint: a nuclear scintigraphy regimen</span><span class="cell-item">No data on the safety or efficacy of other infusion protocols</span> |
+| Regadenoson | 0.4 mg, single injection | Contrast about 45–60 s after the injection | 5 mL (0.4 mg) IV within 10 s, then a 5 mL saline flush at once |
+| Dobutamine | <span class="cell-item">Ischemia: from 10 µg/kg/min, up by 10 every 3 min to the target heart rate, 85% × (220 − age); typical maximum 40 µg/kg/min</span><span class="cell-item">Viability: 2.5–10 µg/kg/min</span> | <span class="cell-item">Cines at each step: 3 short-axis and 3 long-axis views</span><span class="cell-item">Continuous ECG; blood pressure at each step</span><span class="cell-item">Stop for a new wall motion abnormality, a serious side effect, or the target heart rate</span> | – |
+
+- Dobutamine with an inadequate heart-rate response: add atropine. SCMR gives 0.25 mg fractions as typical, to a maximum of 2 mg, in its list of agents, and 0.5 mg increments in its dobutamine protocol.
+
+### Is the stress adequate? <Refs refs={['sp-pp-response', 'sp-pr-adeno-esc', 'sp-qp-fixed', 'sp-pp-inadequate', 'sp-pp-splenic', 'sp-qp-splenic']} />
+
+- Check the hemodynamic response to stress before reading: heart rate and blood pressure change, and symptoms (SCMR post-processing).
+- Adenosine: if after 2–3 min the heart rate hasn't risen by 10 bpm and/or the systolic pressure hasn't fallen by more than 10 mmHg, consider increasing to 210 µg/kg/min, depending on institutional and local norms (SCMR 2020).
+- Regadenoson: a fixed dose in adults (SCMR 2025).
+- With inadequate vasodilation, the visual read may be falsely negative.
+- SCMR 2020 (post-processing): images may also be checked for splenic switch-off during stress.
+- SCMR 2025 differs: splenic switch-off may not be a reliable sign of the stress response.
+
+### Contraindications and warnings <Refs refs={['sp-ad-ci', 'sp-ad-ci-bronch', 'sp-lx-ci', 'sp-pr-ci-vaso', 'sp-pr-ci-vaso2', 'sp-ad-bronch', 'sp-lx-bronch', 'sp-lx-asthma', 'sp-lx-hyper', 'sp-ad-hypo', 'sp-lx-hypo', 'sp-ad-isch', 'sp-lx-isch', 'sp-ad-seiz', 'sp-ad-seiz-hx', 'sp-lx-seiz']} />
+
+| | Adenosine label | Regadenoson label | SCMR 2020, all vasodilators |
+|---|---|---|---|
+| AV block | Contraindicated: second- or third-degree, unless a functioning artificial pacemaker | Contraindicated: second- or third-degree, unless a functioning artificial pacemaker | Contraindication: second-degree (type 2) or complete AV block |
+| Sinus node | Contraindicated: sinus node disease, such as sick sinus syndrome or symptomatic bradycardia, unless a functioning artificial pacemaker | Contraindicated: sinus node dysfunction, unless a functioning artificial pacemaker | Contraindication: sinus bradycardia &lt;&nbsp;40 bpm |
+| Bronchospasm | <span class="cell-item">Contraindicated: known or suspected bronchoconstrictive or bronchospastic lung disease (e.g. asthma)</span><span class="cell-item">Caution in obstructive lung disease without bronchoconstriction (e.g. emphysema, bronchitis)</span> | <span class="cell-item">A warning, not a contraindication: it may cause dyspnea, bronchoconstriction and respiratory compromise</span><span class="cell-item">Have bronchodilators and resuscitation ready before and after</span><span class="cell-item">COPD or asthma: advise on bronchodilator therapy before and after the study</span> | Contraindication: active bronchoconstrictive or bronchospastic disease with regular use of inhalers |
+| Hypersensitivity | Contraindicated: known hypersensitivity | A warning: anaphylaxis and other reactions have occurred; have personnel and resuscitative equipment immediately available | Contraindication: known hypersensitivity to adenosine, dipyridamole or regadenoson |
+| Blood pressure | A warning: significant hypotension, more likely with autonomic dysfunction, hypovolemia, stenotic valve disease, pericarditis or pericardial effusion, or stenotic carotid disease with cerebrovascular insufficiency | A warning: hypotension, with the same risk groups and left main stenosis | <span class="cell-item">Contraindication: systolic BP &lt;&nbsp;90 mmHg</span><span class="cell-item">Contraindication: severe hypertension (&gt;&nbsp;220/120 mmHg)</span> |
+| Acute myocardial ischemia | Avoid with symptoms or signs, e.g. unstable angina or cardiovascular instability; have resuscitative measures available | Avoid with symptoms or signs, e.g. unstable angina or cardiovascular instability; have resuscitation equipment and trained staff before giving it | – |
+| Seizures | A warning: new or recurrent seizures have occurred; ask about a seizure history | A warning: it may lower the seizure threshold; take a seizure history | – |
+
+### Dobutamine and atropine contraindications <Refs refs={['sp-pr-ci-dobu', 'sp-pr-ci-atropine']} />
+
+| Drug | Contraindications (SCMR 2020) |
+|---|---|
+| Dobutamine | <span class="cell-item">Severe hypertension (≥&nbsp;220/120 mmHg)</span><span class="cell-item">Unstable angina</span><span class="cell-item">Severe aortic stenosis (peak gradient &gt;&nbsp;60 mmHg or valve area &lt;&nbsp;1 cm²)</span><span class="cell-item">Complex arrhythmias, including uncontrolled AF</span><span class="cell-item">Hypertrophic obstructive cardiomyopathy</span><span class="cell-item">Myocarditis, endocarditis or pericarditis</span><span class="cell-item">Uncontrolled heart failure</span> |
+| Atropine | <span class="cell-item">Narrow-angle glaucoma</span><span class="cell-item">Myasthenia gravis</span><span class="cell-item">Obstructive uropathy</span><span class="cell-item">Obstructive gastrointestinal disorders</span> |
+
+### Before the scan <Refs refs={['sp-ad-mx', 'sp-ad-mx-17', 'sp-ad-interact', 'sp-lx-mx', 'sp-lx-mx-list', 'sp-lx-dipy', 'sp-pr-prep', 'sp-pr-prep-dobu', 'sp-lx-caffeine']} />
+
+| Withhold | Before adenosine (label) | Before regadenoson (label) | SCMR 2020 |
+|---|---|---|---|
+| Caffeine and other methylxanthines | <span class="cell-item">Avoid methylxanthine products before the study: caffeinated coffee, tea or other drinks, caffeine-containing medicines, aminophylline, theophylline</span><span class="cell-item">Methylxanthines (caffeine, aminophylline, theophylline) inhibit adenosine's effects</span><span class="cell-item">Withhold drugs that might inhibit or augment its effects for at least five half-lives, whenever possible</span> | None for at least 12 h before: caffeinated coffee, tea or other drinks, caffeine-containing medicines, aminophylline, theophylline | Optimally none for 12–24 h before any vasodilator: caffeine (coffee, tea, caffeinated drinks or foods such as chocolate, caffeinated medicines), theophylline |
+| Dipyridamole | It potentiates adenosine: withhold for at least five half-lives, whenever possible | At least 2 days, when possible | Optimally 12–24 h |
+| β-blockers and nitrates | – | – | Optimally 12–24 h before dobutamine |
+
+- Caffeine reduces the detection of reversible ischemic defects (regadenoson label).
+
+### Reversal and emergency drugs <Refs refs={['sp-lx-amino-71', 'sp-lx-amino', 'sp-lx-amino-51', 'sp-lx-seiz-mx', 'sp-ad-overdose', 'sp-ad-theo', 'sp-ad-seiz', 'sp-pr-reverse', 'sp-pr-sidefx', 'sp-pr-halflife', 'sp-pr-safety', 'sp-pr-cart', 'sp-pr-monitor', 'sp-pr-removal']} />
+
+| | Regadenoson | Adenosine |
+|---|---|---|
+| Label | <span class="cell-item">Aminophylline may be used for severe or persistent adverse reactions: 50–250 mg by slow IV injection (50–100 mg over 30–60 s)</span><span class="cell-item">Serious reactions: consider aminophylline to shorten the increased coronary blood flow</span> | <span class="cell-item">Half-life under 10 s: reactions usually resolve quickly when the infusion stops, though delayed or persistent reactions have occurred</span><span class="cell-item">In trials, theophylline 50–125 mg by slow IV injection was used for reactions in about 2%</span> |
+| Seizures (label) | Aminophylline may increase the risk of seizures; methylxanthines are not recommended after a seizure with regadenoson | Aminophylline may increase the risk of seizures; methylxanthines are not recommended after a seizure with adenosine |
+| SCMR 2020 | <span class="cell-item">Many sites reverse it with aminophylline 100 mg IV after the stress images; aminophylline is arrhythmogenic, so use it with caution</span><span class="cell-item">Side effects usually settle after 2–3 min</span><span class="cell-item">Its side effects are described as less significant than other vasodilators', but its half-life is longer if it isn't actively reversed</span> | – |
+
+- Immediately at hand (SCMR): a β-blocker (e.g. esmolol or metoprolol), nitroglycerin, aminophylline, bronchodilators, oxygen.
+- An emergency cart outside the scanner room, with a full set of emergency drugs, such as epinephrine, β-blockers, atropine, bronchodilators and antiarrhythmics (SCMR).
+- Monitoring: blood pressure, at least a single-lead ECG, an intercom, and pulse oximetry for patients with devices (SCMR).
+- A practiced routine for rapid removal from the scanner, and an emergency resuscitation policy (SCMR).
+
+### Protocol <Refs refs={['sp-pr-scout', 'sp-pr-module-cine', 'sp-pr-adeno-gbca', 'sp-pr-rega-gbca', 'sp-pr-rest', 'sp-pr-rest-dose', 'sp-pr-rest-omit', 'sp-qp-order', 'sp-qp-mpr', 'sp-pr-lge-delay', 'sp-pr-lge-wait', 'sp-pr-topup', 'sp-pr-lge-views', 'sp-pr-ti']} />
+
+| Step | Sequence | Notes |
+|---|---|---|
+| 1 | Scouts: transaxial, coronal, sagittal | |
+| 2 | Cines: LV structure and function | Can go between stress and rest perfusion instead, though right after contrast the blood–endocardium contrast may be lower |
+| 3 | Stress perfusion | Adenosine: contrast in the last minute of the infusion. Regadenoson: contrast about 45–60 s after the injection |
+| 4 | Rest perfusion (optional) | <span class="cell-item">At least 10 min after stress, with the same contrast dose and no stress agent</span><span class="cell-item">Cines (e.g. long-axis views) can be done in the wait</span><span class="cell-item">Can be left out, depending on institutional policy and experience: there is increasing data that rest scanning adds little and should be left out whenever possible</span> |
+| 5 | LGE | <span class="cell-item">After stress and rest perfusion: about 5 min after the second injection</span><span class="cell-item">After a single injection: at least 10 min</span><span class="cell-item">Contrast top-up as needed, to 0.1–0.2 mmol/kg in all</span><span class="cell-item">The same views as the cines</span> |
+
+- Stress first, then rest at least 10 min later: SCMR 2025 orders it the same way.
+- Quantitative perfusion reserve (MPR) needs rest perfusion (SCMR 2025).
+- Dark-blood HASTE, axial, for morphology. **Local practice** (not in SCMR's stress protocol)
+- LGE: set the TI to null normal myocardium. A TI scout is a rough guide (its TI may differ by up to 50 ms from the LGE sequence's); PSIR avoids the need for a precise TI.
+
+### Perfusion acquisition <Refs refs={['sp-pr-fpp', 'sp-pr-fpp-hb', 'sp-qp-coverage']} />
+
+- Saturation-recovery imaging, typically with a bSSFP, GRE or GRE-EPI readout.
+- Short axis, at least 3 slices per heartbeat; for ischemia, data every heartbeat if possible.
+- Slices 8–10 mm thick.
+- Minimum coverage: base, mid and apex (SCMR 2025).
+
+### Contrast <Refs refs={['sp-pr-t1', 'sp-pr-fpp-dose', 'sp-pr-rest-dose', 'sp-pr-topup', 'sp-qp-dose', 'sp-qp-total', 'sp-pr-notes-rate', 'sp-pp-saturation']} />
+
+| | SCMR 2020 | SCMR 2025, quantitative perfusion |
+|---|---|---|
+| Each perfusion injection | 0.05–0.1 mmol/kg; rest at the same dose as stress | 0.05–0.075 mmol/kg per bolus, dual-sequence, subject to local regulatory approval |
+| Whole study | 0.1–0.2 mmol/kg, including any LGE top-up | 0.1–0.15 mmol/kg in routine practice, considering regional regulatory guidance |
+| Injection | 3–7 mL/s, then at least 30 mL saline at 3–7 mL/s | Preferably 3–5 mL/s, then 20–25 mL saline at the same rate |
+
+- The total counts every injection: stress, rest and any top-up.
+- 1 mmol/mL agents (e.g. gadobutrol): as a guideline, halve SCMR's injection rates.
+- Higher contrast doses are more likely to cause saturation effects (SCMR post-processing).
+
+</Section>
+
+<Section id="background" refs={['sp-pr-agents', 'sp-pp-scope', 'sp-lx-indic', 'sp-ccd-test', 'sp-qp-scope']}>
+
+SCMR's 2020 protocols set the stress agents, doses, preparation and sequence, and its 2020 post-processing document how the images are read. The regadenoson and adenosine prescribing information is written for nuclear perfusion imaging; the page takes contraindications, warnings and hold times from it. Indications follow ACC/AHA's 2021 chest pain and 2023 chronic coronary disease guidelines. SCMR's 2025 consensus covers quantitative perfusion.
+
+</Section>

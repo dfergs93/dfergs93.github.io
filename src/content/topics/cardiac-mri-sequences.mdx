@@ -1,0 +1,231 @@
+---
+title: Cardiac MRI technique and normal values
+area: cardiac
+lead: SCMR
+version: '2025 reference values · 2020 protocols'
+sources: [kawel-boehm-normals-2025, scmr-protocols-2020, scmr-postprocessing-2020, messroghli-mapping-2017, messroghli-mapping-2017-correction, gulsin-cmr-strain-2026, fratz-chd-protocols-2013, scmr-indications-2020, car-gbca-2019]
+checked: pending
+description: "Cardiac MRI technique by SCMR 2020: sequences, views, contrast doses and fixes; adult normal values (SCMR 2025) for LV, RV, T1, T2 and strain."
+---
+
+<Section id="applies-to" refs={['ms-p-intro', 'ms-kb-adults', 'ms-kb-children', 'ms-p-chd']}>
+
+<Scope>
+<Use>
+
+- Cardiac MRI technique: sequences, views, contrast doses
+- Normal values in adults: LV and RV volumes and function, myocardial T1 and T2, strain
+
+</Use>
+<NotFor>
+
+- Children: SCMR 2025 gives separate reference values
+- Congenital heart disease protocols, in a separate SCMR document: <Link to="cmr-congenital-4d-flow">Congenital heart disease CMR</Link>
+
+</NotFor>
+</Scope>
+
+### Protocols <Refs refs={['ms-ind-t4', 'ms-p-dcm', 'ms-p-myocarditis', 'ms-p-sarcoid', 'ms-ind-t3', 'ms-p-stress', 'ms-p-rest', 'ms-p-stress-lge', 'ms-ind-t1', 'ms-fz-se', 'ms-fz-cine', 'ms-fz-pc', 'ms-p-4d', 'ms-fz-mra', 'ms-ind-t6', 'ms-p-masses', 'ms-p-masses-2', 'ms-p-masses-lge']} />
+
+| Protocol | Used for | Main sequences |
+|---|---|---|
+| <Link to="cmr-cardiomyopathy">Cardiomyopathy</Link> | Cardiomyopathies (e.g. dilated, hypertrophic, arrhythmogenic, amyloidosis, sarcoidosis), myocarditis | <span class="cell-item">Cine, short and long axis</span><span class="cell-item">Advanced tissue characterisation (T1 mapping with ECV, T2 mapping): optional, although frequently used (e.g. HCM, DCM); part of the myocarditis and sarcoidosis protocols</span><span class="cell-item">LGE</span> |
+| <Link to="cmr-stress-perfusion">Stress perfusion</Link> | Suspected CAD, ischaemia | <span class="cell-item">Cine</span><span class="cell-item">Stress perfusion, then rest perfusion (can be omitted, depending on local policy)</span><span class="cell-item">LGE</span> |
+| <Link to="cmr-congenital-4d-flow">Congenital heart disease</Link> | Congenital heart disease, shunts, flow | <span class="cell-item">Dark-blood (spin echo) morphology</span><span class="cell-item">Cine</span><span class="cell-item">2D phase contrast; consider 4D flow if available</span><span class="cell-item">Contrast-enhanced MRA</span> |
+| <Link to="cmr-masses">Cardiac masses</Link> | Cardiac and paracardiac masses, including thrombus | <span class="cell-item">Cine</span><span class="cell-item">T1w FSE through the mass</span><span class="cell-item">T2w FSE with fat suppression</span><span class="cell-item">First-pass perfusion through the mass</span><span class="cell-item">T1w FSE with fat suppression, early after contrast</span><span class="cell-item">LGE, including a TI set to null thrombus (about 500–550 ms at 1.5 T, 850–900 ms at 3 T)</span> |
+
+</Section>
+
+<Section id="measurement" refs={['ms-kb-t2-foot', 'ms-kb-age', 'ms-kb-eth', 'ms-pp-pap', 'ms-kb-pap', 'ms-kb-3t', 'ms-pp-al']}>
+
+- SCMR 2025 adult reference limits (lower–upper), by sex, from bSSFP short-axis cine stacks.
+- Adult ages together. SCMR 2025 also gives them by age decade and by ethnicity (LV Tables 4–5, RV Tables 10–11); age-specific ranges may be useful in some settings.
+- Use the range drawn the same way as your contours: papillary muscles in the mass or in the blood volume.
+- Papillary muscles counted as LV mass give a higher mass, lower volumes and a higher EF.
+- Mostly 1.5 T studies: the effect of 3 T on normal LV values has not been determined.
+- Area-length LV volumes (biplane or single long axis) are quicker where no significant regional wall motion variation is expected; their accuracy is not similar to short-axis coverage. Name the method in the report.
+
+### LV: papillary muscles and trabeculations counted as mass <Refs refs={['ms-kb-t2-edv', 'ms-kb-t2-esv', 'ms-kb-t2-ef', 'ms-kb-t2-mass']} />
+
+| | Men | Women |
+|---|---|---|
+| EDV/BSA (mL/m²) | 46–104 | 46–91 |
+| ESV/BSA (mL/m²) | 11–41 | 11–34 |
+| EF (%) | 53–79 | 55–80 |
+| LV mass/BSA (g/m²) | 44–84 | 35–69 |
+
+### LV: papillary muscles and trabeculations counted as blood volume <Refs refs={['ms-kb-t3-edv', 'ms-kb-t3-esv', 'ms-kb-t3-ef', 'ms-kb-t3-mass']} />
+
+| | Men | Women |
+|---|---|---|
+| EDV/BSA (mL/m²) | 49–102 | 46–90 |
+| ESV/BSA (mL/m²) | 11–44 | 11–36 |
+| EF (%) | 51–77 | 54–79 |
+| LV mass/BSA (g/m²) | 39–72 | 33–56 |
+
+### RV: papillary muscles and trabeculations counted as mass <Refs refs={['ms-kb-t8-edv', 'ms-kb-t8-esv', 'ms-kb-t8-ef']} />
+
+| | Men | Women |
+|---|---|---|
+| EDV/BSA (mL/m²) | 49–117 | 47–99 |
+| ESV/BSA (mL/m²) | 12–56 | 11–43 |
+| EF (%) | 44–77 | 49–77 |
+
+### RV: papillary muscles and trabeculations counted as blood volume <Refs refs={['ms-kb-t9-edv', 'ms-kb-t9-esv', 'ms-kb-t9-ef', 'ms-pp-rv-trab', 'ms-kb-t8-foot', 'ms-p-rv-axial', 'ms-pp-rv-axial']} />
+
+| | Men | Women |
+|---|---|---|
+| EDV/BSA (mL/m²) | 47–116 | 44–99 |
+| ESV/BSA (mL/m²) | 16–52 | 13–43 |
+| EF (%) | 44–72 | 47–75 |
+
+- RV trabeculae and papillary muscles are typically included in the RV volume (SCMR post-processing).
+- Both RV tables are from short-axis stacks.
+- An axial stack can be considered as an alternative for RV volumetry. It shows the tricuspid valve plane best; the short axis shows the inferior wall best.
+
+### Myocardial T1 and T2: a local range <Refs refs={['ms-mm-local', 'ms-mm-noreport', 'ms-mm-gen', 'ms-mm-fixed', 'ms-mm-field', 'ms-kb-t1-guide', 'ms-kb-t2-guide', 'ms-kb-t89-roi', 'ms-kb-t95-roi']} />
+
+- Native T1 and T2: a local reference range should be used primarily; benchmark local results against published ranges (SCMR/EACVI 2017).
+- Without a local reference range, native T1 and T2 results should not be reported clinically.
+- Build the range from scans acquired, processed and analysed as in clinical use; normal is the mean ± 2 SD.
+- Once the range is set, don't change the major scan parameters, the contrast agent and dose, or the cardiac phase.
+- Native T1 and T2 at 1.5 T and 3 T are not directly comparable.
+- SCMR 2025's T1 and T2 tables below are for guidance only: site-specific ranges must be established.
+- Their values were measured in the septum of a mid-ventricular short-axis slice.
+
+### Native T1 at 1.5 T, guidance only <Refs refs={['ms-kb-t89-ge', 'ms-kb-t89-ph-325', 'ms-kb-t89-ph-335', 'ms-kb-t89-si-542', 'ms-kb-t89-si-5s', 'ms-kb-t89-si-555', 'ms-kb-t89-si-335', 'ms-kb-t89-si-sh', 'ms-kb-t89-si-sasha']} />
+
+| Vendor and sequence | Lower–upper limit (ms) |
+|---|---|
+| GE, MOLLI 3b(3s)3b(3s)5b | 956–1098 |
+| Philips, MOLLI 3b(2s)5b | 884–1064 |
+| Philips, MOLLI 3b(3s)3b(3s)5b | 911–1023 |
+| Siemens, MOLLI 5b(4b)2b | 933–1059 |
+| Siemens, MOLLI 5s(3s)3s | 946–1102 |
+| Siemens, MOLLI 5b(3b)5b(3b)5b(3b) | 879–977 |
+| Siemens, MOLLI 3b(3s)3b(3s)5b | 883–1020 |
+| Siemens, ShMOLLI 5b(1b)1b(1b)1b | 874–1034 |
+| Siemens, SASHA | 1054–1234 |
+
+### Native T1 at 3 T, guidance only <Refs refs={['ms-kb-t89-3-ph', 'ms-kb-t89-3-si-5s', 'ms-kb-t89-3-si-5b3s', 'ms-kb-t89-3-si-5b3b', 'ms-kb-t89-3-si-sh', 'ms-kb-t89-3-si-sasha']} />
+
+| Vendor and sequence | Lower–upper limit (ms) |
+|---|---|
+| Philips, MOLLI 3b(3s)3b(3s)5b | 1011–1103 |
+| Siemens, MOLLI 5s(3s)3s | 1138–1289 |
+| Siemens, MOLLI 5b(3s)3b | 1126–1234 |
+| Siemens, MOLLI 5b(3b)3b | No range given: median 1182 (quartiles 1162–1200) |
+| Siemens, ShMOLLI 5b(1b)1b(1b)1b | 1035–1215 |
+| Siemens, SASHA | 1408–1580 |
+
+### Post-contrast T1 and ECV <Refs refs={['ms-kb-post', 'ms-kb-fs', 'ms-mm-ecv']} />
+
+- SCMR 2025 gives no reference range for post-contrast T1: it varies with the contrast dose and relaxivity, its clearance and the time from injection.
+- Native and post-contrast T1 vary significantly with field strength.
+- ECV: a reference range from the literature, on the same scanner and sequence, may be acceptable (SCMR/EACVI 2017). See <Link to="ecv">Extracellular volume (ECV)</Link>.
+
+### Myocardial T2, guidance only <Refs refs={['ms-kb-t95-ge', 'ms-kb-t95-ph', 'ms-kb-t95-si-ssfp', 'ms-kb-t95-si-flash', 'ms-kb-t2-3t']} />
+
+| Field, vendor and sequence | Lower–upper limit (ms) |
+|---|---|
+| 1.5 T, GE, multi-echo FSE | 46–58 |
+| 3 T, Philips, GraSE | 37–53 |
+| 3 T, Siemens, T2-prepared bSSFP | No range given: median 41 (quartiles 40–43) |
+| 3 T, Siemens, T2-prepared FLASH | 36–43 |
+
+- T2 is shorter at 3 T than at 1.5 T.
+
+### Strain: tagging <Refs refs={['ms-kb-t102-tag', 'ms-kb-t101-mesa', 'ms-gs-t2', 'ms-gs-vendor']} />
+
+| LV global peak circumferential strain, tagged MRI (HARP) | Men | Women |
+|---|---|---|
+| Mean ± SD (%) | −17.8 ± 1.9 | −18.0 ± 2.5 |
+| Lower–upper limit (%) | −21.6 to −14.0 | −23.0 to −13.0 |
+
+- One study: 45 men and 84 women aged 45–84 (MESA), at 1.5 T.
+- Tagging is largely superseded: feature tracking on cine is currently the standard for CMR strain (SCMR 2026).
+- Strain software packages and techniques are not interchangeable (SCMR 2026).
+
+</Section>
+
+<Section id="technique" refs={['ms-p-bssfp', 'ms-p-t1', 'ms-mm-same', 'ms-p-ti']}>
+
+### Sequences <Refs refs={['ms-p-bssfp', 'ms-p-cine', 'ms-p-bh', 'ms-p-retro', 'ms-p-rt', 'ms-p-rt-tr', 'ms-p-constrict', 'ms-p-lge-seq', 'ms-p-lge-ss', 'ms-p-ti', 'ms-p-lge-wait', 'ms-p-lge-5', 'ms-p-t1map', 'ms-mm-t2seq', 'ms-mm-t2grase', 'ms-mm-oedema', 'ms-mm-t2-use', 'ms-p-stir', 'ms-mm-stir', 'ms-p-masses-2', 'ms-p-peri', 'ms-fz-haste', 'ms-fz-halff', 'ms-p-survey', 'ms-fz-fse', 'ms-p-dir', 'ms-p-aorta-fse', 'ms-gs-spamm', 'ms-kb-harp', 'ms-gs-t2', 'ms-p-mra-aorta', 'ms-p-mra-pv', 'ms-p-coronary', 'ms-p-coronary-gbca', 'ms-pp-coronary']} />
+
+| Sequence | Use | Key points |
+|---|---|---|
+| Cine bSSFP | Function, morphology, valve motion | <span class="cell-item">bSSFP is the method of choice for cine</span><span class="cell-item">Slice 6–8 mm, with or without 2–4 mm gaps</span><span class="cell-item">Temporal resolution ≤&nbsp;45 ms between phases</span><span class="cell-item">Breath-hold</span><span class="cell-item">Retrospective gating suits cine</span> |
+| Real-time cine | <span class="cell-item">Ventricular interdependence, during deep breathing: early diastolic septal flattening or inversion at the onset of inspiration is consistent with constrictive physiology</span><span class="cell-item">Irregular rhythm or inability to breath-hold</span> | <span class="cell-item">Temporal resolution ≤&nbsp;60 ms between phases preferable, if available</span><span class="cell-item">Mid-ventricular short axis preferred for interdependence</span><span class="cell-item">Volumes typically less accurate and precise</span> |
+| LGE | Scar, fibrosis, infiltration | <span class="cell-item">2D segmented inversion recovery GRE or bSSFP, PSIR, or 3D: preferred with good breath-holding and enough SNR</span><span class="cell-item">Single shot (bSSFP readout): backup for an irregular heartbeat or poor breath-holding</span><span class="cell-item">TI set to null normal myocardium</span><span class="cell-item">At least 10 min after contrast; may be &lt;&nbsp;10 min with lower doses</span><span class="cell-item">After stress and rest perfusion: about 5 min after the second injection</span> |
+| T1 mapping | Native T1, ECV | MOLLI, ShMOLLI or equivalent (Mapping, below) |
+| T2 mapping | Oedema (myocarditis, acute MI) | <span class="cell-item">T2-prepared bSSFP or gradient echo, with at least 3 source images</span><span class="cell-item">GraSE or TSE if published accuracy and precision are favourable</span><span class="cell-item">No fixed normal range (Measurement)</span> |
+| T2w black blood (STIR, FSE) | Oedema, masses, pericarditis | <span class="cell-item">STIR pitfalls: bright signal with low flow, signal loss with motion, low signal with intramyocardial haemorrhage</span><span class="cell-item">STIR is a search tool for focal oedema, dispensable if high-quality T1 or T2 mapping covers the whole LV</span><span class="cell-item">Masses and pericardium: T2w FSE, with or without fat suppression</span> |
+| Single-shot black blood (HASTE) | Morphology, vessel anatomy, masses | <span class="cell-item">Half-Fourier single-shot fast (turbo) spin echo: one image per heartbeat</span><span class="cell-item">A rapid survey, e.g. a transaxial stack</span><span class="cell-item">HASTE (Siemens), SSFSE (GE), SSTSE (Philips)</span> |
+| Dark-blood fast spin echo | Vessel wall, pericardium, masses | <span class="cell-item">Double inversion recovery</span><span class="cell-item">One image over several heartbeats: higher resolution than single shot, but longer</span> |
+| Tagging | Myocardial strain | <span class="cell-item">SPAMM tags: dark lines 6–8 mm apart</span><span class="cell-item">Analysed with HARP in SCMR 2025's normal values</span><span class="cell-item">Largely superseded by feature tracking (Measurement)</span> |
+| Contrast-enhanced MRA (T1w GRE) | Aortic dissection, pulmonary veins | <span class="cell-item">3D, 0.1–0.2 mmol/kg</span><span class="cell-item">Coronary arteries: navigator-gated 3D free-breathing MRA instead; a contrast bolus is not recommended (contrast already given may help)</span><span class="cell-item">Coronary MRA can play a role in congenital anomalies, not usually in ischaemic heart disease</span> |
+
+- Perfusion: <Link to="cmr-stress-perfusion" section="technique">Stress perfusion CMR</Link>. Phase contrast and 4D flow: <Link to="flow-4d" section="technique">Flow quantification</Link>.
+
+### Mapping <Refs refs={['ms-p-t1map', 'ms-mm-ll', 'ms-mm-533', 'ms-kb-t90-schemes', 'ms-mm-post-opt', 'ms-mm-native', 'ms-mm-same', 'ms-p-ecv', 'ms-mm-timing', 'ms-mm-split', 'ms-mm-hct', 'ms-p-hct']} />
+
+- T1: MOLLI, ShMOLLI or equivalent Look-Locker imaging, with Look-Locker correction.
+- MOLLI 5(3)3 and ShMOLLI shorten the scan at a modest noise penalty.
+- Schemes in SCMR 2025's tables: native 5s(3s)3s or 5b(3b)3b; post-contrast 4s(1s)3s(1s)2s or 4b(1b)3b(1b)2b (s seconds, b beats).
+- Post-contrast: optimised schemes can be used to gain precision.
+- Native T1 and T2 without contrast: at least 24 h after any previous dose, with normal renal function.
+- Native and post-contrast maps: same slice prescription, scan parameters and cardiac phase; the T1 sampling scheme may change.
+- ECV: T1 maps before contrast and at least once 10–30 min after it.
+- Split-dose protocols (e.g. adenosine perfusion): time from the last dose.
+- Haematocrit: immediately before the scan if possible, otherwise within 24 h.
+
+### Contrast doses <Refs refs={['ms-p-t1', 'ms-mm-dose', 'ms-p-relax', 'ms-p-lowdose', 'ms-p-retention', 'ms-car-appendix']} />
+
+| Use | Gadolinium dose (mmol/kg) |
+|---|---|
+| Perfusion | 0.05–0.1 |
+| LGE | 0.1–0.2 |
+| T1 mapping for ECV | 0.1–0.2 |
+
+- Combined stress–rest perfusion and LGE: <Link to="cmr-stress-perfusion" section="technique">Stress perfusion CMR</Link>.
+- Higher-relaxivity agents need smaller doses.
+- Use as low a dose as gives adequate images, within the product's prescribing information and institutional, regional or national guidelines.
+- Consider each agent's retention characteristics when choosing it, particularly for patients at higher risk of retention or NSF.
+- Kidney disease: <Link to="contrast-safety">Contrast safety</Link>.
+
+### Standard views <Refs refs={['ms-p-2ch-scout', 'ms-p-2ch', 'ms-p-4ch', 'ms-p-4ch-check', 'ms-p-3ch', 'ms-p-hcm-3ch', 'ms-p-sax', 'ms-p-sax-plan']} />
+
+| View | Planned | Shows |
+|---|---|---|
+| 2-chamber | Scout orthogonal to the transaxial scouts, through the apex and the centre of the mitral valve; the view, from this scout, passes through the anterior and inferior walls | LA, LV, mitral valve |
+| 4-chamber | From the 2-chamber view, through the apex and the centres of the mitral and tricuspid valves; can be checked or adjusted on basal short axis: across the acute margin of the RV free wall, perpendicular to the septum | All four chambers; mitral and tricuspid valves |
+| 3-chamber | Through the apex and the centre of the mitral valve, aligned with the LVOT to the aortic valve on a basal short-axis cine | <span class="cell-item">LV, LVOT, aortic valve</span><span class="cell-item">In HCM: LVOT turbulence and systolic anterior motion; if obstruction is present, the gradient by phase-contrast velocity</span> |
+| Short axis | First slice perpendicular to the long axis of the LV body, planned on the 4- and 2-chamber views; may not be parallel to the mitral valve plane | Stack from base to apex for volumetry |
+
+### Problems and fixes <Refs refs={['ms-p-rt', 'ms-p-rt-tr', 'ms-mm-coach', 'ms-p-nav', 'ms-p-coronary', 'ms-pp-ghost', 'ms-p-venc', 'ms-pp-venc', 'ms-p-band3t', 'ms-p-band', 'ms-p-spgr', 'ms-pp-etched', 'ms-pp-longer', 'ms-pp-longest', 'ms-p-ti', 'ms-p-ti50']} />
+
+| Problem | What to do |
+|---|---|
+| Arrhythmia | Real-time cine: lower resolution, but no ECG gating problems; volumes less accurate |
+| Poor breath-holding | <span class="cell-item">Detailed instructions help avoid incomplete breath-holds</span><span class="cell-item">Cine: real-time cine</span><span class="cell-item">Flow: free breathing with multiple signal averages; navigator-based techniques are another non-breath-hold option</span><span class="cell-item">Coronary MRA is navigator-gated and free-breathing</span> |
+| Ghosting on LGE | Comes from poor ECG gating, poor breath-holding, or long-T1 fluid in the plane (e.g. CSF, pleural effusion, gastric fluid) |
+| Velocity aliasing (phase contrast) | <span class="cell-item">Venc too low: aliasing, a mosaic pattern; raise the Venc</span><span class="cell-item">Use the lowest Venc without aliasing: too high gives a poorer SNR</span> |
+| Banding on bSSFP | <span class="cell-item">Worse at 3 T</span><span class="cell-item">Shim, shorten the TR, or adjust the RF frequency (a frequency scout helps)</span><span class="cell-item">At 3 T, spoiled gradient-echo cine can be considered instead</span> |
+| LGE: TI wrong | <span class="cell-item">TI scout: a rough guide; the right TI may differ by up to 50 ms</span><span class="cell-item">Magnitude images: normal myocardium faintly "etched" (darkest at its border) means the TI is too short and LGE is underestimated; repeat with a longer TI</span><span class="cell-item">In general, slightly too long is preferred to slightly too short; on magnitude images, use the longest TI that still nulls normal myocardium</span><span class="cell-item">PSIR needs no precise TI</span> |
+
+</Section>
+
+<Section id="background" refs={['ms-p-intro', 'ms-p-chd', 'ms-pp-title', 'ms-kb-intro', 'ms-mm-title', 'ms-gs-title', 'ms-car-appendix']}>
+
+Technique follows SCMR's 2020 standardized protocols and its 2020 post-processing document; SCMR covers congenital heart disease protocols in a separate document. Normal values are SCMR's 2025 reference values, which update its 2020 review. Mapping follows the 2017 SCMR/EACVI consensus, and strain the 2026 SCMR/RSNA/EACVI statement. Gadolinium in kidney disease follows CAR 2019: <Link to="contrast-safety">Contrast safety</Link>.
+
+### Anaesthesia: local practice <Refs refs={['ms-fz-sedation']} />
+
+Local practice: conditions that raise the anaesthetic risk of CMR under general anaesthesia.
+
+- Severe aortic stenosis
+- Pulmonary hypertension
+- Severe LV failure
+- Ventricular arrhythmia
+
+</Section>

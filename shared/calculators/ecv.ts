@@ -1,8 +1,10 @@
 import type { Calculator, Outcome, Values } from './types.ts';
 
-// Extracellular volume from T1 mapping, as the old ECV page computes and words it
-// (cardiac-imaging-resources/calculators/ecv/), with the audit's fixes. The bands are
-// local practice; the owner reviews this text.
+// Extracellular volume from T1 mapping: Messroghli 2017's formula (SCMR/EACVI mapping
+// consensus, Table 1, p3), as the old ECV page computes it, with the audit's fixes. The bands
+// are local practice. The topic page (/cardiac/ecv/) shows this quick view as its calculator
+// and words the bands in its Categories table as the notes below do (plan 1f). The owner
+// reviews this text.
 
 export type EcvBand = 'Normal' | 'Borderline' | 'Elevated' | 'Markedly elevated';
 
@@ -14,11 +16,15 @@ export function ecvBand(value: number): EcvBand {
   return 'Markedly elevated';
 }
 
+// Rows <30, 30–32, >32–40, >40, so each edge sits in one row (B4-ecv-05). Above 40%: amyloid
+// (diffuse fibrosis rarely raises ECV above 40%, Messroghli p13; ECV >0.40 is highly suggestive
+// of amyloid, Dorbala 2021 part 1 Table 3), and scar or necrosis (Messroghli Table 5), not
+// "severe fibrosis" (B4-ecv-10). No em dashes: the topic page shows these lines.
 const NOTES: Record<EcvBand, string> = {
-  Normal: 'ECV <30% — normal extracellular matrix',
-  Borderline: 'ECV 30–32% — borderline; correlate with clinical context',
-  Elevated: 'ECV 32–40% — elevated; consistent with diffuse fibrosis or edema',
-  'Markedly elevated': 'ECV >40% — markedly elevated; consider amyloid or severe fibrosis',
+  Normal: 'ECV <30%: normal extracellular matrix',
+  Borderline: 'ECV 30–32%: borderline; correlate with clinical context',
+  Elevated: 'ECV >32–40%: elevated; consistent with diffuse fibrosis or edema',
+  'Markedly elevated': 'ECV >40%: markedly elevated; suggests amyloid (diffuse fibrosis rarely exceeds 40%); also seen over scar or necrosis',
 };
 
 function compute(v: Values): Outcome {
@@ -59,7 +65,15 @@ function compute(v: Values): Outcome {
       `ΔR1 blood: ${(dR1Blood * 1000).toFixed(4)} s⁻¹`,
       `1 – Hct: ${(1 - hct / 100).toFixed(3)}`,
     ],
-    report: ['T1 Mapping / ECV:', `  Hematocrit: ${hct}%`, `  T1 Pre (myocardium) = ${pre_myo} ms`, `  ECV: ${shown} (${label})`].join('\n'),
+    // B4-ecv-07: every value the ECV comes from, and the band marked as local. The reader adds
+    // the sequence, contrast agent and dose, and the reference range (Messroghli Reporting, p7).
+    report: [
+      'T1 Mapping / ECV:',
+      `  Hematocrit: ${hct}%`,
+      `  Pre-contrast T1: myocardium ${pre_myo} ms, blood pool ${pre_blood} ms`,
+      `  Post-contrast T1: myocardium ${post_myo} ms, blood pool ${post_blood} ms`,
+      `  ECV: ${shown} (${label}, local bands)`,
+    ].join('\n'),
   };
 }
 

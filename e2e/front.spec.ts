@@ -32,7 +32,9 @@ test('a row shows its title, version, calc mark, area and summary', async ({ pag
   // calculator, so it has no mark.
   await expect(row.locator('.calc-toggle')).toBeVisible();
   await expect(page.locator('#list-popular li.row[data-id="bi-rads"] .calc')).toHaveCount(0);
-  await expect(page.locator('#list-popular li.row[data-id="ecv"] .version')).toHaveCount(0);
+  // A row whose version is 'none' shows no version (Bernoulli follows no versioned guideline).
+  await expect(page.locator('li.row[data-id="bernoulli"] .version')).toHaveCount(0);
+  await expect(page.locator('#list-popular li.row[data-id="ecv"] .version')).toHaveText('SCMR/EACVI 2017 · local bands');
 });
 
 test('clicking an area shows its rows, puts it in the URL, and survives a reload and Back', async ({ page }) => {
