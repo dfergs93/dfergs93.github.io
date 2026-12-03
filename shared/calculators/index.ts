@@ -3,6 +3,7 @@ import { bernoulli } from './bernoulli.ts';
 import { bosniak } from './bosniak.ts';
 import { ecv } from './ecv.ts';
 import { fleischner } from './fleischner.ts';
+import { flow4d } from './flow-4d.ts';
 import { liRads } from './li-rads.ts';
 import { piRads } from './pi-rads.ts';
 import { tiRads } from './ti-rads.ts';
@@ -18,4 +19,5 @@ export const CALCULATORS: ReadonlyMap<string, Calculator> = new Map([
   [bosniak.id, bosniak],
   [piRads.id, piRads],
   [tiRads.id, tiRads],
+  [flow4d.id, flow4d],
 ]);

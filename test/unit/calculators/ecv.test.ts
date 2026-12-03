@@ -6,10 +6,72 @@ const WORKED = { hct: 40, pre_myo: 1000, pre_blood: 1700, post_myo: 450, post_bl
 describe('ECV', () => {
   test('the worked example gives 26.7%, Normal, the working and the report', () => {
     const out = ecv.compute(WORKED);
-    expect(out).toMatchObject({ status: 'ok', headline: '26.7%', label: 'Normal', note: 'ECV <30% — normal extracellular matrix' });
+    expect(out).toMatchObject({ status: 'ok', headline: '26.7%', label: 'Normal', note: 'ECV <30%: normal extracellular matrix' });
     if (out.status !== 'ok') throw new Error('expected ok');
     expect(out.details).toEqual(['λ (partition coeff.): 0.445', 'ΔR1 myo: 1.2222 s⁻¹', 'ΔR1 blood: 2.7451 s⁻¹', '1 – Hct: 0.600']);
-    expect(out.report).toBe('T1 Mapping / ECV:\n  Hematocrit: 40%\n  T1 Pre (myocardium) = 1000 ms\n  ECV: 26.7% (Normal)');
+    // B4-ecv-07: all four T1 values, the hematocrit and the ECV, the band marked as local; the
+    // reader adds the sequence, the contrast agent and dose, and the reference range.
+    expect(out.report).toBe(
+      [
+        'T1 Mapping / ECV:',
+        '  Hematocrit: 40%',
+        '  Pre-contrast T1: myocardium 1000 ms, blood pool 1700 ms',
+        '  Post-contrast T1: myocardium 450 ms, blood pool 300 ms',
+        '  ECV: 26.7% (Normal, local bands)',
+      ].join('\n'),
+    );
+  });
+
+  // Hand-worked from Messroghli 2017's formula (Table 1, p3): ECV = ΔR1 myo / ΔR1 blood × (100 − Hct).
+  test('the audit\'s hand-worked example: Hct 42, native 1000/1600, post 450/300 ms gives 26.2%', () => {
+    // ΔR1 myo = 1/450 − 1/1000 = 1.2222 s⁻¹; ΔR1 blood = 1/300 − 1/1600 = 2.7083 s⁻¹;
+    // λ = 0.4513; ECV = 0.4513 × 58 = 26.17%.
+    const out = ecv.compute({ hct: 42, pre_myo: 1000, pre_blood: 1600, post_myo: 450, post_blood: 300 });
+    expect(out).toMatchObject({ status: 'ok', headline: '26.2%', label: 'Normal' });
+    if (out.status !== 'ok') throw new Error('expected ok');
+    expect(out.details).toEqual(['λ (partition coeff.): 0.451', 'ΔR1 myo: 1.2222 s⁻¹', 'ΔR1 blood: 2.7083 s⁻¹', '1 – Hct: 0.580']);
+  });
+
+  test('the fields\' placeholders (Hct 40, native 1000/1700, post 550/350 ms) give 21.6%, as on the old page', () => {
+    // ΔR1 myo = 1/550 − 1/1000 = 0.8182 s⁻¹; ΔR1 blood = 1/350 − 1/1700 = 2.2689 s⁻¹; λ = 0.3606; × 60 = 21.64%.
+    expect(ecv.compute({ hct: 40, pre_myo: 1000, pre_blood: 1700, post_myo: 550, post_blood: 350 })).toMatchObject({
+      status: 'ok',
+      headline: '21.6%',
+      label: 'Normal',
+    });
+  });
+
+  // The band's line under the result, as the page's Categories table words it (B4-ecv-09, -10;
+  // rows <30, 30–32, >32–40, >40 so each edge sits in one row, B4-ecv-05). No em dashes: the
+  // topic page shows this quick view.
+  test.each([
+    [WORKED, '26.7%', 'Normal', 'ECV <30%: normal extracellular matrix'],
+    [{ hct: 45, pre_myo: 1000, pre_blood: 1600, post_myo: 400, post_blood: 300 }, '30.5%', 'Borderline', 'ECV 30–32%: borderline; correlate with clinical context'],
+    [{ hct: 35, pre_myo: 1150, pre_blood: 1750, post_myo: 380, post_blood: 280 }, '38.2%', 'Elevated', 'ECV >32–40%: elevated; consistent with diffuse fibrosis or edema'],
+    [
+      { hct: 30, pre_myo: 1100, pre_blood: 1700, post_myo: 350, post_blood: 300 },
+      '49.7%',
+      'Markedly elevated',
+      'ECV >40%: markedly elevated; suggests amyloid (diffuse fibrosis rarely exceeds 40%); also seen over scar or necrosis',
+    ],
+  ])('%o gives %s, %s, with its line', (values, headline, label, note) => {
+    const out = ecv.compute(values);
+    expect(out).toMatchObject({ status: 'ok', headline, label, note });
+    if (out.status !== 'ok') throw new Error('expected ok');
+    expect(out.report).toContain(`  ECV: ${headline} (${label}, local bands)`);
+    expect(`${out.note}\n${out.report}`).not.toContain('—');
+  });
+
+  test('the report copies all four T1 values as typed', () => {
+    const out = ecv.compute({ hct: 42, pre_myo: 1050, pre_blood: 1650, post_myo: 480, post_blood: 330 });
+    if (out.status !== 'ok') throw new Error('expected ok');
+    expect(out.report!.split('\n')).toEqual([
+      'T1 Mapping / ECV:',
+      '  Hematocrit: 42%',
+      '  Pre-contrast T1: myocardium 1050 ms, blood pool 1650 ms',
+      '  Post-contrast T1: myocardium 480 ms, blood pool 330 ms',
+      '  ECV: 27.1% (Normal, local bands)',
+    ]);
   });
 
   // Expected values computed from the current ECV page's formula.
@@ -39,7 +101,7 @@ describe('ECV', () => {
     const out = ecv.compute({ hct, pre_myo, pre_blood, post_myo, post_blood });
     expect(out).toMatchObject({ status: 'ok', headline, label });
     if (out.status !== 'ok') throw new Error('expected ok');
-    expect(out.report).toContain(`ECV: ${headline} (${label})`);
+    expect(out.report).toContain(`ECV: ${headline} (${label}, local bands)`);
   });
 
   test.each([

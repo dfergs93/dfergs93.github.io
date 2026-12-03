@@ -840,10 +840,10 @@ Findings recorded as not carried into any page: B1-lung-rads-39, B1-guidelines-s
 | laao-ct | LAAO planning CT | /cardiac/laao-ct/ | current |
 | valve-grading | Valve disease | /cardiac/valve-grading/ | current |
 | bernoulli | Simplified Bernoulli | /cardiac/valve-grading/#calculator | current |
-| cardiac-mri-sequences | Cardiac MRI technique and normal values | /cardiac/cardiac-mri-sequences/ | current, retitled from "Cardiac MRI sequences and normal values" |
-| cmr-stress-perfusion | Stress perfusion CMR | /cardiac/cmr-stress-perfusion/ | current, retitled from "Stress perfusion protocol" |
-| cmr-masses | Cardiac masses | /cardiac/cmr-masses/ | current, retitled from "Cardiac masses protocol" |
-| flow-4d | Flow quantification (phase contrast and 4D flow) | /cardiac/flow-4d/ | current, retitled from "4D flow" |
+| cardiac-mri-sequences | Cardiac MRI technique and normal values | /cardiac/cardiac-mri-sequences/ | current |
+| cmr-stress-perfusion | Stress perfusion CMR | /cardiac/cmr-stress-perfusion/ | current |
+| cmr-masses | Cardiac masses | /cardiac/cmr-masses/ | current |
+| flow-4d | Flow quantification (phase contrast and 4D flow) | /cardiac/flow-4d/ | current |
 | ecv | Extracellular volume (ECV) | /cardiac/ecv/ | current |
 | cmr-cardiomyopathy | Cardiomyopathy CMR protocol | /cardiac/cmr-cardiomyopathy/ | current, retitled from "Cardiomyopathy protocol" |
 | myocarditis | Myocarditis | /cardiac/myocarditis/ | new |

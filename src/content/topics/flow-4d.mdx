@@ -1,0 +1,176 @@
+---
+title: Flow quantification (phase contrast and 4D flow)
+area: cardiac
+lead: 4D flow CMR consensus
+version: '2023 · SCMR 2024 congenital reporting'
+sources: [bissell-4d-flow-2023, grosse-wortmann-chd-reporting-2024, dyverfeldt-4d-flow-2015, garcia-4d-flow-chd-2026, acc-aha-achd-2025, esc-achd-2020, alsaied-fontan-maldistribution-2018, ase-scmr-regurgitation-2017, scmr-postprocessing-2020, fratz-chd-protocols-2013, scmr-protocols-2020, scmr-reporting-2022]
+checked: '2026-12-02'
+description: Qp:Qs by lesion, Fontan collateral flow, regurgitant fractions and phase-contrast and 4D flow technique, with the flow calculator.
+---
+
+<Section id="calculator" refs={['fq-gw-t3-asd', 'fq-gw-t4', 'fq-acc-t4', 'fq-sr-flow']}>
+
+{/* Plan 1f: the front page's quick view, shown on the page: there is no guideline table to light. */}
+<QuickCalculator id="flow-4d" />
+
+### Two ventricles <Refs refs={['fq-gw-t3-asd', 'fq-gw-t3-vsd', 'fq-gw-t3-pda', 'fq-bis-check-pa', 'fq-acc-t4', 'fq-pp-lung']} />
+
+- Qp is RPA + LPA, or the main PA; Qs is the ascending aorta.
+- These give Qp:Qs for an ASD or PAPVC (either Qp) or a VSD (RPA + LPA only). A duct or a combined shunt needs other vessels (Measurement).
+- With both the main PA and RPA + LPA, the ratio from each is shown, and a difference over 5% of the main PA flow is flagged.
+- Qp:Qs is a number against ACC/AHA 2025’s line of 1.5 (Categories), with ESC 2020’s over 1.5 beside it, and no other bands.
+- The RPA:LPA split is shown without a flag.
+
+### Fontan <Refs refs={['fq-gw-t4', 'fq-gw-t4-apc', 'fq-gw-sv-ivc', 'fq-gw-sv-apc', 'fq-bis-check-pv', 'fq-als-def', 'fq-garcia-split']} />
+
+- Qp is the pulmonary veins (right + left); Qs is SVC + IVC. The ascending aorta is aortic flow, not Qs.
+- IVC flow is measured below any fenestration.
+- Collateral flow is worked out both ways, pulmonary veins − (RPA + LPA) and ascending aorta − Qs: each in L/min, as % of systemic flow and as % of pulmonary venous return. It is not averaged or graded.
+- Pulmonary veins less than RPA + LPA, or an ascending aorta less than SVC + IVC, is flagged and not counted as collateral flow.
+- A branch PA difference over 20% (beyond 60:40) is flagged: maldistribution, as Alsaied 2018 defines it in Fontan patients.
+
+### Regurgitation <Refs refs={['fq-pp-rf', 'fq-pp-ci', 'fq-ase-t3', 'fq-ase-360', 'fq-ase-shunt', 'fq-bis-lvsv']} />
+
+- Aortic and pulmonary RF = regurgitant volume / forward volume, where forward = net flow + regurgitant volume.
+- Mitral and tricuspid (in a Fontan, the AV valve): ventricular stroke volume − forward flow of the great artery it feeds (its net flow + regurgitant volume, 0 if left blank).
+- With aortic (or pulmonary) regurgitation as well, that RF is over the stroke volume minus the aortic (or pulmonary) regurgitant volume.
+- A stroke volume less than its forward flow is flagged: they should balance.
+- With an intracardiac shunt, regurgitation assessed this way could be affected.
+- Flows are per minute and volumes per beat, so regurgitation needs the heart rate.
+- Fractions are not graded here: see <Link to="valve-grading" section="categories">Valve disease</Link>.
+
+### Entering values <Refs refs={['fq-gw-dubois', 'fq-gw-bsa', 'fq-gw-bsa-small', 'fq-gw-outline', 'fq-pp-ci']} />
+
+- BSA by Du Bois, named in the result. Use one formula between reports, the one behind your reference ranges and z-scores.
+- Under 10 kg: weight to 0.01 kg or finer, height to 1 cm or finer.
+- Each flow is one number in L/min: a range isn’t read. Zero and negative flows are refused (one branch PA may be 0), as are out-of-range values.
+- The copied report gives the heart rate, height, weight, BSA and its formula, and the vessels behind Qp and Qs, with blanks for the method and the VENC.
+
+</Section>
+
+<Section id="categories" refs={['fq-acc-t4', 'fq-acc-small', 'fq-esc-shunt']}>
+
+Intracardiac shunts in adults with congenital heart disease (ACC/AHA 2025).
+
+| Shunt | Criteria |
+|---|---|
+| Haemodynamically significant | Chamber enlargement distal to the shunt, and/or a sustained Qp:Qs ≥ 1.5 |
+| Small or trivial | Neither |
+
+- ESC 2020 differs: a significant left-to-right shunt is Qp:Qs > 1.5 (its ASD, VSD and duct recommendations).
+- The calculator gives Qp:Qs as a number against this line: no other bands, and no shunt-direction words.
+
+</Section>
+
+<Section id="measurement" refs={['fq-gw-t3-asd', 'fq-gw-t4']}>
+
+### Qp and Qs by lesion <Refs refs={['fq-gw-t3-asd', 'fq-gw-t3-vsd', 'fq-gw-t3-pda', 'fq-gw-t3-comb', 'fq-gw-t4', 'fq-bis-check-pa']} />
+
+| Lesion | Qp | Qs |
+|---|---|---|
+| ASD, PAPVC | Pulmonary veins; RPA + LPA; main PA; RV stroke volume | Ascending aorta; SVC + IVC; SVC + descending aorta; LV stroke volume |
+| VSD | Pulmonary veins; RPA + LPA; LV stroke volume | Ascending aorta; SVC + IVC; SVC + descending aorta; RV stroke volume |
+| Duct (PDA) | Pulmonary veins; RPA + LPA distal to the duct; ascending aorta; LV stroke volume | SVC + IVC; SVC + descending aorta; RPA + LPA proximal to the duct; RV stroke volume |
+| Combined pre- and post-tricuspid shunts: AVSD; atrial and ventricular defects; fenestrated Fontan with collaterals; unrepaired TOF with a duct or major collaterals | Pulmonary veins | SVC + IVC; SVC + descending aorta |
+| Single ventricle | Pulmonary veins; RPA + LPA + collateral flow | SVC + IVC; SVC + descending aorta |
+
+- Pulmonary veins: all of them, added.
+- Main PA flow should equal RPA + LPA, ideally within 5%.
+
+### Fontan collateral flow <Refs refs={['fq-gw-t4-apc', 'fq-gw-t4-a', 'fq-gw-t4-b']} />
+
+- Collateral flow = pulmonary veins − (RPA + LPA), or ascending aorta − Qs.
+- Veno-venous collaterals (azygos or hemiazygos flow reversal; systemic veins draining to the pulmonary veins or atrium) should be taken into account in Qs if their flow can be measured.
+- Ascending aorta − Qs misses a small amount of systemic-to-pulmonary venous collateral flow arising upstream of the SVC (or IVC) plane.
+
+### Branch PA split <Refs refs={['fq-pp-lung', 'fq-garcia-split', 'fq-als-normal', 'fq-als-def', 'fq-als-result', 'fq-als-cause', 'fq-als-cause-2']} />
+
+- Right lung % = RPA / (RPA + LPA) × 100.
+- Without congenital heart disease, RPA:LPA ≈ 55:45 (Alsaied 2018, from earlier studies).
+- Two ventricles: report the split as percentages, without a threshold.
+- Fontan: a branch difference over 20% (beyond 60:40) is maldistribution (Alsaied 2018, 147 patients at one centre: found in 36%, with lower exercise capacity).
+- There, its only independent association was branch PA compression by the aortic root or ascending aorta.
+- Lung disease (hypoplasia, pulmonary vascular disease), RPA twisting (which may go with the extracardiac Fontan) and compressed pulmonary venous return may also cause it.
+
+</Section>
+
+<Section id="reporting" refs={['fq-gw-outline', 'fq-sr-flow', 'fq-garcia-out', 'fq-gw-tof', 'fq-gw-ar', 'fq-gw-shunt', 'fq-gw-asd', 'fq-gw-sv-apc', 'fq-gw-sv-split', 'fq-fratz-peak', 'fq-gw-as']}>
+
+- Height, weight, BSA and the BSA formula used; heart rate.
+- The VENC setting; flows in mL or L, per beat or per minute.
+- Net flow for the aorta, main PA, RPA and LPA, with forward and reverse flow (mL/beat, and L/min or L/min/m²).
+- 4D flow software should also show the heart rate, VENC, maximum velocity, any aliasing correction and the amount of offset correction (SCMR 2026).
+- Pulmonary valve after TOF repair: regurgitant fraction and volume.
+- Aortic regurgitation: regurgitant fraction and volume, and the method used.
+- Shunts: Qp, Qs and Qp:Qs (vessels by lesion: Measurement).
+- ASD: number and location of defects; size as the longest and shortest diameters on en-face views.
+- Single ventricle: Qp, Qs and collateral flow, each absolute, as % of systemic flow and as % of pulmonary venous return; RPA and LPA flow percentages.
+- Phase-contrast peak velocity, and a Bernoulli gradient from it: use with caution, as errors are typically underestimates.
+- SCMR 2024 does not generally recommend routine reporting of peak velocities in aortic stenosis: 2D and 4D phase-contrast velocities can be unreliable.
+
+</Section>
+
+<Section id="technique" refs={['fq-bis-time', 'fq-garcia-2d']}>
+
+### 2D phase contrast or 4D flow <Refs refs={['fq-garcia-2d', 'fq-garcia-miss', 'fq-garcia-4d', 'fq-garcia-wss']} />
+
+- 2D phase contrast: a planned plane per vessel, often repeated with a new VENC, which may lengthen congenital exams.
+- A 2D plane found missing or misplaced afterwards may not be repeatable once the patient has gone.
+- 4D flow: planes placed afterwards in virtually any vessel; accelerated sequences aim to shorten the exam.
+- Wall shear stress and other advanced 4D flow parameters are currently not part of routine use.
+
+### 4D flow acquisition <Refs refs={['fq-bis-time', 'fq-dyv-time', 'fq-bis-gating', 'fq-bis-voxels', 'fq-dyv-t2', 'fq-dyv-seq']} />
+
+- Clinical scan: advisably 5–10 min (2023 update; the 2015 consensus gave 5–25 min).
+- ECG gating: retrospective whenever possible.
+- At least 6 voxels across the vessel diameter (2015: 5–6 suffice for flow volume).
+- Cartesian or non-Cartesian (radial, spiral) sampling: the best depends on the application.
+
+### VENC <Refs refs={['fq-bis-t1-venc', 'fq-bis-venc-prior', 'fq-bis-venc-list', 'fq-bis-venc-250', 'fq-bis-venc-guide', 'fq-sp-venc', 'fq-fratz-venc25', 'fq-fratz-alias', 'fq-fratz-t4', 'fq-dyv-vnr']} />
+
+- 4D flow: close to the maximum expected velocity: 10% above it, not more than 25% above.
+- 2D phase contrast: the lowest VENC without aliasing (SCMR 2020); SCMR 2013: about 25% above the expected maximum.
+- Aliasing: repeat with a higher VENC, or correct it in post-processing with caution.
+- A higher VENC lowers the velocity-to-noise ratio.
+- A recent echo, a previous CMR or a velocity scout can guide the VENC.
+
+| Starting VENC, 4D flow (2023 update) | cm/s |
+|---|---|
+| Aorta and pulmonary artery | 150 |
+| Venous, including an extracardiac conduit and the pulmonary arteries in Fontan patients | 50–80 |
+| Intracardiac | 100–150 |
+| Stenosis suspected, no prior 2D phase contrast | Consider 250 |
+
+- The first three rows are guidance when no stenosis is suspected.
+- SCMR 2013, 2D phase contrast: artery 200, vein 100, AV valve inflow 150 cm/s.
+
+### Plane placement <Refs refs={['fq-sp-plane', 'fq-fratz-avoid', 'fq-fratz-site', 'fq-fratz-annulus']} />
+
+- Perpendicular to the vessel, planned on two orthogonal views; centred in the vessel and at the isocentre.
+- Away from turbulent flow and ferromagnetic devices.
+- Practice varies: most place the aortic plane at the sinotubular junction or proximal ascending aorta, and the pulmonary plane mid main PA.
+- Local practice: 1–2 cm from the valve.
+- Through-plane motion is greatest near the annulus.
+
+### Background phase correction <Refs refs={['fq-bis-offset', 'fq-bis-offset-2', 'fq-garcia-offset', 'fq-ase-offset']} />
+
+- 4D flow needs phase-offset correction, unless it is done during image reconstruction. Static-tissue fitting in post-processing performs as well as a phantom, and all software should have it.
+- Use the same offset correction for 2D and 4D flow.
+- 2D phase contrast: consider phantom or background correction in every case if possible.
+
+### Flow checks <Refs refs={['fq-bis-check-pa', 'fq-bis-qa', 'fq-bis-check', 'fq-bis-check-pv']} />
+
+Forward flows that should match, ideally within 5% (check at least one, chosen for the anatomy and physiology):
+
+- Ascending aorta = pulmonary flow (add 5% for coronary flow if measured above the sinuses).
+- RPA + LPA = main PA.
+- Branch PAs = pulmonary veins; if not, check for pulmonary vein anomalies.
+- SVC + descending aorta = ascending aorta.
+
+</Section>
+
+<Section id="background" refs={['fq-bis-time', 'fq-gw-t3-asd', 'fq-ase-t3', 'fq-acc-t4', 'fq-fratz-site']}>
+
+4D flow technique follows the 4D flow CMR consensus (2015, updated 2023) and SCMR’s 2026 recommendations for 4D flow post-processing in congenital heart disease (a pre-proof). Qp and Qs by lesion, Fontan collateral flow and BSA follow SCMR’s 2024 congenital reporting guideline. Regurgitation by CMR follows ASE/SCMR 2017, graded on <Link to="valve-grading" section="categories">Valve disease</Link>; the significant-shunt line is ACC/AHA 2025’s. The plane 1–2 cm from the valve is local practice.
+
+</Section>

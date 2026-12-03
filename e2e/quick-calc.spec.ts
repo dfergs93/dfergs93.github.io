@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 
-const ECV_URL = 'https://dfergs93.github.io/cardiac-imaging-resources/calculators/ecv/';
+const ECV_URL = '/cardiac/ecv/#calculator'; // the topic page's calculator (stage 3, plan 1f)
 const row = (page: Page, list: string, id: string) => page.locator(`#list-${list} li.row[data-id="${id}"]`);
 const toggle = (page: Page, list: string, id: string) => row(page, list, id).locator('.calc-toggle');
 const panel = (page: Page, list: string, id: string) => row(page, list, id).locator('.quick-calc');
@@ -15,16 +15,17 @@ test.beforeEach(async ({ page }) => {
   await page.route('https://dfergs93.github.io/**', (r) => r.fulfill({ body: 'ok', contentType: 'text/html' }));
 });
 
-test('calculators with a module get a quick-view button; a switched-off one has no mark', async ({ page }) => {
+test('calculators with a module get a quick-view button; a row without a calculator has no mark', async ({ page }) => {
   await page.goto('/');
   await expect(toggle(page, 'popular', 'ecv')).toBeVisible();
   await expect(toggle(page, 'popular', 'fleischner')).toBeVisible();
   await expect(row(page, 'popular', 'ecv').locator('.calc-label')).toBeHidden();
-  // 4D flow's calculator was switched off on its old page after the batch 4 audit.
+  // The flow calculator, switched off after the batch 4 audit, came back as a module in plan 1f.
   await page.locator('.rail-item[data-list="cardiac"]').click();
-  await expect(row(page, 'cardiac', 'flow-4d')).toBeVisible();
-  await expect(row(page, 'cardiac', 'flow-4d').locator('.calc-label')).toHaveCount(0);
-  await expect(toggle(page, 'cardiac', 'flow-4d')).toHaveCount(0);
+  await expect(toggle(page, 'cardiac', 'flow-4d')).toBeVisible();
+  await expect(row(page, 'cardiac', 'cmr-masses')).toBeVisible();
+  await expect(row(page, 'cardiac', 'cmr-masses').locator('.calc-label')).toHaveCount(0);
+  await expect(toggle(page, 'cardiac', 'cmr-masses')).toHaveCount(0);
 });
 
 test('opening ECV focuses its first field and prompts for values', async ({ page }) => {
@@ -146,7 +147,7 @@ test.describe('without JavaScript', () => {
 });
 
 test.describe('Copy', () => {
-  const REPORT = 'T1 Mapping / ECV:\n  Hematocrit: 40%\n  T1 Pre (myocardium) = 1000 ms\n  ECV: 26.7% (Normal)';
+  const REPORT = 'T1 Mapping / ECV:\n  Hematocrit: 40%\n  Pre-contrast T1: myocardium 1000 ms, blood pool 1700 ms\n  Post-contrast T1: myocardium 450 ms, blood pool 300 ms\n  ECV: 26.7% (Normal, local bands)';
 
   test('appears once ECV has a result and copies the report text', async ({ page, context }) => {
     await context.grantPermissions(['clipboard-read', 'clipboard-write']);

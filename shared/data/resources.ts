@@ -44,21 +44,21 @@ export const RESOURCE_DATA = [
     id: 'ecv',
     title: 'Extracellular volume (ECV)',
     area: 'cardiac',
-    version: 'none',
+    version: 'SCMR/EACVI 2017 · local bands',
     calculator: true,
-    summary: 'Myocardial extracellular volume fraction from pre- and post-contrast T1 and hematocrit.',
-    aliases: ['ecv', 'extracellular volume', 't1 mapping', 'molli', 'hematocrit', 'amyloid'],
-    url: `${C}calculators/ecv/`,
+    summary: 'Myocardial ECV from native and post-contrast T1 and hematocrit; SCMR/EACVI 2017 formula, local-practice bands.',
+    aliases: ['ecv', 'extracellular volume', 't1 mapping', 'molli', 'hematocrit', 'amyloid', 'extracellular volume fraction', 'haematocrit', 'shmolli'],
+    url: 'https://dfergs93.github.io/cardiac/ecv/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'flow-4d',
-    title: '4D flow',
+    title: 'Flow quantification (phase contrast and 4D flow)', // retitled for the topic (stage 3, plan 1f)
     area: 'cardiac',
-    version: 'none',
-    calculator: false, // switched off on the old page after the 2026-11-30 audit (batch 4)
-    summary: 'Qp:Qs, shunt and flow balance from 4D flow or 2D phase-contrast measurements, including Fontan.',
-    aliases: ['4d flow', 'phase contrast', 'qp qs', 'qpqs', 'shunt', 'flow quantification'],
-    url: `${C}calculators/flow/`,
+    version: '4D flow consensus 2023 · SCMR 2024',
+    calculator: true, // rebuilt to the batch 4 rulings (stage 3, plan 1f)
+    summary: 'Qp:Qs by lesion, Fontan collateral flow, regurgitant fractions and 4D flow technique, with a calculator.',
+    aliases: ['4d flow', 'phase contrast', 'qp qs', 'qpqs', 'shunt', 'flow quantification', 'qp:qs', 'collateral flow', 'aortopulmonary collaterals', 'venc', 'branch pa flow', 'maldistribution'],
+    url: 'https://dfergs93.github.io/cardiac/flow-4d/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'bernoulli',
@@ -82,23 +82,23 @@ export const RESOURCE_DATA = [
   },
   {
     id: 'cardiac-mri-sequences',
-    title: 'Cardiac MRI sequences and normal values',
+    title: 'Cardiac MRI technique and normal values', // retitled for the topic (stage 3, plan 1f)
     area: 'cardiac',
-    version: 'none',
+    version: 'SCMR 2025 reference values · 2020 protocols',
     calculator: false,
-    summary: 'Core CMR sequences, standard views, normal reference values and troubleshooting.',
-    aliases: ['cmr', 'cardiac mri', 'normal values', 'sequences', 'ssfp', 'views'],
-    url: `${C}cardiac_mri/`,
+    summary: 'Adult CMR technique (SCMR 2020) and normal values (SCMR 2025): LV, RV, T1, T2, strain; views, doses, fixes.',
+    aliases: ['cmr', 'cardiac mri', 'normal values', 'sequences', 'ssfp', 'views', 'cmr protocols', 'lv volumes', 'rv volumes', 'ejection fraction', 't1 mapping', 't2 mapping', 'molli', 'lge', 'strain', 'tagging', 'haste', 'gadolinium dose'],
+    url: 'https://dfergs93.github.io/cardiac/cardiac-mri-sequences/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'cmr-masses',
-    title: 'Cardiac masses protocol',
+    title: 'Cardiac masses', // retitled for the topic (stage 3, plan 1f)
     area: 'cardiac',
-    version: 'none',
+    version: 'SCMR 2020 · reporting 2022',
     calculator: false,
-    summary: 'CMR protocol and tissue characterization for cardiac tumor, thrombus and pericardial masses.',
-    aliases: ['cardiac mass', 'cardiac tumor', 'thrombus', 'myxoma', 'cmr protocol'],
-    url: `${C}cardiac_mri/protocols/cardiac_masses/`,
+    summary: 'CMR of cardiac masses: indications, signal and enhancement by mass, thrombus or tumor, protocol and report.',
+    aliases: ['cardiac mass', 'cardiac tumor', 'thrombus', 'myxoma', 'cmr protocol', 'cardiac tumour', 'lv thrombus', 'lipoma', 'fibroelastoma', 'angiosarcoma', 'pericardial cyst'],
+    url: 'https://dfergs93.github.io/cardiac/cmr-masses/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'cmr-cardiomyopathy',
@@ -122,13 +122,13 @@ export const RESOURCE_DATA = [
   },
   {
     id: 'cmr-stress-perfusion',
-    title: 'Stress perfusion protocol',
+    title: 'Stress perfusion CMR', // retitled for the topic (stage 3, plan 1f)
     area: 'cardiac',
-    version: 'none',
+    version: 'SCMR 2020',
     calculator: false,
-    summary: 'Vasodilator stress perfusion CMR for ischemia: contraindications, sequence order and reading.',
-    aliases: ['stress', 'perfusion', 'adenosine', 'regadenoson', 'ischemia', 'cmr protocol'],
-    url: `${C}cardiac_mri/protocols/stress_perfusion/`,
+    summary: 'Vasodilator stress perfusion CMR: agents and their safety, preparation, protocol, reading and reporting.',
+    aliases: ['stress', 'perfusion', 'adenosine', 'regadenoson', 'ischemia', 'cmr protocol', 'stress cmr', 'stress mri', 'lexiscan', 'adenoscan', 'dobutamine', 'myocardial perfusion'],
+    url: 'https://dfergs93.github.io/cardiac/cmr-stress-perfusion/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'cardiac-ct-ccta',
