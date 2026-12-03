@@ -1,0 +1,80 @@
+---
+title: Cardiac iron overload
+area: cardiac
+lead: SCMR/EACVI mapping consensus
+version: '2017 · T2* at 1.5 T'
+sources: [messroghli-mapping-2017, scmr-protocols-2020, pennell-thalassemia-2013, kirk-t2star-2009, anderson-t2star-2001]
+checked: '2026-12-02'
+description: "Cardiac iron by myocardial T2* at 1.5 T: SCMR/EACVI 2017 risk bands, what they predict, and how T2* is acquired and measured."
+---
+
+<Section id="categories" refs={['io-mm-3tier', 'io-mm-15t']}>
+
+### Myocardial T2* at 1.5 T <Refs refs={['io-mm-3tier', 'io-mm-3tier-15t', 'io-pen-loading', 'io-pen-t1', 'io-pen-normal', 'io-pen-lln']} />
+
+| T2* at 1.5 T | Risk (SCMR/EACVI 2017) | Cardiac iron (AHA 2013) |
+|---|---|---|
+| > 20 ms | Low | Normal |
+| 10–20 ms | Intermediate | Mild to moderate loading |
+| &lt; 10 ms | High | Severe loading |
+
+- The 3-tier model is for images acquired at 1.5 T with a ≥ 8-point gradient-echo sequence.
+- AHA 2013's Table 1 heads the middle band > 10–20 ms; its text says 10 to 20 ms.
+- 20 ms is the lower limit of normal; AHA 2013 calls it a conservative threshold.
+
+### 1.5 T only <Refs refs={['io-mm-15t', 'io-pen-15t', 'io-and-15t']} />
+
+- T2* for iron overload should be measured at 1.5 T.
+- T2* values at 3 T are shorter than at 1.5 T; AHA 2013 recommends all clinical T2* at 1.5 T.
+- The 20 ms threshold applies only at 1.5 T.
+
+### What T2* predicts in thalassemia major <Refs refs={['io-pen-hf', 'io-kirk-hf', 'io-kirk-arr']} />
+
+- T2* &lt; 10 ms is the most important predictor of heart failure (AHA 2013).
+- T2* &lt; 10 ms: relative risk 160 for heart failure in the year after the scan, against > 10 ms (Kirk 2009).
+- T2* &lt; 20 ms: relative risk 4.6 for arrhythmia in the year after the scan, against > 20 ms (Kirk 2009).
+
+### Next steps in thalassemia major (AHA 2013) <Refs refs={['io-pen-myocarditis', 'io-pen-interval']} />
+
+| Situation | Next |
+|---|---|
+| Acute decompensated heart failure | T2* should be done as soon as practical; if > 20 ms, myocarditis should be considered as a cause, with a standard CMR myocarditis protocol |
+| Follow-up | Annual T2* CMR is typical; individual patient factors decide how often |
+| High risk: T2* &lt; 10 ms, reduced LVEF, poor compliance or treatment interruption | May need a scan every 6 months |
+| Stable chelation and stable T2* > 20 ms | Scans can be repeated less often, every 2–3 years |
+
+</Section>
+
+<Section id="technique" refs={['io-sp-siderotic']}>
+
+The general protocol: <Link to="cmr-cardiomyopathy" section="technique">Cardiomyopathy CMR protocol</Link>.
+
+### SCMR protocol for siderotic cardiomyopathy <Refs refs={['io-sp-siderotic', 'io-sp-siderotic-opt']} />
+
+1. LV structure and function
+2. T2* mapping
+3. Optional: vasodilator stress–rest perfusion or high-dose dobutamine, for inducible ischemia
+4. Optional: LGE, to be considered if the LV or RV ejection fraction is abnormal
+
+### T2* acquisition <Refs refs={['io-sp-before', 'io-sp-slice', 'io-sp-echoes', 'io-sp-delay', 'io-sp-severe', 'io-sp-thickness', 'io-sp-liver', 'io-mm-8echo', 'io-mm-darkblood', 'io-mm-liver']} />
+
+- Before contrast.
+- One mid-ventricular short-axis slice.
+- Single breath-hold multi-echo gradient echo: 6–9 echoes from about 2 ms to about 18 ms, about 2 ms apart (SCMR 2020).
+- SCMR/EACVI 2017: 8 equally spaced echoes from 2 to 18 ms may be used at 1.5 T.
+- Delay after the R wave: typically 0 ms.
+- Severe iron (optional): shorter echo spacing could help measure T2* accurately: 6–9 echoes from about 1 ms to about 12 ms, about 1 ms apart.
+- Slice 8–10 mm; in-plane resolution about 1.6–3.0 mm.
+- Dark blood is recommended if available: less bias and less interobserver variability than bright blood.
+- Liver (optional): a similar sequence, not ECG-gated, axial through the mid liver, for hepatic iron deposition.
+- Liver T2*: fat saturation and the shortest TE available are recommended.
+
+### Measurement <Refs refs={['io-mm-roi', 'io-mm-option2', 'io-pen-roi', 'io-pen-septum', 'io-pen-software']} />
+
+- One full-thickness ROI in the interventricular septum of the mid-ventricular slice, covering subepicardial and subendocardial myocardium.
+- Keep it away from the cardiac veins: they can cause susceptibility artifacts and falsely lower T2*.
+- Septal assessment is mandatory for T2*: other regions often have artifacts.
+- Septal T2* is highly representative of mean total cardiac iron.
+- Use software clinically validated for T2* analysis.
+
+</Section>

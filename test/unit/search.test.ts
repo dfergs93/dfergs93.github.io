@@ -32,6 +32,11 @@ test.each([
   ['placenta previa', 'obstetric-ultrasound'],
   ['psad', 'pi-rads'],
   ['spongiform', 'ti-rads'],
+  ['lake louise', 'myocarditis'],
+  ['hocm', 'hypertrophic-cardiomyopathy'],
+  ['attr', 'cardiac-amyloidosis'],
+  ['t2 star', 'cardiac-iron-overload'],
+  ['thalassemia', 'cardiac-iron-overload'],
 ])('%s finds %s first', (q, id) => expect(ids(q)[0]).toBe(id));
 
 test('qp qs finds the 4D flow page and the congenital flow protocol first', () =>

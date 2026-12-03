@@ -144,12 +144,12 @@ test('clicking a rail item during a search clears the search and selects that it
 test.describe('without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
 
-  test('every section is visible, stacked, and lists all 39 resources', async ({ page }) => {
+  test('every section is visible, stacked, and lists all 43 resources', async ({ page }) => {
     await page.goto('/');
     await expect(page.locator('#list-popular')).toBeVisible();
     await expect(page.locator('#all-resources')).toBeHidden();
     const areaRows = page.locator('section.list:not([data-list="popular"]):not([data-list="favorites"]):not([data-list="results"]) li.row');
-    await expect(areaRows).toHaveCount(39);
+    await expect(areaRows).toHaveCount(43);
     for (const row of await areaRows.all()) await expect(row).toBeVisible();
     await expect(page.locator('#list-favorites')).toBeHidden();
     await expect(page.locator('#list-results')).toBeHidden();
@@ -182,7 +182,7 @@ test.describe('when the front-page script is blocked (hospital proxy) or fails',
     await page.goto('/');
     await page.waitForLoadState('load');
     const areaRows = page.locator('section.list:not([data-list="popular"]):not([data-list="favorites"]):not([data-list="results"]) li.row');
-    await expect(areaRows).toHaveCount(39);
+    await expect(areaRows).toHaveCount(43);
     await expect(areaRows.last()).toBeVisible();
     await expect(page.locator('#list-popular')).toBeVisible();
     await expect(page.locator('.search')).toBeHidden();
