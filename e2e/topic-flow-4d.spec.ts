@@ -23,7 +23,7 @@ test('the Flow quantification page shows its head and its sections in order', as
   await expect(page.locator('.topic-head .crumb')).toHaveText('Cardiac');
   await expect(page.locator('.topic-meta')).toContainText('4D flow CMR consensus');
   await expect(page.locator('.topic-meta')).toContainText('2023 · SCMR 2024 congenital reporting');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['calculator', 'categories', 'measurement', 'reporting', 'technique', 'background', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Calculator', 'Categories', 'Measurement', 'Reporting', 'Technique', 'Background', 'Sources']);
   // No Applies to section on this page (layout.json).

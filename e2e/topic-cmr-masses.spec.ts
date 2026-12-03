@@ -14,7 +14,7 @@ test('the cardiac masses page shows its head, its sections in order and both App
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Cardiac masses');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Cardiac');
   await expect(page.locator('.topic-meta')).toContainText('SCMR CMR protocols 2020 · reporting 2022');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['applies-to', 'categories', 'technique', 'background', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Applies to', 'Categories', 'Technique', 'Background', 'Sources']);
   await expect(page.locator('.scope-use h3')).toHaveText('Use for');
