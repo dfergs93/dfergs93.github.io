@@ -102,13 +102,53 @@ export const RESOURCE_DATA = [
   },
   {
     id: 'cmr-cardiomyopathy',
-    title: 'Cardiomyopathy protocol',
+    title: 'Cardiomyopathy CMR protocol', // retitled for the topic (stage 3, plan 1g)
     area: 'cardiac',
-    version: 'none',
+    version: 'SCMR 2020',
     calculator: false,
-    summary: 'CMR protocol for cardiomyopathy and myocarditis, with LGE patterns and ECV.',
-    aliases: ['hcm', 'dcm', 'myocarditis', 'amyloid', 'lge', 'late gadolinium enhancement', 'cmr protocol'],
-    url: `${C}cardiac_mri/protocols/cardiomyopathy/`,
+    summary: 'CMR protocol for cardiomyopathy and myocarditis by SCMR 2020, with LGE patterns that suggest a cause.',
+    aliases: ['hcm', 'dcm', 'myocarditis', 'amyloid', 'lge', 'late gadolinium enhancement', 'cmr protocol', 'ecv', 'lge patterns', 'midwall stripe', 'ischemic vs non-ischemic', 'cardiomyopathy mri', 'sarcoidosis', 'arvc'],
+    url: 'https://dfergs93.github.io/cardiac/cmr-cardiomyopathy/', // the rebuilt topic page (stage 3)
+  },
+  {
+    id: 'myocarditis',
+    title: 'Myocarditis', // a new topic page (stage 3, plan 1g)
+    area: 'cardiac',
+    version: 'Lake Louise 2018',
+    calculator: false,
+    summary: 'Acute myocarditis on CMR: the updated Lake Louise criteria (T2- and T1-based), supportive criteria, report.',
+    aliases: ['lake louise', 'lake louise criteria', 'llc', 'myocardial inflammation', 'myocarditis cmr', 'myocarditis mri', 'myocardits'],
+    url: 'https://dfergs93.github.io/cardiac/myocarditis/',
+  },
+  {
+    id: 'hypertrophic-cardiomyopathy',
+    title: 'Hypertrophic cardiomyopathy', // a new topic page (stage 3, plan 1g)
+    area: 'cardiac',
+    version: 'AHA/ACC 2024',
+    calculator: false,
+    summary: 'HCM on CMR: wall-thickness criteria, extensive LGE (≥ 15% of LV mass), apical aneurysm, LVOT obstruction.',
+    aliases: ['hcm', 'hocm', 'hypertrophic obstructive cardiomyopathy', 'asymmetric septal hypertrophy', 'lvot obstruction', 'lvoto', 'sam', 'systolic anterior motion', 'apical aneurysm', 'hypertrophic cardiomyopthy'],
+    url: 'https://dfergs93.github.io/cardiac/hypertrophic-cardiomyopathy/',
+  },
+  {
+    id: 'cardiac-amyloidosis',
+    title: 'Cardiac amyloidosis', // a new topic page (stage 3, plan 1g)
+    area: 'cardiac',
+    version: 'Multisociety imaging consensus 2021',
+    calculator: false,
+    summary: 'CMR of cardiac amyloidosis: typical findings and thresholds, reporting categories, next tests for AL and ATTR.',
+    aliases: ['amyloid', 'amyloidosis', 'attr', 'transthyretin', 'al amyloid', 'light chain amyloidosis', 'cardiac amyloid', 'pyp', 'infiltrative cardiomyopathy', 'restrictive cardiomyopathy'],
+    url: 'https://dfergs93.github.io/cardiac/cardiac-amyloidosis/',
+  },
+  {
+    id: 'cardiac-iron-overload',
+    title: 'Cardiac iron overload', // a new topic page (stage 3, plan 1g)
+    area: 'cardiac',
+    version: 'SCMR/EACVI 2017 · T2* at 1.5 T',
+    calculator: false,
+    summary: 'Myocardial T2* at 1.5 T for cardiac iron: risk bands, what they predict, acquisition and septal measurement.',
+    aliases: ['iron overload', 't2*', 't2 star', 't2star', 'thalassemia', 'thalassaemia', 'siderosis', 'siderotic cardiomyopathy', 'myocardial iron', 'hemochromatosis'],
+    url: 'https://dfergs93.github.io/cardiac/cardiac-iron-overload/',
   },
   {
     id: 'cmr-congenital-4d-flow',

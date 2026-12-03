@@ -1,0 +1,127 @@
+---
+title: Cardiomyopathy CMR protocol
+area: cardiac
+lead: SCMR CMR protocols
+version: '2020 · post-processing 2020'
+sources: [scmr-protocols-2020, scmr-postprocessing-2020, scmr-indications-2020, messroghli-mapping-2017, ferreira-lake-louise-2018, aha-acc-hcm-2024, dorbala-amyloid-imaging-1-2021, esc-cardiomyopathies-2023, aha-sarcoidosis-2024, ase-right-heart-2025, esc-myocarditis-pericarditis-2025]
+checked: pending
+description: "Cardiomyopathy CMR by SCMR 2020: the protocol in order, LGE patterns that suggest a cause, and fixes when cines or LGE fail."
+---
+
+<Section id="applies-to" refs={['cp-ind-dcm', 'cp-ind-t4', 'cp-p-ecv', 'cp-p-dcm', 'cp-p-masses', 'cp-p-chd']}>
+
+<Scope>
+<Use>
+
+- Characterizing ischemic and non-ischemic cardiomyopathy
+- SCMR class I: dilated, hypertrophic and arrhythmogenic cardiomyopathy; myocarditis; cardiac amyloidosis; myocardial iron overload; LV noncompaction; Fabry disease; cardiac sarcoidosis; Takotsubo; endomyocardial fibrosis
+- SCMR class II: restrictive cardiomyopathy; chemotherapy-induced cardiomyopathy; athlete's heart
+- ECV, from T1 maps before and after contrast: <Link to="ecv">Extracellular volume (ECV)</Link>
+
+</Use>
+<NotFor>
+
+- Ischemia testing, an optional add-on in several of SCMR's protocols: <Link to="cmr-stress-perfusion">Stress perfusion CMR</Link>
+- Cardiac masses, a separate SCMR protocol: <Link to="cmr-masses">Cardiac masses</Link>
+- Congenital heart disease, in a separate SCMR document: <Link to="cmr-congenital-4d-flow">Congenital heart disease CMR</Link>
+
+</NotFor>
+</Scope>
+
+Disease pages: <Link to="myocarditis">Myocarditis</Link>, <Link to="hypertrophic-cardiomyopathy">Hypertrophic cardiomyopathy</Link>, <Link to="cardiac-amyloidosis">Cardiac amyloidosis</Link>, <Link to="cardiac-iron-overload">Cardiac iron overload</Link>.
+
+</Section>
+
+<Section id="categories" refs={['cp-esc-fig7']}>
+
+LGE patterns, with mapping where it helps, that should raise the suspicion of a specific cause.
+
+### LGE patterns <Refs refs={['cp-pp-cad', 'cp-ind-dcm-stripe', 'cp-esc-lmna', 'cp-ll-pattern', 'cp-esc-sarcoid', 'cp-ind-sarcoid', 'cp-aha-sarcoid', 'cp-ll-viral', 'cp-ll-severe', 'cp-esc-fabry', 'cp-ind-fabry', 'cp-esc-dmd', 'cp-esc-ring', 'cp-am-lge', 'cp-am-t3-lge', 'cp-am-t3-null', 'cp-esc-amyloid', 'cp-am-t3-ecv', 'cp-ind-emf', 'cp-esc-emf', 'cp-ll-eos', 'cp-ase-ph', 'cp-esc-hcm', 'cp-hcm-t8', 'cp-hcm-lge', 'cp-hcm-icd', 'cp-esc-icd', 'cp-esc25-peri', 'cp-p-peri-lge']} />
+
+| LGE pattern | Where | Consider |
+|---|---|---|
+| Subendocardial; may extend transmurally | A coronary artery territory | Ischemic scar |
+| Mid-wall ("midwall stripe") | Septum, typically the basal anteroseptal segment | <span class="cell-item">DCM: in about a quarter of patients; a predictor of sudden death and ventricular arrhythmia; not specific for non-ischemic cardiomyopathy (SCMR)</span><span class="cell-item">Laminopathy (LMNA) (ESC 2023)</span><span class="cell-item">Myocarditis and sarcoidosis can also be mid-wall (rows below)</span> |
+| Subepicardial and mid-wall | Basal septum, with or without the inferolateral wall and RV insertion points | <span class="cell-item">Cardiac sarcoidosis (ESC 2023)</span><span class="cell-item">Patterns vary, even in one patient: intramural, transmural, subendocardial or subepicardial (SCMR)</span><span class="cell-item">At gross pathology, LV subepicardial, septal, LV multifocal or RV free wall involvement in > 90% of cases with histologically diagnosed cardiac sarcoidosis (AHA 2024)</span> |
+| Patchy subepicardial or mid-wall | Favors the basal to mid inferolateral walls | <span class="cell-item"><Link to="myocarditis">Myocarditis</Link>: lesions tend to be patchy, subepicardial or mid-wall (Lake Louise)</span><span class="cell-item">Viral myocarditis: the most frequent pattern is subepicardial, mainly in the lateral and inferolateral wall (Lake Louise)</span><span class="cell-item">In severe inflammation, it may extend fully through to the subendocardium (Lake Louise)</span><span class="cell-item">Similar patterns: the next two rows</span> |
+| Subepicardial or layered | Lateral or posterolateral wall | <span class="cell-item">Anderson-Fabry disease: posterolateral LGE with concentric LVH and low native T1 (ESC 2023)</span><span class="cell-item">Anderson-Fabry disease: layers of LGE, typically in the lateral wall (SCMR)</span><span class="cell-item">Dystrophinopathy: lateral wall epicardial LGE (ESC 2023)</span> |
+| Ring-like and/or subepicardial | – | DSP, FLNC or DES variants (ESC 2023) |
+| Diffuse: global subendocardial or transmural; patchy also occurs | Global, circumferential | <span class="cell-item"><Link to="cardiac-amyloidosis">Cardiac amyloidosis</Link>: subendocardial and transmural patterns predominate (amyloid consensus)</span><span class="cell-item">Myocardium hard to null; it nulls before the blood pool on Look-Locker, cine IR or TI scout images (amyloid consensus)</span><span class="cell-item">High native T1 (ESC 2023)</span><span class="cell-item">ECV > 0.40 is highly suggestive (amyloid consensus)</span> |
+| Subendocardial | Mainly apical, or circumferential in no specific coronary territory | <span class="cell-item">Endomyocardial fibrosis: extensive subendocardial fibrosis with mainly apical wall thickening, frequently with an apical thrombus; LGE can verify it (SCMR)</span><span class="cell-item">Partial LV or RV apical obliteration with LGE at the endocardial level: endomyocardial fibrosis or hypereosinophilia (ESC 2023)</span><span class="cell-item">Hypereosinophilic myocarditis: typically circumferential subendocardial LGE, in no specific coronary territory (Lake Louise)</span> |
+| RV insertion points | Anterior and posterior septal junctions | <span class="cell-item">Pulmonary hypertension: suggests fibrosis and myocardial stress from increased pressure (ASE 2025)</span><span class="cell-item">Not specific: also HCM and sarcoidosis (ESC 2023)</span> |
+| Patchy mid-wall | Hypertrophied segments, and the anterior and posterior RV insertion points | <span class="cell-item"><Link to="hypertrophic-cardiomyopathy">Hypertrophic cardiomyopathy</Link>: LGE in 65% (range 33–84%) (ESC 2023)</span><span class="cell-item">Extensive LGE: ≥&nbsp;15% of LV mass, quantified or estimated visually; the extent that confers risk is not defined in children (AHA/ACC 2024)</span><span class="cell-item">Extensive LGE is associated with increased risk of life-threatening ventricular tachyarrhythmias, independent of its location or pattern (AHA/ACC 2024)</span><span class="cell-item">ICD may be considered with extensive LGE in select adults without major SCD risk factors after clinical assessment, or when the decision remains otherwise uncertain (class 2b) (AHA/ACC 2024)</span><span class="cell-item">ESC 2023: at low estimated 5-year SCD risk (&lt;&nbsp;4%), extensive LGE (≥&nbsp;15%) may be considered in shared decision-making about a prophylactic ICD, acknowledging the lack of robust data (class IIb)</span> |
+| Pericardial | Pericardium | <span class="cell-item">Pericarditis: pericardial edema and/or LGE give additional imaging criteria for the diagnosis (ESC 2025)</span><span class="cell-item">LGE with and without fat saturation helps tell pericardial inflammation from epicardial or pericardial fat (SCMR)</span> |
+
+- ECV bands (local practice) and the calculator: <Link to="ecv" section="categories">Extracellular volume (ECV)</Link>.
+
+### Ischemic or non-ischemic <Refs refs={['cp-pp-cad', 'cp-pp-noncad', 'cp-am-lge', 'cp-esc-emf', 'cp-ind-sarcoid', 'cp-ll-severe', 'cp-pp-transmural']} />
+
+- Ischemic LGE should involve the subendocardium and fit a coronary artery territory; it may extend transmurally.
+- Non-ischemic LGE usually spares the subendocardium: mid-wall or epicardial.
+- Consider a non-ischemic cause when subendocardial involvement is global.
+- Non-ischemic subendocardial LGE: amyloidosis, endomyocardial fibrosis or hypereosinophilia (rows above).
+- Sarcoidosis lesions may be subendocardial; severe myocarditis may extend through to the subendocardium.
+- Ischemic LGE: estimate its average transmural extent in each segment (0%, 1–25%, 26–50%, 51–75%, 76–100%). Viability: <Link to="cmr-stress-perfusion" section="reporting">Stress perfusion CMR</Link>.
+
+</Section>
+
+<Section id="technique" refs={['cp-p-scouts', 'cp-p-lge-seq', 'cp-mm-slices']}>
+
+Sequences, doses, mapping and general fixes: <Link to="cardiac-mri-sequences" section="technique">Cardiac MRI technique</Link>. This page adds the cardiomyopathy order and its options.
+
+### Protocol <Refs refs={['cp-p-scouts', 'cp-p-survey', 'cp-p-bssfp', 'cp-p-longaxis', 'cp-p-sax', 'cp-p-t2', 'cp-p-myocarditis', 'cp-p-t1map', 'cp-p-dose', 'cp-mm-dose', 'cp-pp-report', 'cp-p-ti', 'cp-pp-ti', 'cp-p-lge-wait', 'cp-p-lge-seq', 'cp-p-lge-ss', 'cp-p-lge-views', 'cp-mm-timing', 'cp-mm-same', 'cp-mm-hct']} />
+
+| Step | Sequence | Planes | Notes |
+|---|---|---|---|
+| 1 | Localizers | Transaxial, coronal, sagittal | |
+| 2 | Dark-blood single-shot FSE (HASTE) | Transaxial stack through the chest | Anatomic survey; pericardium, pleura |
+| 3 | Cine bSSFP | 4-chamber | |
+| 4 | Cine bSSFP | 2-chamber | LV function, mitral valve |
+| 5 | Cine bSSFP | 3-chamber | LVOT, mitral and aortic valves |
+| 6 | Cine bSSFP | Short-axis stack, base to apex | <span class="cell-item">Volumes</span><span class="cell-item">Slice 6–8 mm, with or without 2–4 mm gaps (10 mm in all)</span><span class="cell-item">Temporal resolution ≤&nbsp;45 ms</span> |
+| 7 | T2-weighted: black-blood STIR or bright-blood T2-prepared bSSFP | Short axis: base, mid, apex. **Local practice** | Edema |
+| 8 | T2 map (optional) | Short axis: base, mid, apex. **Local practice** | <span class="cell-item">If quantitation is desired and the sequence is available</span><span class="cell-item">Helpful in myocarditis</span> |
+| 9 | Native T1 map (MOLLI) | Short axis: base, mid, apex. **Local practice** | At least one short-axis map always |
+| – | Gadolinium | | <span class="cell-item">0.1 mmol/kg: the low end of 0.1–0.2 mmol/kg for LGE and for ECV</span><span class="cell-item">Note the time, the agent and the dose</span> |
+| 10 | TI scout | Mid short axis | <span class="cell-item">A rough guide to the TI that nulls normal myocardium: the LGE sequence's TI may differ by up to 50 ms</span><span class="cell-item">Magnitude images: in general, a TI slightly too long is preferred to one slightly too short</span><span class="cell-item">PSIR needs no precise TI</span> |
+| 11 | LGE | Short-axis stack | <span class="cell-item">At least 10 min after contrast; may be &lt;&nbsp;10 min with lower doses</span><span class="cell-item">Segmented inversion recovery GRE or bSSFP, PSIR, or 3D: preferred with good breath-holding and enough SNR</span><span class="cell-item">Single shot (bSSFP readout): an optional second set, or the backup for an irregular heartbeat or poor breath-holding</span> |
+| 12 | LGE | 4-, 2- and 3-chamber | The same views as the cines |
+| 13 | T1 map after contrast | The same slices as the native map | <span class="cell-item">10–30 min after contrast, for ECV</span><span class="cell-item">Same scan parameters and cardiac phase as the native map</span><span class="cell-item">Hematocrit immediately before the scan if possible, otherwise within 24 h</span> |
+
+### By question <Refs refs={['cp-p-avc', 'cp-p-hcm', 'cp-ll-rule', 'cp-ll-t3', 'cp-mm-slices', 'cp-mm-patchy', 'cp-am-t3-lge', 'cp-am-gbca', 'cp-p-siderotic', 'cp-mm-apex', 'cp-mm-agent']} />
+
+| Question | Add or change |
+|---|---|
+| Arrhythmogenic cardiomyopathy | <span class="cell-item">Short-axis cines: consider 5–6 mm slices</span><span class="cell-item">Transaxial or oblique transaxial cines (5–6 mm) covering the RV, including the RVOT</span><span class="cell-item">An RV vertical long axis, aligned with tricuspid inflow</span> |
+| Obstructive HCM | <span class="cell-item">3-chamber cine for LVOT turbulence and systolic anterior motion of the mitral valve or chordae; can be done as a stack. **Local practice**</span><span class="cell-item">If LVOT obstruction is present: phase-contrast velocity for the gradient, in plane in the 3-chamber view or through plane across the LVOT</span> |
+| Myocarditis | In suspected acute or active myocardial inflammation, at least one T2-based criterion (raised T2, or high signal on T2-weighted images) with at least one T1-based criterion (raised native T1 or ECV, or LGE in a non-ischemic pattern) is strong imaging evidence of it (Lake Louise 2018): <Link to="myocarditis" section="categories">Myocarditis</Link> |
+| Amyloidosis | <span class="cell-item">T1 maps: add a 4-chamber map, for the base-to-apex gradient</span><span class="cell-item">LGE: phase-sensitive (PSIR) preferred; standard magnitude inversion recovery not recommended</span><span class="cell-item">Not gadobenate (partially protein-bound): neither ECV nor the amyloid LGE pattern is reliable</span> |
+| Anderson-Fabry disease | T1 maps: add a 3-chamber map, for basal inferolateral scar |
+| Iron overload | T2* mapping (SCMR): <Link to="cardiac-iron-overload" section="technique">Cardiac iron overload</Link> |
+
+- Maps for diffuse disease: basal and mid short axis, with an optional single long-axis map; for patchy disease, at least one long-axis map is mandatory as well (SCMR/EACVI 2017).
+- Short-axis maps at the apex need caution: through-plane partial volume (SCMR/EACVI 2017).
+- ECV needs an extracellular contrast agent with non-protein-bound distribution (SCMR/EACVI 2017).
+
+### Optional sequences <Refs refs={['cp-p-rv', 'cp-p-valve', 'cp-p-constrict', 'cp-p-restrictive']} />
+
+| Sequence | Planes | Use |
+|---|---|---|
+| Cine bSSFP | RV 2-chamber (vertical long axis, aligned with tricuspid inflow), RVOT; RV 3-chamber (**Local practice**) | RV morphology and function |
+| Cine bSSFP | Aortic valve en face | <span class="cell-item">Valve morphology and orifice</span><span class="cell-item">For planimetry: a contiguous or slightly overlapping stack from the orifice to just downstream</span> |
+| Real-time cine during deep breathing | Mid short axis | <span class="cell-item">Constriction: early diastolic septal flattening or inversion at the onset of inspiration is consistent with constrictive physiology</span><span class="cell-item">At least 2 full breathing cycles; temporal resolution preferably below 60 ms</span><span class="cell-item">Optional in SCMR's restrictive cardiomyopathy protocol, to exclude constriction</span> |
+
+### Problems and fixes <Refs refs={['cp-p-rt', 'cp-p-gating', 'cp-p-band', 'cp-pp-verify', 'cp-p-lge-ss', 'cp-p-darkblood']} />
+
+| Problem | What to do |
+|---|---|
+| Cine: irregular rhythm or poor breath-holding | Real-time cine may be used for LV function; volumes are typically less accurate and precise |
+| Cine: unreliable ECG (more of a problem at 3 T) | Peripheral pulse gating may succeed for cine |
+| Cine: banding | <span class="cell-item">Shim, shorten the TR, or adjust the RF frequency (a frequency scout helps)</span><span class="cell-item">At 3 T, spoiled gradient-echo cine can be considered instead</span> |
+| Cine: gradient echo | Acquire after contrast. **Local practice** |
+| LGE seen at the scanner | Verify it in at least one other orthogonal plane, and/or repeat the same plane with the readout direction changed |
+| LGE: irregular heartbeat or poor breath-holding | Single-shot LGE (bSSFP readout) |
+| LGE: subendocardial LGE hard to tell from the blood pool | Optional: flow-independent dark-blood LGE, if available, may help |
+| LGE still failing or doubtful | Cine IR in several planes; the raw MOLLI images as a check. **Local practice** |
+
+</Section>

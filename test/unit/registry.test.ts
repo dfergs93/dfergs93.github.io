@@ -92,7 +92,7 @@ const TABLE: [id: string, area: string, url: string][] = [
   ['valve-grading', 'cardiac', 'cardiac/valve-grading/'],
   ['cardiac-mri-sequences', 'cardiac', 'cardiac/cardiac-mri-sequences/'],
   ['cmr-masses', 'cardiac', 'cardiac/cmr-masses/'],
-  ['cmr-cardiomyopathy', 'cardiac', 'cardiac-imaging-resources/cardiac_mri/protocols/cardiomyopathy/'],
+  ['cmr-cardiomyopathy', 'cardiac', 'cardiac/cmr-cardiomyopathy/'],
   ['cmr-congenital-4d-flow', 'cardiac', 'cardiac-imaging-resources/cardiac_mri/protocols/congenital_4dflow/'],
   ['cmr-stress-perfusion', 'cardiac', 'cardiac/cmr-stress-perfusion/'],
   ['cardiac-ct-ccta', 'cardiac', 'cardiac/cardiac-ct-ccta/'],
@@ -157,14 +157,15 @@ describe('the real registry', () => {
   // and Bosniak with their topic pages (stage 3, plan 1a-ii), which also added renal-mass, then
   // PI-RADS and TI-RADS (plan 1b), which also added breast-biopsy; plan 1c added o-rads and
   // obstetric-ultrasound (and the Obstetrics and Vascular areas); 1e added ct-after-transcatheter-valves;
-  // 1f rebuilt the flow calculator to the batch 4 rulings.
-  test('has 39 entries, 9 calculators and these area counts', () => {
-    expect(RESOURCES).toHaveLength(39);
+  // 1f rebuilt the flow calculator to the batch 4 rulings; 1g added myocarditis,
+  // hypertrophic-cardiomyopathy, cardiac-amyloidosis and cardiac-iron-overload.
+  test('has 43 entries, 9 calculators and these area counts', () => {
+    expect(RESOURCES).toHaveLength(43);
     expect(RESOURCES.filter((r) => r.calculator).map((r) => r.id).sort()).toEqual(
       ['adrenal', 'bernoulli', 'bosniak', 'ecv', 'fleischner', 'flow-4d', 'li-rads', 'pi-rads', 'ti-rads'],
     );
     expect(areaCounts(RESOURCES)).toEqual({
-      chest: 2, cardiac: 15, congenital: 11, abdomen: 2, 'gu-pelvis': 4, obstetrics: 1,
+      chest: 2, cardiac: 19, congenital: 11, abdomen: 2, 'gu-pelvis': 4, obstetrics: 1,
       'head-neck-neuro': 1, msk: 0, breast: 2, vascular: 0, oncology: 0, contrast: 1,
     });
   });

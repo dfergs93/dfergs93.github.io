@@ -1341,6 +1341,7 @@
   {
     "id": "ferreira-lake-louise-2018",
     "title": "Cardiovascular Magnetic Resonance in Nonischemic Myocardial Inflammation: Expert Recommendations (the updated Lake Louise Criteria)",
+    "short": "Lake Louise 2018",
     "citation": "Ferreira VM, Schulz-Menger J, Holmvang G, et al. Cardiovascular magnetic resonance in nonischemic myocardial inflammation: expert recommendations. J Am Coll Cardiol. 2018;72(24):3158-3176. doi:10.1016/j.jacc.2018.09.072",
     "version": "2018 (JACC Scientific Expert Panel; the Lake Louise criteria update is still current. The 2025 ESC myocarditis and pericarditis guideline and the 2024 ACC myocarditis decision pathway now build on it; neither could be read)",
     "year": 2018,
@@ -1352,6 +1353,7 @@
   {
     "id": "esc-cardiomyopathies-2023",
     "title": "2023 ESC Guidelines for the management of cardiomyopathies",
+    "short": "ESC cardiomyopathies 2023",
     "citation": "Arbelo E, Protonotarios A, Gimeno JR, et al. 2023 ESC Guidelines for the management of cardiomyopathies. Eur Heart J. 2023;44(37):3503-3626. doi:10.1093/eurheartj/ehad194",
     "version": "2023 (current ESC cardiomyopathy guideline)",
     "year": 2023,
@@ -1375,6 +1377,7 @@
   {
     "id": "dorbala-amyloid-imaging-2-2021",
     "title": "ASNC/AHA/ASE/EANM/HFSA/ISA/SCMR/SNMMI Expert Consensus Recommendations for Multimodality Imaging in Cardiac Amyloidosis: Part 2 of 2 - Diagnostic Criteria and Appropriate Utilization",
+    "short": "Amyloid imaging 2021, part 2",
     "citation": "Dorbala S, Ando Y, Bokhari S, et al. ASNC/AHA/ASE/EANM/HFSA/ISA/SCMR/SNMMI expert consensus recommendations for multimodality imaging in cardiac amyloidosis: part 2 of 2-diagnostic criteria and appropriate utilization. Circ Cardiovasc Imaging. 2021;14(7):e000030. doi:10.1161/HCI.0000000000000030 (first published in J Nucl Cardiol. 2020;27(2):659-673. doi:10.1007/s12350-019-01761-5).",
     "version": "2021 republication in Circ Cardiovasc Imaging (same document as the 2019/2020 J Nucl Cardiol original)",
     "year": 2021,
@@ -1409,6 +1412,7 @@
   {
     "id": "kirk-t2star-2009",
     "title": "Cardiac T2* Magnetic Resonance for Prediction of Cardiac Complications in Thalassemia Major",
+    "short": "Kirk 2009",
     "citation": "Kirk P, Roughton M, Porter JB, et al. Cardiac T2* magnetic resonance for prediction of cardiac complications in thalassemia major. Circulation. 2009;120(20):1961-1968. doi:10.1161/CIRCULATIONAHA.109.874487",
     "version": "2009",
     "year": 2009,
@@ -1539,6 +1543,7 @@
   {
     "id": "aha-acc-hcm-2024",
     "title": "2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy",
+    "short": "AHA/ACC HCM 2024",
     "citation": "Ommen SR, Ho CY, Asif IM, et al. 2024 AHA/ACC/AMSSM/HRS/PACES/SCMR guideline for the management of hypertrophic cardiomyopathy: a report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines. Circulation. 2024;149(23):e1239-e1311. doi:10.1161/CIR.0000000000001250 (also J Am Coll Cardiol. 2024;83(23):2324-2405. doi:10.1016/j.jacc.2024.02.014).",
     "version": "2024 (current; the AHA marks it reviewed and current as of May 2025; correction doi:10.1161/CIR.0000000000001277)",
     "year": 2024,
@@ -1550,6 +1555,7 @@
   {
     "id": "aha-sarcoidosis-2024",
     "title": "Diagnosis and Management of Cardiac Sarcoidosis: A Scientific Statement From the American Heart Association",
+    "short": "AHA sarcoidosis 2024",
     "citation": "Cheng RK, Kittleson MM, Beavers CJ, et al. Diagnosis and management of cardiac sarcoidosis: a scientific statement from the American Heart Association. Circulation. 2024;149(21):e1197-e1216. doi:10.1161/CIR.0000000000001240",
     "version": "2024 (the newest North American cardiac sarcoidosis statement; correction doi:10.1161/CIR.0000000000001275)",
     "year": 2024,
@@ -1572,6 +1578,7 @@
   {
     "id": "pennell-thalassemia-2013",
     "title": "Cardiovascular Function and Treatment in beta-Thalassemia Major: A Consensus Statement From the American Heart Association",
+    "short": "AHA thalassemia 2013",
     "citation": "Pennell DJ, Udelson JE, Arai AE, et al. Cardiovascular function and treatment in beta-thalassemia major: a consensus statement from the American Heart Association. Circulation. 2013;128(3):281-308. doi:10.1161/CIR.0b013e31829b2be6",
     "version": "2013",
     "year": 2013,
@@ -1583,6 +1590,7 @@
   {
     "id": "anderson-t2star-2001",
     "title": "Cardiovascular T2-star (T2*) magnetic resonance for the early diagnosis of myocardial iron overload",
+    "short": "Anderson 2001",
     "citation": "Anderson LJ, Holden S, Davis B, et al. Cardiovascular T2-star (T2*) magnetic resonance for the early diagnosis of myocardial iron overload. Eur Heart J. 2001;22(23):2171-2179. doi:10.1053/euhj.2001.2822",
     "version": "2001",
     "year": 2001,
@@ -1618,6 +1626,7 @@
   {
     "id": "esc-myocarditis-pericarditis-2025",
     "title": "2025 ESC Guidelines for the management of myocarditis and pericarditis",
+    "short": "ESC myocarditis and pericarditis 2025",
     "citation": "Schulz-Menger J, Collini V, Groschel J, et al. 2025 ESC Guidelines for the management of myocarditis and pericarditis. Eur Heart J. 2025;46(40):3952-4041. doi:10.1093/eurheartj/ehaf192",
     "version": "2025 (the first ESC guideline covering myocarditis; builds on the 2018 Lake Louise criteria)",
     "year": 2025,
