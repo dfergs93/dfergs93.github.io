@@ -341,7 +341,7 @@
       "source": "aha-acc-hcm-2024",
       "label": "§6.3 CMR imaging synopsis (e1255)",
       "pdfPage": 17,
-      "quote": "Extensive LGE, often occupying multiple LV segments, is associated with increased risk for life-threatening ventricular tachyarrhythmias, independent of location or pattern within the LV wall."
+      "quote": "Extensive LGE, often occupying multiple LV segments, is associated with increased risk for life-threatening ventricular arrhythmias, independent of location or pattern within the LV wall."
     },
     "cp-hcm-t8": {
       "source": "aha-acc-hcm-2024",
@@ -1617,7 +1617,11 @@
         "B4-cmr-cardiomyopathy-01"
       ],
       "ref": "cp-ind-dcm",
-      "was": "Indications: Ischemic and non-ischemic cardiomyopathy characterization (HCM, DCM, myocarditis, infiltrative), ECV calculation."
+      "was": "Indications: Ischemic and non-ischemic cardiomyopathy characterization (HCM, DCM, myocarditis, infiltrative), ECV calculation.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR indications p16 (dilated cardiomyopathy): LGE discriminates non-ischemic DCM from ischemic cardiomyopathy. The line says no more than that; the diseases named in the older wording are carried by the class I list."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1627,7 +1631,11 @@
         "B4-cmr-cardiomyopathy-01"
       ],
       "ref": "cp-ind-t4",
-      "was": "Indications: Ischemic and non-ischemic cardiomyopathy characterization (HCM, DCM, myocarditis, infiltrative), ECV calculation."
+      "was": "Indications: Ischemic and non-ischemic cardiomyopathy characterization (HCM, DCM, myocarditis, infiltrative), ECV calculation.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 4, p15: all eleven class I indications (rows 1-11) are listed and none is added."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1636,7 +1644,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-01"
       ],
-      "ref": "cp-ind-t4"
+      "ref": "cp-ind-t4",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 4, p15: rows 12-14 (restrictive, chemotherapy induced, athlete's heart) are class II, as stated."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1646,7 +1658,11 @@
         "B4-cmr-cardiomyopathy-01"
       ],
       "ref": "cp-p-ecv",
-      "was": "ECV calculation."
+      "was": "ECV calculation.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR protocols p11, T1 mapping item g: for ECV, T1 mapping before contrast and at least one time point 10-30 min after. The line matches."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1655,7 +1671,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-01"
       ],
-      "ref": "cp-p-dcm"
+      "ref": "cp-p-dcm",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR protocols p13: stress perfusion or high dose dobutamine is listed as 'Optional' in the dilated, hypertrophic, siderotic and cancer-related cardiomyopathy protocols, so 'optional add-on in several protocols' is right."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1664,7 +1684,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-01"
       ],
-      "ref": "cp-p-masses"
+      "ref": "cp-p-masses",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR protocols p17: 'Cardiac and paracardiac masses, including thrombi' is its own protocol."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1673,7 +1697,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-01"
       ],
-      "ref": "cp-p-chd"
+      "ref": "cp-p-chd",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR protocols p1: congenital heart disease protocols are covered in a separate document."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1683,7 +1711,11 @@
         "B4-cmr-cardiomyopathy-15",
         "B4-cmr-cardiomyopathy-16"
       ],
-      "ref": "cp-esc-fig7"
+      "ref": "cp-esc-fig7",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESC 2023 Figure 7, p3527 (page image too): tissue features that 'should raise the suspicion of specific aetiologies'; the figure includes mapping findings (native T1, T2*) beside LGE patterns."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1693,7 +1725,11 @@
         "B4-cmr-cardiomyopathy-14"
       ],
       "ref": "cp-pp-cad",
-      "was": "Subendocardial / transmural | Coronary territory | Ischemic scar"
+      "was": "Subendocardial / transmural | Coronary territory | Ischemic scar",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR post-processing p9, d.i: CAD type should involve the subendocardium and fit a coronary artery perfusion territory. 'May extend transmurally' is not in d.i itself but is supported by the transmural extent grades up to 76-100% in e.ii on the same page."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1703,7 +1739,11 @@
         "B4-cmr-cardiomyopathy-15"
       ],
       "ref": "cp-ind-dcm-stripe",
-      "was": "Mid-wall | Septal (IVS) \"stripe\" | DCM, myocarditis, LBBB"
+      "was": "Mid-wall | Septal (IVS) \"stripe\" | DCM, myocarditis, LBBB",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR indications p16: intramural layer typically in the basal anteroseptal segment ('midwall stripe'), about one quarter of DCM patients, predictor of sudden death and ventricular arrhythmia, not specific for non-ischemic cardiomyopathy. All kept. Myocarditis and laminopathy from the older row are carried by other lines; LBBB is not in this source and is rightly gone."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1712,7 +1752,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-15"
       ],
-      "ref": "cp-esc-lmna"
+      "ref": "cp-esc-lmna",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESC 2023 Figure 7 (page image): 'Septal mid-wall LGE' is paired with 'Laminopathy' in the NDLVC group."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1722,7 +1766,11 @@
         "B4-cmr-cardiomyopathy-15"
       ],
       "ref": "cp-ll-pattern",
-      "was": "Mid-wall | Septal (IVS) \"stripe\" | DCM, myocarditis, LBBB"
+      "was": "Mid-wall | Septal (IVS) \"stripe\" | DCM, myocarditis, LBBB",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Lake Louise manuscript p10: myocarditis lesions tend to be patchy, subepicardial, mid-wall. 'Can also be mid-wall' is supported."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1731,7 +1779,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-15"
       ],
-      "ref": "cp-esc-sarcoid"
+      "ref": "cp-esc-sarcoid",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESC 2023 Figure 7: sarcoidosis row reads 'Subepicardial and midwall LGE at basal septum'. 'Can also be mid-wall' is supported."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1740,7 +1792,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-15"
       ],
-      "ref": "cp-esc-sarcoid"
+      "ref": "cp-esc-sarcoid",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESC 2023 Figure 7 (DCM group): 'Subepicardial and midwall LGE at basal septum +/- extension into inferolateral wall and RV insertion points' paired with sarcoidosis. The line matches, with the +/- kept."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1750,7 +1806,11 @@
         "B4-cmr-cardiomyopathy-15",
         "B4-cmr-cardiomyopathy-21"
       ],
-      "ref": "cp-ind-sarcoid"
+      "ref": "cp-ind-sarcoid",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR indications p19: lesion patterns vary substantially, even in the same individual, and may be intramural, transmural, subendocardial or subepicardial. Matches."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1759,7 +1819,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-15"
       ],
-      "ref": "cp-aha-sarcoid"
+      "ref": "cp-aha-sarcoid",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 p e1199: at gross pathology in histologically diagnosed cardiac sarcoidosis, LV subepicardial, septal, LV multifocal or RV free wall involvement in >90% of cases. Matches, with the pathology setting kept."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1769,7 +1833,11 @@
         "B4-cmr-cardiomyopathy-16"
       ],
       "ref": "cp-ll-pattern",
-      "was": "Subepicardial | Lateral wall | Myocarditis (focal)"
+      "was": "Subepicardial | Lateral wall | Myocarditis (focal)",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Lake Louise manuscript p10: lesions tend to be patchy, subepicardial, mid-wall, and favor the basal to mid inferolateral walls. Matches, with 'tend to' kept."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1778,7 +1846,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-16"
       ],
-      "ref": "cp-ll-viral"
+      "ref": "cp-ll-viral",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Lake Louise manuscript pp25-26 (viral myocarditis): most frequent pattern is subepicardial layers of edema and necrosis, predominantly the lateral and inferolateral LV wall. Matches."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1788,7 +1860,11 @@
         "B4-cmr-cardiomyopathy-16",
         "B4-cmr-cardiomyopathy-21"
       ],
-      "ref": "cp-ll-severe"
+      "ref": "cp-ll-severe",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Lake Louise manuscript pp10-11: 'in severe inflammation, the high signal intensity regions may extend fully through to the subendocardium'. Matches, with 'may' kept."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1797,7 +1873,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-16"
       ],
-      "ref": "cp-esc-fabry"
+      "ref": "cp-esc-fabry",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESC 2023 Figure 7 (HCM group): 'Posterolateral LGE and concentric LVH, Low native T1' paired with Anderson-Fabry disease. The attributed part matches; the row heading 'subepicardial or layered, lateral or posterolateral' is a grouping that also covers the layered (SCMR) and epicardial dystrophinopathy (ESC) lines in the same row, and ESC itself does not call the Fabry pattern subepicardial."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1806,7 +1886,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-16"
       ],
-      "ref": "cp-ind-fabry"
+      "ref": "cp-ind-fabry",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR indications p18: 'LGE images can demonstrate layers of LGE, typically in the lateral wall'. Matches."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1815,7 +1899,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-16"
       ],
-      "ref": "cp-esc-dmd"
+      "ref": "cp-esc-dmd",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESC 2023 Figure 7 (DCM group): 'Lateral wall epicardial LGE' paired with dystrophinopathy. Matches."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1824,7 +1912,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-16"
       ],
-      "ref": "cp-esc-ring"
+      "ref": "cp-esc-ring",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESC 2023 Figure 7 (NDLVC group): 'Ring-like and/or subepicardial LGE pattern' paired with DSP, FLNC and DES variants. Matches."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1834,7 +1926,11 @@
         "B4-cmr-cardiomyopathy-17"
       ],
       "ref": "cp-am-lge",
-      "was": "Diffuse subendocardial | Global, circumferential | Amyloid; also consider ECV"
+      "was": "Diffuse subendocardial | Global, circumferential | Amyloid; also consider ECV",
+      "recheck": {
+        "agrees": true,
+        "note": "Read amyloid consensus p693: typical pattern of global subendocardial enhancement; subendocardial and transmural patterns predominate. Matches; 'circumferential' is the site's word for global and not in the source, and Table 3 (p701) lists diffuse LGE. ECV from the older row is carried by its own line."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1843,7 +1939,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-17"
       ],
-      "ref": "cp-am-t3-null"
+      "ref": "cp-am-t3-null",
+      "recheck": {
+        "agrees": true,
+        "note": "Read amyloid consensus Table 3, p701: patchy LGE is listed, with difficulty achieving myocardial nulling, and 'myocardium nulls before blood pool on Look Locker, Cine IR, or TI scout sequences'. Matches."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1852,7 +1952,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-17"
       ],
-      "ref": "cp-esc-amyloid"
+      "ref": "cp-esc-amyloid",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESC 2023 Figure 7 (HCM group): 'Diffuse subendocardial LGE, high native T1' paired with amyloidosis. Matches."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1862,7 +1966,11 @@
         "B4-cmr-cardiomyopathy-17"
       ],
       "ref": "cp-am-t3-ecv",
-      "was": "Amyloid; also consider ECV"
+      "was": "Amyloid; also consider ECV",
+      "recheck": {
+        "agrees": true,
+        "note": "Read amyloid consensus Table 3, p701: 'ECV >0.40 is highly suggestive of cardiac amyloidosis'. Same threshold, edge and hedge."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1872,7 +1980,11 @@
         "B4-cmr-cardiomyopathy-17",
         "B4-cmr-cardiomyopathy-21"
       ],
-      "ref": "cp-ind-emf"
+      "ref": "cp-ind-emf",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR indications p20: mainly apical concentric wall thickening caused by extensive subendocardial fibrosis, frequently with an apical intraventricular thrombus; can be verified by LGE. Matches; the source places the thickening (not the LGE in so many words) at the apex, which the line's detail states correctly."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1882,7 +1994,11 @@
         "B4-cmr-cardiomyopathy-17",
         "B4-cmr-cardiomyopathy-21"
       ],
-      "ref": "cp-esc-emf"
+      "ref": "cp-esc-emf",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESC 2023 Figure 7 (RCM group): 'Partial LV or RV apical obliteration + LGE at endocardial level' paired with EMF/hypereosinophilia. Matches."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1892,7 +2008,11 @@
         "B4-cmr-cardiomyopathy-17",
         "B4-cmr-cardiomyopathy-21"
       ],
-      "ref": "cp-ll-eos"
+      "ref": "cp-ll-eos",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Lake Louise manuscript p11: inflammation due to hypereosinophilia syndromes typically shows circumferential subendocardial LGE not localizing to any specific coronary territory. Matches, with 'typically' kept."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1902,7 +2022,11 @@
         "B4-cmr-cardiomyopathy-18"
       ],
       "ref": "cp-ase-ph",
-      "was": "RV insertion points | Bilateral septal junctions | Pressure overload (pulm HTN, TOF)"
+      "was": "RV insertion points | Bilateral septal junctions | Pressure overload (pulm HTN, TOF)",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ASE 2025 p180: in pulmonary hypertension, LGE at the RV insertion points into the left ventricle suggests tissue fibrosis and myocardial stress due to increased pressure. Matches; the tetralogy mention of the older row is not in this source and is rightly gone."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1911,7 +2035,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-18"
       ],
-      "ref": "cp-esc-hcm"
+      "ref": "cp-esc-hcm",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESC 2023 p3550: in HCM, LGE is typically patchy mid-wall in hypertrophied areas and at the anterior and posterior RV insertion points, which supports 'also HCM'."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1920,7 +2048,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-18"
       ],
-      "ref": "cp-esc-sarcoid"
+      "ref": "cp-esc-sarcoid",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESC 2023 Figure 7: the sarcoidosis pattern may extend to the RV insertion points, which supports 'also sarcoidosis'."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1930,7 +2062,11 @@
         "B4-cmr-cardiomyopathy-19"
       ],
       "ref": "cp-esc-hcm",
-      "was": "Patchy / geographic | HCM segments | HCM — correlates with arrhythmia risk"
+      "was": "Patchy / geographic | HCM segments | HCM — correlates with arrhythmia risk",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESC 2023 p3550: LGE present in 65% (range 33-84%), typically patchy mid-wall in areas of hypertrophy and at the anterior and posterior RV insertion points. Numbers and sites match; the arrhythmia risk of the older row is carried by the next lines."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1939,17 +2075,25 @@
       "items": [
         "B4-cmr-cardiomyopathy-19"
       ],
-      "ref": "cp-hcm-t8"
+      "ref": "cp-hcm-t8",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA/ACC 2024 Table 8 (e1265): extensive LGE, quantified or estimated by visual inspection, >=15% of LV mass; extent conferring risk not defined in children. Matches, same edge."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
       "section": "categories",
-      "text": "HCM: extensive LGE is associated with increased risk of life-threatening ventricular tachyarrhythmias, independent of its location or pattern (AHA/ACC 2024)",
+      "text": "HCM: extensive LGE is associated with increased risk of life-threatening ventricular arrhythmias, independent of its location or pattern (AHA/ACC 2024)",
       "items": [
         "B4-cmr-cardiomyopathy-19"
       ],
       "ref": "cp-hcm-lge",
-      "was": "HCM — correlates with arrhythmia risk"
+      "was": "HCM — correlates with arrhythmia risk",
+      "recheck": {
+        "agrees": true,
+        "note": "First reading: Read AHA/ACC 2024 p e1255: extensive LGE 'is associated with increased risk for life-threatening ventricular arrhythmias, independent of location or pattern within the LV wall'. Meaning matches; note the source's word here is 'arrhythmias', not 'tachyarrhythmias' as the line and the supplied quote have it (the same guideline uses 'tachyarrhythmias' on e1267). Second reading, after the fix: Read AHA/ACC 2024 p. e1255 (PDF p. 17): extensive LGE, often occupying multiple LV segments, 'is associated with increased risk for life-threatening ventricular arrhythmias, independent of location or pattern within the LV wall'. The new line says this and now uses the source's word 'arrhythmias', so the first reading's point is settled."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1958,7 +2102,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-19"
       ],
-      "ref": "cp-hcm-icd"
+      "ref": "cp-hcm-icd",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA/ACC 2024 p e1267, recommendation 6 (class 2b, B-NR): in select adults without major SCD risk factors after clinical assessment, or where the decision remains otherwise uncertain, ICD may be considered with extensive LGE (or NSVT, not relevant to this row). Conditions, 'may be considered' and class kept."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1967,7 +2115,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-19"
       ],
-      "ref": "cp-esc-icd"
+      "ref": "cp-esc-icd",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESC 2023 Recommendation Table 23, p3562: low-risk category (<4% estimated 5-year SCD risk), extensive LGE (>=15%) may be considered in shared decision-making about prophylactic ICD, acknowledging the lack of robust data; class IIb (level B). Matches."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1977,7 +2129,11 @@
         "B4-cmr-cardiomyopathy-20"
       ],
       "ref": "cp-esc25-peri",
-      "was": "Pericardium | Delayed enhancement | Pericarditis"
+      "was": "Pericardium | Delayed enhancement | Pericarditis",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESC 2025 p3966: CMR can reveal pericardial oedema and/or pericardial LGE, 'providing additional imaging criteria for the diagnosis'. Matches."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1986,7 +2142,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-20"
       ],
-      "ref": "cp-p-peri-lge"
+      "ref": "cp-p-peri-lge",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR protocols p17, pericardial disease item 5a: LGE with and without fat saturation is helpful to distinguish pericardial inflammation from epicardial or pericardial fat. Matches."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -1997,7 +2157,11 @@
         "B4-cmr-cardiomyopathy-14"
       ],
       "ref": "cp-pp-cad",
-      "was": "Ischemic scar always starts at the endocardium and may extend transmurally."
+      "was": "Ischemic scar always starts at the endocardium and may extend transmurally.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR post-processing p9, d.i: CAD type should involve the subendocardium and fit a coronary artery perfusion territory. Matches; 'may extend transmurally' (kept from the older wording) is not in d.i but is supported by the transmural extent grades up to 76-100% in e.ii on the same page. 'Always' is rightly softened to 'should'."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2007,7 +2171,11 @@
         "B4-cmr-cardiomyopathy-21"
       ],
       "ref": "cp-pp-noncad",
-      "was": "Non-ischemic patterns (mid-wall, subepicardial, RV insertion) are never endocardial-dominant."
+      "was": "Non-ischemic patterns (mid-wall, subepicardial, RV insertion) are never endocardial-dominant.",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR post-processing p9, d.ii: non-CAD type 'usually spares the subendocardium and is limited to the mid-wall or epicardium'. Matches, with 'usually' in place of the older 'never'."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2016,7 +2184,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-21"
       ],
-      "ref": "cp-pp-noncad"
+      "ref": "cp-pp-noncad",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR post-processing p9, d.ii: 'non-CAD-type should be considered if subendocardial involvement is global'. Matches."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2025,7 +2197,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-21"
       ],
-      "ref": "cp-am-lge"
+      "ref": "cp-am-lge",
+      "recheck": {
+        "agrees": true,
+        "note": "Read amyloid consensus p693: typical pattern of global subendocardial enhancement in cardiac amyloidosis. Supports amyloidosis as a non-ischemic subendocardial pattern."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2034,7 +2210,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-21"
       ],
-      "ref": "cp-esc-emf"
+      "ref": "cp-esc-emf",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESC 2023 Figure 7 (RCM group): LGE at endocardial level with EMF/hypereosinophilia. Supports the line."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2043,7 +2223,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-21"
       ],
-      "ref": "cp-ind-sarcoid"
+      "ref": "cp-ind-sarcoid",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR indications p19: sarcoid lesions 'may be intramural, transmural, subendocardial or subepicardial'. Matches, with 'may' kept."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2052,7 +2236,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-21"
       ],
-      "ref": "cp-ll-severe"
+      "ref": "cp-ll-severe",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Lake Louise manuscript pp10-11: in severe inflammation the high signal regions may extend fully through to the subendocardium. Matches."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2061,7 +2249,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-14"
       ],
-      "ref": "cp-pp-transmural"
+      "ref": "cp-pp-transmural",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR post-processing p9, e.ii: 'Estimate average transmural extent of LGE within each segment (0%, 1-25%, 26-50%, 51-75%, 76-100%)'. Grades match exactly; the source gives this for LGE in general, and the line applies it to ischemic LGE, which is within it."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2071,17 +2263,25 @@
         "B4-cmr-cardiomyopathy-02"
       ],
       "ref": "cp-p-scouts",
-      "was": "1 | Localizers | 3-plane | Quick survey"
+      "was": "1 | Localizers | 3-plane | Quick survey",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR protocols p4, LV structure and function item 1: 'Scout imaging - transaxial, coronal, sagittal'. Matches."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
       "section": "technique",
-      "text": "Step 2: dark-blood single-shot FSE (HASTE), a transaxial stack through the chest: anatomic survey; pericardium, pleura",
+      "text": "Step 2: dark-blood single-shot FSE (HASTE), a transaxial stack through the chest: anatomic survey",
       "items": [
         "B4-cmr-cardiomyopathy-02"
       ],
       "ref": "cp-p-survey",
-      "was": "2 | Dark blood HASTE | Axial stack (thorax) | Morphology survey; pericardium; pleura"
+      "was": "2 | Dark blood HASTE | Axial stack (thorax) | Morphology survey; pericardium; pleura",
+      "recheck": {
+        "agrees": true,
+        "note": "First reading: Read SCMR protocols 2020 p. 11 (rapid protocol item 1) and p. 5 (LV module item 2). The source supports a transverse dark-blood single-shot FSE stack through the chest 'for anatomic evaluation', but nowhere says 'pericardium, pleura'; those words come from the old protocol and the line is not labelled local practice. Second reading, after the fix: Read SCMR protocols 2020 p. 11 (rapid protocol item 1: 'a transverse dark blood single shot FSE stack for anatomic evaluation') and p. 5 (LV module item 2: a transaxial single-shot set 'through the chest'). The new line says only that; 'pericardium, pleura' is gone, so the first reading's point is settled. 'Through the chest' is from p. 5 rather than the cited p. 11, and HASTE is a vendor name for single-shot FSE; neither changes the meaning."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2091,7 +2291,11 @@
         "B4-cmr-cardiomyopathy-02"
       ],
       "ref": "cp-p-bssfp",
-      "was": "Cine SSFP"
+      "was": "Cine SSFP",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 5, item 4: bSSFP is the method of choice for cine imaging."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2101,7 +2305,11 @@
         "B4-cmr-cardiomyopathy-02"
       ],
       "ref": "cp-p-longaxis",
-      "was": "3 | Cine SSFP | 4CH | Can do as a stack for ARVC; 4 | Cine SSFP | 2CH | LV function, mitral; 5 | Cine SSFP | 3CH | LVOT, mitral, aortic valve, can do as a stack for HOCM"
+      "was": "3 | Cine SSFP | 4CH | Can do as a stack for ARVC; 4 | Cine SSFP | 2CH | LV function, mitral; 5 | Cine SSFP | 3CH | LVOT, mitral, aortic valve, can do as a stack for HOCM",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 5, items 3a and 6a-c: 4-, 2- and 3-chamber bSSFP cines in the LV structure and function module; the 2-chamber plane runs through the mitral valve and the 3-chamber through the mitral valve, LVOT and aortic valve. The 'for' wording is the old protocol's; the source names the structures, not the purpose."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2112,7 +2320,11 @@
         "B4-cmr-cardiomyopathy-03"
       ],
       "ref": "cp-p-sax",
-      "was": "6 | Cine SSFP | SAX stack (base → apex in 8 mm steps) | Volumetry"
+      "was": "6 | Cine SSFP | SAX stack (base → apex in 8 mm steps) | Volumetry",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 5, items 5a, 5c, 5d: base of the LV through the apex, 6-8 mm with or without 2-4 mm gaps to total 10 mm, temporal resolution ≤45 ms. Numbers and edges match."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2122,7 +2334,11 @@
         "B4-cmr-cardiomyopathy-04"
       ],
       "ref": "cp-p-t2",
-      "was": "7 | T2 DIR | 3 SAX (base/mid/apex)"
+      "was": "7 | T2 DIR | 3 SAX (base/mid/apex)",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 11, item 2b: black-blood T2w STIR, or bright-blood T2-prepared single-shot bSSFP (an FSE-bSSFP hybrid is a further alternative the line leaves out)."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2131,7 +2347,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-04"
       ],
-      "ref": "cp-p-myocarditis"
+      "ref": "cp-p-myocarditis",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 13, myocarditis goals: inflammation/edema assessed by T2w imaging or T2 mapping."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2141,7 +2361,11 @@
         "B4-cmr-cardiomyopathy-04"
       ],
       "ref": "cp-mm-slices",
-      "was": "3 SAX (base/mid/apex)"
+      "was": "3 SAX (base/mid/apex)",
+      "recheck": {
+        "agrees": true,
+        "note": "Local practice line: the old protocol gives 3 short-axis slices (base/mid/apex) for rows 7-9, and the line does not claim the source says so. The nearest source passage (SCMR/EACVI mapping consensus 2017 p. 5, item 6a) asks for basal and mid short-axis maps."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2151,7 +2375,11 @@
         "B4-cmr-cardiomyopathy-04"
       ],
       "ref": "cp-p-t2",
-      "was": "8 | T2 mapping | 3 SAX (base/mid/apex) | optional, helpful in myocarditis"
+      "was": "8 | T2 mapping | 3 SAX (base/mid/apex) | optional, helpful in myocarditis",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 11, item 2a: T2 mapping 'if quantitation is desired and sequence is available'; the old protocol's 'optional' is kept."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2160,7 +2388,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-04"
       ],
-      "ref": "cp-p-myocarditis"
+      "ref": "cp-p-myocarditis",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 13, myocarditis goals name T2 mapping (or T2w imaging) for inflammation/edema, which supports 'helpful in myocarditis'."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2170,7 +2402,11 @@
         "B4-cmr-cardiomyopathy-04"
       ],
       "ref": "cp-p-t1map",
-      "was": "9 | T1 MOLLI (pre-contrast) | 3 SAX (base/mid/apex)"
+      "was": "9 | T1 MOLLI (pre-contrast) | 3 SAX (base/mid/apex)",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 11, items 1a, 1b, 1f: native T1 mapping with MOLLI (or ShMOLLI or equivalent); at least one short-axis map should always be obtained."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2180,7 +2416,11 @@
         "B4-cmr-cardiomyopathy-05"
       ],
       "ref": "cp-p-dose",
-      "was": "Inject gadolinium (0.1 mmol/kg) | Note time and dose"
+      "was": "Inject gadolinium (0.1 mmol/kg) | Note time and dose",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 4, Table 1: late gadolinium enhancement 0.1-0.2 mmol/kg; 0.1 is the low end of that range."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2189,27 +2429,39 @@
       "items": [
         "B4-cmr-cardiomyopathy-05"
       ],
-      "ref": "cp-mm-dose"
+      "ref": "cp-mm-dose",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI mapping consensus 2017 p. 5, T1 mapping/ECV item 4: 0.1-0.2 mmol/kg recommended."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
       "section": "technique",
-      "text": "Note the time, the agent and the dose",
+      "text": "Note the agent and the dose; note the time (Local practice)",
       "items": [
         "B4-cmr-cardiomyopathy-05"
       ],
       "ref": "cp-pp-report",
-      "was": "Note time and dose"
+      "was": "Note time and dose",
+      "recheck": {
+        "agrees": true,
+        "note": "First reading: SCMR post-processing 2020 p. 12, item n says the report should quote the type and dose of gadolinium agent (with pulse sequence and reference range); it says nothing about noting the time. 'The time' comes from the old protocol and needs its own source (the timing rules for LGE and the post-contrast map) or a local practice label. Second reading, after the fix: Read SCMR post-processing 2020 p. 12, item n: reports should quote the 'type/dose of gadolinium contrast agent' (with pulse sequence and reference range); nothing about time. The line's agent and dose match the source, and 'note the time' now carries the Local practice label and matches the old protocol ('Note time and dose', finding B4-cmr-cardiomyopathy-05, ruled keep), so it no longer claims the source says it; the first reading's point is settled."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
       "section": "technique",
-      "text": "Step 10: TI scout, mid short axis: a rough guide to the TI that nulls normal myocardium; the LGE sequence's TI may differ by up to 50 ms; PSIR needs no precise TI",
+      "text": "Step 10: TI scout, mid short axis (Local practice): a rough guide to the TI that nulls normal myocardium; the LGE sequence's TI may differ by up to 50 ms; PSIR needs no precise TI",
       "items": [
         "B4-cmr-cardiomyopathy-07"
       ],
       "ref": "cp-p-ti",
-      "was": "10 | TI Scout | Mid-SA | Determine TI to null normal myocardium"
+      "was": "10 | TI Scout | Mid-SA | Determine TI to null normal myocardium",
+      "recheck": {
+        "agrees": true,
+        "note": "First reading: SCMR protocols 2020 p. 9, item 7: TI scout is a rough guide to the TI that nulls normal myocardium, the correct TI may be up to 50 ms different, PSIR obviates a precise TI. The mid short-axis position is the old protocol's; the source names no slice. Second reading, after the fix: Read SCMR protocols 2020 p. 9, LGE item 7: the TI is set to null normal myocardium, a TI scout 'can be used as a rough guide', the correct TI 'may be up to 50 ms different' between the two sequences, and PSIR 'obviates the need for a precise setting of the TI'; no slice is named. The mid short-axis position is now labelled Local practice and matches the old protocol ('TI Scout | Mid-SA', finding B4-cmr-cardiomyopathy-07, ruled keep), and the rest matches the source; the first reading's point is settled."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2218,7 +2470,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-07"
       ],
-      "ref": "cp-pp-ti"
+      "ref": "cp-pp-ti",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR post-processing 2020 p. 9, workflow b.ii: on magnitude (not PSIR) images, in general a slightly too long inversion time is preferred to a slightly too short one."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2227,7 +2483,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-06"
       ],
-      "ref": "cp-p-lge-wait"
+      "ref": "cp-p-lge-wait",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 8, item 2: at least 10 min wait after contrast; the delay may be < 10 min if lower doses are used."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2237,7 +2497,11 @@
         "B4-cmr-cardiomyopathy-07"
       ],
       "ref": "cp-p-lge-seq",
-      "was": "11 | LGE | SAX stack | Adjusted TI from scout, single-shot first, then repeat without single shot"
+      "was": "11 | LGE | SAX stack | Adjusted TI from scout, single-shot first, then repeat without single shot",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 8, item 1a: 2D segmented inversion recovery GRE or bSSFP, PSIR, or 3D sequences preferred in appropriate patients with satisfactory breath-holding and sufficient SNR; short-axis views per item 3."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2248,7 +2512,11 @@
         "B4-cmr-cardiomyopathy-12"
       ],
       "ref": "cp-p-lge-ss",
-      "was": "single-shot first, then repeat without single shot"
+      "was": "single-shot first, then repeat without single shot",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 8, item 1b: single-shot imaging (bSSFP readout) as an optional second set or as backup for irregular heartbeat and/or difficulty breath-holding. The old 'single-shot first' order is not carried and the source does not give it."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2258,7 +2526,11 @@
         "B4-cmr-cardiomyopathy-07"
       ],
       "ref": "cp-p-lge-views",
-      "was": "12 | LGE | 4CH, 2CH, 3CH | Orthogonal views"
+      "was": "12 | LGE | 4CH, 2CH, 3CH | Orthogonal views",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 8, item 3: same views as for cine imaging (short- and long-axis views)."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2268,17 +2540,25 @@
         "B4-cmr-cardiomyopathy-08"
       ],
       "ref": "cp-mm-timing",
-      "was": "13 | T1 MOLLI (post-contrast) | SAX | Calculate ECV"
+      "was": "13 | T1 MOLLI (post-contrast) | SAX | Calculate ECV",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI mapping consensus 2017 p. 5, T1 mapping/ECV item 6: post-contrast T1 mapping 10-30 min after contrast for ECV."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
       "section": "technique",
-      "text": "Step 13: the same slices, scan parameters and cardiac phase as the native map",
+      "text": "Step 13: the same slices, scan parameters and cardiac phase as the native map; the T1 sampling scheme may change",
       "items": [
         "B4-cmr-cardiomyopathy-08"
       ],
       "ref": "cp-mm-same",
-      "was": "13 | T1 MOLLI (post-contrast) | SAX | Calculate ECV"
+      "was": "13 | T1 MOLLI (post-contrast) | SAX | Calculate ECV",
+      "recheck": {
+        "agrees": true,
+        "note": "First reading: SCMR/EACVI mapping consensus 2017 p. 5, scan planning item 5: same slice prescription and other scan parameters at the same cardiac phase, 'but T1 sampling scheme may be changed'. The line drops that exception, so it reads as if the sampling scheme must also stay the same. Second reading, after the fix: Read SCMR/EACVI mapping consensus 2017 p. 5, scan planning and acquisition item 5: native and post-contrast maps use 'the same slice prescription and other scan parameters at the same cardiac phase (but T1 sampling scheme may be changed)'. The new line now carries the exception, so it says what the source says and the first reading's point is settled."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2287,18 +2567,26 @@
       "items": [
         "B4-cmr-cardiomyopathy-08"
       ],
-      "ref": "cp-mm-hct"
+      "ref": "cp-mm-hct",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI mapping consensus 2017 p. 5, T1 mapping/ECV item 5: hematocrit immediately before the scan if possible, otherwise within 24 h."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
       "section": "technique",
-      "text": "Arrhythmogenic cardiomyopathy: short-axis cines, consider 5–6 mm slices; transaxial or oblique transaxial cines (5–6 mm) covering the RV, including the RVOT; an RV vertical long axis, aligned with tricuspid inflow",
+      "text": "Arrhythmogenic cardiomyopathy: LV structure and function cines, consider 5–6 mm slices; transaxial or oblique transaxial cines (5–6 mm) covering the RV, including the RVOT; an RV vertical long axis, aligned with tricuspid inflow",
       "items": [
         "B4-cmr-cardiomyopathy-02",
         "B4-cmr-cardiomyopathy-03"
       ],
       "ref": "cp-p-avc",
-      "was": "Cine SSFP | 4CH | Can do as a stack for ARVC"
+      "was": "Cine SSFP | 4CH | Can do as a stack for ARVC",
+      "recheck": {
+        "agrees": true,
+        "note": "First reading: SCMR protocols 2020 p. 13, arrhythmogenic ventricular cardiomyopathy items 1-2: LV structure and function, consider 5-6 mm slices; transaxial or oblique transaxial bSSFP cines (5-6 mm) covering the RV including the RVOT; an RV vertical long-axis view aligned with tricuspid inflow is recommended. The source's 5-6 mm applies to the whole LV function module, not only the short axis. Second reading, after the fix: Read SCMR protocols 2020 p. 13, arrhythmogenic ventricular cardiomyopathy items 1-2: 'LV structure and function - consider 5-6 mm slice thickness'; transaxial or oblique transaxial bSSFP cines (5-6 mm) covering the RV including the RVOT; an RV vertical long-axis view aligned with tricuspid inflow is recommended. The new line applies 'consider 5-6 mm' to the LV structure and function cines as a whole, not only the short axis, so the first reading's point is settled; numbers and the hedge match."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2308,7 +2596,11 @@
         "B4-cmr-cardiomyopathy-02"
       ],
       "ref": "cp-p-hcm",
-      "was": "Cine SSFP | 3CH | LVOT, mitral, aortic valve, can do as a stack for HOCM"
+      "was": "Cine SSFP | 3CH | LVOT, mitral, aortic valve, can do as a stack for HOCM",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 12, hypertrophic cardiomyopathy item 2: bSSFP cine in a 3-chamber view for turbulence and systolic anterior motion of the mitral valve or chordae."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2318,7 +2610,11 @@
         "B4-cmr-cardiomyopathy-02"
       ],
       "ref": "cp-p-hcm",
-      "was": "can do as a stack for HOCM"
+      "was": "can do as a stack for HOCM",
+      "recheck": {
+        "agrees": true,
+        "note": "Local practice line: the old protocol says the 3-chamber cine 'can do as a stack for HOCM'; the line says the same and does not claim the source says it (SCMR protocols 2020 p. 12 does not)."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2327,7 +2623,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-02"
       ],
-      "ref": "cp-p-hcm"
+      "ref": "cp-p-hcm",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 12, item 2: phase velocity measurements for the gradient, in-plane in the 3-chamber view or through-plane perpendicular to the LVOT, if LVOT obstruction is present."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2337,7 +2637,11 @@
         "B4-cmr-cardiomyopathy-04"
       ],
       "ref": "cp-ll-rule",
-      "was": "T2 mapping | optional, helpful in myocarditis"
+      "was": "T2 mapping | optional, helpful in myocarditis",
+      "recheck": {
+        "agrees": true,
+        "note": "Lake Louise 2018 accepted manuscript p. 2, abstract: in suspected acute or active myocardial inflammation, strong imaging evidence rests on at least one T2-based criterion (increased T2 relaxation time or increased signal in T2-weighted images) with at least one T1-based criterion."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2346,7 +2650,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-04"
       ],
-      "ref": "cp-ll-t3"
+      "ref": "cp-ll-t3",
+      "recheck": {
+        "agrees": true,
+        "note": "Lake Louise 2018 accepted manuscript p. 51, Table 3: T1-based imaging is a regional or global increase of native T1 or ECV, or high signal in a non-ischemic distribution pattern on LGE."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2355,7 +2663,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-04"
       ],
-      "ref": "cp-mm-patchy"
+      "ref": "cp-mm-patchy",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI mapping consensus 2017 p. 5, item 6b: for patchy disease a long-axis map is mandatory, 4-chamber for amyloid to show the base-to-apex gradient, in addition to basal and mid short-axis maps."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2364,7 +2676,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-07"
       ],
-      "ref": "cp-am-t3-lge"
+      "ref": "cp-am-t3-lge",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety amyloid imaging consensus 2021, part 1, PDF p. 17, Table 3, LGE imaging: standard magnitude inversion recovery LGE is not recommended; phase-sensitive reconstruction is preferred."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2373,7 +2689,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-05"
       ],
-      "ref": "cp-am-gbca"
+      "ref": "cp-am-gbca",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety amyloid imaging consensus 2021, part 1, PDF p. 16: partially protein-bound agents (gadobenate) should not be used, as neither the ECV technique nor the characteristic amyloid LGE pattern is reliable."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2382,7 +2702,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-04"
       ],
-      "ref": "cp-mm-patchy"
+      "ref": "cp-mm-patchy",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI mapping consensus 2017 p. 5, item 6b: 3-chamber map for Anderson-Fabry disease to assess basal inferolateral scar."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2391,7 +2715,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-01"
       ],
-      "ref": "cp-p-siderotic"
+      "ref": "cp-p-siderotic",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 13, siderotic cardiomyopathy item 2: advanced tissue characterization using T2* mapping."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2400,7 +2728,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-04"
       ],
-      "ref": "cp-mm-slices"
+      "ref": "cp-mm-slices",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI mapping consensus 2017 p. 5, item 6a: for global/diffuse disease, basal and mid short-axis maps with an optional single long-axis map."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2409,7 +2741,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-04"
       ],
-      "ref": "cp-mm-patchy"
+      "ref": "cp-mm-patchy",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI mapping consensus 2017 p. 5, item 6b: for patchy disease at least one long-axis map is mandatory, in addition to basal and mid short-axis maps."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2418,7 +2754,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-04"
       ],
-      "ref": "cp-mm-apex"
+      "ref": "cp-mm-apex",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI mapping consensus 2017 p. 5, scan planning item 3: minimize through-plane partial volume; caution is required in short-axis views of the apex."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2427,7 +2767,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-05"
       ],
-      "ref": "cp-mm-agent"
+      "ref": "cp-mm-agent",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI mapping consensus 2017 p. 5, T1 mapping/ECV item 3: an extracellular contrast agent with non-protein-bound distribution should be used for ECV."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2437,7 +2781,11 @@
         "B4-cmr-cardiomyopathy-09"
       ],
       "ref": "cp-p-rv",
-      "was": "1 | Cine SSFP | RV2CH/RV3CH/RVOT | RV morphology and function"
+      "was": "1 | Cine SSFP | RV2CH/RV3CH/RVOT | RV morphology and function",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 7, RV structure and function item 2: RV vertical long-axis view aligned with tricuspid inflow and an RVOT view. The RV 3-chamber is labelled local practice and matches the old protocol's optional row."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2447,7 +2795,11 @@
         "B4-cmr-cardiomyopathy-09"
       ],
       "ref": "cp-p-valve",
-      "was": "2 | Cine SSFP | Aortic valve (en face) | Valve morphology, orifice"
+      "was": "2 | Cine SSFP | Aortic valve (en face) | Valve morphology, orifice",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 16, valvular disease items 1a-b: bSSFP cine in the plane of the valve for morphology; for planimetry of a stenotic valve, a contiguous or slightly overlapping stack from orifice level to immediately downstream."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2457,7 +2809,11 @@
         "B4-cmr-cardiomyopathy-09"
       ],
       "ref": "cp-p-constrict",
-      "was": "3 | Cine SSFP | SAX Free breathing | For pericardial constriction"
+      "was": "3 | Cine SSFP | SAX Free breathing | For pericardial constriction",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 17, pericardial disease item 4a-d: real-time imaging during deep breathing, mid-ventricular short axis preferred, temporal resolution preferably below 60 ms, at least 2 complete respiratory cycles, early diastolic septal flattening or inversion at the onset of inspiration consistent with constrictive physiology."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2466,7 +2822,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-09"
       ],
-      "ref": "cp-p-restrictive"
+      "ref": "cp-p-restrictive",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 13, restrictive cardiomyopathy item 4: optional, to exclude constrictive physiology, real-time cine in the mid-LV short axis during dynamic breathing."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2476,7 +2836,11 @@
         "B4-cmr-cardiomyopathy-10"
       ],
       "ref": "cp-p-rt",
-      "was": "If gating issues, switch to cineDL (less sensitive to heart rate changes)"
+      "was": "If gating issues, switch to cineDL (less sensitive to heart rate changes)",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 5, item 7a and 7c: for irregular rhythms or inability to breath-hold, real-time cine may be used to assess LV function; quantitation is typically less accurate and precise."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2486,7 +2850,11 @@
         "B4-cmr-cardiomyopathy-10"
       ],
       "ref": "cp-p-gating",
-      "was": "If gating issues, switch to cineDL (less sensitive to heart rate changes)"
+      "was": "If gating issues, switch to cineDL (less sensitive to heart rate changes)",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 1, field strength item 1: ECG gating may be more problematic at 3 T; where the ECG is unreliable, peripheral pulse gating may succeed for retrospectively gated acquisitions such as cine."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2496,7 +2864,11 @@
         "B4-cmr-cardiomyopathy-10"
       ],
       "ref": "cp-p-band",
-      "was": "if banding artifacts, switch to GRE or cineDL; For small banding artifacts overlying portion of the myocardium (typically at lung interface), can try changing center frequency."
+      "was": "if banding artifacts, switch to GRE or cineDL; For small banding artifacts overlying portion of the myocardium (typically at lung interface), can try changing center frequency.",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 5, items 4a-b: at 3 T spoiled gradient-echo can be considered as an alternative; banding is reduced or moved by shimming, reducing the TR and adjusting the RF frequency (a frequency scout can help)."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2506,7 +2878,11 @@
         "B4-cmr-cardiomyopathy-11"
       ],
       "ref": "cp-p-band",
-      "was": "GRE should be done post-contrast"
+      "was": "GRE should be done post-contrast",
+      "recheck": {
+        "agrees": true,
+        "note": "Local practice line: the owner's ruling on B4-cmr-cardiomyopathy-11 keeps gradient-echo cines after contrast, labelled local practice. SCMR protocols 2020 p. 5 does not say it and the line does not claim so."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2516,7 +2892,11 @@
         "B4-cmr-cardiomyopathy-12"
       ],
       "ref": "cp-pp-verify",
-      "was": "Try to get additional slices to confirm LGE if seen at the scanner."
+      "was": "Try to get additional slices to confirm LGE if seen at the scanner.",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR post-processing 2020 p. 9, criteria c.ii: verify LGE in at least one other orthogonal plane and/or repeat the same plane after changing the readout direction."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2526,7 +2906,11 @@
         "B4-cmr-cardiomyopathy-12"
       ],
       "ref": "cp-p-lge-ss",
-      "was": "If difficult with breath-hold, try single shot LGE."
+      "was": "If difficult with breath-hold, try single shot LGE.",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 8, item 1b: single-shot imaging (bSSFP readout) as backup for irregular heartbeat and/or difficulty breath-holding."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2535,7 +2919,11 @@
       "items": [
         "B4-cmr-cardiomyopathy-13"
       ],
-      "ref": "cp-p-darkblood"
+      "ref": "cp-p-darkblood",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR protocols 2020 p. 9, item 9a: optional dark-blood LGE; if available, flow-independent dark-blood techniques may be helpful in differentiating subendocardial LGE from blood pool."
+      }
     },
     {
       "page": "cmr-cardiomyopathy",
@@ -2545,7 +2933,11 @@
         "B4-cmr-cardiomyopathy-13"
       ],
       "ref": "cp-p-lge-ss",
-      "was": "If still not working, do cine IRs in multiple planes. Can use raw MOLLI sequences as a double check for LGE."
+      "was": "If still not working, do cine IRs in multiple planes. Can use raw MOLLI sequences as a double check for LGE.",
+      "recheck": {
+        "agrees": true,
+        "note": "Local practice line: the owner's ruling on B4-cmr-cardiomyopathy-13 keeps cine IR in several planes and the raw MOLLI images when LGE fails or is doubtful, labelled local practice. SCMR protocols 2020 p. 8 does not give them and the line does not claim so."
+      }
     },
     {
       "page": "myocarditis",
@@ -2554,7 +2946,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t3-t2"
+      "ref": "my-t3-t2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 3 on manuscript p51 from the page image (the text layer drops ≥, † and ↑). The updated column is headed '(2 out of 2)'; the T2-weighted entry is 'Regional high T2 SI or Global T2 SI ratio ≥2.0 in T2-w CMR images', target 'Myocardial edema'. Matches, edge ≥ included."
+      }
     },
     {
       "page": "myocarditis",
@@ -2563,7 +2959,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t3-t2"
+      "ref": "my-t3-t2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 3 on manuscript p51 from the page image (the text layer drops ≥, † and ↑). 'Regional or global increase of myocardial T2 relaxation time', target myocardial edema. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2572,7 +2972,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t3-t1"
+      "ref": "my-t3-t1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 3 on manuscript p51 from the page image (the text layer drops ≥, † and ↑). 'Regional or global increase of native myocardial T1 relaxation time'; target '↑T1 – edema (intra or extra-cellular), hyperemia/capillary leak, necrosis, fibrosis'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2581,7 +2985,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t3-targets"
+      "ref": "my-t3-targets",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 3 on manuscript p51 from the page image (the text layer drops ≥, † and ↑). '... or ECV' under regional or global increase; target '↑ECV – edema (extracellular), hyperemia/capillary leak, necrosis, fibrosis'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2590,7 +2998,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-lge-target"
+      "ref": "my-lge-target",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 3 (p51 image): 'Areas with high SI in a non-ischemic distribution pattern in LGE images'; p22: LGE 'detects acute myocyte necrosis, focal fibrosis and scarring, and to some extent, acute extracellular edema'. Matches, with the 'to some extent' hedge kept."
+      }
     },
     {
       "page": "myocarditis",
@@ -2599,7 +3011,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-scope"
+      "ref": "my-scope",
+      "recheck": {
+        "agrees": true,
+        "note": "p24: 'the Lake Louise Criteria are only suitable for patients with suspected active/acute inflammation'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2608,7 +3024,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-rule"
+      "ref": "my-rule",
+      "recheck": {
+        "agrees": true,
+        "note": "p22: in patients with a significant clinical pre-test probability, CMR 'provides strong evidence for acute myocardial inflammation, if at least one criterion in each of the following 2 categories is positive', the two being the T2-based and the T1-based marker. Matches the rule and its condition."
+      }
     },
     {
       "page": "myocarditis",
@@ -2617,7 +3037,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-mandatory"
+      "ref": "my-mandatory",
+      "recheck": {
+        "agrees": true,
+        "note": "p22: because edema is an essential component of acute or active inflammation, a specific marker for edema (T2-weighted images or T2 mapping) 'is considered mandatory'. Matches, 'considered' kept."
+      }
     },
     {
       "page": "myocarditis",
@@ -2626,7 +3050,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t2map-alt"
+      "ref": "my-t2map-alt",
+      "recheck": {
+        "agrees": true,
+        "note": "p22: T2 by T2 mapping 'is a reliable marker for myocardial edema, and is recommended as an alternative to T2-weighted CMR images'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2635,7 +3063,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t3-regional"
+      "ref": "my-t3-regional",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 3 footnote † (p51 image): 'Regional refers to an area of at least 10 contiguous pixels'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2644,7 +3076,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t3-normals"
+      "ref": "my-t3-normals",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 3 footnote †† (p51 image) sits on the T2 SI ratio ≥2.0, the T2 relaxation time, and native T1 or ECV: 'Published or local normal values, LV coverage and proper analysis tools must be acknowledged'. Matches (the source also puts it on the original EGE ratio)."
+      }
     },
     {
       "page": "myocarditis",
@@ -2653,7 +3089,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t3-t1lge"
+      "ref": "my-t3-t1lge",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 3 footnote § (p51 image): 'If paired with LGE to diagnose myocarditis, the areas of T1 abnormality should be beyond that detected by LGE imaging'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2662,7 +3102,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t2-ratio"
+      "ref": "my-t2-ratio",
+      "recheck": {
+        "agrees": true,
+        "note": "p16 (page image for the dropped symbol): ratio of myocardial signal to a reference region in skeletal muscle within the same image, 'with a ratio of ≥2.0 considered abnormal'. Matches, edge ≥."
+      }
     },
     {
       "page": "myocarditis",
@@ -2671,7 +3115,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t2-ratio-fn"
+      "ref": "my-t2-ratio-fn",
+      "recheck": {
+        "agrees": true,
+        "note": "p16: involvement of skeletal muscle in a systemic inflammatory disease 'may yield false negative results for the ratio'. Matches, 'may' kept."
+      }
     },
     {
       "page": "myocarditis",
@@ -2680,7 +3128,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-lge-pattern"
+      "ref": "my-lge-pattern",
+      "recheck": {
+        "agrees": true,
+        "note": "p10: lesions 'tend to be patchy, subepicardial (in contrast to ischemic lesions which involve the subendocardium), mid-wall, and favor the basal to mid inferolateral walls'. Matches, 'tend to' kept."
+      }
     },
     {
       "page": "myocarditis",
@@ -2689,7 +3141,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-lge-severe"
+      "ref": "my-lge-severe",
+      "recheck": {
+        "agrees": true,
+        "note": "p11: 'Exceptions do occur, and in severe inflammation, the high signal intensity regions may extend fully through to the subendocardium'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2698,7 +3154,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-lge-eos"
+      "ref": "my-lge-eos",
+      "recheck": {
+        "agrees": true,
+        "note": "p11: hypereosinophilia syndromes 'typically' show a circumferential subendocardial LGE pattern not localized to any specific coronary territory. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2707,7 +3167,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t3-support"
+      "ref": "my-t3-support",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 3 on manuscript p51 from the page image (the text layer drops ≥, † and ↑). Supportive row: 'Pericardial effusion in cine CMR images or High signal intensity of the pericardium in LGE images or T1 mapping or T2 mapping', target 'Pericardial inflammation'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2716,7 +3180,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t3-wma"
+      "ref": "my-t3-wma",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 3 on manuscript p51 from the page image (the text layer drops ≥, † and ↑). Supportive row: 'Systolic LV wall motion abnormality in cine CMR images', target 'LV dysfunction'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2725,7 +3193,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-peri"
+      "ref": "my-peri",
+      "recheck": {
+        "agrees": true,
+        "note": "p12: 'Pericardial abnormalities indicating inflammation are considered a supportive criterion'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2734,7 +3206,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-peri-effusion"
+      "ref": "my-peri-effusion",
+      "recheck": {
+        "agrees": true,
+        "note": "p11: pericardial effusion alone 'does not prove pericarditis, as this may simply reflect coexisting heart failure'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2743,7 +3219,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-func-supportive"
+      "ref": "my-func-supportive",
+      "recheck": {
+        "agrees": true,
+        "note": "p11: 'Overall, functional abnormalities are considered a supportive criterion for myocardial inflammation'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2752,7 +3232,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-func"
+      "ref": "my-func",
+      "recheck": {
+        "agrees": true,
+        "note": "p11: 'ventricular dysfunction is not a very sensitive nor specific finding for myocardial inflammation'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2761,7 +3245,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-orig-year"
+      "ref": "my-orig-year",
+      "recheck": {
+        "agrees": true,
+        "note": "p3 gives 2009 as the year of the original criteria; Table 3 (p51 image) heads them 'Original Lake Louise Criteria I (Any 2 out of 3)'. Matches. The manuscript's p3 sentence has a slip ('2 out of 4 three criteria'); the table is unambiguous."
+      }
     },
     {
       "page": "myocarditis",
@@ -2770,7 +3258,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t3-original"
+      "ref": "my-t3-original",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 3 on manuscript p51 from the page image (the text layer drops ≥, † and ↑). Original column: 'Regional high T2 SI or Global T2 SI ratio ≥2.0 in T2-w CMR images'. Matches. The quote given is for the EGE row, but the page supports the statement."
+      }
     },
     {
       "page": "myocarditis",
@@ -2779,7 +3271,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t3-original"
+      "ref": "my-t3-original",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 3 on manuscript p51 from the page image (the text layer drops ≥, † and ↑). Original column: 'SI ratio myocardium/skeletal muscle (EGE ratio) of ≥4.0 in EGE images'. Matches, edge ≥ (p16 also gives ≥4.0)."
+      }
     },
     {
       "page": "myocarditis",
@@ -2788,7 +3284,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t3-original"
+      "ref": "my-t3-original",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 3 on manuscript p51 from the page image (the text layer drops ≥, † and ↑). Original column: 'Areas with high SI in a non-ischemic distribution pattern in LGE images'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2797,7 +3297,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-original-keep"
+      "ref": "my-original-keep",
+      "recheck": {
+        "agrees": true,
+        "note": "p15: the original criteria give good overall diagnostic performance 'and thus should remain in use in centers which have good experience with their application'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2806,7 +3310,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-original-ege"
+      "ref": "my-original-ege",
+      "recheck": {
+        "agrees": true,
+        "note": "p17: centers experienced in EGE and without access to mapping sequences 'may prefer to use the original Lake Louise Criteria that include EGE'. Matches, both conditions and 'may' kept."
+      }
     },
     {
       "page": "myocarditis",
@@ -2815,7 +3323,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-etiology"
+      "ref": "my-etiology",
+      "recheck": {
+        "agrees": true,
+        "note": "p9: CMR detects signal changes from inflammation 'but in most cases does not define the etiologies'. Matches, 'in most cases' kept."
+      }
     },
     {
       "page": "myocarditis",
@@ -2824,7 +3336,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-emb"
+      "ref": "my-emb",
+      "recheck": {
+        "agrees": true,
+        "note": "p8: 'Endomyocardial biopsy (EMB) is still the gold standard for identifying the specific etiology of myocarditis'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2833,7 +3349,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-emb-guide"
+      "ref": "my-emb-guide",
+      "recheck": {
+        "agrees": true,
+        "note": "p8: pre-procedural localization of inflammatory changes on CMR 'may reduce sampling errors'. Matches, 'may' kept."
+      }
     },
     {
       "page": "myocarditis",
@@ -2842,7 +3362,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-congestion"
+      "ref": "my-congestion",
+      "recheck": {
+        "agrees": true,
+        "note": "p10: myocardial edema 'can also occur due to venous congestion as in acute decompensated heart failure'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2851,7 +3375,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t1-specific"
+      "ref": "my-t1-specific",
+      "recheck": {
+        "agrees": true,
+        "note": "p19: increased myocardial T1 'should be considered a sensitive marker for diseased myocardium, and not necessarily specific to the activity of the disease'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2860,7 +3388,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t1-confound"
+      "ref": "my-t1-confound",
+      "recheck": {
+        "agrees": true,
+        "note": "p23: the reader should remain mindful of underlying non-inflammatory disease causing diffuse fibrosis or infiltration, 'which may have a confounding effect' on the meaning of T1 prolongation on mapping. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2869,7 +3401,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-lge-alone"
+      "ref": "my-lge-alone",
+      "recheck": {
+        "agrees": true,
+        "note": "p18: 'LGE used in isolation is not recommended, however, as it is not very sensitive in very mild cases, and is not specific for active/acute inflammation'. Matches; the source adds 'especially in cases of predominantly global edema', an emphasis not a condition."
+      }
     },
     {
       "page": "myocarditis",
@@ -2878,7 +3414,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-lge-dating"
+      "ref": "my-lge-dating",
+      "recheck": {
+        "agrees": true,
+        "note": "p17: 'LGE imaging alone cannot, by itself, reliably differentiate between a recent and remote episode of myocarditis'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2887,7 +3427,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-window"
+      "ref": "my-window",
+      "recheck": {
+        "agrees": true,
+        "note": "p5: the course of inflammation 'limits the optimal sensitivity for diagnostic imaging to a few weeks from presentation'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2896,7 +3440,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-later"
+      "ref": "my-later",
+      "recheck": {
+        "agrees": true,
+        "note": "p55: 'Very mild changes or mild ongoing inflammation and edema may not be detectable during later stages'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2905,7 +3453,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-pr-local"
+      "ref": "my-pr-local",
+      "recheck": {
+        "agrees": true,
+        "note": "p55: 'it is recommended that centres use a local standard protocol for all cases in which active inflammation should be either ruled out or confirmed, even in follow-up studies'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2914,7 +3466,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-pr-coverage"
+      "ref": "my-pr-coverage",
+      "recheck": {
+        "agrees": true,
+        "note": "p55: 'necessary to obtain full coverage of the myocardium with at least one sequence from each of the T1 and T2 categories'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2923,7 +3479,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-pr-regional"
+      "ref": "my-pr-regional",
+      "recheck": {
+        "agrees": true,
+        "note": "p55: 'CMR cannot detect regional inflammation which is not present in the slice(s) examined'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2932,7 +3492,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-pr-slices"
+      "ref": "my-pr-slices",
+      "recheck": {
+        "agrees": true,
+        "note": "p58: for tissue characterization, whole LV coverage 'will increase the diagnostic yield' and 'At least 3 short-axis slices covering the LV should be obtained'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2941,7 +3505,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-pr-diffuse"
+      "ref": "my-pr-diffuse",
+      "recheck": {
+        "agrees": true,
+        "note": "p55: in the absence of regional findings, sequences for diffuse disease (T2 mapping, T2 ratio, T1 mapping, ECV) 'should be sampled, usually to obtain an average of measurements from at least three locations'. Matches, 'usually' kept."
+      }
     },
     {
       "page": "myocarditis",
@@ -2950,7 +3518,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-pr-t2map"
+      "ref": "my-pr-t2map",
+      "recheck": {
+        "agrees": true,
+        "note": "p59 item ix: at least 3 (ideally whole LV coverage) short axis slices, 'commonly' near the beginning, middle and end of the central 1/3 of the LV, to minimize volume averaging errors in the basal and apical thirds. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2959,7 +3531,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-pr-t1map"
+      "ref": "my-pr-t1map",
+      "recheck": {
+        "agrees": true,
+        "note": "p59 item x: 'Copy the same 3 (ideally whole LV coverage) slice positions as was used for T2 mapping'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2968,7 +3544,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-mapping-local"
+      "ref": "my-mapping-local",
+      "recheck": {
+        "agrees": true,
+        "note": "p13: mapping is sensitive to hardware and software, so 'local validation should be performed and benchmarked against established norms for a chosen method'; 'Validated diagnostic thresholds are likely to be method-specific'. Matches, 'likely' kept."
+      }
     },
     {
       "page": "myocarditis",
@@ -2977,7 +3557,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-pr-t2ratio"
+      "ref": "my-pr-t2ratio",
+      "recheck": {
+        "agrees": true,
+        "note": "p59 item viii: TE 'at 65 ms (for which the ratio has been validated), triggered on every 2nd or, in heart rates above 80 beats/min, every 3rd heart beat'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2986,7 +3570,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t2-ratio-var"
+      "ref": "my-t2-ratio-var",
+      "recheck": {
+        "agrees": true,
+        "note": "p16: 'The ratio may vary slightly between MR systems, and also depends on the use of the integrated body coil'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -2995,7 +3583,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-pr-gdfree"
+      "ref": "my-pr-gdfree",
+      "recheck": {
+        "agrees": true,
+        "note": "p55: where gadolinium is not desirable 'or in certain patients with a very low pre-test likelihood for acute coronary syndrome', a cine and mapping only protocol 'may be considered in institutions experienced in mapping' with locally validated normal ranges. Matches with every condition and 'may be considered'."
+      }
     },
     {
       "page": "myocarditis",
@@ -3004,7 +3596,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t4-function"
+      "ref": "my-t4-function",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 4 (p52): presence/location of global or regional systolic dysfunction, LVEDV, LVESV, EF, SV and SVI, CI. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -3013,7 +3609,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t4-edema"
+      "ref": "my-t4-edema",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 4 (p52): 'Presence, extent and localization of visually apparent edema; T2 SI ratio or native T2'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -3022,7 +3622,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t4-hyperemia"
+      "ref": "my-t4-hyperemia",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 4 (p52): hyperemia and capillary leakage, 'Native T1 or ECV'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -3031,7 +3635,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t4-necrosis"
+      "ref": "my-t4-necrosis",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 4 (p52): 'Presence, extent and localization of visually apparent necrosis or scar on LGE imaging; Native T1 or ECV'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -3040,7 +3648,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t4-pericardium"
+      "ref": "my-t4-pericardium",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 4 (p52): effusion presence, extent and localization; signal increase in LGE, T2- or T1-mapping; 'Pericardial thickness if >3mm'; hemodynamic relevance if applicable: evidence of constriction. Matches, edge > kept."
+      }
     },
     {
       "page": "myocarditis",
@@ -3049,7 +3661,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-t4-note"
+      "ref": "my-t4-note",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 4 footnote (p52): native T1 and ECV 'are also sensitive to, although not specific for, myocardial inflammation and edema, as these parameters also reflect chronic changes, such as focal and diffuse myocardial fibrosis'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -3058,7 +3674,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-rep-quality"
+      "ref": "my-rep-quality",
+      "recheck": {
+        "agrees": true,
+        "note": "p23: 'ensure that artefacts and areas with inadequate image quality are excluded from the analysis'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -3067,7 +3687,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-rep-qual"
+      "ref": "my-rep-qual",
+      "recheck": {
+        "agrees": true,
+        "note": "p23: evaluation 'qualitatively (regional function, regional edema, regional necrosis/scarring, pericardial effusion) and quantitatively (for signal intensity ratios and mapping)'. Matches."
+      }
     },
     {
       "page": "myocarditis",
@@ -3076,7 +3700,11 @@
       "items": [
         "myocarditis-by-cmr"
       ],
-      "ref": "my-rep-serratus"
+      "ref": "my-rep-serratus",
+      "recheck": {
+        "agrees": true,
+        "note": "p23: skeletal muscle signal for the T2 SI ratio 'should be measured in the serratus anterior muscle if accessible'. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3085,7 +3713,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-def"
+      "ref": "hc-def",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §2.3 on PDF p.9 (e1247): adults, maximal end-diastolic wall thickness ≥15 mm anywhere in the left ventricle, in the absence of another cause of hypertrophy. Threshold, edge and condition match."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3094,7 +3726,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-def-limited"
+      "ref": "hc-def-limited",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §2.3, p.9: 13-14 mm can be diagnostic in family members of a patient with HCM or with a positive genetic test identifying a pathogenic or likely pathogenic variant. Matches, hedge 'can be' kept."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3103,7 +3739,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-def-child-25"
+      "ref": "hc-def-child-25",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §2.3, p.9: a z-score >2.5 'may be appropriate' to identify early HCM in asymptomatic children with no family history; the z-score is body surface area adjusted. Edge (>) and hedge match."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3112,7 +3752,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-def-child-2"
+      "ref": "hc-def-child-2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §2.3, p.9: with a definitive family history or a positive genetic test, a z-score >2 'may suffice for early diagnosis'. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3121,7 +3765,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-echo-cmr"
+      "ref": "hc-echo-cmr",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.3 supportive text 3, p.17 (e1255): maximal LV wall thickness can be underestimated (or overestimated) with echocardiography compared with CMR. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3130,7 +3778,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-focal-cmr"
+      "ref": "hc-focal-cmr",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.3 supportive text 1, p.17: when echocardiography is nondiagnostic or inconclusive, CMR can identify focal LVH, particularly when confined to the anterolateral wall, posterior septum and apex. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3139,7 +3791,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-pattern"
+      "ref": "hc-pattern",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §2.3, p.9: nearly any pattern and distribution of LV wall thickening can be observed, basal anterior septum in continuity with the anterior free wall the most common location. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3148,7 +3804,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-focal"
+      "ref": "hc-focal",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §2.3, p.9: in a subset, hypertrophy can be limited and focal, confined to only 1 or 2 LV segments with normal LV mass. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3157,7 +3817,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-sam"
+      "ref": "hc-sam",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §2.3, p.9: SAM and hyperdynamic LV function are common but not pathognomonic and not required for a clinical diagnosis. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3166,7 +3830,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-phenotype"
+      "ref": "hc-phenotype",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §2.3, p.9: the list of six abnormalities that are not diagnostic but can be part of the phenotype matches. The line drops only the source's bracketed description of the papillary insertion ('in the absence of chordae tendineae'), which changes no meaning."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3175,7 +3843,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-genotype"
+      "ref": "hc-genotype",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §2.3, p.9: carriers of a pathogenic or likely pathogenic variant without increased wall thickness 'should be considered at risk for subsequent development of, but not yet having, clinically evident HCM'. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3184,7 +3856,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-mimics"
+      "ref": "hc-mimics",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.3 supportive text 2, p.17: pattern and location of LVH, cavity dimensions and pattern and distribution of LGE 'can aid' in telling HCM from other inherited cardiomyopathies, infiltrative cardiomyopathies and secondary hypertrophy from pressure overload, with the same examples. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3193,7 +3869,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-t8-lvh"
+      "ref": "hc-t8-lvh",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 8, p.27 (e1265), Massive LVH: wall thickness ≥30 mm in any segment within the chamber by echocardiography or CMR. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3202,7 +3882,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-t8-lvh"
+      "ref": "hc-t8-lvh",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 8, p.27: consideration is also given to borderline values of ≥28 mm in individual patients at the discretion of the treating cardiologist. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3211,7 +3895,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-t8-lvh-child"
+      "ref": "hc-t8-lvh-child",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 8, p.27: for children no absolute or z-score threshold has been established; a maximal wall thickness corresponding to a z-score ≥20 (and >10 with other risk factors) 'appears reasonable'. Numbers, edges and hedge match."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3220,7 +3908,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-t8-ef"
+      "ref": "hc-t8-ef",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 8, p.27: systolic dysfunction with EF <50% by echocardiography or CMR. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3229,7 +3921,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-t8-aneurysm"
+      "ref": "hc-t8-aneurysm",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 8, p.27: apical aneurysm is a discrete thin-walled dyskinetic or akinetic segment with transmural scar or LGE of the most distal portion of the LV chamber, independent of size. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3238,7 +3934,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-t8-aneurysm-child"
+      "ref": "hc-t8-aneurysm-child",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 8, p.27: in children, apical aneurysm is uncommon and the risk has not been studied. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3247,7 +3947,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-t8-lge"
+      "ref": "hc-t8-lge",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 8, p.27: extensive LGE, representing replacement fibrosis, quantified or estimated by visual inspection, comprising ≥15% of LV mass. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3256,16 +3960,24 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-t8-lge-child"
+      "ref": "hc-t8-lge-child",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 8, p.27: the extent of LGE conferring risk has not been defined in children. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
       "section": "categories",
-      "text": "For sudden death risk, contrast-enhanced CMR can further characterize maximum LV wall thickness in any segment, EF, LV apical aneurysm, and the presence and extent of LGE.",
+      "text": "For sudden death risk, when history, echocardiography and ambulatory monitoring show no increased risk or the risk stays uncertain, contrast-enhanced CMR can further characterize maximum LV wall thickness in any segment, EF, LV apical aneurysm, and the presence and extent of LGE.",
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-cmr-assess"
+      "ref": "hc-cmr-assess",
+      "recheck": {
+        "agrees": true,
+        "note": "First reading: Read §7.1.1 supportive text 2, p.27: contrast-enhanced CMR can further characterize maximum LV wall thickness in any segment, EF, LV apical aneurysm and presence and extent of LGE. The four items match; the source says this of patients with no evidence of increased risk after history, echocardiography and ambulatory monitoring or whose risk remains uncertain, a setting the line leaves to the Class 1 recommendation (statement 198) without changing what CMR can show. Second reading, after the fix: Read AHA/ACC 2024 section 7.1.1 supportive text 2 (PDF p. 27): if a patient has no evidence of increased sudden death risk after family and personal history, echocardiography and ambulatory monitoring, or risk stratification otherwise remains uncertain, contrast-enhanced CMR 'can provide further characterization' of maximum LV wall thickness in any segment, EF, LV apical aneurysm, and presence and extent of LGE. The new line now states that setting and keeps the four items and 'can', so the first reading's point is settled."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3274,7 +3986,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-lge-risk"
+      "ref": "hc-lge-risk",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.3 supportive text 3, p.17: extensive LGE, often occupying multiple LV segments, is associated with increased risk for life-threatening ventricular arrhythmias, independent of location or pattern within the LV wall. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3283,7 +3999,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-lge-15"
+      "ref": "hc-lge-15",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.3 supportive text 3, p.17: studies have promoted a threshold for extensive LGE of ≥15% of LV mass as a significant (2-fold) increase in sudden death risk; no consensus on the optimal quantification technique(s). Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3292,7 +4012,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-lge-low"
+      "ref": "hc-lge-low",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.3 supportive text 3 where it runs onto p.18 (e1256): absence of (or minimal) LGE is associated with lower risk of sudden cardiac death. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3301,7 +4025,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-aneurysm-echo"
+      "ref": "hc-aneurysm-echo",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.3 supportive text 3, p.17: apical aneurysms may not always be detected by echocardiography. Matches word for word."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3310,7 +4038,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-calculator"
+      "ref": "hc-calculator",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §7.1.1 supportive text 3, p.28 (e1266): the 5-year risk estimate does not take into account systolic dysfunction (EF <50%), apical aneurysm and LGE, and the impact of these on an individual patient's estimate is undetermined. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3319,7 +4051,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-icd-major"
+      "ref": "hc-icd-major",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §7.2 recommendation 3, p.29 (e1267), class 2a (class column checked): adults with ≥1 major risk factors, 'it is reasonable to offer an ICD'. Class and wording match."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3328,7 +4064,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-icd-factors"
+      "ref": "hc-icd-factors",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §7.2 recommendation 3 a-e, p.29: all five major risk factors match, with ≥1 relative ≤50 years, ≥30 mm in any LV segment, ≥1 recent syncope suspected by clinical history to be arrhythmic, apical aneurysm with transmural scar or LGE, EF <50%. The line drops only the source's bracketed gloss on arrhythmic syncope."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3337,7 +4077,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-icd-child"
+      "ref": "hc-icd-child",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §7.2 recommendation 4, p.29, class 2a: children with ≥1 conventional risk factors, including unexplained syncope, massive LVH, NSVT or family history of early HCM-related sudden death, ICD placement is reasonable after considering the relatively high complication rates of long-term ICD placement in younger patients. Class, list and condition match."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3346,7 +4090,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-icd-lge"
+      "ref": "hc-icd-lge",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §7.2 recommendation 6, p.29, class 2b: select adults without major risk factors after clinical assessment, or in whom the ICD decision remains otherwise uncertain, ICD 'may be considered' with extensive LGE on contrast-enhanced CMR or NSVT on ambulatory monitoring. Class and wording match."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3355,7 +4103,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-icd-child-lge"
+      "ref": "hc-icd-child-lge",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §7.2 recommendation 7, p.29, class 2b: in pediatric patients 'it can be useful to consider additional factors such as extensive LGE on contrast-enhanced CMR imaging and systolic dysfunction in risk stratification for ICD shared decision-making'. Class and wording match."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3364,7 +4116,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-lvoto"
+      "ref": "hc-lvoto",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1, p.11 (e1249): obstruction, at rest or with provocation, is considered present if peak LVOT gradient is ≥30 mm Hg. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3373,7 +4129,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-lvoto-50"
+      "ref": "hc-lvoto-50",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1, p.11: resting or provoked gradients ≥50 mm Hg are generally considered capable of causing symptoms and are the threshold for contemplating advanced pharmacological or invasive therapies if symptoms are refractory to standard management. Matches, hedge and condition kept."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3382,7 +4142,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-lvoto-sam"
+      "ref": "hc-lvoto-sam",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1, p.11: LVOT obstruction is 'primarily caused by SAM of the mitral valve'. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3391,7 +4155,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-lvoto-dynamic"
+      "ref": "hc-lvoto-dynamic",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1, p.11: obstruction is dynamic; gradients vary with heart rate, blood pressure, volume status, activity, medications, food and alcohol intake. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3400,7 +4168,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-lvoto-provoke"
+      "ref": "hc-lvoto-provoke",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1, p.11: provocative maneuvers are recommended if minimal gradients (ie, <30 mm Hg) are observed at rest; maneuvers include standing, Valsalva strain or exercise with simultaneous auscultation or echocardiography. Matches this passage."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3409,7 +4181,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-lvoto-site"
+      "ref": "hc-lvoto-site",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1, p.11: the site and characteristics of obstruction should be identified; management changes with valvular, dynamic LVOT, fixed subvalvular or midcavitary obstruction (hypertrophied/anomalous papillary muscles and/or hyperdynamic LV function with systolic cavity obliteration). Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3418,7 +4194,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-echo-strength"
+      "ref": "hc-echo-strength",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.2 synopsis, p.15 (e1253): characterization of dynamic LVOT obstruction, including the integral role of the mitral valve, is a key strength of echocardiography. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3427,7 +4207,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-srt-anatomy"
+      "ref": "hc-srt-anatomy",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.3 supportive text 4, p.18: CMR can reliably characterize LVOT anatomy that may contribute to SAM-septal contact and obstructive physiology, relevant to planning septal reduction: distribution of septal hypertrophy, abnormally positioned papillary muscles, papillary insertion directly into the mitral valve, accessory muscle bundles, abnormal chordal connections. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3436,7 +4220,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-cmr-1"
+      "ref": "hc-cmr-1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.3 recommendation 1, p.17, class 1: suspected HCM with inconclusive echocardiography, CMR 'is indicated for diagnostic clarification'. Class and wording match."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3445,7 +4233,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-cmr-2"
+      "ref": "hc-cmr-2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.3 recommendation 2, p.17, class 1: LVH with suspicion of alternative diagnoses, including infiltrative or storage disease as well as athlete's heart, CMR 'is useful'. Class and wording match."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3454,7 +4246,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-cmr-3"
+      "ref": "hc-cmr-3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.3 recommendation 3, p.17, class 1: patients not otherwise identified as high risk, or with an ICD decision uncertain after clinical assessment including personal or family history, echocardiography and ambulatory ECG monitoring; CMR 'is beneficial' to assess maximum LV wall thickness, EF, LV apical aneurysm and extent of replacement fibrosis with LGE. Class and wording match."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3463,7 +4259,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-cmr-child"
+      "ref": "hc-cmr-child",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §7.1.2 recommendation 2, p.28 (e1266), class 1 (class column checked): children and adolescents with borderline risk, or an ICD decision uncertain after personal and family history, echocardiography and ambulatory ECG monitoring; CMR 'is beneficial' to assess extent of myocardial fibrosis with LGE. Class and wording match."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3472,7 +4272,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-cmr-4"
+      "ref": "hc-cmr-4",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.3 recommendation 4, p.17, class 1: obstructive HCM with the anatomic mechanism of obstruction inconclusive on echocardiography, CMR 'is indicated to inform the selection and planning' of septal reduction therapy. Class and wording match."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3481,7 +4285,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-cmr-5"
+      "ref": "hc-cmr-5",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.3 recommendation 5, p.17, class 2b: repeat contrast-enhanced CMR on a periodic basis (every 3-5 years) for sudden death risk stratification 'may be considered' to evaluate changes in LGE and other morphologic changes, including EF, development of apical aneurysm or LV wall thickness. Class, interval and hedge match."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3490,7 +4298,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-def"
+      "ref": "hc-def",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §2.3, p.9: the diagnostic measure is the maximal end-diastolic wall thickness anywhere in the left ventricle. Matches."
+      }
     },
     {
       "page": "hypertrophic-cardiomyopathy",
@@ -3499,7 +4311,11 @@
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
-      "ref": "hc-lge-quant"
+      "ref": "hc-lge-quant",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §7.2 supportive text 6, p.30 (e1268): several methods are used to quantify LGE that can yield different results, and no consensus has been achieved about which method is optimal. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3508,7 +4324,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-p2-any"
+      "ref": "am-p2-any",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 2, Table 1 (p. 731): the typical-features heading says ANY of the listed features, with all other causes including hypertension reasonably excluded. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3518,7 +4338,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-p2-wall"
+      "ref": "am-p2-wall",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 2, Table 1 (p. 731), CMR a: LV wall thickness >ULN for sex on SSFP cine CMR. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3528,7 +4352,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-p2-ecv"
+      "ref": "am-p2-ecv",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 2, Table 1 (p. 731), CMR b: Global ECV >0.40; the page's 40% is the same value. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3538,7 +4366,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-p2-lge"
+      "ref": "am-p2-lge",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 2, Table 1 (p. 731), CMR c: Diffuse LGE. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3548,7 +4380,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-p2-kinetics"
+      "ref": "am-p2-kinetics",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 2, Table 1 (p. 731), CMR d: abnormal gadolinium kinetics typical for amyloidosis, myocardial nulling prior to blood pool nulling. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3557,7 +4393,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-p2-uln"
+      "ref": "am-p2-uln",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 2, Table 1 (p. 731), abbreviations footnote: at mid-cavity level the ULN for women/men were 7 mm/9 mm (long axis) and 7 mm/8 mm (short axis). Same numbers, sexes and axes."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3567,7 +4407,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-esc-cmr"
+      "ref": "am-esc-cmr",
+      "recheck": {
+        "agrees": true,
+        "note": "ESC 2021 Table 2 (p. 515): characteristic CMR findings need a and b present, a diffuse subendocardial or transmural LGE, b abnormal gadolinium kinetics, defined in the footnote as nulling preceding or coinciding with the blood pool. Matches, and it does differ from the consensus 'any one' rule."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3577,7 +4421,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-esc-ecv"
+      "ref": "am-esc-ecv",
+      "recheck": {
+        "agrees": true,
+        "note": "ESC 2021 Table 2 (p. 515), CMR c: ECV ≥0.40, 'strongly supportive, but not essential/diagnostic'. Same edge and hedge; the source prints a stray % after 0.40, which the page rightly leaves out."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3587,7 +4435,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-t3-not"
+      "ref": "am-t3-not",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), reporting: Not suggestive = normal LV wall thickness, normal LV mass, no ventricular LGE, normal atrial size. Matches word for word."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3597,7 +4449,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-t3-strong"
+      "ref": "am-t3-strong",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), reporting: Strongly suggestive lists the same seven findings, including significantly increased ECV (>0.40) and small pericardial and/or pleural effusions. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3606,7 +4462,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-t3-equivocal"
+      "ref": "am-t3-equivocal",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), reporting: 'Equivocal: Findings not described above.' Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3615,7 +4475,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-t3-required"
+      "ref": "am-t3-required",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701): the overall interpretation into the three categories is marked Required. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3624,7 +4488,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-t3-context"
+      "ref": "am-t3-context",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701): 'Interpret the CMR results in the context of prior evaluation' is marked Recommended. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3634,7 +4502,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-t3-cannot"
+      "ref": "am-t3-cannot",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), follow-up recommendations: 'Strongly suggestive CMR findings cannot distinguish AL from ATTR cardiac amyloidosis.' Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3643,7 +4515,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-p1-report-markers"
+      "ref": "am-p1-report-markers",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, key recommendations for standardized techniques, CMR (p. 702): amyloid-specific markers such as native T1 mapping and ECV should be assessed and reported when available. Matches with its 'when available'."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3652,7 +4528,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-p1-report-highlight"
+      "ref": "am-p1-report-highlight",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, p. 700: interpretation and reporting should highlight effusions, atrial thrombi, long axis function and stroke volumes in addition to LV and right ventricular ejection fraction. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3663,7 +4543,11 @@
         "B4-cmr-cardiomyopathy-25"
       ],
       "ref": "am-t3-wall",
-      "was": "small LV with thick walls"
+      "was": "small LV with thick walls",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), LV wall thickness: >laboratory ULN for sex on SSFP cine CMR and increased relative wall thickness >0.42. Same threshold and edge; the source prints 'cm' after 0.42 although it is a ratio, and the page gives no unit. The old 'thick walls' is kept."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3673,7 +4557,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-t3-wall-ecg"
+      "ref": "am-t3-wall-ecg",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), LV wall thickness notes: suggestive in the presence of normal or low QRS voltage on ECG and/or concomitant increased right ventricular wall thickness. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3682,7 +4570,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-t3-wall-asym"
+      "ref": "am-t3-wall-asym",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), LV wall thickness notes: typically concentric, can be asymmetric in ATTR cardiac amyloidosis. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3692,7 +4584,11 @@
         "B4-cmr-cardiomyopathy-25"
       ],
       "ref": "am-esc-nondilated",
-      "was": "small LV with thick walls"
+      "was": "small LV with thick walls",
+      "recheck": {
+        "agrees": true,
+        "note": "ESC 2021 p. 516: 'Increased wall thickness in a non-dilated left ventricle is a prominent characteristic of cardiac amyloidosis.' Matches, and it carries the old line's thick walls in a ventricle that is not enlarged."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3701,7 +4597,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-t3-mass"
+      "ref": "am-t3-mass",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), LV mass: ≥91 g/m2 for men and ≥78 g/m2 for women, papillary muscle included in the mass; note 'to quantify myocardial and amyloid mass'. Same numbers and edges."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3712,7 +4612,11 @@
         "B4-cmr-cardiomyopathy-25"
       ],
       "ref": "am-t3-function",
-      "was": "preserved/reduced EF"
+      "was": "preserved/reduced EF",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), LV function: biventricular long-axis impairment with relative apical functional sparing; LVEF typically preserved, a reduced LVEF may be seen in advanced cases. Matches with both hedges, and covers the old 'preserved/reduced EF'."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3722,7 +4626,11 @@
         "B4-cmr-cardiomyopathy-25"
       ],
       "ref": "am-p1-rv",
-      "was": "RV involvement common."
+      "was": "RV involvement common.",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, p. 691 (echocardiography section): the right ventricle is often affected due to a combination of increased afterload from pulmonary hypertension and intrinsic right ventricular amyloid infiltration. Matches; 'often' stands for the old 'common'."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3731,7 +4639,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-t3-svi"
+      "ref": "am-t3-svi",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), stroke volume index: LV stroke volume index <35 mL/m2; a low index is non-specific but suggestive of cardiac amyloidosis. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3741,7 +4653,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-t3-atria"
+      "ref": "am-t3-atria",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), atrial size and function (Simpson's method): left atrial volume >163 mL men and >131 mL women, right atrial volume >85 mL/m2, reduced atrial function <29% men and <35% women. Same numbers, units and edges."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3750,7 +4666,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-t3-atria-note"
+      "ref": "am-t3-atria-note",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), atrial notes: non-specific but important finding to support the diagnosis and potentially provide insight into risk for stroke or arterial embolism. Matches; 'may' keeps 'potentially'."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3760,7 +4680,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-t3-effusion"
+      "ref": "am-t3-effusion",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), pericardial effusion: non-specific, but when coupled with other CMR signs is suggestive of the diagnosis, especially in the setting of normal LV ejection fraction. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3771,7 +4695,11 @@
         "B4-cmr-cardiomyopathy-25"
       ],
       "ref": "am-t3-lge",
-      "was": "diffuse subendocardial LGE, difficulty nulling myocardium"
+      "was": "diffuse subendocardial LGE, difficulty nulling myocardium",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), LGE imaging: abnormal pattern of diffuse, subendocardial or patchy LGE; difficulty in achieving myocardial nulling over a range of inversion times; dark blood pool signal. Matches and keeps the old line's content."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3782,7 +4710,11 @@
         "B4-cmr-cardiomyopathy-25"
       ],
       "ref": "am-t3-nulling",
-      "was": "difficulty nulling myocardium"
+      "was": "difficulty nulling myocardium",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), myocardial signal suppression pattern: myocardium nulls before blood pool on Look Locker, cine IR or TI scout sequences. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3793,7 +4725,11 @@
         "B4-cmr-cardiomyopathy-25"
       ],
       "ref": "am-t3-t1",
-      "was": "High native T1"
+      "was": "High native T1",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), native T1 mapping: abnormal T1 mapping, criteria may vary with the sequence (MOLLI, ShMOLLI) and field strength; reference range should be based on a site's local calibrated values on specific field strengths. Matches; no fixed number is added."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3802,7 +4738,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-t3-t1-nogad"
+      "ref": "am-t3-t1-nogad",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), native T1 notes: 'Assess interstitial amyloid accumulation without gadolinium.' Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3812,7 +4752,11 @@
         "B4-cmr-cardiomyopathy-25"
       ],
       "ref": "am-esc-t1",
-      "was": "High native T1"
+      "was": "High native T1",
+      "recheck": {
+        "agrees": true,
+        "note": "ESC 2021 Table 5 (p. 518), cardiac red flags, CMR: subendocardial LGE, elevated native T1 values, increased extracellular volume, abnormal gadolinium kinetics. Elevated native T1 is listed. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3823,7 +4767,11 @@
         "B4-cmr-cardiomyopathy-25"
       ],
       "ref": "am-t3-ecv",
-      "was": "high ECV"
+      "was": "high ECV",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), T1 mapping post-contrast: 'ECV >0.40 is highly suggestive of cardiac amyloidosis.' Same threshold, edge and wording; the pointer to the local ECV bands is a link, not a claim about the source."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3834,7 +4782,11 @@
         "B4-cmr-cardiomyopathy-25"
       ],
       "ref": "am-p1-lge-types",
-      "was": "diffuse subendocardial LGE"
+      "was": "diffuse subendocardial LGE",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, p. 693: subendocardial and transmural LGE patterns predominate; both are present in AL and ATTR, but to different extents. Matches; the 'different extents' is given in the next line of the page."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3844,7 +4796,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-p1-lge-more"
+      "ref": "am-p1-lge-more",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, p. 693: subendocardial LGE more prevalent in AL and transmural LGE more prevalent in ATTR. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3854,7 +4810,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-p1-lge-basal"
+      "ref": "am-p1-lge-basal",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, p. 693: 'Late gadolinium enhancement shows an initial basal predilection but with biventricular transmurality in advanced disease.' Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3864,7 +4824,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-p1-type-likelihood"
+      "ref": "am-p1-type-likelihood",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, p. 693: using a combination of CMR features a likelihood of ATTR vs AL can be gleaned, but this is typically not sufficient for excluding AL cardiac amyloidosis. Matches with 'typically'."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3874,7 +4838,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-t3-next"
+      "ref": "am-t3-next",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), follow-up recommendations: consider evaluation to exclude AL amyloidosis, evaluate for plasma cell dyscrasia (serum and urine immunofixation, serum FLC assay). Same tests, 'consider' kept."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3884,7 +4852,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-t3-next"
+      "ref": "am-t3-next",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), follow-up recommendations: to exclude ATTR cardiac amyloidosis, consider imaging with 99mTc-PYP/DPD/HMDP. Matches, 'consider' kept."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3893,7 +4865,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-p1-no-systemic"
+      "ref": "am-p1-no-systemic",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, key recommendations for diagnosis, CMR, item 2 (pp. 693-694): in the absence of documented systemic amyloidosis, typical CMR features should prompt further evaluation for cardiac amyloidosis. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3902,7 +4878,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-t3-emb"
+      "ref": "am-t3-emb",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), follow-up recommendations: endomyocardial biopsy is frequently unnecessary in patients with strongly suggestive CMR findings and histologically defined systemic amyloidosis or diagnostic 99mTc-PYP/DPD/HMDP imaging. Matches, 'frequently' kept."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3911,7 +4891,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-p2-emb"
+      "ref": "am-p2-emb",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 2, Table 1 (p. 731), endomyocardial biopsy: positive for cardiac amyloidosis with Congo red staining with apple-green birefringence under polarized light, typing by immunohistochemistry and/or mass spectrometry at specialized centers; subtype column AL, ATTR, other subtypes. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3920,7 +4904,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-p2-attr-biopsy"
+      "ref": "am-p2-attr-biopsy",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 2, Table 1 (p. 731), extracardiac biopsy, item 1: ATTR cardiac amyloidosis needs extracardiac biopsy proven ATTR amyloidosis AND typical cardiac imaging features. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3929,7 +4917,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-p2-al"
+      "ref": "am-p2-al",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 2, Table 1 (p. 731), extracardiac biopsy, item 2: extracardiac biopsy proven AL amyloidosis AND typical cardiac imaging features OR abnormal cardiac biomarkers (abnormal age-adjusted NT-proBNP or abnormal troponin T/I/hs-troponin, all other causes excluded). Same and/or structure."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3938,7 +4930,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-p2-attr-scan"
+      "ref": "am-p2-attr-scan",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 2, Table 1 (p. 731), clinical diagnosis of ATTR: grade 2 or 3 myocardial uptake AND absence of a clonal plasma cell process by serum FLCs and serum and urine immunofixation AND typical cardiac imaging features. All three conditions kept."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3947,7 +4943,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-p2-clonal"
+      "ref": "am-p2-clonal",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 2, Table 1 (p. 731), footnote *: a positive 99mTc-PYP, DPD, HMDP scan in the context of any abnormal serum/urine immunofixation or serum free light chain assay, or MGUS, should not be seen as diagnostic for ATTR cardiac amyloidosis. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3956,7 +4956,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-p2-referral"
+      "ref": "am-p2-referral",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 2, Table 1 (p. 731), footnote *: in these instances referral to a specialist amyloid center for further evaluation and consideration of biopsy is recommended. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3965,7 +4969,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-p2-equivocal"
+      "ref": "am-p2-equivocal",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 2, Table 1 (p. 731), footnote *: endomyocardial biopsy should be considered in cases of equivocal 99mTc-PYP, DPD, HMDP scan. Matches, 'should be considered' kept."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3974,7 +4982,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-t2-contrast"
+      "ref": "am-t2-contrast",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 2 step 4 (p. 700): gadolinium-based non-protein bound cyclic contrast agent (0.1-0.2 mmol/kg). Same agent type and dose range."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3983,7 +4995,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-p1-cyclic"
+      "ref": "am-p1-cyclic",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, p. 700: cyclic gadolinium agents need to be administered to decrease risk of nephrogenic systemic fibrosis and other complications. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -3992,7 +5008,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-p1-bopta"
+      "ref": "am-p1-bopta",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, p. 700: partially protein-bound contrast agents (gadolinium-BOPTA, MultiHance) should not be used, as neither the ECV technique nor the characteristic amyloid LGE pattern are reliable. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -4001,7 +5021,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-t2-t1maps"
+      "ref": "am-t2-t1maps",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 2 steps 2 and 5 (p. 700): native and post-contrast T1 mapping both in mid and basal short-axis and apical 4-chamber views. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -4010,7 +5034,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-t2-post10"
+      "ref": "am-t2-post10",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 2 step 5 (p. 700): should be acquired at least 10 minutes post-contrast; sampling scheme can be varied post-contrast to optimize for short T1 times. Matches, 'at least' and 'can' kept."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -4019,7 +5047,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-t3-ecv-timing"
+      "ref": "am-t3-ecv-timing",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), T1 mapping post-contrast: option A, 1 pre- and 1 post-contrast measurement (15 min post-contrast injection), is marked Recommended. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -4028,7 +5060,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-t3-ecv-timing"
+      "ref": "am-t3-ecv-timing",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), T1 mapping post-contrast: option B, 1 pre- and 3 post-contrast measurements (5, 15 and 25 min post-contrast injection), is marked Optional. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -4037,7 +5073,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-p1-tiscout"
+      "ref": "am-p1-tiscout",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, p. 693: an inversion time scout technique could be useful to select the optimal inversion time for the LGE sequence. Matches, 'could be useful' kept."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -4047,7 +5087,11 @@
         "cardiac-amyloidosis",
         "B4-cmr-cardiomyopathy-25"
       ],
-      "ref": "am-p1-nulling-scout"
+      "ref": "am-p1-nulling-scout",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, p. 700: rapid movement of gadolinium results in myocardial nulling prior to or concurrent with the blood pool, which can be identified visually on the TI scout. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -4056,7 +5100,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-t3-lge-psir"
+      "ref": "am-t3-lge-psir",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), LGE imaging notes: standard mag-IR LGE imaging is not recommended given difficulty in selecting the optimal inversion time; phase-sensitive reconstruction is preferred. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -4065,7 +5113,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-t3-lge-rr"
+      "ref": "am-t3-lge-rr",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), LGE imaging notes: data acquisition should be obtained in every other RR interval. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -4074,7 +5126,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-t3-lge-quant"
+      "ref": "am-t3-lge-quant",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, Table 3 (p. 701), LGE imaging notes: quantification of LGE is challenging in amyloidosis and is not recommended for routine clinical practice. Matches."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -4083,7 +5139,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-p1-native-noc"
+      "ref": "am-p1-native-noc",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, p. 693: 'Native T1 may find particular utility when administration of contrast is contraindicated.' Matches, 'may' kept."
+      }
     },
     {
       "page": "cardiac-amyloidosis",
@@ -4092,7 +5152,11 @@
       "items": [
         "cardiac-amyloidosis"
       ],
-      "ref": "am-p1-renal"
+      "ref": "am-p1-renal",
+      "recheck": {
+        "agrees": true,
+        "note": "Multisociety consensus part 1, introduction (p. 689): CMR with LGE may be relatively contraindicated in patients with suspected cardiac amyloidosis and concomitant renal failure, a frequent occurrence. Matches with both hedges."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4102,7 +5166,11 @@
         "B4-cardiac-mri-sequences-09"
       ],
       "ref": "io-mm-3tier",
-      "was": "Normal T2* (1.5T) >20 ms"
+      "was": "Normal T2* (1.5T) >20 ms",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI 2017 p4 item 4d reads 'low risk, >20 ms; intermediate risk, 10–20 ms; and high risk, <10 ms' for images at 1.5 T with ≥8-point gradient echo. The line gives > 20 ms, low risk, at 1.5 T: same edge and field strength."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4111,7 +5179,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-mm-3tier"
+      "ref": "io-mm-3tier",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI 2017 p4 item 4d reads 'low risk, >20 ms; intermediate risk, 10–20 ms; and high risk, <10 ms' for images at 1.5 T with ≥8-point gradient echo. The line gives 10–20 ms, intermediate risk, at 1.5 T, as written in the source."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4121,7 +5193,11 @@
         "B4-cardiac-mri-sequences-09"
       ],
       "ref": "io-mm-3tier",
-      "was": "severe <10 ms"
+      "was": "severe <10 ms",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI 2017 p4 item 4d reads 'low risk, >20 ms; intermediate risk, 10–20 ms; and high risk, <10 ms' for images at 1.5 T with ≥8-point gradient echo. The line gives < 10 ms, high risk, at 1.5 T: same edge."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4131,7 +5207,11 @@
         "B4-cardiac-mri-sequences-09"
       ],
       "ref": "io-pen-normal",
-      "was": "Normal T2* (1.5T) >20 ms"
+      "was": "Normal T2* (1.5T) >20 ms",
+      "recheck": {
+        "agrees": true,
+        "note": "AHA 2013 Table 1 (p283) heads its last column 'Normal: T2* >20 ms'; same edge. The line does not itself say 1.5 T, but the source validates all T2* at 1.5 T (p287) and the page says so in its notes, as the owner's ruling on item 23 requires."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4140,7 +5220,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-pen-loading"
+      "ref": "io-pen-loading",
+      "recheck": {
+        "agrees": true,
+        "note": "AHA 2013 §2.5 (p283) defines mild to moderate cardiac iron loading as '10 to 20 ms', which the line matches. Note for the record: Table 1 on the same page heads this column 'T2* >10–20 ms'; the two agree given severe is < 10 ms."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4150,7 +5234,11 @@
         "B4-cardiac-mri-sequences-09"
       ],
       "ref": "io-pen-loading",
-      "was": "severe <10 ms"
+      "was": "severe <10 ms",
+      "recheck": {
+        "agrees": true,
+        "note": "AHA 2013 §2.5 and Table 1 (p283) both give severe cardiac iron loading as T2* <10 ms; same edge."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4160,7 +5248,11 @@
         "B4-cardiac-mri-sequences-09",
         "B4-cardiac-mri-sequences-23"
       ],
-      "ref": "io-mm-3tier-15t"
+      "ref": "io-mm-3tier-15t",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI 2017 p4 item 4d says the 3-tier model should be used if images are acquired at 1.5 T with ≥8-point gradient echo pulse sequences; the line says the same and fits the owner's ruling on item 23 (1.5 T only)."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4170,7 +5262,11 @@
         "B4-cardiac-mri-sequences-09"
       ],
       "ref": "io-pen-lln",
-      "was": "Normal T2* (1.5T) >20 ms"
+      "was": "Normal T2* (1.5T) >20 ms",
+      "recheck": {
+        "agrees": true,
+        "note": "AHA 2013 §6.3 (p289): 'The lower limit of normal is 20 ms ... However, this is recognized as a conservative threshold'. Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4180,7 +5276,11 @@
         "B4-cardiac-mri-sequences-23"
       ],
       "ref": "io-mm-15t",
-      "was": "T2* (iron) | >20 (normal) | >20 (normal) (columns 1.5T | 3T, ms)"
+      "was": "T2* (iron) | >20 (normal) | >20 (normal) (columns 1.5T | 3T, ms)",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI 2017 p3, CMR systems item 2: 'T2* mapping for iron overload currently should be performed at 1.5 T.' The line drops only 'currently'; meaning kept and it is what the owner's ruling on item 23 asks for. The old 3 T column is gone."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4190,7 +5290,11 @@
         "B4-cardiac-mri-sequences-23"
       ],
       "ref": "io-pen-15t",
-      "was": "T2* (iron) | >20 (normal) | >20 (normal) (columns 1.5T | 3T, ms)"
+      "was": "T2* (iron) | >20 (normal) | >20 (normal) (columns 1.5T | 3T, ms)",
+      "recheck": {
+        "agrees": true,
+        "note": "AHA 2013 §3.3 (p287): 'T2* values at 3T are shorter than at 1.5 T ... we recommend that all clinical T2* MR be performed at 1.5 T.' Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4200,7 +5304,11 @@
         "B4-cardiac-mri-sequences-23"
       ],
       "ref": "io-and-15t",
-      "was": "T2* (iron) | >20 (normal) | >20 (normal) (columns 1.5T | 3T, ms)"
+      "was": "T2* (iron) | >20 (normal) | >20 (normal) (columns 1.5T | 3T, ms)",
+      "recheck": {
+        "agrees": true,
+        "note": "Anderson 2001 Discussion (p2178): 'the threshold of T2*<20 ms is applicable only to 1·5T scanners'. Matches, and agrees with the owner's ruling on item 23."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4209,7 +5317,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-pen-hf"
+      "ref": "io-pen-hf",
+      "recheck": {
+        "agrees": true,
+        "note": "AHA 2013 abstract (p281): 'Cardiac T2* <10 ms is the most important predictor of development of heart failure', in a statement on thalassemia major. Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4218,7 +5330,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-kirk-hf"
+      "ref": "io-kirk-hf",
+      "recheck": {
+        "agrees": true,
+        "note": "Kirk 2009 abstract: relative risk for heart failure with cardiac T2* <10 ms compared with >10 ms was 160 (39, 653), in thalassemia major; the methods analyse each scan with the 1 year of follow-up after it. Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4227,7 +5343,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-kirk-arr"
+      "ref": "io-kirk-arr",
+      "recheck": {
+        "agrees": true,
+        "note": "Kirk 2009 abstract: relative risk for arrhythmia with cardiac T2* <20 ms compared with >20 ms was 4.6 (2.66, 7.95), each scan followed for 1 year, thalassemia major. Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4236,7 +5356,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-pen-myocarditis"
+      "ref": "io-pen-myocarditis",
+      "recheck": {
+        "agrees": true,
+        "note": "AHA 2013 §9.4 item 14 (p292): T2* 'as soon as is practical'; if >20 ms, 'myocarditis should be considered as a cause of HF, using a standard CMR myocarditis protocol'. Same edge and hedge."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4245,7 +5369,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-pen-interval"
+      "ref": "io-pen-interval",
+      "recheck": {
+        "agrees": true,
+        "note": "AHA 2013 §11.3 (p295): 'annual assessment of T2* CMR is typical, but individual patient factors will determine the frequency of repetition'. Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4254,7 +5382,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-pen-interval"
+      "ref": "io-pen-interval",
+      "recheck": {
+        "agrees": true,
+        "note": "AHA 2013 §11.3 (p295): patients at high risk (T2* <10 ms, reduced LVEF, poor compliance, treatment interruption) 'may require scanning every 6 months'. Same list, edge and hedge."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4263,7 +5395,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-pen-interval"
+      "ref": "io-pen-interval",
+      "recheck": {
+        "agrees": true,
+        "note": "AHA 2013 §11.3 (p295): 'In the patient with stable chelation and stable cardiac T2* >20 ms, scans can be repeated less frequently (every 2–3 years).' Matches; the stored quote stops one sentence short of this, but the page of the source says it."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4272,7 +5408,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-sp-siderotic"
+      "ref": "io-sp-siderotic",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2020 protocols p13, siderotic cardiomyopathy, item 1: 'LV structure and function'. Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4281,7 +5421,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-sp-siderotic"
+      "ref": "io-sp-siderotic",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2020 protocols p13, siderotic cardiomyopathy, item 2: 'Advanced tissue characterization using T2* mapping'. Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4290,7 +5434,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-sp-siderotic-opt"
+      "ref": "io-sp-siderotic-opt",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2020 protocols p13, item 3: 'Optional - vasodilator stress-rest perfusion or high dose dobutamine functional imaging to determine the presence of inducible ischemia'. Matches, 'optional' kept."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4299,7 +5447,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-sp-siderotic-opt"
+      "ref": "io-sp-siderotic-opt",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2020 protocols p13, item 4: 'Optional - LGE (to be consider if LV or RV ejection fraction is abnormal)'. Matches, both hedges kept."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4308,7 +5460,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-sp-before"
+      "ref": "io-sp-before",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2020 protocols p11, T2* mapping item a: 'T2* images should be obtained prior to contrast administration.' Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4317,7 +5473,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-sp-slice"
+      "ref": "io-sp-slice",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2020 protocols p11, T2* mapping item d: 'A single mid-ventricular short-axis image is acquired.' Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4327,7 +5487,11 @@
         "B4-cardiac-mri-sequences-09"
       ],
       "ref": "io-sp-echoes",
-      "was": "Multi-echo GRE"
+      "was": "Multi-echo GRE",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2020 protocols p11, item b: single breath-hold gradient-echo multi-echo scan, 6–9 echo times from ~2 msec to ~18 msec, spaced by ~2 msec. Same numbers, 'about' kept."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4337,7 +5501,11 @@
         "B4-cardiac-mri-sequences-09"
       ],
       "ref": "io-mm-8echo",
-      "was": "Multi-echo GRE"
+      "was": "Multi-echo GRE",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI 2017 p5, T2* mapping item 2: 'Multi-echo gradient echo with 8 equally spaced echoes ranging from 2 to 18 ms may be used at 1.5 T.' Matches, 'may' kept."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4346,7 +5514,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-sp-delay"
+      "ref": "io-sp-delay",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2020 protocols p11, item b: 'A delay time of 0 msec after the R wave typically is used.' Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4355,7 +5527,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-sp-severe"
+      "ref": "io-sp-severe",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2020 protocols p11, item c: optional; in severe iron deposition shorter echo spacing 'could be helpful to accurately determine T2*': 6–9 echo times from ~1 msec to ~12 msec, spaced by ~1 msec. Same numbers and hedges."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4364,7 +5540,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-sp-thickness"
+      "ref": "io-sp-thickness",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2020 protocols p11, item e: 'Slice thickness of 8–10 mm; in-plane resolution, ~ 1.6–3.0 mm'. Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4373,7 +5553,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-mm-darkblood"
+      "ref": "io-mm-darkblood",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI 2017 p10: the black-blood technique 'produces less bias and reduced inter-observer variability and is hence recommended if available', compared with bright blood. Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4382,7 +5566,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-sp-liver"
+      "ref": "io-sp-liver",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2020 protocols p11, item f: optional; a similar sequence, non-ECG-gated, axial through the mid portion of the liver, to evaluate hepatic iron deposition. Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4391,7 +5579,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-mm-liver"
+      "ref": "io-mm-liver",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI 2017 p5, T2* mapping item 5: for liver T2*, 'the use of fat saturation and the shortest echo time (TE) available are recommended'. Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4400,7 +5592,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-mm-roi"
+      "ref": "io-mm-roi",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI 2017 p10: a mid-ventricular short-axis slice, a homogeneous ROI encompassing both sub-epicardial and sub-endocardial regions, analysis restricted to the septum. 'Full-thickness' restates this (and is the wording of AHA 2013 p287). Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4409,7 +5605,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-pen-roi"
+      "ref": "io-pen-roi",
+      "recheck": {
+        "agrees": true,
+        "note": "AHA 2013 §3.3 (p287): the ROI is best placed in the septum 'distant from the superior and inferior cardiac veins, which can cause susceptibility artifacts and falsely lower the T2* measurement'. Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4418,7 +5618,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-mm-option2"
+      "ref": "io-mm-option2",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR/EACVI 2017 p8: 'Option 2 (septal assessment) is mandatory for T2* mapping due to frequent artifacts in other regions of the myocardium'. Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4427,7 +5631,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-pen-septum"
+      "ref": "io-pen-septum",
+      "recheck": {
+        "agrees": true,
+        "note": "AHA 2013 §3.3 (p286): 'the T2* and iron concentration in the septum have been shown to be highly representative of mean total cardiac iron concentration'. Matches."
+      }
     },
     {
       "page": "cardiac-iron-overload",
@@ -4436,7 +5644,11 @@
       "items": [
         "B4-cardiac-mri-sequences-09"
       ],
-      "ref": "io-pen-software"
+      "ref": "io-pen-software",
+      "recheck": {
+        "agrees": true,
+        "note": "AHA 2013 §3.3 (p286): 'For analysis of the images, software that is clinically validated for this application should be used.' Matches."
+      }
     }
   ],
   "dropped": []
