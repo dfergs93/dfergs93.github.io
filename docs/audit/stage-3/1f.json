@@ -2177,6 +2177,412 @@
       "label": "Table 2, p515",
       "pdfPage": 4,
       "quote": "Characteristic CMR findings … c. ECV ≥0.40% (strongly supportive, but not essential/diagnostic)"
+    },
+    "fq-bis-time": {
+      "source": "bissell-4d-flow-2023",
+      "label": "Introduction, p2",
+      "pdfPage": 2,
+      "quote": "For clinical use, it is advisable to keep the 4D Flow CMR acquisition to 5–10 min."
+    },
+    "fq-bis-gating": {
+      "source": "bissell-4d-flow-2023",
+      "label": "Scan parameters, p3",
+      "pdfPage": 3,
+      "quote": "Electrocardiographic (ECG) gating should be retrospective whenever possible to capture hemodynamics throughout the complete cardiac cycle"
+    },
+    "fq-bis-voxels": {
+      "source": "bissell-4d-flow-2023",
+      "label": "Scan parameters, p3",
+      "pdfPage": 3,
+      "quote": "Voxels should be isotropic and at least 6 voxels should cover a vessel diameter"
+    },
+    "fq-bis-venc-prior": {
+      "source": "bissell-4d-flow-2023",
+      "label": "Scan parameters, p3",
+      "pdfPage": 3,
+      "quote": "can be guided by a previous imaging examination when available, such as a recently acquired echocardiogram or a previous CMR study … or rapid velocity scout sequence"
+    },
+    "fq-bis-venc-250": {
+      "source": "bissell-4d-flow-2023",
+      "label": "Scan parameters, p3",
+      "pdfPage": 3,
+      "quote": "If 4D Flow CMR is acquired without a previous 2D phase-contrast acquisition and stenosis is suspected, consider an initial VENC at 250 cm/s."
+    },
+    "fq-bis-venc-guide": {
+      "source": "bissell-4d-flow-2023",
+      "label": "Scan parameters, p3",
+      "pdfPage": 3,
+      "quote": "If no stenosis is suspected, the following VENC can be used as guidance"
+    },
+    "fq-bis-venc-list": {
+      "source": "bissell-4d-flow-2023",
+      "label": "Scan parameters, p3",
+      "pdfPage": 3,
+      "quote": "Large vessels (pulmonary artery and aorta): 150 cm/s … Venous blood flow (including extracardiac conduit and pulmonary arteries in Fontan patients): 50–80 cm/s • Intra-cardiac: 100–150 cm/s"
+    },
+    "fq-bis-t1-venc": {
+      "source": "bissell-4d-flow-2023",
+      "label": "Table 1, p4",
+      "pdfPage": 4,
+      "quote": "Velocity encoding limit (VENC) | Maximum expected velocity | 10% higher than maximum expected velocity, do not exceed 25%"
+    },
+    "fq-bis-offset": {
+      "source": "bissell-4d-flow-2023",
+      "label": "Step 1: background phase offset correction, p5",
+      "pdfPage": 5,
+      "quote": "For accurate flow measurements, 4D Flow CMR requires correction for phase offset errors … if not corrected during image reconstruction."
+    },
+    "fq-bis-offset-2": {
+      "source": "bissell-4d-flow-2023",
+      "label": "Step 1: background phase offset correction, p5",
+      "pdfPage": 5,
+      "quote": "Static-tissue interpolation offset correction can be applied during post-processing with equivalent performance … All software should have this capability"
+    },
+    "fq-bis-lvsv": {
+      "source": "bissell-4d-flow-2023",
+      "label": "Indirect quantification method, p9",
+      "pdfPage": 9,
+      "quote": "LV stroke volume (short-axis cine segmentation) = mitral forward flow + aortic backward flow = aortic forward flow + mitral backward flow."
+    },
+    "fq-bis-check": {
+      "source": "bissell-4d-flow-2023",
+      "label": "Within dataset validation, p9",
+      "pdfPage": 9,
+      "quote": "Aortic flow (add 5% for coronary flow if measuring above sinuses) = pulmonary flow"
+    },
+    "fq-bis-check-pa": {
+      "source": "bissell-4d-flow-2023",
+      "label": "Within dataset validation, p9",
+      "pdfPage": 9,
+      "quote": "Ideally, differences in flow assessment should be ≤ 5% … Right + left pulmonary artery flow = main pulmonary artery flow"
+    },
+    "fq-bis-check-pv": {
+      "source": "bissell-4d-flow-2023",
+      "label": "Within dataset validation, p10",
+      "pdfPage": 10,
+      "quote": "Branch pulmonary artery flow = pulmonary vein flow (If not equal check for pulmonary vein anomalies) • Superior vena cava + descending aortic flow = ascending aortic flow"
+    },
+    "fq-bis-qa": {
+      "source": "bissell-4d-flow-2023",
+      "label": "Everyday quality assurance, p10",
+      "pdfPage": 10,
+      "quote": "At least one of the above 'within dataset' forward flow comparisons can be completed. The choice of these depends on the underlying anatomy and physiology"
+    },
+    "fq-dyv-time": {
+      "source": "dyverfeldt-4d-flow-2015",
+      "label": "Abstract, p1",
+      "pdfPage": 1,
+      "quote": "acquisition times in the order of 5 to 25 min"
+    },
+    "fq-dyv-t2": {
+      "source": "dyverfeldt-4d-flow-2015",
+      "label": "Table 2 and its note b, p6",
+      "pdfPage": 6,
+      "quote": "Studies have demonstrated that 5–6 voxels across the vessel diameter is sufficient for flow volume quantification"
+    },
+    "fq-dyv-vnr": {
+      "source": "dyverfeldt-4d-flow-2015",
+      "label": "Scan parameters, p7",
+      "pdfPage": 7,
+      "quote": "Higher venc results in lower VNR."
+    },
+    "fq-dyv-seq": {
+      "source": "dyverfeldt-4d-flow-2015",
+      "label": "Sequence, p14",
+      "pdfPage": 14,
+      "quote": "Different acquisition strategies (Cartesian, spiral, radial, EPI, bSSFP, etc.) have different strengths and weaknesses and thus the optimal acquisition strategy depends on the targeted application"
+    },
+    "fq-gw-dubois": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Table 1, BSA formulas",
+      "quote": "Du Bois | 1916 | Wt (kg)0.425 × Ht (cm)0.725 × 0.007184"
+    },
+    "fq-gw-bsa": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Normalization of measurements and reference values",
+      "quote": "It is important to be consistent in the BSA calculation method between reports and to employ the same BSA equation used to establish reference ranges and z-scores."
+    },
+    "fq-gw-bsa-small": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Normalization of measurements and reference values",
+      "quote": "In children weighing <10 kg, weight (in kg) and height (in m) should be entered with at least two decimals"
+    },
+    "fq-gw-outline": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Report outline: patient demographic and clinical data",
+      "quote": "Height and weight, BSA and specific formula selected for BSA calculation … Heart rate"
+    },
+    "fq-gw-shunt": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Disease-specific reporting: shunt lesions",
+      "quote": "Qp, Qs, and Qp:Qs ratio (see Table 3 for ways to quantify Qs depending on lesion)"
+    },
+    "fq-gw-t3-asd": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Table 3 Shunt quantification: pre-tricuspid shunts",
+      "quote": "Pre-tricuspid shunts (atrial septal defect, PAPVC) | Total pulmonary venous flow • Sum of RPA and LPA flows • Main pulmonary artery flow • Stroke volume right ventricle | AAo flow …"
+    },
+    "fq-gw-t3-vsd": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Table 3 Shunt quantification: ventricular septal defect",
+      "quote": "Ventricular septal defect | Total pulmonary venous flow • Sum of RPA and LPA flows • Stroke volume left ventricle | AAo flow … Stroke volume right ventricle"
+    },
+    "fq-gw-t3-pda": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Table 3 Shunt quantification: patent ductus arteriosus",
+      "quote": "Patent ductus arteriosus | … Sum of RPA and LPA flows (distal to ductal insertion) • AAo flow … | … Sum of RPA and LPA flows (proximal to ductal insertion)"
+    },
+    "fq-gw-t3-comb": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Table 3 Shunt quantification: combined shunts",
+      "quote": "Combined pre- & post-tricuspid shunts (atrioventricular septal defect, atrial & VSDs, fenestrated Fontan with APCs, unrepaired tetralogy of Fallot with arterial duct or major APCs) | Total pulmonary venous flow"
+    },
+    "fq-gw-t4": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Table 4, single ventricle physiology",
+      "quote": "Pulmonary flow (Qp) | 1) RUPV + RLPV + LUPV + LLPV 2) RPA + LPA + APCs | Systemic flow (Qs) | 1) SVC + IVC 2) SVC + DA"
+    },
+    "fq-gw-t4-apc": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Table 4, single ventricle physiology",
+      "quote": "Aortopulmonary collateral flow (APC) | 1) APCs = (RUPV + RLPV + LUPV + LLPV) - (RPA + LPA) 2) APCs = AAo-Qs"
+    },
+    "fq-gw-t4-a": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Table 4, footnote a",
+      "quote": "Veno-venous collaterals such as flow reversal in the azygos/hemiazygos system and systemic venous channels draining into the pulmonary veins / atrium should be taken into account if flow can be quantified."
+    },
+    "fq-gw-t4-b": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Table 4, footnote b",
+      "quote": "Misses a small amount of systemic-to-pulmonary venous collateral flow if this originates upstream from the SVC (or IVC) measurements."
+    },
+    "fq-gw-sv-apc": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Single ventricle physiology: blood flows",
+      "quote": "Qp, Qs, APC flow: absolute, as a percentage of systemic flow and as a percentage of pulmonary venous return"
+    },
+    "fq-gw-sv-ivc": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Single ventricle physiology: blood flows",
+      "quote": "SVC and IVC (below fenestration)"
+    },
+    "fq-gw-sv-split": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Single ventricle physiology: blood flows",
+      "quote": "RPA and LPA, differential pulmonary arterial blood flow percentages"
+    },
+    "fq-gw-asd": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Disease-specific reporting: atrial septal defect",
+      "quote": "Number and location of communication(s) … Defect size (longest and shortest diameters from en-face views)"
+    },
+    "fq-gw-tof": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Post-operative tetralogy of Fallot: pulmonary valve",
+      "quote": "Pulmonary valve/right ventricle-to-pulmonary artery conduit … Regurgitant fraction and volume"
+    },
+    "fq-gw-ar": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Aortic valve regurgitation",
+      "quote": "Regurgitant fraction and volume (including method used)"
+    },
+    "fq-gw-as": {
+      "source": "grosse-wortmann-chd-reporting-2024",
+      "label": "Aortic stenosis: function",
+      "quote": "Flow velocity measurements by two-dimensional (2D) and even four-dimensional phase contrast (PC) CMR (4DF) can be unreliable, routine reporting of peak velocities is not generally recommended"
+    },
+    "fq-garcia-2d": {
+      "source": "garcia-4d-flow-chd-2026",
+      "label": "Introduction, manuscript p4",
+      "pdfPage": 6,
+      "quote": "need for precise image plane placement in multiple vessels and repetitive acquisitions with different velocity encoding (VENC) gradients that may result in long scan times in CHD patients"
+    },
+    "fq-garcia-miss": {
+      "source": "garcia-4d-flow-chd-2026",
+      "label": "Introduction, manuscript pp4–5",
+      "pdfPage": 6,
+      "quote": "if it is recognized during post-processing that a 2DPC measurement was not acquired or was acquired in an incorrect plane, repeated imaging might not be possible"
+    },
+    "fq-garcia-4d": {
+      "source": "garcia-4d-flow-chd-2026",
+      "label": "Introduction, manuscript p5",
+      "pdfPage": 7,
+      "quote": "Flow measurements can be performed retrospectively in virtually all relevant vessel orientations … Modern accelerated 4D flow sequences aim to shorten the exam duration significantly."
+    },
+    "fq-garcia-wss": {
+      "source": "garcia-4d-flow-chd-2026",
+      "label": "Introduction, manuscript p6",
+      "pdfPage": 8,
+      "quote": "Advanced 4D flow parameters like wall shear stress, vorticity, kinetic energy … are currently not part of the routine use"
+    },
+    "fq-garcia-offset": {
+      "source": "garcia-4d-flow-chd-2026",
+      "label": "Phase offset correction, manuscript p9",
+      "pdfPage": 11,
+      "quote": "Phase offset correction for eddy currents and concomitant gradient fields must be incorporated … The same offset correction technique should be applied for 2D and 4D flow."
+    },
+    "fq-garcia-out": {
+      "source": "garcia-4d-flow-chd-2026",
+      "label": "Output of basic 4D flow parameters, manuscript p12",
+      "pdfPage": 14,
+      "quote": "Net flow, antegrade flow, retrograde flow (in ml/beat and l/min or l/min/m2) … Heart rate (bpm), VENC, maximal velocity (cm/s or m/s), VENC aliasing correction applied, amount of offset correction."
+    },
+    "fq-garcia-split": {
+      "source": "garcia-4d-flow-chd-2026",
+      "label": "Output of basic 4D flow parameters, manuscript p13",
+      "pdfPage": 15,
+      "quote": "Pulmonary flow distribution (Figure 4). Flow ratio (%) of the RPA to LPA • Flow ratio (%) right to left pulmonary venous return"
+    },
+    "fq-acc-t4": {
+      "source": "acc-aha-achd-2025",
+      "label": "Table 4, definitions, e130",
+      "pdfPage": 16,
+      "quote": "An intracardiac shunt is considered hemodynamically significant if there is evidence of chamber enlargement distal to the shunt and/or evidence of sustained Qp:Qs ≥1.5."
+    },
+    "fq-acc-small": {
+      "source": "acc-aha-achd-2025",
+      "label": "Table 4, definitions, e130",
+      "pdfPage": 16,
+      "quote": "An intracardiac shunt not meeting these criteria would be described as small or trivial."
+    },
+    "fq-esc-shunt": {
+      "source": "esc-achd-2020",
+      "label": "Recommendations for intervention in ASD, p592 (also VSD, p595, and PDA, p598)",
+      "pdfPage": 31,
+      "quote": "should be considered when significant LR shunt is present (Qp:Qs >1.5)."
+    },
+    "fq-als-def": {
+      "source": "alsaied-fontan-maldistribution-2018",
+      "label": "Abstract, p1",
+      "pdfPage": 1,
+      "quote": "MPBF was defined as > 20% difference in branch pulmonary artery flow."
+    },
+    "fq-als-result": {
+      "source": "alsaied-fontan-maldistribution-2018",
+      "label": "Abstract, p1",
+      "pdfPage": 1,
+      "quote": "This retrospective single-center study … A total of 147 patients … Fifty-three patients (36%) had MPBF … Patients with MPBF had lower mean % predicted VO2"
+    },
+    "fq-als-cause": {
+      "source": "alsaied-fontan-maldistribution-2018",
+      "label": "Abstract, p1",
+      "pdfPage": 1,
+      "quote": "On multivariable analysis, only compression of the branch pulmonary arteries by the ascending aorta or aortic root was associated with MPBF"
+    },
+    "fq-als-cause-2": {
+      "source": "alsaied-fontan-maldistribution-2018",
+      "label": "Background, p2",
+      "pdfPage": 2,
+      "quote": "RPA twisting may be associated with the extracardiac Fontan modification. Lung pathologies including pulmonary hypoplasia and pulmonary vascular disease … may also result in MPBF. Furthermore, compression of pulmonary venous return may occur"
+    },
+    "fq-als-normal": {
+      "source": "alsaied-fontan-maldistribution-2018",
+      "label": "Discussion, p7",
+      "pdfPage": 7,
+      "quote": "In individuals without congenital heart disease, 55% of PA blood flow is through the RPA and 45% through the LPA."
+    },
+    "fq-ase-t3": {
+      "source": "ase-scmr-regurgitation-2017",
+      "label": "Table 3 CMR methods for valvular regurgitation, p315",
+      "pdfPage": 13,
+      "quote": "Preferred method for quantitation | MR (LV SV)−(AO total forward SV) … TR (RV SV)−(PA total forward SV)"
+    },
+    "fq-ase-360": {
+      "source": "ase-scmr-regurgitation-2017",
+      "label": "Multivalvular disease, CMR approach, p360",
+      "pdfPage": 58,
+      "quote": "mitral RF in combined MR and AR would be derived by the following: MR RVol/(LVSV - AR RVol) * 100. As the preferred method for TR assessment is analogous"
+    },
+    "fq-ase-shunt": {
+      "source": "ase-scmr-regurgitation-2017",
+      "label": "Multivalvular disease, CMR approach, p360",
+      "pdfPage": 58,
+      "quote": "assessments of regurgitant severity could be affected in the setting of intracardiac shunt lesions."
+    },
+    "fq-ase-offset": {
+      "source": "ase-scmr-regurgitation-2017",
+      "label": "CMR, phase-contrast, p317",
+      "pdfPage": 15,
+      "quote": "it is important to consider the use of phantom or background correction in every case if possible."
+    },
+    "fq-pp-rf": {
+      "source": "scmr-postprocessing-2020",
+      "label": "Flow, derived parameters, p16",
+      "pdfPage": 16,
+      "quote": "Regurgitant fraction [%] = (retrograde volume / antegrade volume) * 100."
+    },
+    "fq-pp-ci": {
+      "source": "scmr-postprocessing-2020",
+      "label": "Flow, derived parameters, p16",
+      "pdfPage": 16,
+      "quote": "Cardiac output (liters/min = (net volume [ml] x heart rate [beats/minute])/1000) and cardiac index (cardiac output/body surface area)"
+    },
+    "fq-pp-lung": {
+      "source": "scmr-postprocessing-2020",
+      "label": "Flow, derived parameters, pp16–17",
+      "pdfPage": 16,
+      "quote": "percentage of flow to the right lung = (right pulmonary artery flow / right pulmonary artery flow + left pulmonary artery flow) × 100"
+    },
+    "fq-fratz-venc25": {
+      "source": "fratz-chd-protocols-2013",
+      "label": "Blood velocity and flow measurement, p11",
+      "pdfPage": 11,
+      "quote": "It is recommended that the venc be set to approximately 25% above the expected maximum velocity"
+    },
+    "fq-fratz-alias": {
+      "source": "fratz-chd-protocols-2013",
+      "label": "Blood velocity and flow measurement, p11",
+      "pdfPage": 11,
+      "quote": "If aliasing occurs, the measurement should be repeated using a higher venc or the data may be rescaled with cautious use of post-processing software."
+    },
+    "fq-fratz-t4": {
+      "source": "fratz-chd-protocols-2013",
+      "label": "Table 4, p11",
+      "pdfPage": 11,
+      "quote": "Velocity encoding (cm/s) | Artery 200, vein 100, atrioventricular-valve inflow 150"
+    },
+    "fq-fratz-avoid": {
+      "source": "fratz-chd-protocols-2013",
+      "label": "Blood velocity and flow measurement, p11",
+      "pdfPage": 11,
+      "quote": "Placement of the imaging plane in regions of turbulent flow should be avoided … positioning of the imaging plane away from ferromagnetic implanted devices is recommended"
+    },
+    "fq-fratz-site": {
+      "source": "fratz-chd-protocols-2013",
+      "label": "Blood velocity and flow measurement, pp11–13",
+      "pdfPage": 13,
+      "quote": "some uncertainty and practice variation regarding the optimal location … Most operators typically place the imaging plane at the sinotubular junction or proximal ascending aorta … middle of the main pulmonary artery"
+    },
+    "fq-fratz-annulus": {
+      "source": "fratz-chd-protocols-2013",
+      "label": "Blood velocity and flow measurement, p13",
+      "pdfPage": 13,
+      "quote": "Through-plane motion, however, is greatest near the annulus, and this contributes to measurement error"
+    },
+    "fq-fratz-peak": {
+      "source": "fratz-chd-protocols-2013",
+      "label": "Blood velocity and flow measurement, p13",
+      "pdfPage": 13,
+      "quote": "PC CMR measurements of peak velocity be applied cautiously as there are a number of factors that may lead to erroneous velocity measurements (typically an underestimate)"
+    },
+    "fq-sp-plane": {
+      "source": "scmr-protocols-2020",
+      "label": "Blood flow quantitation, item 3, p10",
+      "pdfPage": 10,
+      "quote": "the imaging plane should be a. centered in the vessel of interest b. aligned orthogonally to the expected main blood flow direction in two spatial directions c. centered in the iso-center"
+    },
+    "fq-sp-venc": {
+      "source": "scmr-protocols-2020",
+      "label": "Blood flow quantitation, item 4, p10",
+      "pdfPage": 10,
+      "quote": "the lowest available velocity without aliasing should be used … If aliasing is present, Venc settings need to be increased accordingly."
+    },
+    "fq-sr-flow": {
+      "source": "scmr-reporting-2022",
+      "label": "G. Flow, p10",
+      "pdfPage": 10,
+      "quote": "Range of the velocity encoding, or Venc setting, (recommended) … Flow measurements (recommended): milliliters or liters, per heartbeat or per minute"
     }
   },
   "statements": [
@@ -6815,6 +7221,1241 @@
         "B4-ecv-01"
       ],
       "ref": "ev-formula"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Qp is RPA + LPA, or the main PA; Qs is the ascending aorta.",
+      "items": [
+        "B4-flow-4d-03"
+      ],
+      "ref": "fq-gw-t3-asd",
+      "was": "Fields \"Aorta (net)\", \"Main PA (net)\" (\"Optional if LPA+RPA entered\"), \"LPA\", \"RPA\"; result \"PA Flow (MPA)\" also when the branch sum was used"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "These give Qp:Qs for an ASD or PAPVC (either Qp) or a VSD (RPA + LPA only).",
+      "items": [
+        "B4-flow-4d-04",
+        "B4-cmr-congenital-4d-flow-11"
+      ],
+      "ref": "fq-gw-t3-vsd",
+      "was": "One formula for every lesion: Qp:Qs = (LPA + RPA, or MPA) / aorta"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "A duct or a combined shunt needs other vessels (Measurement).",
+      "items": [
+        "B4-flow-4d-04"
+      ],
+      "ref": "fq-gw-t3-pda"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "With both the main PA and RPA + LPA, the ratio from each is shown, and a difference over 5% of the main PA flow is flagged.",
+      "items": [
+        "B4-flow-4d-03"
+      ],
+      "ref": "fq-bis-check-pa",
+      "was": "MPA 6, LPA 3, RPA 4, Ao 5 gave \"PA Flow (MPA) 7.00 L/min … Qp:Qs 1.40\" (the branch sum, labelled MPA; the 6.00 vs 7.00 disagreement not flagged)"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Qp:Qs is a number against ACC/AHA 2025’s line of 1.5 (Categories), with ESC 2020’s over 1.5 beside it, and no other bands.",
+      "items": [
+        "B4-flow-4d-05",
+        "B4-flow-4d-06",
+        "B5-chd-overview-10"
+      ],
+      "ref": "fq-acc-t4",
+      "was": "Qp:Qs row shaded red > 2.0, orange > 1.5, green > 1.1, \"balanced\" 0.9–1.1 (copied \"No shunt\"), blue 0.7–0.9 (copied \"R→L shunt\"), red < 0.7"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "The RPA:LPA split is shown without a flag.",
+      "items": [
+        "B4-flow-4d-08",
+        "B4-cmr-congenital-4d-flow-17"
+      ],
+      "ref": "fq-pp-lung",
+      "was": "\"RPA/LPA Split r% / l%\" shaded orange, copied \"(asymmetric)\", when |LPA share − 0.55| > 0.10"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Qp is the pulmonary veins (right + left); Qs is SVC + IVC.",
+      "items": [
+        "B4-flow-4d-14"
+      ],
+      "ref": "fq-gw-t4",
+      "was": "Fontan tab: \"Systemic Output (Qs)\" = aortic flow; \"Qpa:Qsa\" (branch PAs / aorta) highlighted in the Qp:Qs colours"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "The ascending aorta is aortic flow, not Qs.",
+      "items": [
+        "B4-flow-4d-14"
+      ],
+      "ref": "fq-gw-t4-apc",
+      "was": "\"Systemic Output (Qs)\" (the aorta)"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "IVC flow is measured below any fenestration.",
+      "items": [
+        "B4-flow-4d-14"
+      ],
+      "ref": "fq-gw-sv-ivc",
+      "was": "Field \"Fontan conduit/IVC\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Collateral flow is worked out both ways, pulmonary veins − (RPA + LPA) and ascending aorta − Qs: each in L/min, as % of systemic flow and as % of pulmonary venous return.",
+      "items": [
+        "B4-flow-4d-15",
+        "B4-flow-4d-16"
+      ],
+      "ref": "fq-gw-sv-apc",
+      "was": "\"Qcoll-syst (Qsa − Qsv)\" and \"Qcoll-pulm (Qpv − Qpa)\", each shown as \"% aortic flow\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "It is not averaged or graded.",
+      "items": [
+        "B4-flow-4d-16",
+        "B4-flow-4d-17"
+      ],
+      "ref": "fq-gw-t4-apc",
+      "was": "\"Q coll-avg\" = (|Qcoll-pulm| + Qcoll-syst) / 2, shaded at 0.5, 1.0 and 1.5 L/min/m²; each collateral flow shaded above 20% of aortic flow"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Pulmonary veins less than RPA + LPA, or an ascending aorta less than SVC + IVC, is flagged and not counted as collateral flow.",
+      "items": [
+        "B4-flow-4d-18"
+      ],
+      "ref": "fq-bis-check-pv",
+      "was": "\"Qcoll-pulm (Qpv − Qpa) -0.30 L/min (-6% aortic flow)\", its absolute value added into \"Q coll-avg\", with no message"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "A branch PA difference over 20% (beyond 60:40) is flagged: maldistribution, as Alsaied 2018 defines it in Fontan patients.",
+      "items": [
+        "B4-flow-4d-19",
+        "B4-cmr-congenital-4d-flow-17"
+      ],
+      "ref": "fq-als-def",
+      "was": "Fontan tab: split shaded when |LPA share − 0.5| > 0.15 (beyond 65/35)"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Aortic and pulmonary RF = regurgitant volume / forward volume, where forward = net flow + regurgitant volume.",
+      "items": [
+        "B4-flow-4d-12"
+      ],
+      "ref": "fq-pp-rf",
+      "was": "AR RF = AR / (aortic net + AR); PR RF = PR / (PA net + PR)"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Mitral and tricuspid (in a Fontan, the AV valve): ventricular stroke volume − forward flow of the great artery it feeds (its net flow + regurgitant volume, 0 if left blank).",
+      "items": [
+        "B4-flow-4d-12"
+      ],
+      "ref": "fq-ase-t3",
+      "was": "Without a typed MR, MR = LVSV − (aortic net + AR); without a typed TR, TR = RVSV − (PA net + PR)"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "With aortic (or pulmonary) regurgitation as well, that RF is over the stroke volume minus the aortic (or pulmonary) regurgitant volume.",
+      "items": [
+        "B4-flow-4d-12"
+      ],
+      "ref": "fq-ase-360",
+      "was": "RF = MR / LVSV; RF = TR / RVSV (\"adding AR 10 mL gave MR 40 mL, RF 40%\")"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "A stroke volume less than its forward flow is flagged: they should balance.",
+      "items": [
+        "B4-flow-4d-13"
+      ],
+      "ref": "fq-bis-lvsv",
+      "was": "With HR 60, an LVSV of 60 mL below the 70 mL aortic forward flow gave no MR tile and no message"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "With an intracardiac shunt, regurgitation assessed this way could be affected.",
+      "items": [
+        "B4-flow-4d-12"
+      ],
+      "ref": "fq-ase-shunt"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Flows are per minute and volumes per beat, so regurgitation needs the heart rate.",
+      "items": [
+        "B4-flow-4d-13"
+      ],
+      "ref": "fq-pp-ci",
+      "was": "No heart rate: an \"Aortic Regurgitation —\" tile shaded red, copied \"Aortic: —, regurgitant fraction NaN%\"; no prompt for the heart rate"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "BSA by Du Bois, named in the result.",
+      "items": [
+        "B4-flow-4d-02"
+      ],
+      "ref": "fq-gw-dubois",
+      "was": "\"BSA 1.81 m²\" (Du Bois named only in a code comment)"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Use one formula between reports, the one behind your reference ranges and z-scores.",
+      "items": [
+        "B4-flow-4d-02"
+      ],
+      "ref": "fq-gw-bsa"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Under 10 kg: weight to 0.01 kg or finer, height to 1 cm or finer.",
+      "items": [
+        "B4-flow-4d-02"
+      ],
+      "ref": "fq-gw-bsa-small",
+      "was": "Height (cm; HTML min 100, max 220), weight (kg; 20–250)"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Each flow is one number in L/min: a range isn’t read.",
+      "items": [
+        "B4-flow-4d-07"
+      ],
+      "ref": "fq-acc-t4",
+      "was": "\"All inputs in L/min. Supports ranges (e.g. 4.5-4.9).\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Zero and negative flows are refused (one branch PA may be 0), as are out-of-range values.",
+      "items": [
+        "B4-flow-4d-07"
+      ],
+      "ref": "fq-acc-t4",
+      "was": "0 and -5 L/min shown with no ratio and no message; \"4,7\" read as 4.00"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "The copied report gives the heart rate, height, weight, BSA and its formula, and the vessels behind Qp and Qs, with blanks for the method and the VENC.",
+      "items": [
+        "B4-flow-4d-20"
+      ],
+      "ref": "fq-gw-outline",
+      "was": "\"4D Flow Analysis: / Ao Flow: 5.00 L/min / PA Flow: 7.00 L/min / RPA/LPA Split: 57%/43% (asymmetric) / Qp:Qs: 1.40 (L→R shunt)\"; Fontan: \"Flow Quantification (estimated via 4D Flow MRI): …\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Choice \"Circulation\": Two ventricles or Fontan; each opens its own vessel and regurgitation fields.",
+      "items": [
+        "B4-flow-4d-14"
+      ],
+      "ref": "fq-gw-t4",
+      "was": "Tabs \"Standard Circulation\" and \"Fontan Circulation\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Result heading: \"Two ventricles: Qp from RPA + LPA, Qs from the ascending aorta (ASD, PAPVC or VSD)\"",
+      "items": [
+        "B4-flow-4d-03",
+        "B4-flow-4d-04"
+      ],
+      "ref": "fq-gw-t3-vsd",
+      "was": "\"PA Flow (LPA+RPA)\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Result heading: \"Two ventricles: Qp from the main PA, Qs from the ascending aorta (ASD or PAPVC)\"",
+      "items": [
+        "B4-flow-4d-03",
+        "B4-flow-4d-04"
+      ],
+      "ref": "fq-gw-t3-asd",
+      "was": "\"PA Flow (MPA)\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Under a two-ventricle Qp:Qs of 1.5 or more: \"1.5 or more: haemodynamically significant if sustained (ACC/AHA 2025; ESC 2020: over 1.5).\"",
+      "items": [
+        "B4-flow-4d-05",
+        "B5-chd-overview-10"
+      ],
+      "ref": "fq-acc-t4",
+      "was": "Qp:Qs row orange (\"moderate\") above 1.5, red above 2.0; 1.50 itself green"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Under a two-ventricle Qp:Qs under 1.5: \"Under 1.5: significant only with chamber enlargement distal to the shunt (ACC/AHA 2025).\"",
+      "items": [
+        "B4-flow-4d-05",
+        "B4-flow-4d-06"
+      ],
+      "ref": "fq-acc-t4",
+      "was": "Green (\"mild\") above 1.1, \"balanced\" 0.9–1.1 (copied \"No shunt\"), blue 0.7–0.9 (copied \"R→L shunt\"), red below 0.7"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "A Qp:Qs just under 1.5 is shown to more places, never as 1.50: 5.99 / 4.00 shows as 1.498.",
+      "items": [
+        "B4-flow-4d-05"
+      ],
+      "ref": "fq-acc-t4"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "With both: \"Main PA 6.00 L/min: Qp:Qs 1.20\" beside the RPA + LPA ratio.",
+      "items": [
+        "B4-flow-4d-03"
+      ],
+      "ref": "fq-gw-t3-asd"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Flag: \"Main PA and RPA + LPA differ by 17% of the main PA flow; ideally 5% or less (4D flow consensus 2023).\"",
+      "items": [
+        "B4-flow-4d-03"
+      ],
+      "ref": "fq-bis-check-pa"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Each flow in L/min and, with height and weight, in L/min/m², with \"BSA 1.81 m² (Du Bois)\".",
+      "items": [
+        "B4-flow-4d-02"
+      ],
+      "ref": "fq-pp-ci",
+      "was": "\"Ao Flow 5.00 L/min, 2.76 L/min/m²\"; \"BSA 1.81 m²\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Result heading: \"Fontan: Qp from the pulmonary veins, Qs from SVC + IVC\"",
+      "items": [
+        "B4-flow-4d-14"
+      ],
+      "ref": "fq-gw-t4",
+      "was": "\"Systemic Output (Qs) 4.80\"; \"Qpa:Qs 0.83\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "\"Collateral flow, pulmonary veins − (RPA + LPA): 0.80 L/min, 20% of systemic flow, 17% of pulmonary venous return\"",
+      "items": [
+        "B4-flow-4d-15",
+        "B4-flow-4d-16"
+      ],
+      "ref": "fq-gw-t4-apc",
+      "was": "\"Qcoll-pulm (Qpv − Qpa) 0.80 L/min (17% aortic flow)\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "\"Collateral flow, ascending aorta − (SVC + IVC): 0.80 L/min, 20% of systemic flow, 17% of pulmonary venous return\"",
+      "items": [
+        "B4-flow-4d-15",
+        "B4-flow-4d-16"
+      ],
+      "ref": "fq-gw-t4-apc",
+      "was": "\"Qcoll-syst (Qsa − Qsv) 0.80 L/min (17% aortic flow)\", shown only when positive"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Flag: \"Pulmonary veins 4.20 L/min are less than RPA + LPA 4.50 L/min: check for pulmonary vein anomalies or measurement error. No collateral flow is worked out from them.\"",
+      "items": [
+        "B4-flow-4d-18"
+      ],
+      "ref": "fq-bis-check-pv",
+      "was": "\"Qcoll-pulm (Qpv − Qpa) -0.30 L/min (-6% aortic flow)\"; \"Q coll-avg 0.55 L/min\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Flag: \"Ascending aorta 3.50 L/min is less than SVC + IVC 4.00 L/min: check the measurements. No collateral flow is worked out from them.\"",
+      "items": [
+        "B4-flow-4d-18"
+      ],
+      "ref": "fq-gw-t4-apc"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Flag: \"RPA and LPA differ by 40% of branch flow, over 20% (beyond 60:40): maldistribution in Fontan patients (Alsaied 2018).\"",
+      "items": [
+        "B4-flow-4d-19"
+      ],
+      "ref": "fq-als-def",
+      "was": "\"RPA/LPA Split 70% / 30%\" shaded orange; 62% / 38% unshaded"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "\"RPA 57% · LPA 43%\" in both circulations; in a Fontan a split beyond 60:40 adds \"(difference over 20%)\", and one that would round to 60:40 is shown to a decimal.",
+      "items": [
+        "B4-flow-4d-08",
+        "B4-flow-4d-19"
+      ],
+      "ref": "fq-pp-lung",
+      "was": "\"RPA/LPA Split 57% / 43%\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Fontan: \"Right veins 56% · left veins 44%\"",
+      "items": [
+        "B4-flow-4d-14"
+      ],
+      "ref": "fq-garcia-split",
+      "was": "\"RPV/LPV Split 56% / 44%\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "\"Aortic regurgitation 25 mL/beat, RF 25%\"; likewise pulmonary. No grade is given.",
+      "items": [
+        "B4-flow-4d-12"
+      ],
+      "ref": "fq-pp-rf",
+      "was": "Tile \"Aortic Regurgitation 1.50 L/min · 25 mL/beat RF 25% Direct\", shaded by RF"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "\"Mitral regurgitation 40 mL/beat (LV stroke volume − aortic forward flow), RF 44%\"; likewise tricuspid and a Fontan AV valve.",
+      "items": [
+        "B4-flow-4d-12"
+      ],
+      "ref": "fq-ase-360",
+      "was": "\"Mitral Regurgitation 2.40 L/min · 40 mL/beat RF 40% LVSV − AVFF\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Flag: \"LV stroke volume 60 mL is less than the aortic forward flow, 70 mL/beat: they should balance, so check the measurements.\"",
+      "items": [
+        "B4-flow-4d-13"
+      ],
+      "ref": "fq-bis-lvsv"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Without a heart rate: \"Enter the heart rate: flows are per minute, regurgitant volumes per beat.\" The volume is still shown; no fraction is guessed.",
+      "items": [
+        "B4-flow-4d-13"
+      ],
+      "ref": "fq-pp-ci",
+      "was": "\"Aortic: —, regurgitant fraction NaN%\" in a red tile; a TR of 45 mL/beat gave no tile"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Refused: a flow of 0 or less (\"Ascending aorta flow must be more than 0 L/min.\"), or over 30 L/min (\"flows are net, in L/min\").",
+      "items": [
+        "B4-flow-4d-07"
+      ],
+      "ref": "fq-acc-t4",
+      "was": "\"Ao Flow 0.00 L/min\" and \"Ao Flow -5.00 L/min\" with no message"
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Copied report: \"Flow quantification, two ventricles\" (or Fontan), \"Method: ___ (2D phase contrast or 4D flow); VENC: ___\", heart rate, height, weight and \"BSA … (Du Bois)\", then Qp and Qs with their vessels, Qp:Qs and the rest.",
+      "items": [
+        "B4-flow-4d-20"
+      ],
+      "ref": "fq-sr-flow",
+      "was": "\"4D Flow Analysis:\"; Fontan \"Flow Quantification (estimated via 4D Flow MRI):\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "calculator",
+      "text": "Under the result: \"SCMR 2024 · ACC/AHA 2025 · ASE/SCMR 2017\"",
+      "items": [
+        "B4-flow-4d-01"
+      ],
+      "ref": "fq-gw-t3-asd",
+      "was": "No reference box, citation, version or date"
+    },
+    {
+      "page": "flow-4d",
+      "section": "categories",
+      "text": "Intracardiac shunts in adults with congenital heart disease (ACC/AHA 2025).",
+      "items": [
+        "B4-flow-4d-05"
+      ],
+      "ref": "fq-acc-t4"
+    },
+    {
+      "page": "flow-4d",
+      "section": "categories",
+      "text": "Haemodynamically significant: chamber enlargement distal to the shunt, and/or a sustained Qp:Qs ≥ 1.5",
+      "items": [
+        "B4-flow-4d-05",
+        "B5-chd-overview-10"
+      ],
+      "ref": "fq-acc-t4",
+      "was": "Calculator: Qp:Qs orange (\"moderate\") above 1.5, 1.50 green; ASD template: \"[If Qp:Qs >1.5: hemodynamically significant]\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "categories",
+      "text": "Small or trivial: neither",
+      "items": [
+        "B4-flow-4d-05"
+      ],
+      "ref": "fq-acc-small"
+    },
+    {
+      "page": "flow-4d",
+      "section": "categories",
+      "text": "ESC 2020 differs: a significant left-to-right shunt is Qp:Qs > 1.5 (its ASD, VSD and duct recommendations).",
+      "items": [
+        "B4-flow-4d-05",
+        "B5-chd-overview-10"
+      ],
+      "ref": "fq-esc-shunt"
+    },
+    {
+      "page": "flow-4d",
+      "section": "categories",
+      "text": "The calculator gives Qp:Qs as a number against this line: no other bands, and no shunt-direction words.",
+      "items": [
+        "B4-flow-4d-06"
+      ],
+      "ref": "fq-acc-t4",
+      "was": "Bands at 2.0, 1.5, 1.1, 0.9 and 0.7; \"(No shunt)\", \"(R→L shunt)\", \"(L→R shunt)\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "measurement",
+      "text": "ASD, PAPVC: Qp from the pulmonary veins, RPA + LPA, main PA or RV stroke volume; Qs from the ascending aorta, SVC + IVC, SVC + descending aorta or LV stroke volume",
+      "items": [
+        "B4-cmr-congenital-4d-flow-11"
+      ],
+      "ref": "fq-gw-t3-asd",
+      "was": "\"Standard: Qp/Qs = PA net flow / Ao net flow. If LPA + RPA measured: use sum as Qp.\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "measurement",
+      "text": "VSD: Qp from the pulmonary veins, RPA + LPA or LV stroke volume; Qs from the ascending aorta, SVC + IVC, SVC + descending aorta or RV stroke volume",
+      "items": [
+        "B4-cmr-congenital-4d-flow-11"
+      ],
+      "ref": "fq-gw-t3-vsd",
+      "was": "\"Standard: Qp/Qs = PA net flow / Ao net flow. If LPA + RPA measured: use sum as Qp.\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "measurement",
+      "text": "Duct (PDA): Qp from the pulmonary veins, RPA + LPA distal to the duct, ascending aorta or LV stroke volume; Qs from SVC + IVC, SVC + descending aorta, RPA + LPA proximal to the duct or RV stroke volume",
+      "items": [
+        "B4-cmr-congenital-4d-flow-11",
+        "B4-flow-4d-04"
+      ],
+      "ref": "fq-gw-t3-pda",
+      "was": "\"Standard: Qp/Qs = PA net flow / Ao net flow. If LPA + RPA measured: use sum as Qp.\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "measurement",
+      "text": "Combined pre- and post-tricuspid shunts (AVSD; atrial and ventricular defects; fenestrated Fontan with collaterals; unrepaired TOF with a duct or major collaterals): Qp from the pulmonary veins; Qs from SVC + IVC or SVC + descending aorta",
+      "items": [
+        "B4-cmr-congenital-4d-flow-11",
+        "B4-flow-4d-04"
+      ],
+      "ref": "fq-gw-t3-comb",
+      "was": "\"Standard: Qp/Qs = PA net flow / Ao net flow. If LPA + RPA measured: use sum as Qp.\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "measurement",
+      "text": "Single ventricle: Qp from the pulmonary veins or RPA + LPA + collateral flow; Qs from SVC + IVC or SVC + descending aorta",
+      "items": [
+        "B4-cmr-congenital-4d-flow-11",
+        "B4-flow-4d-14"
+      ],
+      "ref": "fq-gw-t4",
+      "was": "\"Standard: Qp/Qs = PA net flow / Ao net flow. If LPA + RPA measured: use sum as Qp.\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "measurement",
+      "text": "Pulmonary veins: all of them, added.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-11"
+      ],
+      "ref": "fq-gw-t4"
+    },
+    {
+      "page": "flow-4d",
+      "section": "measurement",
+      "text": "Main PA flow should equal RPA + LPA, ideally within 5%.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-11"
+      ],
+      "ref": "fq-bis-check-pa",
+      "was": "\"Standard: Qp/Qs = PA net flow / Ao net flow. If LPA + RPA measured: use sum as Qp.\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "measurement",
+      "text": "Collateral flow = pulmonary veins − (RPA + LPA), or ascending aorta − Qs.",
+      "items": [
+        "B4-flow-4d-15"
+      ],
+      "ref": "fq-gw-t4-apc"
+    },
+    {
+      "page": "flow-4d",
+      "section": "measurement",
+      "text": "Veno-venous collaterals (azygos or hemiazygos flow reversal; systemic veins draining to the pulmonary veins or atrium) should be taken into account in Qs if their flow can be measured.",
+      "items": [
+        "B4-flow-4d-15"
+      ],
+      "ref": "fq-gw-t4-a"
+    },
+    {
+      "page": "flow-4d",
+      "section": "measurement",
+      "text": "Ascending aorta − Qs misses a small amount of systemic-to-pulmonary venous collateral flow arising upstream of the SVC (or IVC) plane.",
+      "items": [
+        "B4-flow-4d-15"
+      ],
+      "ref": "fq-gw-t4-b"
+    },
+    {
+      "page": "flow-4d",
+      "section": "measurement",
+      "text": "Right lung % = RPA / (RPA + LPA) × 100.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-17"
+      ],
+      "ref": "fq-pp-lung"
+    },
+    {
+      "page": "flow-4d",
+      "section": "measurement",
+      "text": "Without congenital heart disease, RPA:LPA ≈ 55:45 (Alsaied 2018, from earlier studies).",
+      "items": [
+        "B4-cmr-congenital-4d-flow-17"
+      ],
+      "ref": "fq-als-normal",
+      "was": "\"LPA:RPA ratio: Normal ~55:45\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "measurement",
+      "text": "Two ventricles: report the split as percentages, without a threshold.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-17"
+      ],
+      "ref": "fq-garcia-split",
+      "was": "\">60:40 = asymmetric flow (branch PA stenosis)\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "measurement",
+      "text": "Fontan: a branch difference over 20% (beyond 60:40) is maldistribution",
+      "items": [
+        "B4-cmr-congenital-4d-flow-17"
+      ],
+      "ref": "fq-als-def",
+      "was": "\">60:40 = asymmetric flow\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "measurement",
+      "text": "(Alsaied 2018, 147 patients at one centre: found in 36%, with lower exercise capacity).",
+      "items": [
+        "B4-cmr-congenital-4d-flow-17"
+      ],
+      "ref": "fq-als-result"
+    },
+    {
+      "page": "flow-4d",
+      "section": "measurement",
+      "text": "There, its only independent association was branch PA compression by the aortic root or ascending aorta.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-17"
+      ],
+      "ref": "fq-als-cause",
+      "was": "\"(branch PA stenosis)\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "measurement",
+      "text": "Lung disease (hypoplasia, pulmonary vascular disease), RPA twisting and compressed pulmonary venous return may also cause it.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-17"
+      ],
+      "ref": "fq-als-cause-2"
+    },
+    {
+      "page": "flow-4d",
+      "section": "reporting",
+      "text": "Height, weight, BSA and the BSA formula used; heart rate.",
+      "items": [
+        "B4-flow-4d-20"
+      ],
+      "ref": "fq-gw-outline"
+    },
+    {
+      "page": "flow-4d",
+      "section": "reporting",
+      "text": "The VENC setting; flows in mL or L, per beat or per minute.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-15",
+        "B4-flow-4d-20"
+      ],
+      "ref": "fq-sr-flow"
+    },
+    {
+      "page": "flow-4d",
+      "section": "reporting",
+      "text": "Net flow for the aorta, main PA, RPA and LPA, with forward and reverse flow (mL/beat, and L/min or L/min/m²).",
+      "items": [
+        "B4-cmr-congenital-4d-flow-15"
+      ],
+      "ref": "fq-garcia-out",
+      "was": "\"Flow measurements: Net flows (mL/beat) for Ao, PA, LPA, RPA; RF for pulmonary regurgitation\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "reporting",
+      "text": "4D flow software should also show the heart rate, VENC, maximum velocity, any aliasing correction and the amount of offset correction (SCMR 2026).",
+      "items": [
+        "B4-flow-4d-20"
+      ],
+      "ref": "fq-garcia-out"
+    },
+    {
+      "page": "flow-4d",
+      "section": "reporting",
+      "text": "Pulmonary valve after TOF repair: regurgitant fraction and volume.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-15"
+      ],
+      "ref": "fq-gw-tof",
+      "was": "\"RF for pulmonary regurgitation\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "reporting",
+      "text": "Aortic regurgitation: regurgitant fraction and volume, and the method used.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-15"
+      ],
+      "ref": "fq-gw-ar"
+    },
+    {
+      "page": "flow-4d",
+      "section": "reporting",
+      "text": "Shunts: Qp, Qs and Qp:Qs (vessels by lesion: Measurement).",
+      "items": [
+        "B4-cmr-congenital-4d-flow-13"
+      ],
+      "ref": "fq-gw-shunt",
+      "was": "\"Shunts: Qp:Qs, shunt direction, size of defect on cine\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "reporting",
+      "text": "ASD: number and location of defects; size as the longest and shortest diameters on en-face views.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-13"
+      ],
+      "ref": "fq-gw-asd",
+      "was": "\"size of defect on cine\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "reporting",
+      "text": "Single ventricle: Qp, Qs and collateral flow, each absolute, as % of systemic flow and as % of pulmonary venous return",
+      "items": [
+        "B4-flow-4d-16"
+      ],
+      "ref": "fq-gw-sv-apc"
+    },
+    {
+      "page": "flow-4d",
+      "section": "reporting",
+      "text": "RPA and LPA flow percentages.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-17"
+      ],
+      "ref": "fq-gw-sv-split"
+    },
+    {
+      "page": "flow-4d",
+      "section": "reporting",
+      "text": "Phase-contrast peak velocity, and a Bernoulli gradient from it: use with caution, as errors are typically underestimates.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-16"
+      ],
+      "ref": "fq-fratz-peak",
+      "was": "\"Stenosis: Gradient by modified Bernoulli from peak PC velocity\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "reporting",
+      "text": "SCMR 2024 does not generally recommend routine reporting of peak velocities in aortic stenosis: 2D and 4D phase-contrast velocities can be unreliable.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-16"
+      ],
+      "ref": "fq-gw-as"
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "2D phase contrast: a planned plane per vessel, often repeated with a new VENC, which may lengthen congenital exams.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-06"
+      ],
+      "ref": "fq-garcia-2d",
+      "was": "\"2D PC is faster and works well when you know the specific vessels to measure.\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "A 2D plane found missing or misplaced afterwards may not be repeatable once the patient has gone.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-06"
+      ],
+      "ref": "fq-garcia-miss",
+      "was": "\"4D flow … better for complex anatomy or when vessels are uncertain.\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "4D flow: planes placed afterwards in virtually any vessel; accelerated sequences aim to shorten the exam.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-06",
+        "B4-cardiac-mri-sequences-10"
+      ],
+      "ref": "fq-garcia-4d",
+      "was": "\"4D flow allows retrospective plane placement and WSS/visualization\"; \"Flow in all vessels; shunt quantification\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Wall shear stress and other advanced 4D flow parameters are currently not part of routine use.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-06"
+      ],
+      "ref": "fq-garcia-wss",
+      "was": "\"WSS/visualization\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Clinical scan: advisably 5–10 min (2023 update",
+      "items": [
+        "B4-cardiac-mri-sequences-10"
+      ],
+      "ref": "fq-bis-time",
+      "was": "\"Long acquisition (10–20 min), retrospective\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "the 2015 consensus gave 5–25 min).",
+      "items": [
+        "B4-cardiac-mri-sequences-10"
+      ],
+      "ref": "fq-dyv-time"
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "ECG gating: retrospective whenever possible.",
+      "items": [
+        "B4-cardiac-mri-sequences-10"
+      ],
+      "ref": "fq-bis-gating",
+      "was": "\"retrospective\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "At least 6 voxels across the vessel diameter",
+      "items": [
+        "B4-cardiac-mri-sequences-10"
+      ],
+      "ref": "fq-bis-voxels",
+      "was": "\"Flow in all vessels\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "(2015: 5–6 suffice for flow volume).",
+      "items": [
+        "B4-cardiac-mri-sequences-10"
+      ],
+      "ref": "fq-dyv-t2"
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Cartesian or non-Cartesian (radial, spiral) sampling: the best depends on the application.",
+      "items": [
+        "B4-cardiac-mri-sequences-10"
+      ],
+      "ref": "fq-dyv-seq",
+      "was": "\"PC-VIPR or Cartesian\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "4D flow: close to the maximum expected velocity: 10% above it, not more than 25% above.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-07",
+        "B4-cardiac-mri-sequences-11"
+      ],
+      "ref": "fq-bis-t1-venc",
+      "was": "\"VENC: Set 10–20% above expected peak velocity.\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "2D phase contrast: the lowest VENC without aliasing (SCMR 2020)",
+      "items": [
+        "B4-cardiac-mri-sequences-11",
+        "B4-cmr-congenital-4d-flow-07"
+      ],
+      "ref": "fq-sp-venc",
+      "was": "\"Set VENC 10–20% above expected peak velocity\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "SCMR 2013: about 25% above the expected maximum.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-07",
+        "B4-cardiac-mri-sequences-11"
+      ],
+      "ref": "fq-fratz-venc25"
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Aliasing: repeat with a higher VENC, or correct it in post-processing with caution.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-07",
+        "B4-cardiac-mri-sequences-28"
+      ],
+      "ref": "fq-fratz-alias",
+      "was": "\"Aliasing artifacts = increase VENC.\"; \"Velocity aliasing: increase VENC (but SNR decreases)\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "A higher VENC lowers the velocity-to-noise ratio.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-07",
+        "B4-cardiac-mri-sequences-28"
+      ],
+      "ref": "fq-dyv-vnr",
+      "was": "\"Too high VENC = poor SNR.\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "A recent echo, a previous CMR or a velocity scout can guide the VENC.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-08"
+      ],
+      "ref": "fq-bis-venc-prior"
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Starting VENC, 4D flow (2023 update): aorta and pulmonary artery 150 cm/s",
+      "items": [
+        "B4-cmr-congenital-4d-flow-08"
+      ],
+      "ref": "fq-bis-venc-list",
+      "was": "\"Typical: Ao ~150–180 cm/s, PA ~100–130 cm/s, SVC ~60–80 cm/s\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Venous, including an extracardiac conduit and the pulmonary arteries in Fontan patients: 50–80 cm/s",
+      "items": [
+        "B4-cmr-congenital-4d-flow-08"
+      ],
+      "ref": "fq-bis-venc-list",
+      "was": "\"Typical: Ao ~150–180 cm/s, PA ~100–130 cm/s, SVC ~60–80 cm/s\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Intracardiac: 100–150 cm/s",
+      "items": [
+        "B4-cmr-congenital-4d-flow-08"
+      ],
+      "ref": "fq-bis-venc-list"
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Stenosis suspected, no prior 2D phase contrast: consider 250 cm/s",
+      "items": [
+        "B4-cmr-congenital-4d-flow-08"
+      ],
+      "ref": "fq-bis-venc-250"
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "The first three rows are guidance when no stenosis is suspected.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-08"
+      ],
+      "ref": "fq-bis-venc-guide"
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "SCMR 2013, 2D phase contrast: artery 200, vein 100, AV valve inflow 150 cm/s.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-08"
+      ],
+      "ref": "fq-fratz-t4"
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Perpendicular to the vessel, planned on two orthogonal views; centred in the vessel and at the isocentre.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-09"
+      ],
+      "ref": "fq-sp-plane",
+      "was": "\"Plane placement: Perpendicular to vessel long axis\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Away from turbulent flow and ferromagnetic devices.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-09"
+      ],
+      "ref": "fq-fratz-avoid",
+      "was": "\"avoid turbulence zones\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Practice varies: most place the aortic plane at the sinotubular junction or proximal ascending aorta, and the pulmonary plane mid main PA.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-09"
+      ],
+      "ref": "fq-fratz-site"
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Local practice: 1–2 cm from the valve.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-09"
+      ],
+      "ref": "fq-fratz-site",
+      "was": "\"(place 1–2 cm from valve)\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Through-plane motion is greatest near the annulus.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-09"
+      ],
+      "ref": "fq-fratz-annulus"
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "4D flow needs phase-offset correction, unless it is done during image reconstruction.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-10",
+        "B4-cardiac-mri-sequences-28"
+      ],
+      "ref": "fq-bis-offset",
+      "was": "\"Background phase correction: Apply in post-processing if available (e.g., use stationary tissue outside vessel)\"; \"Check background phase correction in post-processing software\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Static-tissue fitting in post-processing performs as well as a phantom, and all software should have it.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-10"
+      ],
+      "ref": "fq-bis-offset-2",
+      "was": "\"(e.g., use stationary tissue outside vessel)\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Use the same offset correction for 2D and 4D flow.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-10"
+      ],
+      "ref": "fq-garcia-offset"
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "2D phase contrast: consider phantom or background correction in every case if possible.",
+      "items": [
+        "B4-cmr-congenital-4d-flow-10"
+      ],
+      "ref": "fq-ase-offset",
+      "was": "\"Apply in post-processing if available\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Forward flows that should match, ideally within 5%",
+      "items": [
+        "B4-cardiac-mri-sequences-28"
+      ],
+      "ref": "fq-bis-check-pa",
+      "was": "\"Flow inconsistencies: SVC + IVC should ≈ PA; Ao ≈ PA in normal hearts\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "(check at least one, chosen for the anatomy and physiology)",
+      "items": [
+        "B4-cardiac-mri-sequences-28"
+      ],
+      "ref": "fq-bis-qa"
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Ascending aorta = pulmonary flow (add 5% for coronary flow if measured above the sinuses).",
+      "items": [
+        "B4-cardiac-mri-sequences-28"
+      ],
+      "ref": "fq-bis-check",
+      "was": "\"Ao ≈ PA in normal hearts\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "RPA + LPA = main PA.",
+      "items": [
+        "B4-cardiac-mri-sequences-28"
+      ],
+      "ref": "fq-bis-check-pa"
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "Branch PAs = pulmonary veins; if not, check for pulmonary vein anomalies.",
+      "items": [
+        "B4-cardiac-mri-sequences-28"
+      ],
+      "ref": "fq-bis-check-pv"
+    },
+    {
+      "page": "flow-4d",
+      "section": "technique",
+      "text": "SVC + descending aorta = ascending aorta.",
+      "items": [
+        "B4-cardiac-mri-sequences-28"
+      ],
+      "ref": "fq-bis-check-pv",
+      "was": "\"SVC + IVC should ≈ PA\""
+    },
+    {
+      "page": "flow-4d",
+      "section": "background",
+      "text": "4D flow technique follows the 4D flow CMR consensus (2015, updated 2023) and SCMR’s 2026 recommendations for 4D flow post-processing in congenital heart disease (a pre-proof).",
+      "items": [
+        "B4-flow-4d-01"
+      ],
+      "ref": "fq-bis-time",
+      "was": "No reference box, citation, version or date"
+    },
+    {
+      "page": "flow-4d",
+      "section": "background",
+      "text": "Qp and Qs by lesion, Fontan collateral flow and BSA follow SCMR’s 2024 congenital reporting guideline.",
+      "items": [
+        "B4-flow-4d-01"
+      ],
+      "ref": "fq-gw-t3-asd"
+    },
+    {
+      "page": "flow-4d",
+      "section": "background",
+      "text": "Regurgitation by CMR follows ASE/SCMR 2017, graded on Valve disease",
+      "items": [
+        "B4-flow-4d-01"
+      ],
+      "ref": "fq-ase-t3"
+    },
+    {
+      "page": "flow-4d",
+      "section": "background",
+      "text": "the significant-shunt line is ACC/AHA 2025’s.",
+      "items": [
+        "B4-flow-4d-01"
+      ],
+      "ref": "fq-acc-t4"
+    },
+    {
+      "page": "flow-4d",
+      "section": "background",
+      "text": "The plane 1–2 cm from the valve is local practice.",
+      "items": [
+        "B4-flow-4d-01",
+        "B4-cmr-congenital-4d-flow-09"
+      ],
+      "ref": "fq-fratz-site"
     }
   ],
   "dropped": []

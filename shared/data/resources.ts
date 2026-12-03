@@ -52,13 +52,13 @@ export const RESOURCE_DATA = [
   },
   {
     id: 'flow-4d',
-    title: '4D flow',
+    title: 'Flow quantification (phase contrast and 4D flow)', // retitled for the topic (stage 3, plan 1f)
     area: 'cardiac',
-    version: 'none',
-    calculator: false, // switched off on the old page after the 2026-11-30 audit (batch 4)
-    summary: 'Qp:Qs, shunt and flow balance from 4D flow or 2D phase-contrast measurements, including Fontan.',
-    aliases: ['4d flow', 'phase contrast', 'qp qs', 'qpqs', 'shunt', 'flow quantification'],
-    url: `${C}calculators/flow/`,
+    version: '4D flow consensus 2023 · SCMR 2024',
+    calculator: true, // rebuilt to the batch 4 rulings (stage 3, plan 1f)
+    summary: 'Qp:Qs by lesion, Fontan collateral flow, regurgitant fractions and 4D flow technique, with a calculator.',
+    aliases: ['4d flow', 'phase contrast', 'qp qs', 'qpqs', 'shunt', 'flow quantification', 'qp:qs', 'collateral flow', 'aortopulmonary collaterals', 'venc', 'branch pa flow', 'maldistribution'],
+    url: 'https://dfergs93.github.io/cardiac/flow-4d/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'bernoulli',

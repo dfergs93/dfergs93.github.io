@@ -843,7 +843,7 @@ Findings recorded as not carried into any page: B1-lung-rads-39, B1-guidelines-s
 | cardiac-mri-sequences | Cardiac MRI technique and normal values | /cardiac/cardiac-mri-sequences/ | current |
 | cmr-stress-perfusion | Stress perfusion CMR | /cardiac/cmr-stress-perfusion/ | current |
 | cmr-masses | Cardiac masses | /cardiac/cmr-masses/ | current |
-| flow-4d | Flow quantification (phase contrast and 4D flow) | /cardiac/flow-4d/ | current, retitled from "4D flow" |
+| flow-4d | Flow quantification (phase contrast and 4D flow) | /cardiac/flow-4d/ | current |
 | ecv | Extracellular volume (ECV) | /cardiac/ecv/ | current |
 | cmr-cardiomyopathy | Cardiomyopathy CMR protocol | /cardiac/cmr-cardiomyopathy/ | current, retitled from "Cardiomyopathy protocol" |
 | myocarditis | Myocarditis | /cardiac/myocarditis/ | new |

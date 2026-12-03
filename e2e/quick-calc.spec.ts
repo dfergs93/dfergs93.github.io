@@ -15,16 +15,17 @@ test.beforeEach(async ({ page }) => {
   await page.route('https://dfergs93.github.io/**', (r) => r.fulfill({ body: 'ok', contentType: 'text/html' }));
 });
 
-test('calculators with a module get a quick-view button; a switched-off one has no mark', async ({ page }) => {
+test('calculators with a module get a quick-view button; a row without a calculator has no mark', async ({ page }) => {
   await page.goto('/');
   await expect(toggle(page, 'popular', 'ecv')).toBeVisible();
   await expect(toggle(page, 'popular', 'fleischner')).toBeVisible();
   await expect(row(page, 'popular', 'ecv').locator('.calc-label')).toBeHidden();
-  // 4D flow's calculator was switched off on its old page after the batch 4 audit.
+  // The flow calculator, switched off after the batch 4 audit, came back as a module in plan 1f.
   await page.locator('.rail-item[data-list="cardiac"]').click();
-  await expect(row(page, 'cardiac', 'flow-4d')).toBeVisible();
-  await expect(row(page, 'cardiac', 'flow-4d').locator('.calc-label')).toHaveCount(0);
-  await expect(toggle(page, 'cardiac', 'flow-4d')).toHaveCount(0);
+  await expect(toggle(page, 'cardiac', 'flow-4d')).toBeVisible();
+  await expect(row(page, 'cardiac', 'cmr-masses')).toBeVisible();
+  await expect(row(page, 'cardiac', 'cmr-masses').locator('.calc-label')).toHaveCount(0);
+  await expect(toggle(page, 'cardiac', 'cmr-masses')).toHaveCount(0);
 });
 
 test('opening ECV focuses its first field and prompts for values', async ({ page }) => {

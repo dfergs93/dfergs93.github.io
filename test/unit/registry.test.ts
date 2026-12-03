@@ -87,7 +87,7 @@ const TABLE: [id: string, area: string, url: string][] = [
   ['fleischner', 'chest', 'guidelines/fleischner/'], // rebuilt as a topic page (stage 3)
   ['lung-rads', 'chest', 'guidelines_manager/pulmonary/lung_rads/'],
   ['ecv', 'cardiac', 'cardiac/ecv/'],
-  ['flow-4d', 'cardiac', 'cardiac-imaging-resources/calculators/flow/'],
+  ['flow-4d', 'cardiac', 'cardiac/flow-4d/'],
   ['bernoulli', 'cardiac', 'cardiac/valve-grading/'],
   ['valve-grading', 'cardiac', 'cardiac/valve-grading/'],
   ['cardiac-mri-sequences', 'cardiac', 'cardiac/cardiac-mri-sequences/'],
@@ -156,11 +156,12 @@ describe('the real registry', () => {
   // Fleischner's was rebuilt as a module (the front page's quick view), then adrenal, LI-RADS
   // and Bosniak with their topic pages (stage 3, plan 1a-ii), which also added renal-mass, then
   // PI-RADS and TI-RADS (plan 1b), which also added breast-biopsy; plan 1c added o-rads and
-  // obstetric-ultrasound (and the Obstetrics and Vascular areas); 1e added ct-after-transcatheter-valves.
-  test('has 39 entries, 8 calculators and these area counts', () => {
+  // obstetric-ultrasound (and the Obstetrics and Vascular areas); 1e added ct-after-transcatheter-valves;
+  // 1f rebuilt the flow calculator to the batch 4 rulings.
+  test('has 39 entries, 9 calculators and these area counts', () => {
     expect(RESOURCES).toHaveLength(39);
     expect(RESOURCES.filter((r) => r.calculator).map((r) => r.id).sort()).toEqual(
-      ['adrenal', 'bernoulli', 'bosniak', 'ecv', 'fleischner', 'li-rads', 'pi-rads', 'ti-rads'],
+      ['adrenal', 'bernoulli', 'bosniak', 'ecv', 'fleischner', 'flow-4d', 'li-rads', 'pi-rads', 'ti-rads'],
     );
     expect(areaCounts(RESOURCES)).toEqual({
       chest: 2, cardiac: 15, congenital: 11, abdomen: 2, 'gu-pelvis': 4, obstetrics: 1,

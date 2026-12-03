@@ -1317,6 +1317,7 @@
   {
     "id": "dyverfeldt-4d-flow-2015",
     "title": "4D flow cardiovascular magnetic resonance consensus statement",
+    "short": "4D flow consensus 2015",
     "citation": "Dyverfeldt P, Bissell M, Barker AJ, et al. 4D flow cardiovascular magnetic resonance consensus statement. J Cardiovasc Magn Reson. 2015;17(1):72. doi:10.1186/s12968-015-0174-5",
     "version": "2015 (updated by bissell-4d-flow-2023, which complements rather than replaces it)",
     "year": 2015,
@@ -1328,6 +1329,7 @@
   {
     "id": "bissell-4d-flow-2023",
     "title": "4D Flow cardiovascular magnetic resonance consensus statement: 2023 update",
+    "short": "4D flow consensus 2023",
     "citation": "Bissell MM, Raimondi F, Ait Ali L, et al. 4D flow cardiovascular magnetic resonance consensus statement: 2023 update. J Cardiovasc Magn Reson. 2023;25(1):40. doi:10.1186/s12968-023-00942-z",
     "version": "2023 update of the 2015 consensus (current; a 2026 SCMR FLIICR workgroup paper on 4D flow post-processing in congenital heart disease, doi:10.1016/j.jocmr.2026.102789, could not be read)",
     "year": 2023,
@@ -1478,6 +1480,7 @@
   {
     "id": "grosse-wortmann-chd-reporting-2024",
     "title": "Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease",
+    "short": "SCMR congenital reporting 2024",
     "citation": "Grosse-Wortmann L, Wald RM, Valverde I, et al. Society for Cardiovascular Magnetic Resonance guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease. J Cardiovasc Magn Reson. 2024;26(2):101062. doi:10.1016/j.jocmr.2024.101062",
     "version": "2024",
     "year": 2024,
@@ -1648,6 +1651,7 @@
   {
     "id": "garcia-4d-flow-chd-2026",
     "title": "4D flow cardiac magnetic resonance postprocessing in congenital heart disease: SCMR FLIICR workgroup recommendations",
+    "short": "SCMR 4D flow in CHD 2026",
     "citation": "Garcia J, Geiger J, Christopher A, et al. 4D flow cardiac magnetic resonance postprocessing in congenital heart disease: SCMR FLIICR workgroup recommendations. J Cardiovasc Magn Reson. Published online August 2026:102789. doi:10.1016/j.jocmr.2026.102789",
     "version": "2026 (online first)",
     "year": 2026,
@@ -1695,6 +1699,7 @@
   {
     "id": "esc-achd-2020",
     "title": "2020 ESC Guidelines for the management of adult congenital heart disease",
+    "short": "ESC ACHD 2020",
     "citation": "Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J. 2021;42(6):563-645. doi:10.1093/eurheartj/ehaa554",
     "version": "2020 (published 2021); no later ESC ACHD guideline found by Europe PMC title search 2026-11-29",
     "year": 2021,
@@ -1706,6 +1711,7 @@
   {
     "id": "alsaied-fontan-maldistribution-2018",
     "title": "Maldistribution of pulmonary blood flow in patients after the Fontan operation is associated with worse exercise capacity",
+    "short": "Alsaied 2018",
     "citation": "Alsaied T, Sleeper LA, Masci M, et al. Maldistribution of pulmonary blood flow in patients after the Fontan operation is associated with worse exercise capacity. J Cardiovasc Magn Reson. 2018;20(1):85. doi:10.1186/s12968-018-0505-4",
     "version": "2018",
     "year": 2018,
@@ -1776,7 +1782,8 @@
   {
     "id": "acc-aha-achd-2025",
     "title": "2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease",
-    "citation": "2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.09.006 (also Circulation, doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432)",
+    "short": "ACC/AHA ACHD 2025",
+    "citation": "Gurvitz M, Krieger EV, et al. 2025 ACC/AHA/HRS/ISACHD/SCAI guideline for the management of adults with congenital heart disease. J Am Coll Cardiol. 2026;87(7):822-976. doi:10.1016/j.jacc.2025.09.006 (also Circulation. 2026;153(8), doi:10.1161/CIR.0000000000001402; correction doi:10.1161/CIR.0000000000001432)",
     "version": "2025 (published 2026; replaces the 2018 AHA/ACC ACHD guideline, doi:10.1161/CIR.0000000000000603)",
     "year": 2026,
     "url": "https://doi.org/10.1016/j.jacc.2025.09.006",

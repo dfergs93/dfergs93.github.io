@@ -3,7 +3,7 @@ import { CALCULATORS } from '../../../shared/calculators/index.ts';
 import { byId } from '../../../shared/registry.ts';
 
 test('ECV, Simplified Bernoulli, Fleischner, adrenal, LI-RADS, Bosniak, PI-RADS and TI-RADS have modules', () =>
-  expect([...CALCULATORS.keys()]).toEqual(['ecv', 'bernoulli', 'fleischner', 'adrenal', 'li-rads', 'bosniak', 'pi-rads', 'ti-rads']));
+  expect([...CALCULATORS.keys()]).toEqual(['ecv', 'bernoulli', 'fleischner', 'adrenal', 'li-rads', 'bosniak', 'pi-rads', 'ti-rads', 'flow-4d']));
 
 test.each([...CALCULATORS.entries()])('%s belongs to a calculator in the registry', (key, calc) => {
   expect(calc.id).toBe(key);
