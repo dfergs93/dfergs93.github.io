@@ -57,7 +57,7 @@ test('each stress agent has its own dose and contrast timing, with the label bes
   await expect(row('Regadenoson').nth(3)).toHaveText('5 mL (0.4 mg) IV within 10 s, then a 5 mL saline flush at once');
   await expect(row('Dobutamine').nth(1)).toContainText('85% × (220 − age)');
   await expect(page.locator('#technique')).not.toContainText('4–6 min');
-  await expect(page.locator('#technique')).toContainText('consider increasing to 210 µg/kg/min, depending on institutional and local norms (SCMR 2020)');
+  await expect(page.locator('#technique')).toContainText('consider an increase up to 210 µg/kg/min, depending on institutional and local norms (SCMR 2020)');
 });
 
 test('asthma: adenosine is contraindicated, regadenoson carries a warning, and SCMR differs', async ({ page }) => {

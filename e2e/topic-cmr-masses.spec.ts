@@ -40,7 +40,7 @@ test('the benign table gives iso T1 for myxoma and fibroelastoma and drops unsou
   const benign = page.locator('#categories table').nth(0);
   const row = (mass: string) => benign.locator('tbody tr', { hasText: mass }).locator('td');
   await expect(benign.locator('tbody tr td:first-child')).toHaveText(['Myxoma', 'Lipoma', 'Papillary fibroelastoma', 'Hemangioma', 'Rhabdomyoma', 'Fibroma']);
-  await expect(row('Myxoma').nth(2)).toContainText('Iso (Angeli: iso to high)');
+  await expect(row('Myxoma').nth(2)).toContainText('Iso (Angeli: typically iso to high)');
   await expect(row('Papillary fibroelastoma').nth(2)).toHaveText('Iso');
   await expect(row('Hemangioma').nth(1)).toHaveText('–');
   await expect(row('Rhabdomyoma').nth(1)).toContainText('Atria and ventricles, right and left equally');
