@@ -18,7 +18,7 @@ test('the cardiac amyloidosis page shows its head and its sections in order', as
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Cardiac amyloidosis');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Cardiac');
   await expect(page.locator('.topic-meta')).toContainText('Multisociety amyloidosis imaging consensus 2021');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['categories', 'technique', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Categories', 'Technique', 'Sources']);
   // No Applies to section on this page (layout.json).

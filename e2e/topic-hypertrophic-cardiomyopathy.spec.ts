@@ -18,7 +18,7 @@ test('the HCM page shows its head and its sections in order', async ({ page }) =
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Hypertrophic cardiomyopathy');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Cardiac');
   await expect(page.locator('.topic-meta')).toContainText('AHA/ACC HCM guideline 2024');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['categories', 'technique', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Categories', 'Technique', 'Sources']);
   await expect(page.locator('.scope')).toHaveCount(0);

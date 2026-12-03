@@ -18,7 +18,7 @@ test('the cardiac iron overload page shows its head and its sections in order', 
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Cardiac iron overload');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Cardiac');
   await expect(page.locator('.topic-meta')).toContainText('SCMR/EACVI mapping consensus 2017 · T2* at 1.5 T');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['categories', 'technique', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Categories', 'Technique', 'Sources']);
   await expect(page.locator('.scope')).toHaveCount(0);

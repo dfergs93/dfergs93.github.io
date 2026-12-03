@@ -17,7 +17,7 @@ test('the cardiomyopathy protocol page shows its head, its sections in order and
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Cardiomyopathy CMR protocol');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Cardiac');
   await expect(page.locator('.topic-meta')).toContainText('SCMR CMR protocols 2020 · post-processing 2020');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['applies-to', 'categories', 'technique', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Applies to', 'Categories', 'Technique', 'Sources']);
   await expect(page.locator('.scope-use h3')).toHaveText('Use for');
@@ -53,7 +53,7 @@ test('the LGE pattern table drops LBBB and tetralogy and gives the HCM extent th
   ]);
   await expect(row(/^Mid-wall/)).toContainText('Laminopathy (LMNA)');
   await expect(row('RV insertion points')).toContainText('Pulmonary hypertension');
-  await expect(row('RV insertion points')).toContainText('Not specific: also HCM and sarcoidosis');
+  await expect(row('RV insertion points')).toContainText('Also seen in HCM and sarcoidosis');
   await expect(row('Patchy mid-wall').locator('td').nth(2)).toContainText(/≥\s15% of LV mass, quantified or estimated visually/);
   await expect(row(/^Diffuse/).locator('td').nth(2)).toContainText('ECV > 0.40 is highly suggestive (amyloid consensus)');
   await expect(page.locator('#categories')).not.toContainText('LBBB');
@@ -75,7 +75,7 @@ test('the protocol waits 10 min for LGE, times the post-contrast map and labels 
   await expect(step('13')).toContainText('10–30 min after contrast, for ECV');
   await expect(step('13')).toContainText('Hematocrit immediately before the scan if possible, otherwise within 24 h');
   for (const n of ['7', '8', '9']) await expect(step(n)).toContainText('Local practice');
-  await expect(protocol.locator('tbody tr', { hasText: 'Gadolinium' })).toContainText('0.1 mmol/kg: the low end of 0.1–0.2 mmol/kg for LGE and for ECV');
+  await expect(protocol.locator('tbody tr', { hasText: 'Gadolinium' })).toContainText("0.1 mmol/kg (Local practice): the low end of SCMR’s 0.1–0.2 mmol/kg for LGE and for ECV");
   const byQuestion = page.locator('#technique table').nth(1);
   await expect(byQuestion.locator('tbody tr')).toHaveCount(6);
   await expect(byQuestion.locator('tbody tr', { hasText: 'Amyloidosis' })).toContainText('Not gadobenate');

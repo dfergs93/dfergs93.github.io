@@ -1606,6 +1606,18 @@
       "label": "Discussion, p2178",
       "pdfPage": 8,
       "quote": "The T2* of iron-loaded tissue decreases with increasing field strength and therefore the threshold of T2*<20 ms is applicable only to 1·5T scanners."
+    },
+    "my-esc-one": {
+      "source": "esc-myocarditis-pericarditis-2025",
+      "label": "CMR diagnosis of myocarditis, p3965",
+      "pdfPage": 13,
+      "quote": "Having both a positive T2-based criterion and a T1-based criterion will increase specificity for diagnosing AM, but a diagnosis of possible myocarditis can still be made by having only one (i.e. T2-based or T1-based) criterion in an appropriate clinical scenario, although with less specificity."
+    },
+    "io-pen-t1": {
+      "source": "pennell-thalassemia-2013",
+      "label": "Table 1, p283",
+      "pdfPage": 3,
+      "quote": "T2* <10 ms T2* >10–20 ms T2* >20 ms"
     }
   },
   "statements": [
@@ -2031,27 +2043,27 @@
     {
       "page": "cmr-cardiomyopathy",
       "section": "categories",
-      "text": "RV insertion point LGE is not specific: also HCM (ESC 2023)",
+      "text": "RV insertion point LGE is also seen in HCM (ESC 2023)",
       "items": [
         "B4-cmr-cardiomyopathy-18"
       ],
       "ref": "cp-esc-hcm",
       "recheck": {
         "agrees": true,
-        "note": "Read ESC 2023 p3550: in HCM, LGE is typically patchy mid-wall in hypertrophied areas and at the anterior and posterior RV insertion points, which supports 'also HCM'."
+        "note": "Earlier reading: Read ESC 2023 p3550: in HCM, LGE is typically patchy mid-wall in hypertrophied areas and at the anterior and posterior RV insertion points, which supports 'also HCM'. Reading after the final review's fix: Read ESC 2023 p. 3550 (PDF p. 49), the HCM cardiac MR section: LGE is present in 65% of patients, typically patchy mid-wall in areas of hypertrophy and at the anterior and posterior RV insertion points. That supports insertion-point LGE also being seen in HCM; nothing is added."
       }
     },
     {
       "page": "cmr-cardiomyopathy",
       "section": "categories",
-      "text": "RV insertion point LGE is not specific: also sarcoidosis (ESC 2023)",
+      "text": "RV insertion point LGE is also seen in sarcoidosis (ESC 2023)",
       "items": [
         "B4-cmr-cardiomyopathy-18"
       ],
       "ref": "cp-esc-sarcoid",
       "recheck": {
         "agrees": true,
-        "note": "Read ESC 2023 Figure 7: the sarcoidosis pattern may extend to the RV insertion points, which supports 'also sarcoidosis'."
+        "note": "Earlier reading: Read ESC 2023 Figure 7: the sarcoidosis pattern may extend to the RV insertion points, which supports 'also sarcoidosis'. Reading after the final review's fix: Read ESC 2023 Figure 7, p. 3527 (PDF p. 26): for sarcoidosis the finding is subepicardial and mid-wall LGE at the basal septum with or without extension into the inferolateral wall and RV insertion points. The figure makes the extension optional, and 'also seen in' does not claim more than that."
       }
     },
     {
@@ -2411,7 +2423,7 @@
     {
       "page": "cmr-cardiomyopathy",
       "section": "technique",
-      "text": "Gadolinium 0.1 mmol/kg: the low end of 0.1–0.2 mmol/kg for LGE",
+      "text": "Gadolinium 0.1 mmol/kg (Local practice): the low end of SCMR's 0.1–0.2 mmol/kg for LGE",
       "items": [
         "B4-cmr-cardiomyopathy-05"
       ],
@@ -2419,7 +2431,7 @@
       "was": "Inject gadolinium (0.1 mmol/kg) | Note time and dose",
       "recheck": {
         "agrees": true,
-        "note": "SCMR protocols 2020 p. 4, Table 1: late gadolinium enhancement 0.1-0.2 mmol/kg; 0.1 is the low end of that range."
+        "note": "Earlier reading: SCMR protocols 2020 p. 4, Table 1: late gadolinium enhancement 0.1-0.2 mmol/kg; 0.1 is the low end of that range. Reading after the final review's fix: Read SCMR 2020 Table 1, p. 4: contrast dose for late gadolinium enhancement is 0.1-0.2 mmol/kg, so 0.1 is its low end. The line labels 0.1 mmol/kg as local practice (the old protocol's figure, kept by the ruling on B4-cmr-cardiomyopathy-05) and credits SCMR only with the range; the old 'note time and dose' was never from this source."
       }
     },
     {
@@ -3028,6 +3040,19 @@
       "recheck": {
         "agrees": true,
         "note": "p22: in patients with a significant clinical pre-test probability, CMR 'provides strong evidence for acute myocardial inflammation, if at least one criterion in each of the following 2 categories is positive', the two being the T2-based and the T1-based marker. Matches the rule and its condition."
+      }
+    },
+    {
+      "page": "myocarditis",
+      "section": "categories",
+      "text": "ESC 2025: both criteria together increase specificity; with only one (T2-based or T1-based), possible myocarditis can still be diagnosed in an appropriate clinical scenario, although with less specificity.",
+      "items": [
+        "myocarditis-by-cmr"
+      ],
+      "ref": "my-esc-one",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ESC 2025 p. 3965 (PDF p. 13): having both a T2-based and a T1-based criterion increases specificity for acute myocarditis, but possible myocarditis can still be diagnosed with only one (T2-based or T1-based) in an appropriate clinical scenario, although with less specificity. The line keeps every condition and hedge."
       }
     },
     {
@@ -4060,14 +4085,14 @@
     {
       "page": "hypertrophic-cardiomyopathy",
       "section": "categories",
-      "text": "Major risk factors: sudden death judged definitively or likely due to HCM in ≥ 1 first-degree or close relative ≤ 50 years; massive LVH ≥ 30 mm in any LV segment; ≥ 1 recent episode of syncope suspected by clinical history to be arrhythmic; LV apical aneurysm with transmural scar or LGE; EF < 50%",
+      "text": "Major risk factors: sudden death judged definitively or likely due to HCM in ≥ 1 first-degree or close relative ≤ 50 years; massive LVH ≥ 30 mm in any LV segment; ≥ 1 recent episode of syncope suspected by clinical history to be arrhythmic (unlikely to be neurocardiogenic [vasovagal], or related to LVOT obstruction); LV apical aneurysm with transmural scar or LGE; EF < 50%",
       "items": [
         "hypertrophic-cardiomyopathy-by-cmr"
       ],
       "ref": "hc-icd-factors",
       "recheck": {
         "agrees": true,
-        "note": "Read §7.2 recommendation 3 a-e, p.29: all five major risk factors match, with ≥1 relative ≤50 years, ≥30 mm in any LV segment, ≥1 recent syncope suspected by clinical history to be arrhythmic, apical aneurysm with transmural scar or LGE, EF <50%. The line drops only the source's bracketed gloss on arrhythmic syncope."
+        "note": "Earlier reading: Read §7.2 recommendation 3 a-e, p.29: all five major risk factors match, with ≥1 relative ≤50 years, ≥30 mm in any LV segment, ≥1 recent syncope suspected by clinical history to be arrhythmic, apical aneurysm with transmural scar or LGE, EF <50%. The line drops only the source's bracketed gloss on arrhythmic syncope. Reading after the final review's fix: Read AHA/ACC 2024 section 7.2, recommendation 3 a-e (PDF p. 29): all five major risk factors match, including >= 1 first-degree or close relative <= 50 years, >= 30 mm in any LV segment, >= 1 recent syncope suspected by clinical history to be arrhythmic with the bracketed gloss (unlikely neurocardiogenic [vasovagal] or related to LVOT obstruction) now carried, apical aneurysm with transmural scar or LGE, and EF < 50%. The source gives these for adult patients; the line is a list of the factors and changes none of them."
       }
     },
     {
@@ -5252,6 +5277,20 @@
       "recheck": {
         "agrees": true,
         "note": "SCMR/EACVI 2017 p4 item 4d says the 3-tier model should be used if images are acquired at 1.5 T with ≥8-point gradient echo pulse sequences; the line says the same and fits the owner's ruling on item 23 (1.5 T only)."
+      }
+    },
+    {
+      "page": "cardiac-iron-overload",
+      "section": "categories",
+      "text": "AHA 2013's Table 1 heads the middle band > 10–20 ms; its text says 10 to 20 ms.",
+      "items": [
+        "B4-cardiac-mri-sequences-09",
+        "B4-cardiac-mri-sequences-23"
+      ],
+      "ref": "io-pen-t1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the AHA 2013 statement p. 283 (PDF p. 3): Table 1 heads its columns severe T2* < 10 ms, mild to moderate T2* > 10-20 ms, normal T2* > 20 ms, and the text of section 2.5 on the same page says mild to moderate cardiac iron loading of 10 to 20 ms. Both halves of the line are as printed."
       }
     },
     {

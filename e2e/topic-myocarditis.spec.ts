@@ -18,7 +18,7 @@ test('the myocarditis page shows its head and its sections in order', async ({ p
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Myocarditis');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Cardiac');
   await expect(page.locator('.topic-meta')).toContainText('Lake Louise CMR criteria 2018');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
   expect(await sectionIds(page)).toEqual(['categories', 'technique', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Categories', 'Technique', 'Sources']);
   await expect(page.locator('.scope')).toHaveCount(0);
