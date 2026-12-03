@@ -2583,6 +2583,54 @@
       "label": "G. Flow, p10",
       "pdfPage": 10,
       "quote": "Range of the velocity encoding, or Venc setting, (recommended) … Flow measurements (recommended): milliliters or liters, per heartbeat or per minute"
+    },
+    "sp-ad-avb": {
+      "source": "fda-adenoscan-label-2014",
+      "label": "§5.2 Sinoatrial and Atrioventricular Nodal Block, p3",
+      "pdfPage": 3,
+      "quote": "may cause first-, second- or third-degree AV block, or sinus bradycardia … Use Adenoscan with caution in patients with pre-existing first-degree AV block or bundle branch block … Discontinue Adenoscan in any patient who develops persistent or symptomatic high-grade AV block"
+    },
+    "sp-lx-avb": {
+      "source": "fda-lexiscan-label-2018",
+      "label": "§5.2 Sinoatrial and Atrioventricular Nodal Block, p3",
+      "pdfPage": 3,
+      "quote": "can depress the SA and AV nodes and may cause first-, second- or third-degree AV block, or sinus bradycardia requiring intervention"
+    },
+    "sp-ad-af": {
+      "source": "fda-adenoscan-label-2014",
+      "label": "§5.8 Atrial Fibrillation, p4",
+      "pdfPage": 4,
+      "quote": "Adenoscan can cause atrial fibrillation in patients with or without a history of atrial fibrillation"
+    },
+    "sp-lx-af": {
+      "source": "fda-lexiscan-label-2018",
+      "label": "§5.3 Atrial Fibrillation/Atrial Flutter, p3",
+      "pdfPage": 3,
+      "quote": "New-onset or recurrent atrial fibrillation with rapid ventricular response and atrial flutter have been reported following LEXISCAN injection"
+    },
+    "sp-ad-htn": {
+      "source": "fda-adenoscan-label-2014",
+      "label": "§5.9 Hypertension, p4",
+      "pdfPage": 4,
+      "quote": "Adenoscan can induce clinically significant increases in systolic and diastolic blood pressure. Most increases resolved spontaneously within several minutes, but in some cases, hypertension lasted for several hours"
+    },
+    "sp-lx-htn": {
+      "source": "fda-lexiscan-label-2018",
+      "label": "§5.6 Hypertension, p3",
+      "pdfPage": 3,
+      "quote": "may result in clinically significant increases in blood pressure in some patients … Most increases resolved within 10 to 15 minutes, but in some cases, increases were observed at 45 minutes"
+    },
+    "sp-ad-cva": {
+      "source": "fda-adenoscan-label-2014",
+      "label": "§5.5 Cerebrovascular Accident, p3",
+      "pdfPage": 3,
+      "quote": "Hemorrhagic and ischemic cerebrovascular accidents have occurred. Hemodynamic effects of Adenoscan including hypotension or hypertension can be associated with these adverse reactions"
+    },
+    "sp-lx-cva": {
+      "source": "fda-lexiscan-label-2018",
+      "label": "§5.9 Cerebrovascular Accident (Stroke), p4",
+      "pdfPage": 4,
+      "quote": "Hemorrhagic and ischemic cerebrovascular accidents have occurred. Hemodynamic effects of LEXISCAN including hypotension or hypertension may be associated with these adverse reactions"
     }
   },
   "statements": [
@@ -6214,6 +6262,110 @@
       "recheck": {
         "agrees": true,
         "note": "Read the regadenoson label, section 5.8, p4: 'may lower the seizure threshold; obtain a seizure history'. Matches, hedge kept."
+      }
+    },
+    {
+      "page": "cmr-stress-perfusion",
+      "section": "technique",
+      "text": "AV block (warnings), adenosine label: a warning: it may cause first-, second- or third-degree AV block, or sinus bradycardia. Use with caution with pre-existing first-degree AV block or bundle branch block; stop it for persistent or symptomatic high-grade AV block",
+      "items": [
+        "B4-cmr-stress-perfusion-07"
+      ],
+      "ref": "sp-ad-avb",
+      "recheck": {
+        "agrees": true,
+        "note": "Read adenosine label section 5.2 (PDF p3): 'may cause first-, second- or third-degree AV block, or sinus bradycardia', caution with pre-existing first-degree AV block or bundle branch block, and discontinue for persistent or symptomatic high-grade AV block all match, hedge 'may' kept. The same section's 'do not use in high-grade AV block or sinus node dysfunction (except with a functioning pacemaker)' is not in this line; it is a contraindication, so the line is not wrong without it."
+      }
+    },
+    {
+      "page": "cmr-stress-perfusion",
+      "section": "technique",
+      "text": "AV block (warnings), regadenoson label: a warning: it may cause first-, second- or third-degree AV block, or sinus bradycardia requiring intervention",
+      "items": [
+        "B4-cmr-stress-perfusion-07"
+      ],
+      "ref": "sp-lx-avb",
+      "recheck": {
+        "agrees": true,
+        "note": "Read regadenoson label section 5.2 (PDF p3): 'may cause first-, second- or third-degree AV block, or sinus bradycardia requiring intervention' matches word for word, hedge 'may' kept; nothing added."
+      }
+    },
+    {
+      "page": "cmr-stress-perfusion",
+      "section": "technique",
+      "text": "Hypertension, adenosine label: a warning: clinically significant rises in systolic and diastolic pressure; most resolve within minutes, some last hours",
+      "items": [
+        "B4-cmr-stress-perfusion-08"
+      ],
+      "ref": "sp-ad-htn",
+      "recheck": {
+        "agrees": true,
+        "note": "Read adenosine label section 5.9 (PDF p4): 'can induce clinically significant increases in systolic and diastolic blood pressure. Most increases resolved spontaneously within several minutes, but in some cases, hypertension lasted for several hours'. 'Most' and 'some' are kept and both pressures named; the line shortens 'several minutes' to 'minutes' and 'several hours' to 'hours' and carries the label's 'can' only through the word 'warning', which does not change the meaning."
+      }
+    },
+    {
+      "page": "cmr-stress-perfusion",
+      "section": "technique",
+      "text": "Hypertension, regadenoson label: a warning: clinically significant rises in blood pressure in some patients; most resolve within 10–15 min, some were seen at 45 min",
+      "items": [
+        "B4-cmr-stress-perfusion-08"
+      ],
+      "ref": "sp-lx-htn",
+      "recheck": {
+        "agrees": true,
+        "note": "Read regadenoson label section 5.6 (PDF p3): 'may result in clinically significant increases in blood pressure in some patients ... Most increases resolved within 10 to 15 minutes, but in some cases, increases were observed at 45 minutes'. 'Some patients', 'most', 10 to 15 minutes and 45 minutes all match."
+      }
+    },
+    {
+      "page": "cmr-stress-perfusion",
+      "section": "technique",
+      "text": "Atrial fibrillation, adenosine label: a warning: it can cause atrial fibrillation, with or without a history of it",
+      "items": [
+        "B4-cmr-stress-perfusion-11"
+      ],
+      "ref": "sp-ad-af",
+      "recheck": {
+        "agrees": true,
+        "note": "Read adenosine label section 5.8 (PDF p4): 'can cause atrial fibrillation in patients with or without a history of atrial fibrillation'. Hedge 'can' and the condition match."
+      }
+    },
+    {
+      "page": "cmr-stress-perfusion",
+      "section": "technique",
+      "text": "Atrial fibrillation, regadenoson label: a warning: new or recurrent atrial fibrillation with rapid ventricular response, and atrial flutter, have been reported",
+      "items": [
+        "B4-cmr-stress-perfusion-11"
+      ],
+      "ref": "sp-lx-af",
+      "recheck": {
+        "agrees": true,
+        "note": "Read regadenoson label section 5.3 (PDF p3): 'New-onset or recurrent atrial fibrillation with rapid ventricular response and atrial flutter have been reported'. The line matches, including 'have been reported' and the rapid ventricular response."
+      }
+    },
+    {
+      "page": "cmr-stress-perfusion",
+      "section": "technique",
+      "text": "Stroke, adenosine label: a warning: hemorrhagic and ischemic stroke have occurred; hypotension or hypertension can be associated",
+      "items": [
+        "B4-cmr-stress-perfusion-11"
+      ],
+      "ref": "sp-ad-cva",
+      "recheck": {
+        "agrees": true,
+        "note": "Read adenosine label section 5.5 (PDF p3): 'Hemorrhagic and ischemic cerebrovascular accidents have occurred. Hemodynamic effects ... including hypotension or hypertension can be associated'. The line matches and keeps this label's 'can'."
+      }
+    },
+    {
+      "page": "cmr-stress-perfusion",
+      "section": "technique",
+      "text": "Stroke, regadenoson label: a warning: hemorrhagic and ischemic stroke have occurred; hypotension or hypertension may be associated",
+      "items": [
+        "B4-cmr-stress-perfusion-11"
+      ],
+      "ref": "sp-lx-cva",
+      "recheck": {
+        "agrees": true,
+        "note": "Read regadenoson label section 5.9 (PDF p4): 'Hemorrhagic and ischemic cerebrovascular accidents have occurred. Hemodynamic effects ... including hypotension or hypertension may be associated'. The line matches and keeps this label's 'may'."
       }
     },
     {

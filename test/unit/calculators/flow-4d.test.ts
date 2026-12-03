@@ -497,3 +497,28 @@ describe('old-page parity', () => {
     expect(ok(biv({ hr: 60, ao: 3, lvsv: 100 }))).toMatchObject({ headline: '50%', label: 'Mitral RF' });
   });
 });
+
+describe('balances that round away (final review, plan 1f)', () => {
+  test('a Fontan whose flows balance shows zero collateral flow, never "-0.00" or "-0%"', () => {
+    const aorta = ok(fontan({ ao: 3.3, svc: 2.2, ivc: 1.1 }));
+    expect(aorta.headline).toBe('0.00 L/min');
+    expect(aorta.details!.join('\n')).not.toMatch(/-0/);
+    const veins = ok(fontan({ rpv: 1.8, lpv: 1.5, rpa: 2.2, lpa: 1.1 }));
+    expect(veins.details!.join('\n')).toContain('Collateral flow, pulmonary veins − (RPA + LPA): 0.00 L/min');
+    expect(veins.details!.join('\n')).not.toMatch(/-0/);
+  });
+
+  test('a stroke volume just under its forward flow is flagged with numbers that differ as shown', () => {
+    // Aorta 5 L/min at 60 bpm is 83.33 mL/beat forward; an LV stroke volume of 83 mL is below it.
+    const o = biv({ hr: 60, ao: 5, lvsv: 83 });
+    expect(o.status).toBe('invalid');
+    expect(o.status === 'invalid' && o.message).toBe(
+      'LV stroke volume 83.0 mL is less than the aortic forward flow, 83.3 mL/beat: they should balance, so check the measurements.',
+    );
+    // Where whole numbers already differ, they stay whole.
+    expect(biv({ hr: 60, ao: 5, lvsv: 60 })).toMatchObject({
+      status: 'invalid',
+      message: 'LV stroke volume 60 mL is less than the aortic forward flow, 83 mL/beat: they should balance, so check the measurements.',
+    });
+  });
+});

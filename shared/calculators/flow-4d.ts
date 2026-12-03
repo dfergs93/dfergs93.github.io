@@ -129,6 +129,12 @@ function problem(v: Values, circ: Circ): string | undefined {
 
 const l2 = (x: number) => x.toFixed(2);
 const whole = (x: number) => x.toFixed(0);
+/** Two volumes, shown to as few decimals (up to 2) as tell them apart, so a flagged shortfall
+ *  never reads as two equal numbers (final review, plan 1f). */
+function apart(a: number, b: number): [string, string] {
+  for (let p = 0; p < 2; p++) if (a.toFixed(p) !== b.toFixed(p)) return [a.toFixed(p), b.toFixed(p)];
+  return [a.toFixed(2), b.toFixed(2)];
+}
 
 /** RPA and LPA shares of branch flow, shown so a flagged split never reads as 60:40. */
 function split(rpa: number, lpa: number, flag: boolean): { r: string; l: string; diff: number; over: boolean } {
@@ -178,7 +184,8 @@ function regurgitation(v: Values, circ: Circ, out: Lines): string[] {
     const forward = perBeat(net) + (back ?? 0);
     const volume = sv - forward;
     if (exact(volume) < 0) {
-      out.flags.push(`${n.sv[0]!.toUpperCase()}${n.sv.slice(1)} ${whole(sv)} mL is less than the ${n.artery} forward flow, ${whole(forward)} mL/beat: they should balance, so check the measurements.`);
+      const [svShown, forwardShown] = apart(sv, forward);
+      out.flags.push(`${n.sv[0]!.toUpperCase()}${n.sv.slice(1)} ${svShown} mL is less than the ${n.artery} forward flow, ${forwardShown} mL/beat: they should balance, so check the measurements.`);
       return;
     }
     const rf = (volume / (sv - (back ?? 0))) * 100;
@@ -261,7 +268,7 @@ function compute(v: Values, _changed?: string, choices: Choices = {}): Outcome {
     const shares = (d: number) =>
       (qs !== undefined ? `, ${whole((d / qs) * 100)}% of systemic flow` : '') + (pv !== undefined ? `, ${whole((d / pv) * 100)}% of pulmonary venous return` : '');
     if (pv !== undefined && branches !== undefined) {
-      const d = pv - branches;
+      const d = exact(pv - branches); // 1.8 + 1.5 − (2.2 + 1.1) is −4e-16, not a negative flow
       if (exact(d) < 0) {
         out.flags.push(`Pulmonary veins ${l2(pv)} L/min are less than RPA + LPA ${l2(branches)} L/min: check for pulmonary vein anomalies or measurement error. No collateral flow is worked out from them.`);
       } else {
@@ -270,7 +277,7 @@ function compute(v: Values, _changed?: string, choices: Choices = {}): Outcome {
       }
     }
     if (ao !== undefined && qs !== undefined) {
-      const d = ao - qs;
+      const d = exact(ao - qs);
       if (exact(d) < 0) {
         out.flags.push(`Ascending aorta ${l2(ao)} L/min is less than SVC + IVC ${l2(qs)} L/min: check the measurements. No collateral flow is worked out from them.`);
       } else {
