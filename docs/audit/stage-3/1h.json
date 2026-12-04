@@ -2121,6 +2121,48 @@
       "source": "gatzoulis-achd-2018",
       "label": "Chapter 31: late outcomes and Box 31.1, p336",
       "quote": "Older age at initial AVSD repair is a predictor of residual LAVV regurgitation."
+    },
+    "sc-ccs-asd-6": {
+      "source": "ccs-achd-interventions-2022",
+      "label": "Table 1, rec 6 (weak), p866",
+      "pdfPage": 6,
+      "quote": "closure of an ASD may be considered in the presence of elevated pulmonary pressures, when the net shunt is left-to-right and PAP is < 2/3 of systemic pressure, and/or the PVR is < 2/3 SVR"
+    },
+    "sc-ccs-asd-7": {
+      "source": "ccs-achd-interventions-2022",
+      "label": "Table 1, rec 7 (strong), p866",
+      "pdfPage": 6,
+      "quote": "We do not recommend closure of an ASD in patients with PAP > 2/3 systemic, PVR > 2/3 systemic, and/or a net right-to-left shunt."
+    },
+    "sc-ccs-vsd-2": {
+      "source": "ccs-achd-interventions-2022",
+      "label": "Table 2, rec 2 (weak), p869",
+      "pdfPage": 9,
+      "quote": "closure of a hemodynamically significant VSD may be considered in the setting of moderate PAH (PAP ≥ 50% systemic and/or PVR > 1/3 SVR but Qp:Qs ≥ 1.5 at baseline or in response to vasodilator challenge)"
+    },
+    "sc-ccs-vsd-3": {
+      "source": "ccs-achd-interventions-2022",
+      "label": "Table 2, rec 3 (strong), p869",
+      "pdfPage": 9,
+      "quote": "We do not recommend closure of a hemodynamically significant VSD in the setting of significant PAH (PAP > 2/3 of systolic blood pressure, PVR > 2/3 SVR, net right-to-left shunt)."
+    },
+    "sc-ccs-avsd-4": {
+      "source": "ccs-achd-interventions-2022",
+      "label": "Table 4, rec 4 (weak), p871",
+      "pdfPage": 11,
+      "quote": "surgery may be considered in patients with AVSD for primary repair or for a residual left-to-right shunt (Qp:Qs ≥ 1.5), if the PAP is ≥ 50% systemic, and/or the PVR is 1/3-2/3 systemic"
+    },
+    "sc-ccs-avsd-5": {
+      "source": "ccs-achd-interventions-2022",
+      "label": "Table 4, rec 5 (strong), p871",
+      "pdfPage": 11,
+      "quote": "We do not recommend surgical closure of an AVSD or a residual shunt if there is a net right-to-left shunt, the PAP is > 2/3 systemic, or the PVR is > 2/3 systemic."
+    },
+    "as-ccs-r8": {
+      "source": "ccs-achd-interventions-2022",
+      "label": "Table 1, rec 8 (weak), p866",
+      "pdfPage": 6,
+      "quote": "an ASD may be considered for closure in patients who have had a stroke, TIA, or systemic embolism of unknown cause, and paradoxical embolism is suspected"
     }
   },
   "statements": [
@@ -4581,6 +4623,32 @@
     {
       "page": "shunt-closure",
       "section": "management",
+      "text": "CCS 2022 differs: closure may be considered (weak) with raised pulmonary pressures when the net shunt is left-to-right and PA pressure is < 2/3 of systemic pressure and/or PVR < 2/3 SVR; a multidisciplinary team with expertise in congenital heart disease and PAH should assess these patients.",
+      "items": [
+        "pah-assessment-and-pvr-tiers-before-asd-closure"
+      ],
+      "ref": "sc-ccs-asd-6",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 1 rec 6 on the page image (PDF p6, journal p866): weak strength, 'may be considered' with elevated pulmonary pressures, net left-to-right shunt and PAP < 2/3 of systemic pressure and/or PVR < 2/3 SVR, with assessment by a multidisciplinary team with expertise in CHD and PAH. The line keeps every threshold, edge, condition and hedge."
+      }
+    },
+    {
+      "page": "shunt-closure",
+      "section": "management",
+      "text": "CCS 2022 differs: closure is not recommended (strong) with PA pressure > 2/3 systemic, PVR > 2/3 systemic and/or a net right-to-left shunt.",
+      "items": [
+        "pah-assessment-and-pvr-tiers-before-asd-closure"
+      ],
+      "ref": "sc-ccs-asd-7",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 1 rec 7 on the page image (PDF p6, journal p866): strong, closure not recommended with PAP > 2/3 systemic, PVR > 2/3 systemic, and/or a net right-to-left shunt. The line matches the signs and the 'and/or'; it leaves out only the advice on specialist care, which is not a condition."
+      }
+    },
+    {
+      "page": "shunt-closure",
+      "section": "management",
       "text": "VSD, PVR ≤ 2 WU (no PAH), class 1: closure recommended, with a significant left-to-right shunt (Qp:Qs ≥ 1.5) and significant or progressive LV dilatation",
       "items": [
         "B5-vsd-16",
@@ -4739,6 +4807,32 @@
     {
       "page": "shunt-closure",
       "section": "management",
+      "text": "CCS 2022 differs: closure of a haemodynamically significant VSD may be considered (weak) with moderate PAH (PA pressure ≥ 50% systemic and/or PVR > 1/3 SVR, but Qp:Qs ≥ 1.5 at baseline or with a vasodilator challenge), assessed by a multidisciplinary team with expertise in congenital heart disease and PAH.",
+      "items": [
+        "pah-assessment-and-specialist-care"
+      ],
+      "ref": "sc-ccs-vsd-2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 2 rec 2 on the page image (PDF p9, journal p869): weak, 'may be considered' for a haemodynamically significant VSD with moderate PAH (PAP >= 50% systemic and/or PVR > 1/3 SVR but Qp:Qs >= 1.5 at baseline or in response to vasodilator challenge), with a multidisciplinary team with expertise in CHD and PAH. The signs, read from the image, and all conditions match."
+      }
+    },
+    {
+      "page": "shunt-closure",
+      "section": "management",
+      "text": "CCS 2022 differs: closure of a haemodynamically significant VSD is not recommended (strong) with significant PAH (PA pressure > 2/3 of systolic blood pressure, PVR > 2/3 SVR, net right-to-left shunt).",
+      "items": [
+        "pah-assessment-and-specialist-care"
+      ],
+      "ref": "sc-ccs-vsd-3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 2 rec 3 on the page image (PDF p9, journal p869): strong, closure not recommended with significant PAH (PAP > 2/3 of systolic blood pressure, PVR > 2/3 SVR, net right-to-left shunt). The line matches word for word on the thresholds, including 'systolic blood pressure'."
+      }
+    },
+    {
+      "page": "shunt-closure",
+      "section": "management",
       "text": "AVSD, unrepaired, or a residual shunt after repair, PVR ≤ 2 WU (no PAH), class 1: closure recommended, with a significant left-to-right shunt (Qp:Qs ≥ 1.5) and/or significant or progressive atrial or ventricular dilatation",
       "items": [
         "pvr-tiers-and-eisenmenger"
@@ -4825,6 +4919,32 @@
       "recheck": {
         "agrees": true,
         "note": "Read ESC 2020 ACHD AVSD intervention table (PDF p36): complete AVSD refers to the VSD recommendations (section 4.2); partial AVSD (primum ASD) refers to the ASD recommendations (section 4.1). Matches."
+      }
+    },
+    {
+      "page": "shunt-closure",
+      "section": "management",
+      "text": "CCS 2022 differs: surgery may be considered (weak) for primary repair or a residual left-to-right shunt (Qp:Qs ≥ 1.5) if PA pressure is ≥ 50% systemic and/or PVR is 1/3 to 2/3 systemic.",
+      "items": [
+        "pvr-tiers-and-eisenmenger"
+      ],
+      "ref": "sc-ccs-avsd-4",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 4 rec 4 on the page image (PDF p11, journal p871): weak, surgery 'may be considered' in AVSD for primary repair or a residual left-to-right shunt (Qp:Qs >= 1.5) if PAP is >= 50% systemic and/or PVR is 1/3-2/3 systemic. The line sits under the page's AVSD heading and keeps the strength, signs and 'and/or'."
+      }
+    },
+    {
+      "page": "shunt-closure",
+      "section": "management",
+      "text": "CCS 2022 differs: surgical closure of an AVSD or a residual shunt is not recommended (strong) with a net right-to-left shunt, PA pressure > 2/3 systemic, or PVR > 2/3 systemic.",
+      "items": [
+        "pvr-tiers-and-eisenmenger"
+      ],
+      "ref": "sc-ccs-avsd-5",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 4 rec 5 on the page image (PDF p11, journal p871): strong, surgical closure of an AVSD or a residual shunt not recommended with a net right-to-left shunt, PAP > 2/3 systemic, or PVR > 2/3 systemic. The line matches the strength, thresholds and 'or'."
       }
     },
     {
@@ -5351,6 +5471,19 @@
       "recheck": {
         "agrees": true,
         "note": "Read the ESC intervention table on PDF page 31 (p592): class IIa, suspicion of paradoxical embolism (exclusion of other causes), closure 'should be considered regardless of size providing there is absence of PAH and LV disease'; matches."
+      }
+    },
+    {
+      "page": "asd",
+      "section": "management",
+      "text": "CCS 2022 differs: closure may be considered (weak) after a stroke, TIA or systemic embolism of unknown cause when paradoxical embolism is suspected.",
+      "items": [
+        "B5-asd-04"
+      ],
+      "ref": "as-ccs-r8",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 1 rec 8 on the page image (PDF p6, journal p866): weak, an ASD 'may be considered for closure' after a stroke, TIA or systemic embolism of unknown cause when paradoxical embolism is suspected. The line keeps the strength, the hedge and both conditions."
       }
     },
     {

@@ -18,7 +18,7 @@ test('the congenital CMR page shows its head, its sections in order and both App
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Congenital heart disease CMR');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Congenital heart');
   await expect(page.locator('.topic-meta')).toContainText('SCMR congenital protocols 2013 · reporting 2024');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-04');
   expect(await sectionIds(page)).toEqual(['applies-to', 'reporting', 'technique', 'background', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Applies to', 'Reporting', 'Technique', 'Background', 'Sources']);
   await expect(page.locator('.scope-use h3')).toHaveText('Use for');
