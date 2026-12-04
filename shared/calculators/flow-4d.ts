@@ -47,7 +47,7 @@ function shown(x: number, places: number, line: number, orMore: boolean): string
   return x.toFixed(places + 4);
 }
 
-/** ACC/AHA 2025's significant-shunt line (Table 4: sustained Qp:Qs ≥ 1.5). */
+/** ACC/AHA 2025's significant-shunt line (Table 5: sustained Qp:Qs ≥ 1.5). */
 export const QPQS_LINE = 1.5;
 /** Alsaied 2018: maldistribution is a branch PA flow difference over 20%. */
 export const SPLIT_LINE = 20;

@@ -851,8 +851,8 @@ Findings recorded as not carried into any page: B1-lung-rads-39, B1-guidelines-s
 | cardiac-amyloidosis | Cardiac amyloidosis | /cardiac/cardiac-amyloidosis/ | current |
 | cardiac-iron-overload | Cardiac iron overload | /cardiac/cardiac-iron-overload/ | current |
 | chd-overview | Adult congenital heart disease: overview | /cardiac/chd-overview/ | current, retitled from "Congenital heart disease: overview and MRI tips" |
-| cmr-congenital-4d-flow | Congenital heart disease CMR | /cardiac/cmr-congenital-4d-flow/ | current, retitled from "Congenital / 4D flow protocol" |
-| shunt-closure | Shunt closure and pulmonary hypertension | /cardiac/shunt-closure/ | new |
+| cmr-congenital-4d-flow | Congenital heart disease CMR | /cardiac/cmr-congenital-4d-flow/ | current |
+| shunt-closure | Shunt closure and pulmonary hypertension | /cardiac/shunt-closure/ | current |
 | asd | Atrial septal defect | /cardiac/asd/ | current |
 | vsd | Ventricular septal defect | /cardiac/vsd/ | current |
 | avsd | Atrioventricular septal defect | /cardiac/avsd/ | current |
