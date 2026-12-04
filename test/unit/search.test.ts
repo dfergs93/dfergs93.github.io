@@ -37,6 +37,9 @@ test.each([
   ['attr', 'cardiac-amyloidosis'],
   ['t2 star', 'cardiac-iron-overload'],
   ['thalassemia', 'cardiac-iron-overload'],
+  ['eisenmenger', 'shunt-closure'],
+  ['pvr', 'shunt-closure'],
+  ['ostium primum', 'avsd'],
 ])('%s finds %s first', (q, id) => expect(ids(q)[0]).toBe(id));
 
 test('qp qs finds the 4D flow page and the congenital flow protocol first', () =>

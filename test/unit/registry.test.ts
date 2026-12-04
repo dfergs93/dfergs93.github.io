@@ -93,7 +93,7 @@ const TABLE: [id: string, area: string, url: string][] = [
   ['cardiac-mri-sequences', 'cardiac', 'cardiac/cardiac-mri-sequences/'],
   ['cmr-masses', 'cardiac', 'cardiac/cmr-masses/'],
   ['cmr-cardiomyopathy', 'cardiac', 'cardiac/cmr-cardiomyopathy/'],
-  ['cmr-congenital-4d-flow', 'cardiac', 'cardiac-imaging-resources/cardiac_mri/protocols/congenital_4dflow/'],
+  ['cmr-congenital-4d-flow', 'congenital', 'cardiac/cmr-congenital-4d-flow/'],
   ['cmr-stress-perfusion', 'cardiac', 'cardiac/cmr-stress-perfusion/'],
   ['cardiac-ct-ccta', 'cardiac', 'cardiac/cardiac-ct-ccta/'],
   ['laao-ct', 'cardiac', 'cardiac/laao-ct/'],
@@ -101,8 +101,8 @@ const TABLE: [id: string, area: string, url: string][] = [
   ['tmvr-ct', 'cardiac', 'cardiac/tmvr-ct/'],
   ['ttvr-ct', 'cardiac', 'cardiac/ttvr-ct/'],
   ['chd-overview', 'congenital', 'cardiac-imaging-resources/congenital/'],
-  ['asd', 'congenital', 'cardiac-imaging-resources/congenital/asd/'],
-  ['avsd', 'congenital', 'cardiac-imaging-resources/congenital/avsd/'],
+  ['asd', 'congenital', 'cardiac/asd/'],
+  ['avsd', 'congenital', 'cardiac/avsd/'],
   ['cctga', 'congenital', 'cardiac-imaging-resources/congenital/cctga/'],
   ['coarctation', 'congenital', 'cardiac-imaging-resources/congenital/coa/'],
   ['dorv', 'congenital', 'cardiac-imaging-resources/congenital/dorv/'],
@@ -110,7 +110,7 @@ const TABLE: [id: string, area: string, url: string][] = [
   ['fontan', 'congenital', 'cardiac-imaging-resources/congenital/fontan/'],
   ['tga', 'congenital', 'cardiac-imaging-resources/congenital/tga/'],
   ['tof', 'congenital', 'cardiac-imaging-resources/congenital/tof/'],
-  ['vsd', 'congenital', 'cardiac-imaging-resources/congenital/vsd/'],
+  ['vsd', 'congenital', 'cardiac/vsd/'],
   ['adrenal', 'abdomen', 'guidelines/adrenal/'],
   ['li-rads', 'abdomen', 'guidelines/li-rads/'],
   ['bosniak', 'gu-pelvis', 'guidelines/bosniak/'],
@@ -158,14 +158,15 @@ describe('the real registry', () => {
   // PI-RADS and TI-RADS (plan 1b), which also added breast-biopsy; plan 1c added o-rads and
   // obstetric-ultrasound (and the Obstetrics and Vascular areas); 1e added ct-after-transcatheter-valves;
   // 1f rebuilt the flow calculator to the batch 4 rulings; 1g added myocarditis,
-  // hypertrophic-cardiomyopathy, cardiac-amyloidosis and cardiac-iron-overload.
-  test('has 43 entries, 9 calculators and these area counts', () => {
-    expect(RESOURCES).toHaveLength(43);
+  // hypertrophic-cardiomyopathy, cardiac-amyloidosis and cardiac-iron-overload; 1h added
+  // shunt-closure and moved cmr-congenital-4d-flow to the congenital area (the layout's).
+  test('has 44 entries, 9 calculators and these area counts', () => {
+    expect(RESOURCES).toHaveLength(44);
     expect(RESOURCES.filter((r) => r.calculator).map((r) => r.id).sort()).toEqual(
       ['adrenal', 'bernoulli', 'bosniak', 'ecv', 'fleischner', 'flow-4d', 'li-rads', 'pi-rads', 'ti-rads'],
     );
     expect(areaCounts(RESOURCES)).toEqual({
-      chest: 2, cardiac: 19, congenital: 11, abdomen: 2, 'gu-pelvis': 4, obstetrics: 1,
+      chest: 2, cardiac: 18, congenital: 13, abdomen: 2, 'gu-pelvis': 4, obstetrics: 1,
       'head-neck-neuro': 1, msk: 0, breast: 2, vascular: 0, oncology: 0, contrast: 1,
     });
   });

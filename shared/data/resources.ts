@@ -152,13 +152,13 @@ export const RESOURCE_DATA = [
   },
   {
     id: 'cmr-congenital-4d-flow',
-    title: 'Congenital / 4D flow protocol',
-    area: 'cardiac',
-    version: 'none',
+    title: 'Congenital heart disease CMR', // retitled for the topic (stage 3, plan 1h)
+    area: 'congenital', // the layout's area (stage 3, plan 1h)
+    version: 'SCMR 2013 protocols · 2024 reporting',
     calculator: false,
-    summary: 'CMR protocol for congenital heart disease and shunts, with phase-contrast tips and Qp:Qs.',
-    aliases: ['congenital protocol', 'chd', 'qp qs', 'phase contrast', 'shunt', 'cmr protocol'],
-    url: `${C}cardiac_mri/protocols/congenital_4dflow/`,
+    summary: 'SCMR congenital CMR: protocol and flow planes by lesion, sedation, segmental report with normal wording',
+    aliases: ['congenital protocol', 'chd', 'qp qs', 'phase contrast', 'shunt', 'cmr protocol', 'segmental analysis', 'situs', 'congenital mri', 'fontan mri', 'tetralogy mri'],
+    url: 'https://dfergs93.github.io/cardiac/cmr-congenital-4d-flow/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'cmr-stress-perfusion',
@@ -246,21 +246,31 @@ export const RESOURCE_DATA = [
     id: 'asd',
     title: 'Atrial septal defect',
     area: 'congenital',
-    version: 'none',
+    version: 'ACC/AHA 2025',
     calculator: false,
-    summary: 'ASD types, shunt quantification on 4D flow, closure criteria and follow-up.',
-    aliases: ['asd', 'secundum', 'sinus venosus', 'atrial shunt'],
-    url: `${C}congenital/asd/`,
+    summary: 'ASD types, closure criteria, rims and balloon sizing, TTE after device closure, CMR reporting and technique.',
+    aliases: ['asd', 'secundum', 'sinus venosus', 'atrial shunt', 'atrial septal defect', 'primum', 'unroofed coronary sinus', 'asd closure', 'device closure', 'paradoxical embolism'],
+    url: 'https://dfergs93.github.io/cardiac/asd/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'avsd',
     title: 'Atrioventricular septal defect',
     area: 'congenital',
-    version: 'none',
+    version: 'ACC/AHA 2025',
     calculator: false,
-    summary: 'AVSD anatomy and classification, CMR assessment and findings after surgical repair.',
-    aliases: ['avsd', 'av canal', 'atrioventricular canal', 'endocardial cushion defect'],
-    url: `${C}congenital/avsd/`,
+    summary: 'AVSD forms, closure and left AV valve surgery lines, follow-up, and what CMR measures and reports.',
+    aliases: ['avsd', 'av canal', 'atrioventricular canal', 'endocardial cushion defect', 'atrioventricular septal defect', 'primum asd', 'ostium primum', 'partial avsd', 'complete avsd', 'transitional avsd', 'intermediate avsd', 'common av valve', 'left av valve cleft', 'gooseneck', 'rastelli'],
+    url: 'https://dfergs93.github.io/cardiac/avsd/', // the rebuilt topic page (stage 3)
+  },
+  {
+    id: 'shunt-closure',
+    title: 'Shunt closure and pulmonary hypertension', // a new topic page (stage 3, plan 1h)
+    area: 'congenital',
+    version: 'ACC/AHA 2025',
+    calculator: false,
+    summary: 'Checking for PAH and PVR limits on closing an ASD, VSD or AVSD, with classes; Eisenmenger syndrome.',
+    aliases: ['eisenmenger', 'eisenmenger syndrome', 'pah', 'pulmonary arterial hypertension', 'pvr', 'pulmonary vascular resistance', 'wood units', 'treat and repair', 'fenestrated closure', 'shunt closure', 'operability'],
+    url: 'https://dfergs93.github.io/cardiac/shunt-closure/',
   },
   {
     id: 'cctga',
@@ -336,11 +346,11 @@ export const RESOURCE_DATA = [
     id: 'vsd',
     title: 'Ventricular septal defect',
     area: 'congenital',
-    version: 'none',
+    version: 'ACC/AHA 2025',
     calculator: false,
-    summary: 'VSD types, shunt quantification on CMR and indications for closure.',
-    aliases: ['vsd', 'perimembranous', 'muscular vsd', 'ventricular shunt'],
-    url: `${C}congenital/vsd/`,
+    summary: 'VSD types, closure at Qp:Qs ≥ 1.5 with LV dilatation and PVR ≤ 2 WU, and what CMR measures and reports.',
+    aliases: ['vsd', 'perimembranous', 'muscular vsd', 'ventricular shunt', 'ventricular septal defect', 'perimembranous vsd', 'outlet vsd', 'supracristal vsd', 'doubly committed juxta-arterial', 'inlet vsd', 'restrictive vsd', 'vsd closure'],
+    url: 'https://dfergs93.github.io/cardiac/vsd/', // the rebuilt topic page (stage 3)
   },
 
   // Abdomen

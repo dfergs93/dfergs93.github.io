@@ -1803,6 +1803,7 @@
   {
     "id": "gatzoulis-achd-2018",
     "title": "Diagnosis and Management of Adult Congenital Heart Disease (3rd edition)",
+    "short": "Gatzoulis ACHD textbook 2018",
     "citation": "Gatzoulis MA, Webb GD, Daubeney PEF, eds. Diagnosis and Management of Adult Congenital Heart Disease. 3rd ed. Philadelphia: Elsevier; 2018. ISBN 978-0-7020-6929-1",
     "version": "3rd edition (2018)",
     "year": 2018,
@@ -1847,6 +1848,7 @@
   {
     "id": "fogel-chd-cmr-2022",
     "title": "Society for Cardiovascular Magnetic Resonance/European Society of Cardiovascular Imaging/American Society of Echocardiography/Society for Pediatric Radiology/North American Society for Cardiovascular Imaging Guidelines for the use of cardiovascular magnetic resonance in pediatric congenital and acquired heart disease",
+    "short": "SCMR pediatric CMR 2022",
     "citation": "Fogel MA, Anwar S, Broberg C, et al. Society for Cardiovascular Magnetic Resonance/European Society of Cardiovascular Imaging/American Society of Echocardiography/Society for Pediatric Radiology/North American Society for Cardiovascular Imaging guidelines for the use of cardiovascular magnetic resonance in pediatric congenital and acquired heart disease: endorsed by the American Heart Association. J Cardiovasc Magn Reson. 2022;24(1):37. doi:10.1186/s12968-022-00843-7",
     "version": "2022 (SCMR's newest congenital CMR guideline; paediatric scope)",
     "year": 2022,
@@ -1902,6 +1904,7 @@
   {
     "id": "ase-asd-pfo-2015",
     "title": "Guidelines for the Echocardiographic Assessment of Atrial Septal Defect and Patent Foramen Ovale: From the American Society of Echocardiography and Society for Cardiac Angiography and Interventions",
+    "short": "ASE/SCAI ASD and PFO 2015",
     "citation": "Silvestry FE, Cohen MS, Armsby LB, et al. Guidelines for the echocardiographic assessment of atrial septal defect and patent foramen ovale: from the American Society of Echocardiography and Society for Cardiac Angiography and Interventions. J Am Soc Echocardiogr. 2015;28(8):910-958. doi:10.1016/j.echo.2015.05.015",
     "version": "2015",
     "year": 2015,
@@ -1913,6 +1916,7 @@
   {
     "id": "ccs-achd-interventions-2022",
     "title": "Canadian Cardiovascular Society 2022 Guidelines for Cardiovascular Interventions in Adults With Congenital Heart Disease",
+    "short": "CCS ACHD interventions 2022",
     "citation": "Marelli A, Beauchesne L, Colman J, et al. Canadian Cardiovascular Society 2022 guidelines for cardiovascular interventions in adults with congenital heart disease. Can J Cardiol. 2022;38(7):862-896. doi:10.1016/j.cjca.2022.03.021",
     "version": "2022 (replaces the intervention parts of the CCS 2009 consensus conference; excludes pacing, ICD and arrhythmia interventions)",
     "year": 2022,
@@ -1924,6 +1928,7 @@
   {
     "id": "ccs-achd-shunts-2010",
     "title": "Canadian Cardiovascular Society 2009 Consensus Conference on the management of adults with congenital heart disease: Shunt lesions",
+    "short": "CCS shunt lesions 2009",
     "citation": "Silversides CK, Dore A, Poirier N, et al. Canadian Cardiovascular Society 2009 Consensus Conference on the management of adults with congenital heart disease: shunt lesions. Can J Cardiol. 2010;26(3):e70-e79. doi:10.1016/s0828-282x(10)70354-8",
     "version": "2009 consensus conference (published 2010); its intervention recommendations are replaced by ccs-achd-interventions-2022",
     "year": 2010,
@@ -1957,6 +1962,7 @@
   {
     "id": "franklin-ipccc-icd11-2017",
     "title": "Nomenclature for congenital and paediatric cardiac disease: the International Paediatric and Congenital Cardiac Code (IPCCC) and the Eleventh Iteration of the International Classification of Diseases (ICD-11)",
+    "short": "IPCCC/ICD-11 nomenclature 2017",
     "citation": "Franklin RCG, Béland MJ, Colan SD, et al. Nomenclature for congenital and paediatric cardiac disease: the International Paediatric and Congenital Cardiac Code (IPCCC) and the Eleventh Iteration of the International Classification of Diseases (ICD-11). Cardiol Young. 2017;27(10):1872-1938. doi:10.1017/S1047951117002244",
     "version": "2017 (the 2021 unification paper, doi:10.1177/21501351211032919, not read, is the later step)",
     "year": 2017,
