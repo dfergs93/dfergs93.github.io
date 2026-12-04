@@ -579,6 +579,7 @@
   {
     "id": "car-cardiovascular-referral-2024",
     "title": "Canadian Association of Radiologists Cardiovascular Imaging Referral Guideline",
+    "short": "CAR cardiovascular referral 2024",
     "citation": "Hamel C, Avard B, Isaac N, et al. Canadian Association of Radiologists Cardiovascular Imaging Referral Guideline. Can Assoc Radiol J. 2024;75(4):721-734. doi:10.1177/08465371241246425",
     "version": "Last updated April 2024",
     "year": 2024,
@@ -1815,6 +1816,7 @@
   {
     "id": "ase-tof-imaging-2014",
     "title": "Multimodality Imaging Guidelines for Patients with Repaired Tetralogy of Fallot: A Report from the American Society of Echocardiography",
+    "short": "ASE TOF imaging 2014",
     "citation": "Valente AM, Cook S, Festa P, et al. Multimodality imaging guidelines for patients with repaired tetralogy of Fallot: a report from the American Society of Echocardiography: developed in collaboration with the Society for Cardiovascular Magnetic Resonance and the Society for Pediatric Radiology. J Am Soc Echocardiogr. 2014;27(2):111-141. doi:10.1016/j.echo.2013.11.009",
     "version": "2014 (no later ASE repaired-TOF imaging guideline seen in searches 2026-11-30; cited by the ACC/AHA 2025 ACHD guideline)",
     "year": 2014,
@@ -1826,6 +1828,7 @@
   {
     "id": "ase-tga-imaging-2016",
     "title": "Multimodality Imaging Guidelines of Patients with Transposition of the Great Arteries: A Report from the American Society of Echocardiography Developed in Collaboration with the Society for Cardiovascular Magnetic Resonance and the Society of Cardiovascular Computed Tomography",
+    "short": "ASE TGA imaging 2016",
     "citation": "Cohen MS, Eidem BW, Cetta F, et al. Multimodality imaging guidelines of patients with transposition of the great arteries: a report from the American Society of Echocardiography developed in collaboration with the Society for Cardiovascular Magnetic Resonance and the Society of Cardiovascular Computed Tomography. J Am Soc Echocardiogr. 2016;29(7):571-621. doi:10.1016/j.echo.2016.04.002",
     "version": "2016 (no later ASE TGA imaging guideline seen in searches 2026-11-30; cited by the ACC/AHA 2025 ACHD guideline)",
     "year": 2016,
@@ -1837,6 +1840,7 @@
   {
     "id": "aha-fontan-2019",
     "title": "Evaluation and Management of the Child and Adult With Fontan Circulation: A Scientific Statement From the American Heart Association",
+    "short": "AHA Fontan 2019",
     "citation": "Rychik J, Atz AM, Celermajer DS, et al. Evaluation and management of the child and adult with Fontan circulation: a scientific statement from the American Heart Association. Circulation. 2019;140(6):e234-e284. doi:10.1161/CIR.0000000000000696",
     "version": "2019 (no later AHA Fontan scientific statement or correction found by Crossref search 2026-11-30)",
     "year": 2019,
@@ -1882,6 +1886,7 @@
   {
     "id": "eacvi-thoracic-aorta-2023",
     "title": "Multimodality imaging in thoracic aortic diseases: a clinical consensus statement from the European Association of Cardiovascular Imaging and the European Society of Cardiology working group on aorta and peripheral vascular diseases",
+    "short": "EACVI thoracic aorta 2023",
     "citation": "Evangelista A, Sitges M, Jondeau G, et al. Multimodality imaging in thoracic aortic diseases: a clinical consensus statement from the European Association of Cardiovascular Imaging and the European Society of Cardiology working group on aorta and peripheral vascular diseases. Eur Heart J Cardiovasc Imaging. 2023;24(5):e65-e85. doi:10.1093/ehjci/jead024",
     "version": "2023 (erratum doi:10.1093/ehjci/jead122, Eur Heart J Cardiovasc Imaging 2023;24(8):e208, not read: OUP answered a bot check)",
     "year": 2023,
