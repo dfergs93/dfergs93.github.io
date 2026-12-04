@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Batch 1h's five congenital pages at `/congenital/<id>/`: Congenital heart disease CMR (SCMR: Fratz 2013 protocols, Grosse-Wortmann 2024 reporting; replaces the old congenital/4D flow protocol page), Shunt closure and pulmonary hypertension (new; ACC/AHA 2025 ACHD), Atrial septal defect, Ventricular septal defect and Atrioventricular septal defect (ACC/AHA 2025 ACHD; replace the old congenital lesion pages).
+**Goal:** Batch 1h's five congenital pages at `/cardiac/<id>/` (cardiac and congenital areas share it): Congenital heart disease CMR (SCMR: Fratz 2013 protocols, Grosse-Wortmann 2024 reporting; replaces the old congenital/4D flow protocol page), Shunt closure and pulmonary hypertension (new; ACC/AHA 2025 ACHD), Atrial septal defect, Ventricular septal defect and Atrioventricular septal defect (ACC/AHA 2025 ACHD; replace the old congenital lesion pages).
 
 **Architecture:** As plan 1g (`docs/superpowers/plans/2026-12-02-topic-pages-1g.md`): drafting workers (congenital CMR; shunt closure + ASD; VSD + AVSD), integration, fresh readings of every statement, a second reading of every fixed line, final review, merge under the owner's delegation, then the old cardiac site's redirects for the four replaced pages.
 
