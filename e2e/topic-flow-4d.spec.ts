@@ -163,7 +163,7 @@ test('a marker opens its pop-up with the place in the source, and Escape closes 
   const pop = ref.locator('.ref-pop');
   await expect(pop).toBeVisible();
   await expect(pop.locator('.ref-name')).toHaveText('ACC/AHA ACHD 2025');
-  await expect(pop).toContainText('Table 4'); // the pop-up keeps the label up to its first comma
+  await expect(pop).toContainText('Table 5'); // the pop-up keeps the label up to its first comma
   await page.keyboard.press('Escape');
   await expect(pop).toBeHidden();
   await expect(ref.locator('.ref-mark')).toBeFocused();

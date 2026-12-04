@@ -2436,13 +2436,13 @@
     },
     "fq-acc-t4": {
       "source": "acc-aha-achd-2025",
-      "label": "Table 4, definitions, e130",
+      "label": "Table 5, definitions, e130",
       "pdfPage": 16,
       "quote": "An intracardiac shunt is considered hemodynamically significant if there is evidence of chamber enlargement distal to the shunt and/or evidence of sustained Qp:Qs ≥1.5."
     },
     "fq-acc-small": {
       "source": "acc-aha-achd-2025",
-      "label": "Table 4, definitions, e130",
+      "label": "Table 5, definitions, e130",
       "pdfPage": 16,
       "quote": "An intracardiac shunt not meeting these criteria would be described as small or trivial."
     },
