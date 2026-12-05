@@ -2832,30 +2832,6 @@
       "pdfPage": 61,
       "quote": "Vena contracta width ≥0.7 cm ERO ≥0.40 cm2 Regurgitant volume ≥45 mL"
     },
-    "vg-acc-aorta-1": {
-      "source": "acc-aha-vhd-2020",
-      "label": "Section 5.1.2.1 (e110), replacement of the aorta with a BAV, recommendation 1 (COR 1)",
-      "pdfPage": 39,
-      "quote": "with a BAV and a diameter of the aortic sinuses or ascending aorta >5.5 cm, operative intervention to replace the aortic sinuses and/or the ascending aorta is recommended."
-    },
-    "vg-acc-aorta-2": {
-      "source": "acc-aha-vhd-2020",
-      "label": "Section 5.1.2.1 (e110), recommendation 2 (COR 2a)",
-      "pdfPage": 39,
-      "quote": "5.0 to 5.5 cm, and an additional risk factor for dissection (eg, family history of aortic dissection, aortic growth rate >0.5 cm per year, aortic coarctation)"
-    },
-    "vg-acc-aorta-3": {
-      "source": "acc-aha-vhd-2020",
-      "label": "Section 5.1.2.1 (e111), recommendation 3 (COR 2a)",
-      "pdfPage": 40,
-      "quote": "with indications for SAVR and a diameter of the aortic sinuses or ascending aorta ≥4.5 cm, replacement ... is reasonable if the surgery is performed at a Comprehensive Valve Center."
-    },
-    "vg-acc-aorta-5": {
-      "source": "acc-aha-vhd-2020",
-      "label": "Section 5.1.2.1 (e111), recommendation 5 (COR 2b)",
-      "pdfPage": 40,
-      "quote": "at low surgical risk, have a diameter ... of 5.0 to 5.5 cm, and have no additional risk factors for dissection ... may be considered"
-    },
     "vg-bern-formula": {
       "source": "ase-eacvi-as-2017",
       "label": "Pressure gradient, journal p378",
@@ -3551,6 +3527,11 @@
       "label": "Title page, journal p385",
       "pdfPage": 1,
       "quote": "Contemporary Diagnosis and Treatment of Aortic Regurgitation: A State-of-the-Art Review"
+    },
+    "vg-acc22-bav": {
+      "source": "acc-aha-aortic-2022",
+      "label": "§6.1.3.2 Replacement of the aorta with a BAV, recommendation 1 (COR 1, LOE B-NR)",
+      "quote": "In patients with a BAV and a diameter of the aortic root, ascending aorta, or both of ≥5.5 cm, surgery to replace … is recommended."
     }
   },
   "statements": [
@@ -6592,7 +6573,7 @@
     {
       "page": "tavr-ct",
       "section": "measurement",
-      "text": "Other aortic thresholds: link to Valve disease",
+      "text": "Other aortic thresholds: link to Thoracic aorta",
       "items": [
         "B3-tavr-ct-10"
       ],
@@ -10995,16 +10976,12 @@
     {
       "page": "valve-grading",
       "section": "management",
-      "text": "Aortic root or ascending aorta over 55 mm with a bicuspid valve: replacement recommended (ACC/AHA 2020, class 1)",
+      "text": "ACC/AHA thresholds for the root and ascending aorta, with a bicuspid valve or a tricuspid one, are its 2022 aortic guideline's: link to Thoracic aorta, Management.",
       "items": [
         "B3-valve-grading-27"
       ],
-      "ref": "vg-acc-aorta-1",
-      "was": "Consider surgery: sinus of Valsalva \"♂ ≥55 mm (≥50 mm in Marfan/bicuspid)\"; ascending aorta \"≥55 mm (≥45 mm in bicuspid)\"",
-      "recheck": {
-        "agrees": true,
-        "note": "Read recommendation 1 (e110, class 1): with a bicuspid valve and aortic sinuses or ascending aorta >5.5 cm, with or without symptoms, replacement is recommended. Same edge (over 55 mm)."
-      }
+      "ref": "vg-acc22-bav",
+      "was": "Aortic root or ascending aorta over 55 mm with a bicuspid valve: replacement recommended (ACC/AHA 2020, class 1); with the ACC/AHA 2020 bicuspid rows for 50–55 mm and for ≥ 45 mm at valve surgery (moved to the thoracic aorta page, plan 2b)."
     },
     {
       "page": "valve-grading",
@@ -11023,48 +11000,11 @@
     {
       "page": "valve-grading",
       "section": "management",
-      "text": "ACC/AHA 2020, bicuspid valve, asymptomatic, 50–55 mm with a risk factor for dissection (e.g. family history of aortic dissection, growth > 5 mm a year, coarctation): reasonable (2a) at a Comprehensive Valve Center",
-      "items": [
-        "B3-valve-grading-27"
-      ],
-      "ref": "vg-acc-aorta-2",
-      "was": "\"(≥50 mm in Marfan/bicuspid)\"",
-      "recheck": {
-        "agrees": true,
-        "note": "First reading: Recommendation 2 (e110, class 2a) is for asymptomatic patients with a bicuspid valve; the line drops 'asymptomatic'. The source's risk factors are examples ('eg') and the first is a family history of aortic dissection; the line gives them as a closed list and says only 'family history'. Size, growth rate, class and centre condition match. Integrator, after the reading: restored the source's 'asymptomatic', 'eg' and 'family history of aortic dissection' (ACC/AHA 2020 §5.1.2.1, e110). Checked against the quoted place: the new text says only what the source line says."
-      }
-    },
-    {
-      "page": "valve-grading",
-      "section": "management",
-      "text": "ACC/AHA 2020, bicuspid valve, 50–55 mm, low surgical risk, no risk factor: may be considered (2b) at a Comprehensive Valve Center",
-      "items": [
-        "B3-valve-grading-27"
-      ],
-      "ref": "vg-acc-aorta-5"
-    },
-    {
-      "page": "valve-grading",
-      "section": "management",
       "text": "ESC/EACTS 2025: 50 mm may be considered with additional risk factors, in selected low-risk patients at experienced centres",
       "items": [
         "B3-valve-grading-27"
       ],
       "ref": "vg-esc-aorta-50"
-    },
-    {
-      "page": "valve-grading",
-      "section": "management",
-      "text": "ACC/AHA 2020, bicuspid valve with an indication for surgical AVR, ≥ 45 mm: replacement reasonable (2a) at a Comprehensive Valve Center",
-      "items": [
-        "B3-valve-grading-27"
-      ],
-      "ref": "vg-acc-aorta-3",
-      "was": "\"(≥45 mm in bicuspid)\"",
-      "recheck": {
-        "agrees": true,
-        "note": "Read recommendation 3 (e111, class 2a): bicuspid valve with indications for surgical AVR and sinuses or ascending aorta ≥4.5 cm, replacement reasonable if done at a Comprehensive Valve Center. Matches."
-      }
     },
     {
       "page": "valve-grading",

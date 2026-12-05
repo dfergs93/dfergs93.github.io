@@ -119,6 +119,8 @@ const TABLE: [id: string, area: string, url: string][] = [
   ['bosniak', 'gu-pelvis', 'guidelines/bosniak/'],
   ['renal-mass', 'gu-pelvis', 'guidelines/renal-mass/'],
   ['breast-biopsy', 'breast', 'guidelines/breast-biopsy/'],
+  ['breast-screening', 'breast', 'guidelines/breast-screening/'],
+  ['thoracic-aortic-aneurysm', 'vascular', 'guidelines/thoracic-aortic-aneurysm/'],
   ['ct-after-transcatheter-valves', 'cardiac', 'cardiac/ct-after-transcatheter-valves/'],
   ['o-rads', 'gu-pelvis', 'guidelines/o-rads/'],
   ['obstetric-ultrasound', 'obstetrics', 'guidelines/obstetric-ultrasound/'],
@@ -163,15 +165,16 @@ describe('the real registry', () => {
   // 1f rebuilt the flow calculator to the batch 4 rulings; 1g added myocarditis,
   // hypertrophic-cardiomyopathy, cardiac-amyloidosis and cardiac-iron-overload; 1h added
   // shunt-closure and moved cmr-congenital-4d-flow to the congenital area (the layout's); 2c added
-  // anomalous-pulmonary-veins, cardiac-sarcoidosis and laao-follow-up-ct.
-  test('has 47 entries, 9 calculators and these area counts', () => {
-    expect(RESOURCES).toHaveLength(47);
+  // anomalous-pulmonary-veins, cardiac-sarcoidosis and laao-follow-up-ct; 2b added breast-screening
+  // and thoracic-aortic-aneurysm (the Vascular area's first page).
+  test('has 49 entries, 9 calculators and these area counts', () => {
+    expect(RESOURCES).toHaveLength(49);
     expect(RESOURCES.filter((r) => r.calculator).map((r) => r.id).sort()).toEqual(
       ['adrenal', 'bernoulli', 'bosniak', 'ecv', 'fleischner', 'flow-4d', 'li-rads', 'pi-rads', 'ti-rads'],
     );
     expect(areaCounts(RESOURCES)).toEqual({
       chest: 2, cardiac: 20, congenital: 14, abdomen: 2, 'gu-pelvis': 4, obstetrics: 1,
-      'head-neck-neuro': 1, msk: 0, breast: 2, vascular: 0, oncology: 0, contrast: 1,
+      'head-neck-neuro': 1, msk: 0, breast: 3, vascular: 1, oncology: 0, contrast: 1,
     });
   });
 

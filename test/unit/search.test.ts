@@ -45,6 +45,10 @@ test.each([
   ['sarcoid', 'cardiac-sarcoidosis'],
   ['peri-device leak', 'laao-follow-up-ct'],
   ['watchman ct', 'laao-follow-up-ct'],
+  ['dense breasts', 'breast-screening'],
+  ['screening mammogram', 'breast-screening'],
+  ['aortic root', 'thoracic-aortic-aneurysm'],
+  ['bicuspid aortopathy', 'thoracic-aortic-aneurysm'],
 ])('%s finds %s first', (q, id) => expect(ids(q)[0]).toBe(id));
 
 test('qp qs finds the 4D flow page and the congenital flow protocol first', () =>

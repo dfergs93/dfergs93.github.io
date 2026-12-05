@@ -493,6 +493,28 @@ export const RESOURCE_DATA = [
     aliases: ['breast biopsy', 'rad path', 'rad-path correlation', 'radiologic pathologic correlation', 'concordance', 'discordant biopsy', 'high-risk breast lesion', 'core biopsy'],
     url: 'https://dfergs93.github.io/guidelines/breast-biopsy/', // the rebuilt topic page (stage 3)
   },
+  {
+    id: 'breast-screening',
+    title: 'Breast cancer screening', // new in stage 3 (plan 2b)
+    area: 'breast',
+    version: 'BC Cancer May 2026',
+    calculator: false,
+    summary: "Who has screening mammograms in BC, from what age and how often, by risk; CAR's MRI and density advice.",
+    aliases: ['breast screening', 'screening mammogram', 'mammography screening', 'mamogram', 'breast density', 'dense breasts', 'high risk breast mri', 'brca screening', 'supplemental screening'],
+    url: 'https://dfergs93.github.io/guidelines/breast-screening/', // the rebuilt topic page (stage 3)
+  },
+
+  // Vascular
+  {
+    id: 'thoracic-aortic-aneurysm',
+    title: 'Thoracic aorta', // new in stage 3 (plan 2b)
+    area: 'vascular',
+    version: 'ACC/AHA 2022',
+    calculator: false,
+    summary: 'Measuring the thoracic aorta on CT and MRI, surgical thresholds by cause and segment, and surveillance.',
+    aliases: ['taa', 'thoracic aortic aneurysm', 'ascending aortic aneurysm', 'ascending aorta', 'aortic root', 'aortic root dilation', 'dilated aorta', 'aortic dilatation', 'aortic ectasia', 'aortopathy', 'bicuspid aortopathy', 'aortic size index', 'thoracoabdominal aneurysm', 'taaa', 'tevar surveillance', 'marfan aorta', 'loeys-dietz'],
+    url: 'https://dfergs93.github.io/guidelines/thoracic-aortic-aneurysm/', // the rebuilt topic page (stage 3)
+  },
 
   // Contrast
   {
