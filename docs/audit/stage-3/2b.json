@@ -1942,14 +1942,14 @@
     {
       "page": "thoracic-aortic-aneurysm",
       "section": "management",
-      "text": "Descending thoracic and abdominal aorta: the conventional definition applies well, dilation to at least 1.5 times the expected normal diameter.",
+      "text": "Descending thoracic and abdominal aorta: aneurysm by the conventional definition, dilation to at least 1.5 times the expected normal diameter.",
       "items": [
         "thoracic-aortic-aneurysm"
       ],
       "ref": "ta-aha-conventional",
       "recheck": {
         "agrees": true,
-        "note": "Read §2.3: the conventional aneurysm definition (at least 1.5 times the expected normal diameter) is said to apply well to the abdominal and descending thoracic aorta. Matches."
+        "note": "First reading: Read §2.3: the conventional aneurysm definition (at least 1.5 times the expected normal diameter) is said to apply well to the abdominal and descending thoracic aorta. Matches. Second reading, after the final review's rewording: Read ACC/AHA 2022 section 2.3, first paragraph: the conventional definition of an arterial aneurysm is an artery dilated to at least 1.5 times its expected normal diameter, and the guideline says this definition applies well to the abdominal and descending thoracic aorta (and fails for the root and ascending aorta). The reworded line gives the same definition, the same 'at least 1.5 times' edge and the same two segments, and adds nothing."
       }
     },
     {

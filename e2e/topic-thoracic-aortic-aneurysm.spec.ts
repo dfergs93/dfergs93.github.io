@@ -14,7 +14,7 @@ test('the Thoracic aorta page shows its head and its sections in order', async (
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Thoracic aorta');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Vascular');
   await expect(page.locator('.topic-meta')).toContainText('ACC/AHA aortic disease guideline 2022');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-05');
   expect(await sectionIds(page)).toEqual(['management', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Management', 'Sources']);
   await expect(page.locator('#management h3')).toHaveText([
@@ -79,4 +79,10 @@ test('no horizontal scroll at 320 px', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 740 });
   await page.goto(URL);
   expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+});
+
+test('the 1.5 times rule defines an aneurysm, and the valve page is linked for ESC/EACTS 2025 (final review)', async ({ page }) => {
+  await page.goto('/guidelines/thoracic-aortic-aneurysm/');
+  await expect(page.locator('#management')).toContainText('aneurysm by the conventional definition');
+  await expect(page.locator('#management a', { hasText: 'Valve disease' })).toHaveAttribute('href', /\/cardiac\/valve-grading\/#management$/);
 });

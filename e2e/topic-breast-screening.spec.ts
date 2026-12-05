@@ -14,7 +14,7 @@ test('the Breast cancer screening page shows its head and its sections in order'
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Breast cancer screening');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Breast');
   await expect(page.locator('.topic-meta')).toContainText('BC Cancer Screening Guidelines May 2026');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-05');
   expect(await sectionIds(page)).toEqual(['management', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Management', 'Sources']);
   await expect(page.locator('#management h3')).toHaveText([
@@ -85,4 +85,10 @@ test('no horizontal scroll at 320 px', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 740 });
   await page.goto(URL);
   expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+});
+
+test('the anatomy rows name their population, so implants are not read as excluding everyone (final review)', async ({ page }) => {
+  await page.goto('/guidelines/breast-screening/');
+  const row = page.locator('#management tr', { hasText: 'breast implants' }).first();
+  await expect(row).toContainText('Two-Spirit, transgender or non-binary patient with breast implants');
 });

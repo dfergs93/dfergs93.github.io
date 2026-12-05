@@ -18,7 +18,7 @@ test('the Valve disease page shows its head and its sections in order', async ({
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Valve disease');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Cardiac');
   await expect(page.locator('.topic-meta')).toContainText('ACC/AHA 2020 stages · ASE/EACVI echo grading');
-  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-02');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-05');
   expect(await sectionIds(page)).toEqual(['calculator', 'categories', 'management', 'measurement', 'technique', 'background', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Calculator', 'Categories', 'Management', 'Measurement', 'Technique', 'Background', 'Sources']);
   // No Applies to section on this page (layout.json).
@@ -117,4 +117,10 @@ test('no horizontal scroll at 320 px', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 740 });
   await page.goto(URL);
   expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+});
+
+test('ESC/EACTS 2025 aorta rows are labelled as ESC gives them (plan 2b final review)', async ({ page }) => {
+  await page.goto('/cardiac/valve-grading/');
+  await expect(page.locator('#management td', { hasText: /^50 mm$/ })).toHaveCount(1);
+  await expect(page.locator('#management td', { hasText: /^50–55 mm$/ })).toHaveCount(0);
 });
