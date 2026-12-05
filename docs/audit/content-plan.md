@@ -867,9 +867,9 @@ Findings recorded as not carried into any page: B1-lung-rads-39, B1-guidelines-s
 | gallbladder | Gallbladder and bile ducts | /guidelines/gallbladder/ | new |
 | pancreatic-cysts | Pancreatic cysts | /guidelines/pancreatic-cysts/ | new |
 | spleen | Incidental splenic and nodal findings | /guidelines/spleen/ | new |
-| breast-screening | Breast cancer screening | /guidelines/breast-screening/ | new |
+| breast-screening | Breast cancer screening | /guidelines/breast-screening/ | current |
 | lung-cancer-staging | Lung cancer staging | /guidelines/lung-cancer-staging/ | new |
-| thoracic-aortic-aneurysm | Thoracic aorta | /guidelines/thoracic-aortic-aneurysm/ | new |
+| thoracic-aortic-aneurysm | Thoracic aorta | /guidelines/thoracic-aortic-aneurysm/ | current |
 | msk-incidental | Incidental MSK findings on CT and MRI | /guidelines/msk-incidental/ | new |
 | arvc | Arrhythmogenic cardiomyopathy (ARVC) | /cardiac/arvc/ | new |
 | cardiac-sarcoidosis | Cardiac sarcoidosis | /cardiac/cardiac-sarcoidosis/ | current |

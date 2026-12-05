@@ -11,7 +11,7 @@ on around them.
 [Answered](#answered) with the date, the answer, and where it was recorded (a `*.rulings.json`
 file or a commit). Held drafts are kept on local branches, so they survive workspace clean-ups.
 
-Last updated 2026-12-05, during plan 2c (round 2).
+Last updated 2026-12-05, during plan 2b (rounds 2 and 3).
 
 ## At a glance
 
@@ -24,10 +24,11 @@ Last updated 2026-12-05, during plan 2c (round 2).
 | [Q5](#q5-venous-thrombosis-the-source-for-superficial-vein-thrombosis) | Venous thrombosis | 1 ruling, F2 | the page (not drafted) |
 | [F1–F7](#files-to-supply) | Several | PDFs | F1–F4: held pages; F5: one part of a live page; F6: Q3; F7: optional |
 | [F8–F15](#files-to-supply) | Round 2: liver, gallbladder, pancreatic cysts, spleen and nodes, lung cancer staging, incidental MSK, ARVC | PDFs, all free to read | those seven pages (not drafted) |
-| [C1](#c1-deploy-the-worker) | Thirteen live pages | `npm run worker:deploy` | open counts for those pages |
+| [F19–F21](#files-to-supply) | Round 3: incidental pituitary findings, rectal cancer MRI staging, thyroid nodules in children | PDFs (F21 is free to read) | those three pages (not drafted) |
+| [C1](#c1-deploy-the-worker) | Fifteen live pages | `npm run worker:deploy` | open counts for those pages |
 | [D1–D4](#optional) | Live pages | optional answers | nothing |
 | [F16–F18](#files-to-supply) | CT after LAAO, breast screening, thoracic aorta | optional PDFs | a few attributed lines |
-| [R1–R17](#calls-i-made-for-you) | Live and held pages | an answer only if you'd change one | nothing |
+| [R1–R19](#calls-i-made-for-you) | Live and held pages | an answer only if you'd change one | nothing |
 | [N1](#for-your-information) | | nothing | nothing |
 
 ## Rulings that hold a page
@@ -208,6 +209,9 @@ is in PMC, so I can't fetch them myself. (Checked 2026-12-05.)
 | F16 | `scai-hrs-laao-2025-corrigendum.pdf` | Goldsweig AM, Glikson M, Joza J, et al. Corrigendum to "2025 SCAI/HRS clinical practice guidelines on transcatheter left atrial appendage occlusion". J Soc Cardiovasc Angiogr Interv 2026;5(2):104164. doi 10.1016/j.jscai.2025.104164 | optional: confirms the corrigendum doesn't touch the two SCAI/HRS 2025 recommendations CT after LAAO cites (6.1, 8.2) |
 | F17 | `csbi-density-2026.pdf` | Kellow Z, Kulkarni S, Gordon PB, et al. Canadian Society of Breast Imaging position statement on mammographic breast density and supplemental screening. J Breast Imaging 2026;8(1):1-7. doi 10.1093/jbi/wbaf064 | optional: CSBI's lines beside BC Cancer's on breast screening |
 | F18 | `esc-aortic-2024.pdf` | Mazzolai L, Teixido-Tura G, Lanzi S, et al. 2024 ESC guidelines for the management of peripheral arterial and aortic diseases. Eur Heart J 2024;45(36):3538-3700. doi 10.1093/eurheartj/ehae179 | optional: "ESC 2024 differs" lines on the thoracic aorta page |
+| F19 | `acr-pituitary-2018.pdf` | Hoang JK, Hoffman AR, González RG, et al. Management of incidental pituitary findings on CT, MRI and 18F-FDG PET: a white paper of the ACR Incidental Findings Committee. J Am Coll Radiol 2018;15(7):966-972. doi 10.1016/j.jacr.2018.03.037 | Incidental pituitary findings (round 3) |
+| F20 | `sar-rectal-primary-2022.pdf` and `sar-rectal-primary-2022-correction.pdf` | Kassam Z, Lang R, Bates DDB, et al. SAR user guide to the rectal MR synoptic report (primary staging). Abdom Radiol 2023;48(1):186-199, doi 10.1007/s00261-022-03578-2; and its correction, 48(1):200, doi 10.1007/s00261-022-03656-5 | Rectal cancer MRI staging (round 3; with SAR's 2023 rectal cancer lexicon if you have it) |
+| F21 | `ata-paediatric-thyroid-2015.pdf` | Francis GL, Waguespack SG, Bauer AJ, et al. Management guidelines for children with thyroid nodules and differentiated thyroid cancer. Thyroid 2015;25(7):716-759. doi 10.1089/thy.2014.0460 (CC BY; PMC4854274 has no full text, and Europe PMC and the publisher refuse automated downloads) | Thyroid nodules in children (round 3) |
 
 ## Commands only you can run
 
@@ -217,7 +221,8 @@ Run `npm run worker:deploy`. The Worker accepts only the ids it was deployed wit
 these live pages aren't counted until then (nothing else is affected): renal-mass,
 breast-biopsy, o-rads, obstetric-ultrasound, ct-after-transcatheter-valves, myocarditis,
 hypertrophic-cardiomyopathy, cardiac-amyloidosis, cardiac-iron-overload, shunt-closure,
-anomalous-pulmonary-veins, cardiac-sarcoidosis, laao-follow-up-ct (plan 2c).
+anomalous-pulmonary-veins, cardiac-sarcoidosis, laao-follow-up-ct (plan 2c), breast-screening,
+thoracic-aortic-aneurysm (plan 2b).
 
 Three held pages will add new ids when they go live (uterus, soft-tissue-us, venous-thrombosis),
 so a later deploy covers those too.
@@ -275,6 +280,8 @@ the trace where it touches a line.
 | R15 | CT after transcatheter valves | TAVR only this round; TMVR and TTVR join when their gaps come due. | a head label |
 | R16 | CT after LAAO | Korsholm 2024 gives the LAA patency ratio as "> 0.25" (Figure 7 and its text) and "≥ 0.25" (the text's brackets). The page gives > 0.25, with a line saying the brackets give ≥. | one note line |
 | R17 | Cardiac sarcoidosis | AHA 2024's correction notice (Circulation 2024;150(8):e197) couldn't be read and its PubMed record has no text. Your copy was downloaded in November 2026, after the August 2024 correction, so it is taken to carry the corrected text (as for HCM in 1g). | a corrected line unchecked |
+| R18 | Thoracic aorta | EACVI 2023 gives the TTE growth that needs CT or MRI as "≥ 3 mm" (key point 6) and "> 3 mm" (its text). The page gives the key point's ≥ 3 mm. | one edge |
+| R19 | Valve disease, Thoracic aorta | Your layout has the thoracic aorta page take over the valve page's aortic thresholds. The valve page's ACC/AHA 2020 bicuspid rows became a link to the thoracic page, which gives ACC/AHA 2022's: ≥ 5.5 cm (not "over 55 mm"), growth ≥ 0.3 cm a year (not > 5 mm), the root phenotype added, and an area/height ≥ 10 cm²/m threshold. The valve page keeps ESC/EACTS 2025's aorta lines and the normal echo values; its checked date is now 2026-12-05. | one table restored |
 
 ## For your information
 

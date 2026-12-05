@@ -2153,5 +2153,29 @@
     "reuse": "restate-and-link",
     "note": "Not openly readable (checked 2026-12-02): jacr.org answers 403, not in PMC, Unpaywall 'closed'. The owner's copy is needed (audit-sources/acr-adnexal-ct-mri-2020.pdf).",
     "short": "ACR incidental adnexal findings 2020"
+  },
+  {
+    "id": "bc-screening-guidelines-2026",
+    "title": "BC Cancer Screening Guidelines (May 2026)",
+    "short": "BC Cancer Screening 2026",
+    "citation": "BC Cancer. BC Cancer Screening Guidelines. Version May 2026. Vancouver, BC: BC Cancer Screening; 2026.",
+    "version": "May 2026",
+    "year": 2026,
+    "url": "https://www.bccancer.bc.ca/screening/Documents/Screening-Guidelines.pdf",
+    "access": "open",
+    "reuse": "unknown",
+    "note": "BC Cancer's guidelines for health care providers on its four screening programs (24 pages); breast is PDF pages 6-12 (average, higher than average and high risk, symptoms, anatomy present, results, breast density). The local copy is the live file (6,621,873 bytes, Last-Modified 2026-05-19; checked 2026-12-05). Printed page = PDF page. States no reuse terms, so it is restated and linked. Tables read from the page images."
+  },
+  {
+    "id": "acc-aha-aortic-2022",
+    "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines",
+    "short": "ACC/AHA aortic 2022",
+    "citation": "Isselbacher EM, Preventza O, Hamilton Black J III, et al. 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines. Circulation. 2022;146(24):e334-e482. doi:10.1161/CIR.0000000000001106 (also J Am Coll Cardiol. 2022;80(24):e223-e393).",
+    "version": "2022 (published online 2022-11-02; Circulation 2022-12-13)",
+    "year": 2022,
+    "url": "https://doi.org/10.1161/CIR.0000000000001106",
+    "access": "open",
+    "reuse": "restate-and-link",
+    "note": "Read from the PMC author manuscript (PMC9876736, NIHMS1860835) as JATS XML from NCBI E-utilities (audit-sources/acc-aha-aortic-2022.xml), with a text copy made from it (acc-aha-aortic-2022.txt: sections in order, recommendation tables in place, numbered tables and figure legends in a FLOATS block at the end, as the XML holds them; no figure images). No PDF pages: refs cite the section, recommendation or table. Where a recommendation has several sentences with different classes, the manuscript prints the later sentences' classes on rows of their own with no text (§3.1 rec 6, §6.5.1 rec 5, §6.1.2.5 rec 6, §6.4.3.2 rec 4); they are read in order and match the sentences' verbs (reasonable = 2a, may be considered or may be reasonable = 2b). Crossref (checked 2026-12-05): Circulation 146(24), no pages listed, so e334-e482 is from the PMC record; JACC co-publication 80(24) e223-e393. © ACC and AHA: restate and link."
   }
 ]
