@@ -98,6 +98,7 @@ const TABLE: [id: string, area: string, url: string][] = [
   ['cardiac-ct-ccta', 'cardiac', 'cardiac/cardiac-ct-ccta/'],
   ['laao-ct', 'cardiac', 'cardiac/laao-ct/'],
   ['laao-follow-up-ct', 'cardiac', 'cardiac/laao-follow-up-ct/'],
+  ['tpvr-ct', 'cardiac', 'cardiac/tpvr-ct/'],
   ['cardiac-sarcoidosis', 'cardiac', 'cardiac/cardiac-sarcoidosis/'],
   ['anomalous-pulmonary-veins', 'congenital', 'cardiac/anomalous-pulmonary-veins/'],
   ['tavr-ct', 'cardiac', 'cardiac/tavr-ct/'],
@@ -166,14 +167,14 @@ describe('the real registry', () => {
   // hypertrophic-cardiomyopathy, cardiac-amyloidosis and cardiac-iron-overload; 1h added
   // shunt-closure and moved cmr-congenital-4d-flow to the congenital area (the layout's); 2c added
   // anomalous-pulmonary-veins, cardiac-sarcoidosis and laao-follow-up-ct; 2b added breast-screening
-  // and thoracic-aortic-aneurysm (the Vascular area's first page).
-  test('has 49 entries, 9 calculators and these area counts', () => {
-    expect(RESOURCES).toHaveLength(49);
+  // and thoracic-aortic-aneurysm (the Vascular area's first page); 3a added tpvr-ct.
+  test('has 50 entries, 9 calculators and these area counts', () => {
+    expect(RESOURCES).toHaveLength(50);
     expect(RESOURCES.filter((r) => r.calculator).map((r) => r.id).sort()).toEqual(
       ['adrenal', 'bernoulli', 'bosniak', 'ecv', 'fleischner', 'flow-4d', 'li-rads', 'pi-rads', 'ti-rads'],
     );
     expect(areaCounts(RESOURCES)).toEqual({
-      chest: 2, cardiac: 20, congenital: 14, abdomen: 2, 'gu-pelvis': 4, obstetrics: 1,
+      chest: 2, cardiac: 21, congenital: 14, abdomen: 2, 'gu-pelvis': 4, obstetrics: 1,
       'head-neck-neuro': 1, msk: 0, breast: 3, vascular: 1, oncology: 0, contrast: 1,
     });
   });

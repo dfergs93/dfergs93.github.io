@@ -1,0 +1,3124 @@
+{
+  "batch": "3a",
+  "refs": {
+    "tp-acc-r4": {
+      "source": "acc-aha-achd-2025",
+      "label": "§4.3.5 rec 4 (e182), class 1, B-NR",
+      "pdfPage": 68,
+      "quote": "In adults with repaired TOF and native RVOT anatomy being considered for transcatheter pulmonary valve replacement, cardiac CT is recommended to determine anatomic suitability."
+    },
+    "tp-acc-st4-se": {
+      "source": "acc-aha-achd-2025",
+      "label": "§4.3.5 supportive text 4 (e185)",
+      "pdfPage": 71,
+      "quote": "For adults with repaired TOF being considered for self-expanding transcatheter pulmonary valve replacement, cardiac CT is necessary to evaluate the valve geometry in both phases of the cardiac cycle."
+    },
+    "tp-acc-st4-be": {
+      "source": "acc-aha-achd-2025",
+      "label": "§4.3.5 supportive text 4 (e185)",
+      "pdfPage": 71,
+      "quote": "by an operator with ACHD expertise, it is imperative to visualize the anatomy of the coronaries … not clearly delineated on CMR, cardiac CT is recommended."
+    },
+    "tp-car-role": {
+      "source": "car-cstr-cardiac-ct-2-2024",
+      "label": "Transcatheter Pulmonary Valve Replacement (TPVR), journal p508",
+      "pdfPage": 7,
+      "quote": "Cardiac CT also has an important role in pre-procedural planning for transcatheter pulmonary valve replacement (TPVR)."
+    },
+    "tp-car-assess": {
+      "source": "car-cstr-cardiac-ct-2-2024",
+      "label": "Transcatheter Pulmonary Valve Replacement (TPVR), journal p509",
+      "pdfPage": 8,
+      "quote": "CT is used to assess RVOT, pulmonary valve, and pulmonary artery morphology; conduit morphology and patency; and relationship of the RVOT or conduit to the coronary arteries"
+    },
+    "tp-ct-limits": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§2.1.4 Cardiovascular computed tomography, journal p4",
+      "pdfPage": 4,
+      "quote": "CCT cannot provide hemodynamic information regarding severity of RVOT obstruction. Effective valve orifice has not been correlated with degree of stenosis."
+    },
+    "tp-ct-etiology": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§2.1.4 Cardiovascular computed tomography, journal p4",
+      "pdfPage": 4,
+      "quote": "Valve thickening, hypoattenuated leaflet thickening (HALT), vegetation, thrombus, and calcification can be visualized and may help to determine the etiology of valve dysfunction"
+    },
+    "tp-history": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.1.1 Patient history, journal p10",
+      "pdfPage": 10,
+      "quote": "Detailed cardiac history should be obtained, including prior interventions, vascular access complications, operative details of RVOT intervention"
+    },
+    "tp-gating": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.2.2 Scan sequence, journal p11",
+      "pdfPage": 11,
+      "quote": "For native RVOT and patched RVOTs, an ECG gated functional cardiac scan should be performed with pulse modulation … reduced radiation exposure (typically 20%)."
+    },
+    "tp-window": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.2.2 Scan sequence, journal p11",
+      "pdfPage": 11,
+      "quote": "kept minimal (10% of cardiac cycle) and adjusted to heart rate, typically systole for heart rates over 80 bpm and diastole for heart rates below 65 bpm."
+    },
+    "tp-window-mid": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.2.2 Scan sequence, journal p11",
+      "pdfPage": 11,
+      "quote": "For heart rates between 65 and 80 bpm, an acquisition window including end-systole and early diastole can be used if detailed coronary imaging is needed"
+    },
+    "tp-window-current": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.2.2 Scan sequence, journal p11",
+      "pdfPage": 11,
+      "quote": "Current screening protocols have systolic acquisition window varying between 30 and 45%, and diastolic acquisition windows vary between 70 and 90%."
+    },
+    "tp-window-min": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.2.2 Scan sequence, journal p11",
+      "pdfPage": 11,
+      "quote": "The minimum acquisition window should be utilized and can be narrowed to a single phase for the fully radiated dataset for both functional and anatomic imaging."
+    },
+    "tp-conduit-func": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.2.2 Scan sequence, journal p11",
+      "pdfPage": 11,
+      "quote": "For conduits, functional imaging may not be required but can be helpful in predicting coronary compression when anomalies are present and should be individualized"
+    },
+    "tp-coronary-need": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.2.2 Scan sequence, journal p11",
+      "pdfPage": 11,
+      "quote": "For most pediatric and young adult patients, coronary origin and course are needed but not detailed definition of distal coronary vessels."
+    },
+    "tp-premed-not": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.1.3 Pre-medication, journal p10",
+      "pdfPage": 10,
+      "quote": "For assessment of the coronary relationship to the sternum and RVOT, pre-medication with beta-blockers for those with high heart rates is not required."
+    },
+    "tp-premed-proximal": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.1.3 Pre-medication, journal p10",
+      "pdfPage": 10,
+      "quote": "cardiac motion artifact may degrade detailed imaging of the distal coronary arteries, this would not affect PVR planning, which requires evaluation of the proximal coronaries."
+    },
+    "tp-premed": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.1.3 Pre-medication, journal p10",
+      "pdfPage": 10,
+      "quote": "if detailed coronary artery imaging is indicated to exclude coronary artery disease (CAD). This is commonly recommended in … men over the age of 40 years"
+    },
+    "tp-premed-ci": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.1.3 Pre-medication, journal p10",
+      "pdfPage": 10,
+      "quote": "Beta blockers may be relatively contraindicated in patients with pulmonary hypertension and moderate to severe LV outflow obstruction, including aortic stenosis."
+    },
+    "tp-output": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.2.3 Scanner output and dose optimization, journal p11",
+      "pdfPage": 11,
+      "quote": "can be significantly reduced if detailed coronary imaging is not required, and a higher level of noise can be tolerated."
+    },
+    "tp-breath": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.1.6 Sedation and anesthesia, journal p10",
+      "pdfPage": 10,
+      "quote": "A breath hold sequence is optimal to avoid respiratory motion artifact, and developmentally normal patients older than 7 years can usually cooperate."
+    },
+    "tp-breath-anat": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.1.6 Sedation and anesthesia, journal p10",
+      "pdfPage": 10,
+      "quote": "For an anatomic scan of anatomy without need for functional analysis, breath hold may not be required if the patient is able to hold still"
+    },
+    "tp-breath-young": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.1.6 Sedation and anesthesia, journal p10",
+      "pdfPage": 10,
+      "quote": "For younger patients, sedation and anesthesia may be needed for breath holding if a functional scan is required."
+    },
+    "tp-range": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.2.1 Scan range, journal p10",
+      "pdfPage": 10,
+      "quote": "The optimal scan range for CT evaluation of the RVOT should include the cardiac silhouette and extend cranially to include the main and branch pulmonary arteries."
+    },
+    "tp-range-mapca": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.2.1 Scan range, journal p10",
+      "pdfPage": 10,
+      "quote": "TOF with pulmonary artery atresia and major aortopulmonary collaterals, the entire lung field should be included to assess for distal pulmonary artery stenoses"
+    },
+    "tp-range-aorta": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.2.1 Scan range, journal p10",
+      "pdfPage": 10,
+      "quote": "In patients with a history of aortic arch intervention or aortic dilatation, scan range should include the aorta."
+    },
+    "tp-range-ross": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.2.1 Scan range, journal p10",
+      "pdfPage": 10,
+      "quote": "a Ross procedure or with d-TGA after ASO, the scan range should extend past the area of the neo-aortic and neo-pulmonary anastomoses"
+    },
+    "tp-range-truncus": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.2.1 Scan range, journal p10",
+      "pdfPage": 10,
+      "quote": "for truncus arteriosus should include the ascending aorta distal to the truncal root, which is often dilated."
+    },
+    "tp-range-rastelli": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.2.1 Scan range, journal p10",
+      "pdfPage": 10,
+      "quote": "After the Rastelli or Nikaidoh operations, the scan range should include pertinent anatomy based on echocardiographic findings"
+    },
+    "tp-range-pvr": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.2.1 Scan range, journal pp10-11",
+      "pdfPage": 10,
+      "quote": "the CT is specifically for PVR planning, coverage should prioritize visualization of the superior cardiac silhouette, RVOT and branch pulmonary arteries."
+    },
+    "tp-range-large": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.2.1 Scan range, journal p11",
+      "pdfPage": 11,
+      "quote": "Due to higher radiation dose with ECG gated scans, a limited scan range acquisition can be followed by a non-gated helical scan with longer scan range in large adults"
+    },
+    "tp-range-veins": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.2.1 Scan range, journal p11",
+      "pdfPage": 11,
+      "quote": "Assessment of venous vessel size for sheath sizing is not standard on current protocols but can be performed on an individual basis."
+    },
+    "tp-contrast-biv": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.1.5 Contrast injection, journal p10",
+      "pdfPage": 10,
+      "quote": "A contrast injection that opacifies both the right and left ventricle in the same image acquisition should be used."
+    },
+    "tp-contrast-time": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.1.5 Contrast injection, journal p10",
+      "pdfPage": 10,
+      "quote": "A typical contrast injection for LV opacification is 15–17 seconds of contrast followed by saline; the total contrast injection time for biventricular opacification should be at least 20 seconds."
+    },
+    "tp-contrast-timing": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.1.5 Contrast injection, journal p10",
+      "pdfPage": 10,
+      "quote": "Timing will depend on patency of the systemic veins used for injection, degree of RV dysfunction and tricuspid or pulmonary regurgitation."
+    },
+    "tp-contrast-ways": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.1.5 Contrast injection, journal p10",
+      "pdfPage": 10,
+      "quote": "Extend the contrast bolus for several seconds longer than normal … 50% contrast/50% saline at the same rate … contrast at a lower rate (usually 50%)."
+    },
+    "tp-contrast-scatter": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.1.5 Contrast injection, journal p10",
+      "pdfPage": 10,
+      "quote": "scatter artifact will be present but can be minimized by diluting the contrast or decreasing the contrast injection rate for the later portion of the contrast injection."
+    },
+    "tp-iv": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.1.4 Intravenous (IV) access site, journal p10",
+      "pdfPage": 10,
+      "quote": "The right antecubital vein may be preferred (assuming normal right-sided superior vena cava) to avoid contrast in the innominate vein that has potential for scatter artifact."
+    },
+    "tp-iv-scatter": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.1.4 Intravenous (IV) access site, journal p10",
+      "pdfPage": 10,
+      "quote": "it typically will not affect image quality for assessment of the main and branch pulmonary arteries"
+    },
+    "tp-contrast-pa": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§4.1.5 Contrast injection, journal p10",
+      "pdfPage": 10,
+      "quote": "trigger the image acquisition to optimize opacification in the pulmonary artery. This is not an optimal approach … but allows ease in creating 3D modeling of the isolated RVOT."
+    },
+    "tp-lz-where": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.1 Definition of the TPVR landing zone, journal p11",
+      "pdfPage": 11,
+      "quote": "can be in a native RVOT, a patched RVOT, the MPA, the neo-PA after arterial switch operation, a surgical RVOT conduit, or a surgical or percutaneously placed bioprosthetic valve."
+    },
+    "tp-lz-native": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.1 Definition of the TPVR landing zone, journal p11",
+      "pdfPage": 11,
+      "quote": "the landing zone may be the valve annulus or the main pulmonary artery. The TPV may extend below the annulus, depending on the size and proposed valve."
+    },
+    "tp-lz-fig5": {
+      "source": "scct-rvot-ct-2023",
+      "label": "Figure 5, journal p13",
+      "pdfPage": 13,
+      "quote": "The landing zone of TPVR valves will be between the annulus to the PA bifurcation, or from the distal RVOT past the PA bifurcation for self-expanding valves."
+    },
+    "tp-lz-decide": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.1 Definition of the TPVR landing zone, journal p11",
+      "pdfPage": 11,
+      "quote": "will determine whether a patient is a candidate for a percutaneous or surgical pulmonary valve, the potential landing zone and the best device"
+    },
+    "tp-dev-be": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§7.4 Transcatheter valve options for treatment of native RVOT, journal p21",
+      "pdfPage": 21,
+      "quote": "utilized off-label … but are limited in application based on size (≤24 mm for Melody valve and ≤29 mm for the SAPIEN 3 THV)"
+    },
+    "tp-dev-harmony": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§7.4 Transcatheter valve options for treatment of native RVOT, journal pp21-22",
+      "pdfPage": 21,
+      "quote": "The Harmony TPV was FDA approved in March of 2021 for treatment of PR in native RVOT anatomy … the TPV 22 and the TPV 25."
+    },
+    "tp-dev-alterra": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§7.4 Transcatheter valve options for treatment of native RVOT, journal p22",
+      "pdfPage": 22,
+      "quote": "designed as a docking adaptor for the 29 mm SAPIEN 3 THV … within the 27 mm diameter waist of the pre-stent"
+    },
+    "tp-dyn": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.1.1 Native and patched RVOTs, journal p11",
+      "pdfPage": 11,
+      "quote": "The maximum RVOT diameter and length may be in systole or diastole depending on underlying anatomy and prior intervention."
+    },
+    "tp-dyn-native": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.1.1 Native and patched RVOTs, journal p11",
+      "pdfPage": 11,
+      "quote": "contracting in systole, and relaxing in diastole, resulting in larger RVOT cross-sectional dimensions in diastole compared to systole for the native RVOT."
+    },
+    "tp-dyn-tap": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.1.1 Native and patched RVOTs, journal p11",
+      "pdfPage": 11,
+      "quote": "patients with a transannular patch may have a systolic outward bulging of the RVOT inferior to the annular plane, due to scar tissue or fibrosis"
+    },
+    "tp-fig2-short": {
+      "source": "scct-rvot-ct-2023",
+      "label": "Figure 2, journal p12",
+      "pdfPage": 12,
+      "quote": "Longitudinal shortening describes the change in pulmonary annulus to pulmonary bifurcation length in the long axis of the pulmonary artery during the cardiac cycle."
+    },
+    "tp-dyn-both": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.1.1 Native and patched RVOTs, journal p11",
+      "pdfPage": 11,
+      "quote": "both systolic and diastolic phases of the dataset should be evaluated to find the maximal dimensions in the native RVOT and MPA."
+    },
+    "tp-dyn-single": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.1.1 Native and patched RVOTs, journal p11",
+      "pdfPage": 11,
+      "quote": "If a single cardiac phase is acquired, the phase of acquisition should be individualized and based on underlying anatomy to capture the maximal MPA and RVOT dimension."
+    },
+    "tp-dyn-mri": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.1.1 Native and patched RVOTs, journal p11",
+      "pdfPage": 11,
+      "quote": "3D whole heart MRI or magnetic resonance angiogram (MRA) obtained in a single heart phase or a non-ECG gated scan may not accurately reflect the maximal RVOT diameter."
+    },
+    "tp-phase-be": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2 Standardized method of measurement, journal p11",
+      "pdfPage": 11,
+      "quote": "Evaluation for surgical PVR and balloon expandable TPVR should be done from an ECG gated CCT scan, and the phase with the maximal cross-sectional area and length should be chosen"
+    },
+    "tp-phase-se": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2 Standardized method of measurement, journal p12",
+      "pdfPage": 12,
+      "quote": "determined by how the evaluation was performed in the clinical trials (i.e., 30% systole for Alterra Adaptive Prestent, 70% diastole for Harmony TPV)."
+    },
+    "tp-fig2": {
+      "source": "scct-rvot-ct-2023",
+      "label": "Figure 2, journal p12",
+      "pdfPage": 12,
+      "quote": "the importance of using the longest linear dimension to determine potential landing zone length and the maximal RVOT dimension to assess feasibility of TPVR."
+    },
+    "tp-dyn-stenosis": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.1.1 Native and patched RVOTs, journal p11",
+      "pdfPage": 11,
+      "quote": "the maximum dimension at the narrowest point of the RVOT often determines how aggressive pre-procedural angioplasty and stenting may need to be and whether TPVR is feasible."
+    },
+    "tp-dyn-large": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.1.1 Native and patched RVOTs, journal p11",
+      "pdfPage": 11,
+      "quote": "the maximum dimension in the cardiac cycle along the length of the potential landing zone determines if a balloon expandable or self-expandable TPVR is feasible with stable device position."
+    },
+    "tp-dedicated": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2 Standardized method of measurement, journal p11",
+      "pdfPage": 11,
+      "quote": "A dedicated analysis should be performed to quantify cross sectional dimensions of the RVOT/MPA landing zone and landing zone length."
+    },
+    "tp-cpr": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2 Standardized method of measurement, journal p11",
+      "pdfPage": 11,
+      "quote": "best performed using a center line technique/curved planar reformats (CPR) along the long axis of the RVOT. Alternatively, angulated multiplanar reformats (MPRs) can be used"
+    },
+    "tp-mpr-both": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2 Standardized method of measurement, journal pp11-12",
+      "pdfPage": 11,
+      "quote": "Often, MPRs are made in both systole and diastole, and data from both datasets are superimposed to illustrate RVOT dimensions throughout the cardiac cycle."
+    },
+    "tp-centreline": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2.1 Evaluation of RVOT centerline, journal p12",
+      "pdfPage": 12,
+      "quote": "the centerline should be carefully aligned with the MPA, beginning in the RVOT and extending to the PA bifurcation and to the posterior wall of the pulmonary artery"
+    },
+    "tp-centreline-asym": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2.1 Evaluation of RVOT centerline, journal p12",
+      "pdfPage": 12,
+      "quote": "both conventional and crisscross branch PA anatomy with symmetric branch PAs. In the case of markedly asymmetric branch PAs, the centerline can be extended into the dominant branch PA."
+    },
+    "tp-cl-vs-mpr": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2.2 Differences in MPR vs. centerline technique, journal p12",
+      "pdfPage": 12,
+      "quote": "will commonly result in potentially slightly different orientations of the cross sectional plane than a manual oriented MPR. This is most noticeable at the annular level"
+    },
+    "tp-cl-length": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2.2 Differences in MPR vs. centerline technique, journal p12",
+      "pdfPage": 12,
+      "quote": "Nevertheless, the centerline technique takes the entire length of the landing zone into account."
+    },
+    "tp-contour": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2.3 Measurement of RVOT cross sectional dimension, journal p13",
+      "pdfPage": 13,
+      "quote": "Cross sectional dimensions should be assessed by means of a contouring tool, yielding perimeter and area, as well as minimum, maximum and perimeter-derived average diameter."
+    },
+    "tp-contour-smooth": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2.3 Measurement of RVOT cross sectional dimension, journal p13",
+      "pdfPage": 13,
+      "quote": "the contour should be drawn in a smooth fashion to avoid accidental increase in assessed perimeter due to oblique orientation."
+    },
+    "tp-fig5": {
+      "source": "scct-rvot-ct-2023",
+      "label": "Figure 5, journal p13",
+      "pdfPage": 13,
+      "quote": "standard measurement planes in the RVOT … (labels: Posterior PA/Ridge of Bifurcation, PA Bifurcation, MPA, Annulus, Distal RVOT) … from the distal RVOT past the PA bifurcation for self-expanding valves"
+    },
+    "tp-annulus": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2.4 Annular level, journal p13",
+      "pdfPage": 13,
+      "quote": "identified based on visualized native leaflet tissue. If no native leaflet tissue can be visualized, wall characteristics (eg, myocardium, primarily posteriorly) can be used"
+    },
+    "tp-midmpa": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2.5 Mid-MPA, journal p13",
+      "pdfPage": 13,
+      "quote": "approximately half-way in-between the annular level and bifurcation and in any area of special anatomic interest specific to each patient."
+    },
+    "tp-bif": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2.7 PA bifurcation, journal p13",
+      "pdfPage": 13,
+      "quote": "defined by the beginning of the first branch PA takeoff. Care should be taken not to measure landing zone diameters beyond the first branch PA takeoff"
+    },
+    "tp-fig3": {
+      "source": "scct-rvot-ct-2023",
+      "label": "Figure 3, journal p12",
+      "pdfPage": 12,
+      "quote": "Major and minor diameter, area, perimeter, perimeter derived (average) diameter should be measured at the distal RVOT, the annular plane and the mid MPA."
+    },
+    "tp-lzlength": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2.6 Landing zone length, journal p13",
+      "pdfPage": 13,
+      "quote": "assessed beginning at the annular plane to the beginning of the bifurcation (i.e., first PA branch takeoff). When using a centerline technique, the distance is measured along the centerline itself"
+    },
+    "tp-lzlength-se": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2.6 Landing zone length, journal p13",
+      "pdfPage": 13,
+      "quote": "For self-expanding valves, the landing zone length should include the distal contractile tissue in the RVOT and the distance to the back (posterior) wall of the PA bifurcation."
+    },
+    "tp-ridge": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2.7 PA bifurcation, journal p13",
+      "pdfPage": 13,
+      "quote": "The distance from the first branch PA takeoff to the posterior wall of the bifurcation (ridge of the bifurcation) is measured along the centerline."
+    },
+    "tp-lzlength-mpr": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2.6 Landing zone length, journal p13",
+      "pdfPage": 13,
+      "quote": "When using a manual MPR technique, landing zone length quantification can be more challenging, as it is difficult to visualize the necessary annular and bifurcation levels simultaneously."
+    },
+    "tp-ridge-why": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2.7 PA bifurcation, journal p13",
+      "pdfPage": 13,
+      "quote": "It is an important variable for determining how far distal a self-expanding valve can be positioned and if there is risk for branch PA occlusion."
+    },
+    "tp-fig6": {
+      "source": "scct-rvot-ct-2023",
+      "label": "Figure 6, journal p14",
+      "pdfPage": 14,
+      "quote": "In these cases, there is no significant distance between the branch pulmonary artery take-off and the posterior pulmonary artery (ridge of bifurcation)"
+    },
+    "tp-shape": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.2.8 Determine MPA shape, journal p14",
+      "pdfPage": 14,
+      "quote": "The gross anatomy of the MPA should be qualitatively graded … provides a \"high-level\" summary of the MPA anatomy and defines the potential landing zone"
+    },
+    "tp-fig7": {
+      "source": "scct-rvot-ct-2023",
+      "label": "Figure 7, journal p14",
+      "pdfPage": 14,
+      "quote": "Type I tapering towards the bifurcation (pyramidal shape) … Type V narrowed centrally with proximal and distal flaring; Other if anatomy is not adequately described by Type I-V."
+    },
+    "tp-virtual": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.1.1 Native and patched RVOTs, journal p11",
+      "pdfPage": 11,
+      "quote": "3D data sets allow for virtual valve implantations prior to the procedure (Figure 4) that can enhance understanding of device-anatomy interactions and be used for procedural planning"
+    },
+    "tp-fig9": {
+      "source": "scct-rvot-ct-2023",
+      "label": "Figure 9, journal p16",
+      "pdfPage": 16,
+      "quote": "The perimeter plots are constructed to assess device fit and to evaluate different potential landing zones within the RVOT."
+    },
+    "tp-cond-eval": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.3 Conduit and bioprosthetic valve landing zone, journal p14",
+      "pdfPage": 14,
+      "quote": "should have evaluation of the RVOT, the conduit or bioprosthetic valve and the relationship of the distal conduit to the branch pulmonary arteries."
+    },
+    "tp-cond-dyn": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.3 Conduit and bioprosthetic valve landing zone, journal p14",
+      "pdfPage": 14,
+      "quote": "There is not significant dynamism in a fixed dimension surgical conduit or bioprosthetic valve and measurements in systole and diastole are less likely to have significant variation."
+    },
+    "tp-cond-rvot": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.3 Conduit and bioprosthetic valve landing zone, journal p14",
+      "pdfPage": 14,
+      "quote": "There is dynamism of the RVOT, however, that can be assessed by echocardiography, MRI, CCT or conventional angiography."
+    },
+    "tp-viv": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.3 Conduit and bioprosthetic valve landing zone, journal p14",
+      "pdfPage": 14,
+      "quote": "The valve-in-valve (ViV) app can provide important information regarding true internal dimension (ID), fluoroscopic marker location and sizing for ViV procedures."
+    },
+    "tp-calc": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.3 Conduit and bioprosthetic valve landing zone, journal p14",
+      "pdfPage": 14,
+      "quote": "can be described using semi-quantitative grading scales as none, mild, moderate, and severe, as well as protruding and non-protruding and whether the calcification is circumferential."
+    },
+    "tp-outpouch": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.3 Conduit and bioprosthetic valve landing zone, journal p14",
+      "pdfPage": 14,
+      "quote": "any symmetric, bulbous-like outpouchings or focal narrowing should be documented."
+    },
+    "tp-bundles": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.3 Conduit and bioprosthetic valve landing zone, journal p14",
+      "pdfPage": 14,
+      "quote": "The RVOT should be evaluated for proximal muscle bundles or distal obstruction that may not be relieved by TPVR placement."
+    },
+    "tp-etiol": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.4 Determining etiology of bioprosthetic valve dysfunction, journal p14",
+      "pdfPage": 14,
+      "quote": "The etiology of conduit or bioprosthetic valve dysfunction should be determined, if possible. In many patients, it will be patient-prosthesis mismatch due to somatic growth."
+    },
+    "tp-halt": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.4 Determining etiology of bioprosthetic valve dysfunction, journal p14",
+      "pdfPage": 14,
+      "quote": "can be the cause of early valve gradient when associated with restricted leaflet motion, which can respond to anticoagulation obviating the need for valve replacement."
+    },
+    "tp-endo": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.4 Determining etiology of bioprosthetic valve dysfunction, journal p14",
+      "pdfPage": 14,
+      "quote": "Endocarditis or thrombus can result in RVOT obstruction or new valvular regurgitation, and vegetations can be difficult to visualize by transthoracic or transesophageal echocardiography."
+    },
+    "tp-degen": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.4 Determining etiology of bioprosthetic valve dysfunction, journal p14",
+      "pdfPage": 14,
+      "quote": "Calcified or non-calcified valve leaflet thickening due to bioprosthetic valve degeneration may also cause obstruction and would not be amenable to medical therapies."
+    },
+    "tp-cc-risk": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 CCT assessment of coronary anatomy, journal p15",
+      "pdfPage": 15,
+      "quote": "A recognized risk of TPVR is coronary artery compression, which is a rare but potentially catastrophic procedural complication."
+    },
+    "tp-cc-rate": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 CCT assessment of coronary anatomy, journal p15",
+      "pdfPage": 15,
+      "quote": "approximately 5–6% among patients evaluated with simultaneous RVOT balloon inflation and aortic or coronary angiography performed prior to valve implantation."
+    },
+    "tp-cc-reported": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 CCT assessment of coronary anatomy, journal p15",
+      "pdfPage": 15,
+      "quote": "reported from RVOT conduit stenting, from branch pulmonary artery stenting, as a complication of conduit rupture, and with TPVR implantation."
+    },
+    "tp-cc-both": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 CCT assessment of coronary anatomy, journal p15",
+      "pdfPage": 15,
+      "quote": "Both the right and left coronary artery systems can be compromised with acute or subacute clinical presentation."
+    },
+    "tp-cc-be": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 CCT assessment of coronary anatomy, journal p15",
+      "pdfPage": 15,
+      "quote": "Balloon expandable valves may have a higher risk profile than self-expanding devices, which have not been shown to cause coronary compression to date."
+    },
+    "tp-cc-ph": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 CCT assessment of coronary anatomy, journal p15",
+      "pdfPage": 15,
+      "quote": "Pulmonary hypertension is common in ACHD patients and is an independent risk factor for coronary compromise in a dilated RVOT."
+    },
+    "tp-acc-r3": {
+      "source": "acc-aha-achd-2025",
+      "label": "§4.3.5 rec 3 (e182), class 1, B-NR",
+      "pdfPage": 68,
+      "quote": "undergoing right ventricle-to-pulmonary artery (RV-to-PA) conduit stenting or transcatheter pulmonary valve placement with a balloon-expandable platform, assessment of coronary artery compression risk is indicated"
+    },
+    "tp-acc-st3-test": {
+      "source": "acc-aha-achd-2025",
+      "label": "§4.3.5 supportive text 3 (e185)",
+      "pdfPage": 71,
+      "quote": "Assessment of coronary artery compression risk is done during interventional catheterization with balloon expansion within the RVOT/PA, with simultaneous aortography or coronary angiography"
+    },
+    "tp-acc-st3-ct": {
+      "source": "acc-aha-achd-2025",
+      "label": "§4.3.5 supportive text 3 (e185)",
+      "pdfPage": 71,
+      "quote": "CT angiography before surgery or intervention is excellent for delineating coronary artery anatomy and also can be useful in stratification of coronary artery compression risk."
+    },
+    "tp-acc-st3-origins": {
+      "source": "acc-aha-achd-2025",
+      "label": "§4.3.5 supportive text 3 (e185)",
+      "pdfPage": 71,
+      "quote": "Before any surgical or percutaneous intervention in patients with TOF, the origins and proximal courses of the coronary arteries should be delineated, given that at least 5%"
+    },
+    "tp-hr1": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 high-risk features 1, journal p15",
+      "pdfPage": 15,
+      "quote": "Coronary artery anomalies have been shown to be predictive of coronary compromise, particularly if the coronary course is between the aorta and RVOT in either a vertical or horizontal orientation."
+    },
+    "tp-hr2": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 high-risk features 2, journal p15",
+      "pdfPage": 15,
+      "quote": "conotruncal abnormality: this is associated with clockwise rotation of the coronary arteries placing the origin between the aorta and PA, even when arising from the appropriate aortic sinus."
+    },
+    "tp-hr3": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 high-risk features 3, journal p15",
+      "pdfPage": 15,
+      "quote": "High origin of the coronary artery from the sinus of Valsalva or above, running posterior and below the conduit and landing zone."
+    },
+    "tp-hr4": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 high-risk features 4, journal p15",
+      "pdfPage": 15,
+      "quote": "Coronary artery course adjacent to or just posterior to the landing zone, particularly if acute angulation from the aortic root."
+    },
+    "tp-hr5": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 high-risk features 5, journal p15",
+      "pdfPage": 15,
+      "quote": "Coronary artery distance <3 mm from the RVOT landing zone, <8 mm from the sternum."
+    },
+    "tp-hr6": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 high-risk features 6, journal p15",
+      "pdfPage": 15,
+      "quote": "Loss of intervening fat between the coronary and RVOT conduit."
+    },
+    "tp-hr7": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 high-risk features 7, journal p15",
+      "pdfPage": 15,
+      "quote": "Coronary artery near areas of calcification and scar tissue, where conduit rupture is higher risk."
+    },
+    "tp-hr8": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 high-risk features 8, journal p15",
+      "pdfPage": 15,
+      "quote": "Pulmonary hypertension (highest risk when the PA diameter is >4 cm or the PA/AO diameter ratio is >1.2)"
+    },
+    "tp-hr1-view": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 high-risk features 1, journal p15",
+      "pdfPage": 15,
+      "quote": "This is best imaged with aorta in short axis and pulmonary artery in long axis with the potential landing zone visualized."
+    },
+    "tp-hr1-level": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 high-risk features 1, journal p15",
+      "pdfPage": 15,
+      "quote": "There is a higher risk of coronary compression if the coronary artery runs between the aorta and the PA at the level of the proposed landing zone."
+    },
+    "tp-cc-lz": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5.1 Characteristics that may predict coronary compromise, journal p16",
+      "pdfPage": 16,
+      "quote": "The potential RVOT landing zone should be defined. The coronary artery course that runs directly adjacent to a landing zone (particularly if stenotic) is considered high risk."
+    },
+    "tp-cc-depends": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5.1 Characteristics that may predict coronary compromise, journal p16",
+      "pdfPage": 16,
+      "quote": "The risk of compression is determined by the underlying RVOT substrate, TPVR device and need for pre-implant RVOT rehabilitation including balloon angioplasty and stenting."
+    },
+    "tp-cc-stented": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5.1 Characteristics that may predict coronary compromise, journal p16",
+      "pdfPage": 16,
+      "quote": "a stented bioprosthetic surgical valve is protective if the TPVR device is positioned within the stent frame of the surgical valve and not fractured during the procedure."
+    },
+    "tp-cc-se": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5.1 Characteristics that may predict coronary compromise, journal p16",
+      "pdfPage": 16,
+      "quote": "the risk of coronary compression is thought to be very low with self-expanding valves designed to treat pulmonary regurgitation in the native RVOT, owing to less radial force."
+    },
+    "tp-cc-aso": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§3.4 Adults after arterial switch operation, journal p5",
+      "pdfPage": 5,
+      "quote": "The reimplanted coronary artery relationship to the neo-pulmonary root may complicate TPVR, and this patient population is considered high risk for coronary compromise"
+    },
+    "tp-cc-4d": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5.1 Characteristics that may predict coronary compromise, journal pp16-17",
+      "pdfPage": 16,
+      "quote": "evaluation can be helpful to visualize the coronary artery, aorta, and pulmonary artery/conduit simultaneously. Newer software platforms can offer an \"intraluminal view\""
+    },
+    "tp-cc-team": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5.1 Characteristics that may predict coronary compromise, journal p17",
+      "pdfPage": 17,
+      "quote": "Reviewing the study with the interventionalist and understanding the proposed device aids in patient and device specific assessment of coronary compression risk"
+    },
+    "tp-cc-cad": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 CCT assessment of coronary anatomy, journal p15",
+      "pdfPage": 15,
+      "quote": "coronary artery imaging for evaluation of coronary lesions that may need intervention at the time of valve intervention is recommended in high-risk patient subsets"
+    },
+    "tp-cc-same": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 CCT assessment of coronary anatomy, journal p15",
+      "pdfPage": 15,
+      "quote": "Practitioners may choose to optimize CCT for assessment of both the RVOT and coronary arteries in the same scan for these higher risk patients."
+    },
+    "tp-cc-overread": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 CCT assessment of coronary anatomy, journal p15",
+      "pdfPage": 15,
+      "quote": "An adult cardiac imager experienced in coronary CTA should over-read the coronary artery segments for atherosclerotic disease."
+    },
+    "tp-cc-ica": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§5.5 CCT assessment of coronary anatomy, journal p15",
+      "pdfPage": 15,
+      "quote": "Invasive coronary angiogram may also be performed at the time of TPVR in selected patients."
+    },
+    "tp-rv-when": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§2 Multimodality definitions of dysfunction, journal p3",
+      "pdfPage": 3,
+      "quote": "CCT is performed when there are CMR contraindications, significant metallic artifact, non-conditional EP devices, or need for coronary artery disease (CAD) assessment in preparation for RVOT intervention."
+    },
+    "tp-fig8-prior": {
+      "source": "scct-rvot-ct-2023",
+      "label": "Figure 8 footnote, journal p15",
+      "pdfPage": 15,
+      "quote": "Many patients will have prior advanced imaging and the CT is done specifically to assess the RVOT."
+    },
+    "tp-fig8-star": {
+      "source": "scct-rvot-ct-2023",
+      "label": "Figure 8 footnote, journal p15",
+      "pdfPage": 15,
+      "quote": "Some centers may use an ECG gated CCT scan to both assess RV size and function … If so, the RV volumes and EF can be reported."
+    },
+    "tp-rv-equiv": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§2.2.3 CCT, journal p4",
+      "pdfPage": 4,
+      "quote": "CCT is considered equivalent to CMR for estimation of ventricular volumes and function if scanners with appropriate temporal resolution are used and the RV is well opacified with contrast."
+    },
+    "tp-rv-recon": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§2.2.3 CCT, journal p4",
+      "pdfPage": 4,
+      "quote": "The short axis stack should be reconstructed at 5% intervals to allow 20 frames/cardiac cycle and evaluated in a similar slice thickness to CMR (6–8 mm)."
+    },
+    "tp-rv-pr": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§2.2.3 CCT, journal p4",
+      "pdfPage": 4,
+      "quote": "stroke volume differences from a short axis orientation … can be used to estimate PR … if there is no cardiac shunt or other valvular regurgitation."
+    },
+    "tp-rv-multi": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§2.2.3 CCT, journal p4",
+      "pdfPage": 4,
+      "quote": "When multiple shunts or regurgitant lesions are present, only the total stroke volume difference can be reported, with other modalities required to determine the significance of each."
+    },
+    "tp-rv-bmi": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§3.10 Indexed RV volumes, journal p10",
+      "pdfPage": 10,
+      "quote": "In patients with large body mass index (BMI), volumes should be indexed to height, since volumes indexed to BSA may underestimate the degree of RV enlargement."
+    },
+    "tp-rv-bmi-alt": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§3.10 Indexed RV volumes, journal p10",
+      "pdfPage": 10,
+      "quote": "Evaluating total RV volume or volumes indexed to BMI, height, or BSA calculated with ideal body weight should be considered in these patients."
+    },
+    "tp-rv-child": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§3.10 Indexed RV volumes, journal p10",
+      "pdfPage": 10,
+      "quote": "In pediatric patients with low BMI, as noted above, volumes may be overestimated and may normalize with growth."
+    },
+    "tp-rv-15": {
+      "source": "scct-rvot-ct-2023",
+      "label": "§3.10 Indexed RV volumes, journal p10",
+      "pdfPage": 10,
+      "quote": "Volume criteria are not applicable to patients who have undergone \"1 ½\" ventricle repair … the RV volumes and pulmonary artery flow reflect inferior vena cava flow only."
+    },
+    "tp-fig8": {
+      "source": "scct-rvot-ct-2023",
+      "label": "Figure 8 Recommended native RVOT reporting elements, journal p15",
+      "pdfPage": 15,
+      "quote": "Recommended native RVOT reporting elements. … MPA shape [pyramidal, cylindrical, flaring, centrally wide, centrally narrow, other] … Landing zone length mm"
+    },
+    "tp-fig11": {
+      "source": "scct-rvot-ct-2023",
+      "label": "Figure 11 Recommended RVOT reporting elements (bioprosthetic valve or conduit), journal p17",
+      "pdfPage": 17,
+      "quote": "Recommended RVOT reporting elements (Bioprosthetic Valve or Conduit). … Conduit: Report native conduit diameter at time of implant … Conduit length mm"
+    }
+  },
+  "statements": [
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "ACC/AHA 2025 (class 1): in adults with repaired TOF and native RVOT anatomy being considered for transcatheter pulmonary valve replacement (TPVR), cardiac CT is recommended to determine anatomic suitability.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-acc-r4",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ACC/AHA 2025 §4.3.5 table on the page image (e182): recommendation 4 is class 1, B-NR, and the wording matches (repaired TOF, native RVOT anatomy, considered for TPVR, cardiac CT recommended for anatomic suitability)."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "ACC/AHA 2025: for adults with repaired TOF considered for a self-expanding valve, cardiac CT is necessary, to evaluate the valve geometry in both phases of the cardiac cycle.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-acc-st4-se",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ACC/AHA 2025 supportive text 4 (e185): for adults with repaired TOF considered for a self-expanding valve, cardiac CT 'is necessary to evaluate the valve geometry in both phases of the cardiac cycle'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "ACC/AHA 2025: in patients evaluated for a balloon-expandable valve by an operator with ACHD expertise, the coronaries and their relation to the RVOT and main PA must be seen; if CMR does not clearly show them, cardiac CT is recommended.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-acc-st4-be",
+      "recheck": {
+        "agrees": true,
+        "note": "Read ACC/AHA 2025 supportive text 4 (e185): for balloon-expandable TPVR by an operator with ACHD expertise it is 'imperative' to see the coronaries and their relation to the RVOT/main PA; if not clearly shown on CMR, cardiac CT is recommended. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "CAR/CSTR 2024: cardiac CT has an important role in planning TPVR.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-car-role",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR 2024 part 2, TPVR paragraph (journal p7 of the local copy): 'Cardiac CT also has an important role in pre-procedural planning' for TPVR. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "CAR/CSTR 2024: CT assesses RVOT, pulmonary valve and PA morphology, conduit morphology and patency, and the relation of the RVOT or conduit to the coronaries, to inform patient selection and device sizing.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-car-assess",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR 2024 part 2 (local copy p8): the list (RVOT, pulmonary valve and PA morphology; conduit morphology and patency; relation of RVOT or conduit to the coronaries; to inform patient selection and device sizing) matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "CT cannot give haemodynamic information on the severity of RVOT obstruction; the effective valve orifice has not been correlated with the degree of stenosis.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-ct-limits",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §2.1.4 (p4): CCT cannot provide haemodynamic information on severity of RVOT obstruction, and effective valve orifice has not been correlated with degree of stenosis. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "CT can show valve thickening, hypoattenuated leaflet thickening (HALT), vegetation, thrombus and calcification; these may help find the cause of valve dysfunction and guide treatment.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-ct-etiology",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §2.1.4 (p4): the five findings are listed as visible and 'may help to determine the etiology of valve dysfunction and help guide appropriate treatment'. The hedge 'may' is kept."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "History: a detailed cardiac history: prior interventions, vascular access complications, and the operative details of RVOT intervention (transannular or limited RVOT patch, valvotomy, bioprosthetic valve or conduit size, prior aortopulmonary shunt, collateral unifocalization or branch PA intervention)",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-history",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.1 (p10): the history items and the bracketed list of operative details match the source item for item."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Native or patched RVOT: an ECG-gated functional scan with pulse modulation: a narrow fully radiated window, and reduced exposure (typically 20%) for the rest of the cycle",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-gating",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.2.2 (p11): native and patched RVOT, ECG-gated functional scan with pulse modulation, narrow fully radiated window, rest of cycle at reduced exposure (typically 20%). Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Fully radiated window: kept minimal (10% of the cycle) and set by heart rate: typically systole above 80 bpm, diastole below 65 bpm",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-window",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.2.2 (p11): window kept minimal (10% of cardiac cycle), adjusted to heart rate, typically systole over 80 bpm and diastole below 65 bpm. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Heart rate 65–80 bpm: a window including end-systole and early diastole can be used, if detailed coronary imaging is needed to exclude coronary disease",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-window-mid",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.2.2 (p11): for 65 to 80 bpm a window including end-systole and early diastole 'can be used if detailed coronary imaging is needed to exclude coronary disease'. Matches, condition kept."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Current screening protocols: systolic windows vary between 30 and 45%, diastolic between 70 and 90%",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-window-current",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.2.2 (p11): systolic windows vary between 30 and 45%, diastolic between 70 and 90%. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Shortest window: use the minimum; it can be narrowed to a single phase for the fully radiated data set, for both functional and anatomic imaging",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-window-min",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.2.2 (p11): the minimum acquisition window should be used and can be narrowed to a single phase for the fully radiated dataset, for both functional and anatomic imaging. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Conduits: functional imaging may not be required, but can help predict coronary compression when anomalies are present; individualise it by history and anatomy",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-conduit-func",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.2.2 (p11): for conduits functional imaging 'may not be required but can be helpful in predicting coronary compression when anomalies are present', individualised by history and anatomy. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Coronary detail: most paediatric and young adult patients need the coronary origin and course, not detailed distal vessels",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-coronary-need",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.2.2 (p11): most paediatric and young adult patients need coronary origin and course, not detailed definition of distal vessels. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Beta-blockers: not required for high heart rates when assessing the coronaries' relation to the sternum and RVOT",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-premed-not",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.3 (p10): for the coronary relation to the sternum and RVOT, beta-blocker pre-medication for high heart rates is not required. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Distal coronaries: motion artefact may degrade them, but would not affect PVR planning, which requires the proximal coronaries",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-premed-proximal",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.3 (p10): motion artefact may degrade the distal coronaries but would not affect PVR planning, which requires the proximal coronaries. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "To exclude CAD: if detailed coronary imaging is indicated, beta-blockers and coronary vasodilators can be used, per institutional protocol; this is commonly recommended with symptoms suggesting ischaemia, in men over 40 and in postmenopausal women",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-premed",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.3 (p10): beta blockade and coronary vasodilators 'can be used per institutional protocol' if detailed coronary imaging is indicated to exclude CAD; commonly recommended with symptoms suggestive of ischaemia, men over 40 and postmenopausal women. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Beta-blocker caution: may be relatively contraindicated with pulmonary hypertension and moderate to severe LV outflow obstruction, including aortic stenosis",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-premed-ci",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.3 (p10): beta blockers 'may be relatively contraindicated' in pulmonary hypertension and moderate to severe LV outflow obstruction, including aortic stenosis. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Scanner output: kVp and mA can be reduced significantly if detailed coronary imaging is not required and more noise can be tolerated",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-output",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.2.3 (p11): scanner output (kVp and mA) can be significantly reduced if detailed coronary imaging is not required and more noise can be tolerated. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Breath hold: optimal, to avoid respiratory motion; developmentally normal patients older than 7 years can usually cooperate",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-breath",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.6 (p10): breath hold is optimal to avoid respiratory motion artefact; developmentally normal patients older than 7 years can usually cooperate. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Anatomic scan only: without functional analysis, a breath hold may not be required if the patient can hold still",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-breath-anat",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.6 (p10): for an anatomic scan without functional analysis, breath hold 'may not be required if the patient is able to hold still'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Younger patients: sedation and anaesthesia may be needed for breath holding, if a functional scan is required",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-breath-young",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.6 (p10): for younger patients sedation and anaesthesia 'may be needed for breath holding if a functional scan is required'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Cover the cardiac silhouette, extended cranially to include the main and branch PAs.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-range",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.2.1 (p10): scan range should include the cardiac silhouette and extend cranially to the main and branch pulmonary arteries. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "History, TOF with pulmonary atresia and major aortopulmonary collaterals: the whole lung fields, for distal PA stenoses that may need intervention",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-range-mapca",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.2.1 (p10): with a history of TOF with pulmonary atresia and major aortopulmonary collaterals, include the entire lung field to assess distal PA stenoses that may require intervention. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Aortic arch intervention or aortic dilatation: include the aorta",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-range-aorta",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.2.1 (p10): with a history of aortic arch intervention or aortic dilatation the range should include the aorta. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Ross procedure, or d-TGA after an arterial switch: past the neo-aortic and neo-pulmonary anastomoses",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-range-ross",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.2.1 (p10): after a Ross procedure or d-TGA after arterial switch, the range should extend past the neo-aortic and neo-pulmonary anastomoses. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Truncus arteriosus: the ascending aorta distal to the truncal root, which is often dilated",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-range-truncus",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.2.1 (p10): for truncus arteriosus include the ascending aorta distal to the truncal root, which is often dilated. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Rastelli or Nikaidoh operation: the pertinent anatomy from the echo findings, such as the distal PAs and proximal ascending aorta",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-range-rastelli",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.2.1 (p10): after Rastelli or Nikaidoh, include pertinent anatomy based on echo findings, such as the distal pulmonary arteries and proximal ascending aorta. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Prior MRI or catheterization, and the CT is specifically for PVR planning: prioritise the superior cardiac silhouette, RVOT and branch PAs",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-range-pvr",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.2.1 (pp10-11): if a prior MRI or catheterization has been done and the CT is specifically for PVR planning, coverage should prioritise the superior cardiac silhouette, RVOT and branch PAs. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Large adults needing full thoracic coverage: a limited gated acquisition can be followed by a non-gated helical scan with a longer range, as gated scans carry a higher dose",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-range-large",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.2.1 (p11): because of higher dose with ECG-gated scans, a limited-range acquisition 'can be followed by a non-gated helical scan with longer scan range in large adults needing full thoracic coverage'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Vein size for sheath sizing: not standard in protocols as of the 2023 white paper; can be done case by case, with a modified contrast injection and the range extended to the central veins",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-range-veins",
+      "recheck": {
+        "agrees": true,
+        "note": "First reading: Read SCCT/CHSS/SCAI 2023 white paper §4.2.1 (p11): venous size for sheath sizing is not standard on current protocols but can be done on an individual basis; contrast injection would need to be modified and the range extended to the central veins. Matches. Second reading, after the final review's dating: Read the SCCT/CHSS/SCAI 2023 white paper, section 4.2.1 (journal p11): venous vessel size for sheath sizing 'is not standard on current protocols but can be performed on an individual basis', and the contrast injection would need to be modified and the scan range extended to the central venous vessels. The page says the same, and dating it to the 2023 white paper is accurate (the paper says 'current protocols'; published 2023)."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Opacify both ventricles in the same acquisition.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-contrast-biv",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.5 (p10): an injection that opacifies both right and left ventricle in the same acquisition should be used. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "A typical injection for the LV: 15–17 s of contrast, then saline; for both ventricles, a total injection time of at least 20 s.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-contrast-time",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.5 (p10): typical LV injection is 15 to 17 seconds of contrast followed by saline; total injection time for biventricular opacification should be at least 20 seconds. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Timing depends on the patency of the systemic veins injected, the degree of RV dysfunction, and tricuspid or pulmonary regurgitation.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-contrast-timing",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.5 (p10): timing depends on patency of the systemic veins used, degree of RV dysfunction and tricuspid or pulmonary regurgitation. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "To opacify both ventricles, longer bolus: extend the bolus several seconds beyond normal, so contrast remains in the RV and PA at acquisition",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-contrast-ways",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.5 (p10), method 1: extend the bolus several seconds longer than normal so contrast remains in the RV and PA at acquisition. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Diluted second phase: a normal bolus, then 50% contrast and 50% saline at the same rate",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-contrast-ways",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.5 (p10), method 2: a normal bolus followed by 50% contrast/50% saline at the same rate. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Slower second phase: a normal bolus, then contrast at a lower rate (usually 50%)",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-contrast-ways",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.5 (p10), method 3: a normal bolus followed by contrast at a lower rate (usually 50%). Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Contrast still running at acquisition gives scatter artefact; diluting the contrast, or slowing the later part of the injection, can minimise it.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-contrast-scatter",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.5 (p10): if contrast is still being injected at acquisition, scatter artefact will be present but can be minimised by diluting the contrast or lowering the rate for the later part of the injection. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "The right antecubital vein may be preferred (with a normal right SVC), to avoid contrast in the innominate vein, which can cause scatter.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-iv",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.4 (p10): the right antecubital vein 'may be preferred (assuming normal right-sided superior vena cava)' to avoid contrast in the innominate vein, which has potential for scatter artefact. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Scatter in the innominate vein or SVC typically won't affect the main and branch PAs.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-iv-scatter",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.4 (p10): scatter in the innominate vein or SVC 'typically will not affect image quality' for the main and branch pulmonary arteries. Matches, hedge kept."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Some TPVR protocols trigger the scan for PA opacification: not optimal for showing the coronaries to predict compromise with RVOT stenting, but it eases 3D modelling of the isolated RVOT.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-contrast-pa",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.1.5 (p10): some TPVR screening protocols trigger for PA opacification; not optimal for seeing the coronaries to predict compromise with RVOT stenting, but eases 3D modelling of the isolated RVOT. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "A TPVR can land in a native or patched RVOT, the MPA, the neo-PA after an arterial switch, a surgical RVOT conduit, or a surgical or percutaneous bioprosthetic valve.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-lz-where",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §5.1 (p11): the six landing sites listed (native RVOT, patched RVOT, MPA, neo-PA after arterial switch, surgical RVOT conduit, surgical or percutaneous bioprosthetic valve) match."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Native RVOT: the landing zone may be the valve annulus or the MPA; the valve may extend below the annulus, depending on the size and the proposed valve.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-lz-native",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §5.1 (p11): in the native RVOT the landing zone may be the valve annulus or the main PA; the valve may extend below the annulus depending on the size and proposed valve. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "In the RVOT, the landing zone runs from the annulus to the PA bifurcation; for self-expanding valves, from the distal RVOT past the PA bifurcation.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-lz-fig5",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper Figure 5 caption (p13): landing zone between the annulus and the PA bifurcation, or from the distal RVOT past the PA bifurcation for self-expanding valves. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "The anatomy decides whether the patient is a candidate for a percutaneous or surgical valve, the potential landing zone and the best device.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-lz-decide",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §5.1 (p11): a clear understanding of the anatomy determines candidacy for a percutaneous or surgical valve, the potential landing zone and the best device. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Valve, Melody TPV (balloon-expandable): used off-label; limited by size: ≤ 24 mm",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-dev-be",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §7.4 on the page image (p21), since the text layer drops the sign: balloon-expandable platforms used off-label in the native and patched RVOT, limited by size, '≤24 mm for Melody valve'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "SAPIEN 3 THV (balloon-expandable): used off-label; limited by size: ≤ 29 mm",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-dev-be",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §7.4 on the page image (p21): the sign is '≤29 mm for the SAPIEN 3 THV', balloon-expandable, used off-label. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Harmony TPV (self-expanding): FDA-approved in 2021 for PR in native RVOT anatomy; sizes TPV 22 and TPV 25",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-dev-harmony",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §7.4 (pp21-22): Harmony TPV, self-expanding, FDA approved in March 2021 for PR in native RVOT anatomy; two sizes, TPV 22 and TPV 25. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Alterra Adaptive Prestent (self-expanding): a docking adaptor: a 29 mm SAPIEN 3 is placed within its 27 mm waist",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-dev-alterra",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §7.4 (p22): the Alterra Adaptive Prestent is a self-expanding frame designed as a docking adaptor for the 29 mm SAPIEN 3, which is placed within the 27 mm diameter waist. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "The native and patched RVOT can change significantly through the cardiac cycle: the maximal RVOT diameter and length may be in systole or diastole, depending on the anatomy and prior intervention.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-dyn",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §5.1.1 (p11): 'significant dynamism throughout the cardiac cycle' in native and patched RVOT; maximum diameter and length may be in systole or diastole depending on anatomy and prior intervention. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Native RVOT: the muscular RVOT below the annulus contracts in systole, so its cross-section is larger in diastole.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-dyn-native",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §5.1.1 (p11): the RVOT below the annulus is muscular, contracting in systole and relaxing in diastole, giving larger cross-sectional dimensions in diastole for the native RVOT. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Transannular patch: the RVOT below the annular plane may bulge outward in systole (scar or fibrosis), so the maximal dimension may be systolic.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-dyn-tap",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §5.1.1 (p11): with a transannular patch there 'may' be systolic outward bulging of the RVOT inferior to the annular plane, due to scar tissue or fibrosis, and the maximum dimension may be in systole. Matches, hedges kept."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "The annulus-to-bifurcation length also changes through the cycle (longitudinal shortening).",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig2-short",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper Figure 2 caption (p12): longitudinal shortening is the change in annulus-to-bifurcation length along the long axis of the pulmonary artery during the cardiac cycle. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Evaluate both systolic and diastolic phases, to find the maximal dimensions of the native RVOT and MPA.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-dyn-both",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §5.1.1 (p11): both systolic and diastolic phases should be evaluated to find the maximal dimensions in the native RVOT and MPA. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "If only one phase is acquired, choose it by the anatomy, to capture the maximal MPA and RVOT dimension.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-dyn-single",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §5.1.1 (p11): if a single phase is acquired, the phase should be individualised and based on anatomy to capture the maximal MPA and RVOT dimension. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Single-phase 3D whole-heart MRI or MRA, or a non-gated scan, may not accurately reflect the maximal RVOT diameter.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-dyn-mri",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §5.1.1 (p11): 3D whole-heart MRI or MRA in a single heart phase, or a non-ECG-gated scan, 'may not accurately reflect the maximal RVOT diameter'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Surgical PVR and balloon-expandable TPVR: analyse an ECG-gated CT, in the phase with the maximal cross-sectional area and length.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-phase-be",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §5.2 (p11): evaluation for surgical PVR and balloon-expandable TPVR should be from an ECG-gated CCT scan, in the phase with the maximal cross-sectional area and length. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Self-expanding TPVR: the phase depends on the valve type, as evaluated in its clinical trials: 30% (systole) for the Alterra Adaptive Prestent, 70% (diastole) for the Harmony TPV.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-phase-se",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper §5.2 (p12): the phase for self-expanding TPVR depends on valve type and on how evaluation was done in the clinical trials: 30% systole for Alterra Adaptive Prestent, 70% diastole for Harmony TPV. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Use the longest linear dimension for the potential landing zone length, and the maximal RVOT dimension to assess whether TPVR is feasible.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCCT/CHSS/SCAI 2023 white paper Figure 2 caption (p12): the images show the importance of using the longest linear dimension for potential landing zone length and the maximal RVOT dimension to assess feasibility of TPVR. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Stenosis: the maximal dimension at the narrowest point of the RVOT often determines how aggressive pre-procedural angioplasty and stenting may need to be, and whether TPVR is feasible.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-dyn-stenosis",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.1.1 on p11: the maximum dimension at the narrowest point 'often determines' how aggressive angioplasty and stenting 'may need to be' and whether TPVR is feasible. Hedges kept."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Large native or patched RVOT: the maximal dimension through the cycle, along the potential landing zone, determines whether a balloon-expandable or self-expanding valve is feasible with a stable position.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-dyn-large",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.1.1 on p11: for large native and patched RVOTs the maximum dimension in the cycle along the landing zone determines whether a balloon-expandable or self-expanding valve is feasible with stable position. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Do a dedicated analysis of the cross-sectional dimensions of the RVOT/MPA landing zone, and of its length.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-dedicated",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2 on p11: a dedicated analysis should quantify the cross-sectional dimensions of the RVOT/MPA landing zone and its length. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Best done with a centreline technique (curved planar reformats) along the long axis of the RVOT; angulated MPRs (on a 4D, multiphasic data set) can be used instead.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cpr",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2 on p11: best performed with a centreline technique/curved planar reformats along the long axis of the RVOT; alternatively angulated MPRs can be used (4D/multiphasic data set). Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "MPRs are often made in systole and in diastole, and superimposed, to show the RVOT dimensions through the cycle.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-mpr-both",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2 across pp11-12: 'Often' MPRs are made in systole and diastole and superimposed to show RVOT dimensions through the cycle. Hedge kept."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Align the centreline carefully with the MPA: from the RVOT to the PA bifurcation, and on to the posterior wall of the PA (the ridge of the bifurcation).",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-centreline",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2.1 on p12: centreline carefully aligned with the MPA, from the RVOT to the PA bifurcation and to the posterior wall of the PA (ridge of bifurcation). Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "That holds for conventional and crisscross branch PAs that are symmetric; with markedly asymmetric branch PAs, the centreline can extend into the dominant branch.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-centreline-asym",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2.1 on p12: extending to the ridge pertains to conventional and crisscross anatomy with symmetric branch PAs; with markedly asymmetric branches the centreline 'can be' extended into the dominant branch. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Cross-sections orthogonal to the centreline commonly give a potentially slightly different plane orientation from a manually oriented MPR, most noticeably at the annulus, where the centreline is often not exactly perpendicular to the annular plane.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cl-vs-mpr",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2.2 on p12: orthogonal cross-sections 'commonly result in potentially slightly different orientations' from a manual MPR, most noticeable at the annular level where the centreline is often not exactly perpendicular. Hedges kept."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "The centreline technique, though, takes the whole length of the landing zone into account.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cl-length",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2.2 on p12: 'Nevertheless, the centerline technique takes the entire length of the landing zone into account.' Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Contour each cross-section with a contouring tool: perimeter and area, and minimum, maximum and perimeter-derived average diameters.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-contour",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2.3 on p13: contouring tool yielding perimeter and area, and minimum, maximum and perimeter-derived average diameter. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Draw the contour smoothly, so an oblique orientation doesn't increase the perimeter by accident.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-contour-smooth",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2.3 on p13: contour drawn smoothly to avoid an accidental increase in perimeter from oblique orientation. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Plane, distal RVOT: below the annulus: where a self-expanding valve's landing zone starts",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig5",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Figure 5 and its caption from the p13 page image: the Distal RVOT plane is labelled below the Annulus, and the caption puts the self-expanding landing zone 'from the distal RVOT past the PA bifurcation'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Annulus: at visible native leaflet tissue; if none is visible, the RVOT–MPA transition, judged by the wall (e.g. myocardium, mainly posteriorly)",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-annulus",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2.4 on p13: annular level from visualised native leaflet tissue; if none, wall characteristics (eg myocardium, primarily posteriorly) mark the RVOT-MPA transition. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Mid-MPA: about halfway between the annulus and the bifurcation",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-midmpa",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2.5 on p13: an additional cross-section 'approximately half-way' between the annular level and the bifurcation. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "PA bifurcation: the beginning of the first branch PA takeoff; take care not to measure landing zone diameters beyond it, where they are not relevant",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-bif",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2.7 on p13: bifurcation level is the beginning of the first branch PA takeoff; care not to measure landing zone diameters beyond it, as the dimensions are not relevant. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Other: any area of special anatomic interest in the patient",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-midmpa",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2.5 on p13: the additional assessment is also made 'in any area of special anatomic interest specific to each patient'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Measure at the distal RVOT, the annulus and the mid-MPA: major and minor diameters, area, perimeter and perimeter-derived (average) diameter.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 3 caption on p12: major and minor diameter, area, perimeter and perimeter-derived (average) diameter measured at the distal RVOT, the annular plane and the mid MPA. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Length, landing zone: the annular plane to the beginning of the bifurcation (the first PA branch takeoff); along the centreline itself, with a centreline technique",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-lzlength",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2.6 on p13: length from the annular plane to the beginning of the bifurcation (first PA branch takeoff); with a centreline technique, measured along the centreline itself. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Landing zone, self-expanding valves: includes the distal contractile RVOT tissue and the distance to the posterior wall of the PA bifurcation",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-lzlength-se",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2.6 on p13: for self-expanding valves the length should include the distal contractile RVOT tissue and the distance to the back (posterior) wall of the PA bifurcation. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Bifurcation to ridge: the first branch PA takeoff to the posterior wall of the bifurcation (its ridge), along the centreline; with MPRs, a caliper between the two can be used",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-ridge",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2.7 on p13: first branch PA takeoff to the posterior wall (ridge) of the bifurcation, along the centreline; with an MPR technique a caliper measurement 'can be used' between the two. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "With manual MPRs, the landing zone length is harder to measure: the annular and bifurcation levels are difficult to see at once.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-lzlength-mpr",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2.6 on p13: with manual MPR, length quantification 'can be more challenging' because the annular and bifurcation levels are difficult to see simultaneously. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "The bifurcation-to-ridge distance matters for how far distal a self-expanding valve can sit, and for the risk of branch PA occlusion.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-ridge-why",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2.7 on p13: the distance is an important variable for how far distal a self-expanding valve can be positioned and whether there is risk of branch PA occlusion. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "In the white paper's examples of branch PAs narrowed from the distal RVOT, crisscross branch PAs, and diffusely narrowed PAs after unifocalization, there is no significant distance between the branch takeoff and the ridge, with implications for self-expanding valves.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig6",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 6 caption from the p14 page image: panels A-C (narrowed branches from the distal RVOT, crisscross, diffusely narrowed after unifocalization) have no significant takeoff-to-ridge distance, with implications for self-expanding valves. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Grade the gross anatomy of the MPA qualitatively, by shape: a high-level summary that defines the potential landing zone.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-shape",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.2.8 on p14: gross MPA anatomy 'should be qualitatively graded'; the grading gives a 'high-level' summary and defines the potential landing zone. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "MPA shape, type I, pyramidal: tapers towards the bifurcation",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig7",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 7 table from the p14 page image: Type I, tapering towards the bifurcation ('pyramidal shape'). Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Type II, cylindrical: only small changes in calibre throughout",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig7",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 7 table from the p14 page image: Type II, cylindrical with only small changes in caliper throughout. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Type III, flaring: widens towards the bifurcation (an inverted pyramid)",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig7",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 7 table from the p14 page image: Type III, flaring, with increase in dimensions towards the bifurcation ('inverted pyramidal shape'). Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Type IV, centrally wide: tapers proximally and distally, widest centrally",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig7",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 7 table from the p14 page image: Type IV, proximal and distal tapering with widest section centrally; 'centrally wide' is the Figure 8 (p15) name. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Type V, centrally narrow: narrowed centrally, flaring proximally and distally",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig7",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 7 table from the p14 page image: Type V, narrowed centrally with proximal and distal flaring; 'centrally narrow' is the Figure 8 (p15) name. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Other: not adequately described by types I–V",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig7",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 7 table from the p14 page image: Other, if anatomy is not adequately described by Type I-V. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "3D data sets allow virtual valve implantation before the procedure, which can enhance understanding of device–anatomy interaction and be used for planning.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-virtual",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.1.1 on p11: 3D data sets allow virtual valve implantations before the procedure that 'can enhance' understanding of device-anatomy interactions and be used for procedural planning. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Perimeter plots are made to assess device fit and to evaluate different potential landing zones in the RVOT.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig9",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 9 caption on p16: perimeter plots are constructed to assess device fit and to evaluate different potential landing zones within the RVOT. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Evaluate the RVOT, the conduit or bioprosthetic valve, and the relation of the distal conduit to the branch PAs.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cond-eval",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.3 on p14: patients with a prior RVOT bioprosthetic valve or surgical conduit should have evaluation of the RVOT, the conduit or valve, and the relation of the distal conduit to the branch PAs. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "A fixed-dimension surgical conduit or bioprosthetic valve has no significant dynamism: systolic and diastolic measurements are less likely to vary significantly.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cond-dyn",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.3 on p14: no significant dynamism in a fixed-dimension conduit or bioprosthetic valve; systolic and diastolic measurements 'less likely to have significant variation'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "The RVOT does change through the cycle; echo, MRI, CT or conventional angiography can assess it.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cond-rvot",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.3 on p14: there is dynamism of the RVOT, which can be assessed by echocardiography, MRI, CCT or conventional angiography. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "The valve-in-valve (ViV) app can give the true internal dimension, the fluoroscopic marker location and sizing for ViV procedures.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-viv",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.3 on p14: the ViV app 'can provide' true internal dimension, fluoroscopic marker location and sizing for ViV procedures. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Assess calcification; it can be graded none, mild, moderate or severe, protruding or non-protruding, and circumferential or not.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-calc",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.3 on p14: calcification should be assessed and 'can be described' as none, mild, moderate, severe, protruding or non-protruding, and whether circumferential. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Document any symmetric, bulbous outpouchings or focal narrowing.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-outpouch",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.3 on p14: any symmetric, bulbous-like outpouchings or focal narrowing should be documented. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Look for proximal muscle bundles or distal obstruction that TPVR may not relieve.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-bundles",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.3 on p14: the RVOT should be evaluated for proximal muscle bundles or distal obstruction that 'may not be relieved' by TPVR. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Determine the cause of conduit or valve dysfunction, if possible; in many patients it is patient-prosthesis mismatch from somatic growth.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-etiol",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.4 on p14: aetiology should be determined 'if possible'; 'in many patients' it is patient-prosthesis mismatch due to somatic growth. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "HALT with restricted leaflet motion can cause an early valve gradient; it can respond to anticoagulation, avoiding valve replacement.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-halt",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.4 on p14: HALT 'can be' the cause of early valve gradient when associated with restricted leaflet motion, and 'can respond' to anticoagulation, obviating valve replacement. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Endocarditis or thrombus can cause RVOT obstruction or new valve regurgitation; vegetations can be hard to see on TTE or TEE.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-endo",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.4 on p14: endocarditis or thrombus can cause RVOT obstruction or new regurgitation; vegetations can be difficult to see by transthoracic or transoesophageal echo. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Calcified or non-calcified leaflet thickening from bioprosthetic degeneration may also obstruct, and would not respond to medical therapy.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-degen",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.4 on p14: calcified or non-calcified leaflet thickening from degeneration 'may also cause obstruction' and would not be amenable to medical therapies. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Coronary compression is a rare but potentially catastrophic complication of TPVR.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cc-risk",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.5 on p15: coronary compression is 'a rare but potentially catastrophic procedural complication' of TPVR. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Its risk has been about 5–6% among patients tested with simultaneous RVOT balloon inflation and aortic or coronary angiography before valve implantation.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cc-rate",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.5 on p15 (page image for the figure): 'approximately 5-6%' among patients evaluated with simultaneous RVOT balloon inflation and aortic or coronary angiography before valve implantation. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "It has been reported with RVOT conduit stenting, branch PA stenting, conduit rupture and TPVR implantation.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cc-reported",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.5 on p15: reported from RVOT conduit stenting, branch PA stenting, as a complication of conduit rupture, and with TPVR implantation. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "The right or the left coronary system can be compromised, with an acute or subacute presentation.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cc-both",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.5 on p15: both right and left coronary systems can be compromised, with acute or subacute presentation. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Balloon-expandable valves may carry a higher risk than self-expanding devices, which had not been shown to cause compression as of the 2023 white paper.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cc-be",
+      "recheck": {
+        "agrees": true,
+        "note": "First reading: Read §5.5 on p15: balloon-expandable valves 'may have a higher risk profile' than self-expanding devices, which 'have not been shown to cause coronary compression to date'. Hedges kept. Second reading, after the final review's dating: Read the SCCT/CHSS/SCAI 2023 white paper, section 5.5 (journal p15): balloon expandable valves 'may have a higher risk profile than self-expanding devices, which have not been shown to cause coronary compression to date'. The page keeps the 'may' and turns 'to date' into 'as of the 2023 white paper', which is what the source supports; 'compression' here is coronary compression, as in the source."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Pulmonary hypertension, common in ACHD, is an independent risk factor for coronary compromise in a dilated RVOT.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cc-ph",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §5.5 on p15: pulmonary hypertension is common in ACHD patients and an independent risk factor for coronary compromise in a dilated RVOT. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "ACC/AHA 2025 (class 1): in adults with repaired TOF undergoing RV-to-PA conduit stenting, or transcatheter valve placement on a balloon-expandable platform, assessment of coronary compression risk is indicated.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-acc-r3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §4.3.5 recommendation 3 on pdf p68 (e182): class 1, level B-NR; adults with repaired TOF undergoing RV-to-PA conduit stenting or balloon-expandable transcatheter valve placement, assessment of compression risk 'is indicated'. Class and population match."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "ACC/AHA 2025: that assessment is done at catheterization: balloon expansion in the RVOT or PA, with simultaneous aortography or coronary angiography.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-acc-st3-test",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §4.3.5 supportive text 3 on pdf p71: assessment is done during interventional catheterization with balloon expansion within the RVOT/PA and simultaneous aortography or coronary angiography. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "ACC/AHA 2025: CT angiography before surgery or intervention is excellent for delineating coronary anatomy, and can also be useful in stratifying the compression risk.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-acc-st3-ct",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §4.3.5 supportive text 3 on pdf p71: CT angiography before surgery or intervention 'is excellent for delineating coronary artery anatomy and also can be useful' in stratifying compression risk. Hedge kept."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "ACC/AHA 2025: before any surgical or percutaneous intervention in TOF, the origins and proximal courses of the coronaries should be delineated: at least 5% of patients with TOF have an anomalous LAD from the RCA.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-acc-st3-origins",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §4.3.5 supportive text 3 on pdf p71: before any surgical or percutaneous intervention in TOF the origins and proximal courses should be delineated, given at least 5% have an anomalous LAD from the right coronary artery. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "High-risk feature, balloon-expandable TPVR, anomalous coronary origin or course: predictive of compromise, particularly a course between the aorta and RVOT (vertical or horizontal)",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-hr1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read high-risk feature 1 on p15 (list is headed for balloon-expandable TPVR): anomalies of origin and trajectory are predictive of compromise, particularly a course between the aorta and RVOT in vertical or horizontal orientation. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Conotruncal abnormality: clockwise rotation of the coronaries puts the origin between the aorta and PA, even from the appropriate sinus",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-hr2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read high-risk feature 2 on p15: conotruncal abnormality, with clockwise rotation placing the origin between the aorta and PA even when arising from the appropriate sinus. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "High coronary origin: from the sinus of Valsalva or above, running posterior to and below the conduit and landing zone",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-hr3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read high-risk feature 3 on p15: high origin from the sinus of Valsalva or above, running posterior and below the conduit and landing zone. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Course beside the landing zone: adjacent to or just posterior to it, particularly with acute angulation from the aortic root",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-hr4",
+      "recheck": {
+        "agrees": true,
+        "note": "Read high-risk feature 4 on p15: course adjacent to or just posterior to the landing zone, particularly if acute angulation from the aortic root. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Short distance: coronary < 3 mm from the RVOT landing zone; < 8 mm from the sternum",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-hr5",
+      "recheck": {
+        "agrees": true,
+        "note": "Read high-risk feature 5 from the p15 page image at high zoom: '<3 mm from the RVOT landing zone, <8 mm from the sternum'; both signs are strict less-than, as the page says."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "No fat plane: loss of the intervening fat between the coronary and the RVOT conduit",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-hr6",
+      "recheck": {
+        "agrees": true,
+        "note": "Read high-risk feature 6 on p15: loss of intervening fat between the coronary and RVOT conduit. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Calcification and scar: a coronary near them, where conduit rupture is higher risk",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-hr7",
+      "recheck": {
+        "agrees": true,
+        "note": "Read high-risk feature 7 on p15: coronary near areas of calcification and scar tissue, where conduit rupture is higher risk. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Pulmonary hypertension: highest risk with a PA diameter > 4 cm or a PA/Ao diameter ratio > 1.2",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-hr8",
+      "recheck": {
+        "agrees": true,
+        "note": "Read p15 image, high-risk feature 8: pulmonary hypertension, highest risk when the PA diameter is >4 cm or the PA/Ao diameter ratio is >1.2. Signs and numbers match."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "A course between the aorta and RVOT is best imaged with the aorta in short axis and the PA in long axis, with the potential landing zone in view.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-hr1-view",
+      "recheck": {
+        "agrees": true,
+        "note": "p15, feature 1: the coronary course between the aorta and RVOT is best imaged with the aorta in short axis and the PA in long axis with the potential landing zone visualized. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "The risk is higher if the coronary runs between the aorta and PA at the level of the proposed landing zone.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-hr1-level",
+      "recheck": {
+        "agrees": true,
+        "note": "p15, feature 1: higher risk of coronary compression if the coronary runs between the aorta and the PA at the level of the proposed landing zone. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Define the potential landing zone: a coronary course directly adjacent to it (particularly if stenotic) is considered high risk.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cc-lz",
+      "recheck": {
+        "agrees": true,
+        "note": "p16, section 5.5.1: the potential landing zone should be defined; a course directly adjacent to a landing zone (particularly if stenotic) is considered high risk. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "The risk is set by the RVOT substrate, the TPVR device, and the need for RVOT rehabilitation before implantation, including balloon angioplasty and stenting.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cc-depends",
+      "recheck": {
+        "agrees": true,
+        "note": "p16, section 5.5.1: risk of compression is determined by the RVOT substrate, the TPVR device and the need for pre-implant RVOT rehabilitation including balloon angioplasty and stenting. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "A stented surgical bioprosthesis is protective if the TPVR device sits within the surgical valve's stent frame, and that valve is not fractured during the procedure.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cc-stented",
+      "recheck": {
+        "agrees": true,
+        "note": "p16, section 5.5.1: a stented bioprosthetic surgical valve is protective if the device is positioned within its stent frame and it is not fractured during the procedure. Both conditions kept."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "The risk is thought to be very low with self-expanding valves designed for PR in the native RVOT, owing to less radial force.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cc-se",
+      "recheck": {
+        "agrees": true,
+        "note": "p16, section 5.5.1: risk is 'thought to be very low' with self-expanding valves designed to treat PR in the native RVOT, owing to less radial force. Hedge and condition kept."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "After an arterial switch, the reimplanted coronaries' relation to the neo-pulmonary root may complicate TPVR; these patients are considered high risk for coronary compromise.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cc-aso",
+      "recheck": {
+        "agrees": true,
+        "note": "p5, section 3.4 (after arterial switch): the reimplanted coronary relationship to the neo-pulmonary root may complicate TPVR and this population is considered high risk for coronary compromise. Matches, 'may' kept."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "3D and 4D (3D + motion) review can help show the coronary, aorta and PA or conduit together; newer software can offer an \"intraluminal view\".",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cc-4d",
+      "recheck": {
+        "agrees": true,
+        "note": "pp16-17, section 5.5.1: a 3D and 4D (3D + motion) evaluation can be helpful to see the coronary, aorta and PA/conduit simultaneously; newer software can offer an 'intraluminal view'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Reviewing the study with the interventionalist, and knowing the proposed device, aids a patient- and device-specific assessment.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cc-team",
+      "recheck": {
+        "agrees": true,
+        "note": "p17, section 5.5.1: reviewing the study with the interventionalist and understanding the proposed device aids patient- and device-specific assessment of coronary compression risk. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Coronary imaging for lesions that may need intervention at the time of valve intervention is recommended in high-risk subsets, including men over 40 and postmenopausal women before surgical valve intervention.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cc-cad",
+      "recheck": {
+        "agrees": true,
+        "note": "Read p15 image, section 5.5: coronary imaging for lesions that may need intervention at the time of valve intervention is recommended in high-risk subsets, including men >40 years and post-menopausal women before surgical valve intervention. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "For these higher-risk patients, CT may be optimised for the RVOT and the coronaries in the same scan.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cc-same",
+      "recheck": {
+        "agrees": true,
+        "note": "p15, section 5.5: practitioners may choose to optimize CT for both the RVOT and the coronaries in the same scan for these higher-risk patients. 'May' kept."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "An adult cardiac imager experienced in coronary CTA should over-read the coronary segments for atherosclerosis.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cc-overread",
+      "recheck": {
+        "agrees": true,
+        "note": "p15, section 5.5: an adult cardiac imager experienced in coronary CTA should over-read the coronary segments for atherosclerotic disease. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Invasive coronary angiography may also be done at TPVR in selected patients.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-cc-ica",
+      "recheck": {
+        "agrees": true,
+        "note": "p15, section 5.5: invasive coronary angiogram may also be performed at the time of TPVR in selected patients. Hedge and 'selected' kept."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "For ventricular volumes and function, CT is performed when there are CMR contraindications, significant metallic artefact, non-conditional EP devices, or a need for CAD assessment before RVOT intervention.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-rv-when",
+      "recheck": {
+        "agrees": true,
+        "note": "p3, section 2, in the passage on quantifying ventricular volumes and function: CT is performed when there are CMR contraindications, significant metallic artifact, non-conditional EP devices, or need for CAD assessment before RVOT intervention. All four kept."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Many patients have had prior advanced imaging, and the CT is done specifically for the RVOT.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig8-prior",
+      "recheck": {
+        "agrees": true,
+        "note": "p15, Figure 8 footnote: many patients will have prior advanced imaging and the CT is done specifically to assess the RVOT. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Some centres may use the gated CT for RV size and function too; if so, RV volumes and EF can be reported.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig8-star",
+      "recheck": {
+        "agrees": true,
+        "note": "p15, Figure 8 footnote: some centers may use a gated CT to assess RV size and function as well as planning; if so, RV volumes and EF can be reported. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "CT is considered equivalent to CMR for ventricular volumes and function, with scanners of appropriate temporal resolution and a well-opacified RV.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-rv-equiv",
+      "recheck": {
+        "agrees": true,
+        "note": "p4, section 2.2.3: CT is considered equivalent to CMR for ventricular volumes and function if scanners with appropriate temporal resolution are used and the RV is well opacified. Both conditions kept."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Reconstruct the short-axis stack at 5% intervals (20 frames per cycle), and evaluate it at a slice thickness similar to CMR (6–8 mm).",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-rv-recon",
+      "recheck": {
+        "agrees": true,
+        "note": "p4, section 2.2.3: short-axis stack reconstructed at 5% intervals (20 frames per cycle), evaluated at a slice thickness similar to CMR (6-8 mm). Numbers match."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "The RV–LV stroke volume difference, from the short axis of a gated functional CT, can estimate PR, if there is no shunt or other valve regurgitation.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-rv-pr",
+      "recheck": {
+        "agrees": true,
+        "note": "p4, section 2.2.3: stroke volume differences between the right and left ventricle, from the short axis of an ECG-gated functional CT, can be used to estimate PR if there is no cardiac shunt or other valvular regurgitation. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "With multiple shunts or regurgitant lesions, only the total stroke volume difference can be reported; other modalities are needed for the significance of each.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-rv-multi",
+      "recheck": {
+        "agrees": true,
+        "note": "p4, section 2.2.3: with multiple shunts or regurgitant lesions only the total stroke volume difference can be reported, other modalities being required for the significance of each. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Large BMI: index the volumes to height; indexing to BSA may underestimate RV enlargement.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-rv-bmi",
+      "recheck": {
+        "agrees": true,
+        "note": "p10, section 3.10: with large BMI, volumes should be indexed to height, since BSA-indexed volumes may underestimate RV enlargement. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "In these patients, consider total RV volume, or volumes indexed to BMI, height, or BSA calculated with ideal body weight.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-rv-bmi-alt",
+      "recheck": {
+        "agrees": true,
+        "note": "p10, section 3.10: total RV volume or volumes indexed to BMI, height, or BSA calculated with ideal body weight should be considered in these patients. 'Consider' kept."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Children with a low BMI: volumes may be overestimated, and may normalize with growth.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-rv-child",
+      "recheck": {
+        "agrees": true,
+        "note": "p10, section 3.10: in pediatric patients with low BMI, volumes may be overestimated and may normalize with growth. Both 'may' kept."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Volume criteria don't apply after a 1½ ventricle repair (a superior cavopulmonary connection with a patent RVOT): the RV volumes and PA flow reflect IVC flow only.",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-rv-15",
+      "recheck": {
+        "agrees": true,
+        "note": "p10, section 3.10: volume criteria are not applicable after a '1 1/2' ventricle repair (superior cavopulmonary connection with patent RVOT); RV volumes and PA flow reflect IVC flow only. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, native or patched RVOT, prior conduit or valve: not listed",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 8 (native RVOT reporting elements, p15), read from the page image: the table has no row for a prior conduit or valve. 'Not listed' is correct."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, conduit or bioprosthetic valve, prior conduit or valve: conduit: its native diameter at implant. Bioprosthetic valve: size and type, and whether placed in a prior conduit or the native RVOT",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig11",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 11 (bioprosthetic valve or conduit reporting elements, p17), read from the page image: Conduit: report native conduit diameter at time of implant; Bioprosthetic valve: report size/type and whether placed in prior conduit or native RVOT. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, native or patched RVOT, MPA shape: type I–V or other",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 8 (native RVOT reporting elements, p15), read from the page image: MPA shape is pyramidal, cylindrical, flaring, centrally wide, centrally narrow, or other; Figure 7 (p14) names these Type I to V and Other in the same order. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, conduit or bioprosthetic valve, MPA shape: not listed",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig11",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 11 (bioprosthetic valve or conduit reporting elements, p17), read from the page image: the table has no MPA shape row. 'Not listed' is correct."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, native or patched RVOT, branch PA bifurcation: shape (parallel, crisscross, asymmetric, or after LeCompte) and size",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 8 (native RVOT reporting elements, p15), read from the page image: 'Branch PA bifurcation shape and size: parallel/crisscross/asymmetric, s/p LeCompte'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, conduit or bioprosthetic valve, branch PA bifurcation: shape (parallel, crisscross, asymmetric); branch PA size and/or narrowing",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig11",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 11 (bioprosthetic valve or conduit reporting elements, p17), read from the page image: 'Branch PA bifurcation shape, size and/or narrowing: parallel/crisscross/asymmetric, branch PA size'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, native or patched RVOT, maximal cross-sections: at the annulus and mid-MPA: perimeter, major and minor diameters, area, perimeter-derived diameter. At the distal RVOT/PA bifurcation: perimeter, major and minor diameters, area",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 8 (native RVOT reporting elements, p15), read from the page image: maximum cross-sections at annular level and mid MPA (perimeter, major/minor diameter, area, perimeter-derived diameter) and distal RVOT/PA bifurcation (perimeter, major/minor diameter, area, no perimeter-derived diameter). Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, conduit or bioprosthetic valve, maximal cross-sections: at the annulus and mid-conduit: perimeter, major and minor diameters, area, perimeter-derived diameter. At the distal conduit/PA bifurcation: perimeter, major and minor diameters, area",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig11",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 11 (bioprosthetic valve or conduit reporting elements, p17), read from the page image: maximum cross-sections at annular level and mid conduit (perimeter, major/minor diameter, area, perimeter-derived diameter) and distal conduit/PA bifurcation (perimeter, major/minor diameter, area). Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, native or patched RVOT, units: diameters in mm, areas in cm²",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 8 (native RVOT reporting elements, p15), read from the page image: each cross-section row gives 'Diameter in mm, area in cm2'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, conduit or bioprosthetic valve, units: the same (diameters in mm, areas in cm²)",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig11",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 11 (bioprosthetic valve or conduit reporting elements, p17), read from the page image: each cross-section row gives 'Diameter in mm, area in cm2'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, native or patched RVOT, length: landing zone length (mm)",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 8 (native RVOT reporting elements, p15), read from the page image: 'Landing zone length, mm'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, conduit or bioprosthetic valve, length: conduit length (mm)",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig11",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 11 (bioprosthetic valve or conduit reporting elements, p17), read from the page image: 'Conduit length, mm'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, native or patched RVOT, distal distance: PA bifurcation to the distal PA/ridge of the bifurcation (mm)",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 8 (native RVOT reporting elements, p15), read from the page image: 'Distance from PA bifurcation to distal PA/ridge of bifurcation, mm'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, conduit or bioprosthetic valve, distal distance: distal conduit to the distal PA bifurcation (mm)",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig11",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 11 (bioprosthetic valve or conduit reporting elements, p17), read from the page image: 'Distance from distal conduit to distal PA bifurcation, mm'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, native or patched RVOT, RVOT contractility: contractile or non-contractile",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 8 (native RVOT reporting elements, p15), read from the page image: 'RVOT contractility: contractile/non-contractile'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, conduit or bioprosthetic valve, RVOT contractility: the same (contractile or non-contractile)",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig11",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 11 (bioprosthetic valve or conduit reporting elements, p17), read from the page image: 'RVOT contractility: contractile/non-contractile'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, native or patched RVOT, calcification extent: mild, moderate or severe",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 8 (native RVOT reporting elements, p15), read from the page image: 'Calcification extent (mild/moderate/severe)'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, conduit or bioprosthetic valve, calcification extent: mild, moderate, severe or circumferential",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig11",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 11 (bioprosthetic valve or conduit reporting elements, p17), read from the page image: 'Calcification extent (mild/moderate/severe/circumferential)'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, native or patched RVOT, right atrial and IVC size: normal or enlarged",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 8 (native RVOT reporting elements, p15), read from the page image: 'Right atrial and IVC size: normal, enlarged'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, conduit or bioprosthetic valve, right atrial and IVC size: the same (normal or enlarged)",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig11",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 11 (bioprosthetic valve or conduit reporting elements, p17), read from the page image: 'Right atrial and IVC size: normal, enlarged'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, native or patched RVOT, RV size and tricuspid annulus size: normal or enlarged; RV volumes can be quantified, depending on the acquisition and scan range",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 8 (native RVOT reporting elements, p15), read from the page image: 'RV size and tricuspid annulus size: normal, enlarged; RV volumes can be quantified depending on acquisition and scan range'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, conduit or bioprosthetic valve, RV size and tricuspid annulus size: the same (normal or enlarged; RV volumes can be quantified, depending on the acquisition and scan range)",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig11",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 11 (bioprosthetic valve or conduit reporting elements, p17), read from the page image: 'RV size and tricuspid annulus size: normal, enlarged; RV volumes can be quantified depending on acquisition and scan range'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, native or patched RVOT, RV function: RV ejection fraction",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 8 (native RVOT reporting elements, p15), read from the page image: a row 'RV Ejection Fraction'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, conduit or bioprosthetic valve, RV function: RV systolic function (EF)",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig11",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 11 (bioprosthetic valve or conduit reporting elements, p17), read from the page image: a row 'RV systolic function (EF)'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, native or patched RVOT, coronary arteries: high-risk features, yes or no, including the relation to the sternum (Coronary compression, above)",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 8 (native RVOT reporting elements, p15), read from the page image: 'Coronary considerations: high risk features including relationship to the sternum: Y/N, see section on coronary assessment'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, conduit or bioprosthetic valve, coronary arteries: not listed",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig11",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 11 (bioprosthetic valve or conduit reporting elements, p17), read from the page image: the table has no coronary row. 'Not listed' is correct."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, native or patched RVOT, RVOT and sternum: the relationship of the RVOT to the sternum",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 8 (native RVOT reporting elements, p15), read from the page image: a row 'Relationship of the RVOT to the sternum'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, conduit or bioprosthetic valve, RVOT and sternum: not listed",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig11",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 11 (bioprosthetic valve or conduit reporting elements, p17), read from the page image: the table has no row on the RVOT and sternum. 'Not listed' is correct."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, native or patched RVOT, other: other findings and comments",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 8 (native RVOT reporting elements, p15), read from the page image: a row 'Other findings/comments'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "Report, conduit or bioprosthetic valve, other: the same (other findings and comments)",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-fig11",
+      "recheck": {
+        "agrees": true,
+        "note": "White paper Figure 11 (bioprosthetic valve or conduit reporting elements, p17), read from the page image: a row 'Other findings/comments'. Matches."
+      }
+    },
+    {
+      "page": "tpvr-ct",
+      "section": "measurement",
+      "text": "The conduit list has no coronary item, but that is no reason to skip it: ACC/AHA 2025 (class 1) indicates assessing coronary compression risk before RV-to-PA conduit stenting in repaired TOF (Coronary compression, above).",
+      "items": [
+        "ct-before-transcatheter-pvr-and-coronary-compression"
+      ],
+      "ref": "tp-acc-r3",
+      "recheck": {
+        "agrees": true,
+        "note": "True of both. White paper Figure 11 (p17 image) has no coronary row. ACC/AHA 2025 section 4.3.5 rec 3 (PDF p68), class 1, B-NR: in adults with repaired TOF undergoing RV-to-PA conduit stenting or balloon-expandable transcatheter valve placement, assessment of coronary compression risk is indicated. The line names the conduit-stenting part of that recommendation, with the right class and population."
+      }
+    }
+  ],
+  "dropped": []
+}

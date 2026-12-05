@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 // Every topic page, whatever its calculator (final review of plan 1a-ii).
 const PAGES = ['fleischner', 'li-rads', 'adrenal', 'bosniak', 'renal-mass', 'pi-rads', 'ti-rads', 'breast-biopsy', 'o-rads', 'obstetric-ultrasound', 'breast-screening', 'thoracic-aortic-aneurysm'];
 // Cardiac pages live under /cardiac/ (plan 1e).
-const CARDIAC = ['cardiac-ct-ccta', 'ct-after-transcatheter-valves', 'tavr-ct', 'tmvr-ct', 'ttvr-ct', 'laao-ct', 'laao-follow-up-ct', 'valve-grading', 'cardiac-mri-sequences', 'cmr-stress-perfusion', 'cmr-masses', 'ecv', 'flow-4d', 'cmr-cardiomyopathy', 'myocarditis', 'hypertrophic-cardiomyopathy', 'cardiac-amyloidosis', 'cardiac-iron-overload', 'cardiac-sarcoidosis', 'chd-overview', 'anomalous-pulmonary-veins', 'cmr-congenital-4d-flow', 'shunt-closure', 'asd', 'vsd', 'avsd', 'tof', 'tga', 'cctga', 'dorv', 'fontan', 'coarctation', 'ebstein'];
+const CARDIAC = ['cardiac-ct-ccta', 'ct-after-transcatheter-valves', 'tavr-ct', 'tmvr-ct', 'ttvr-ct', 'tpvr-ct', 'laao-ct', 'laao-follow-up-ct', 'valve-grading', 'cardiac-mri-sequences', 'cmr-stress-perfusion', 'cmr-masses', 'ecv', 'flow-4d', 'cmr-cardiomyopathy', 'myocarditis', 'hypertrophic-cardiomyopathy', 'cardiac-amyloidosis', 'cardiac-iron-overload', 'cardiac-sarcoidosis', 'chd-overview', 'anomalous-pulmonary-veins', 'cmr-congenital-4d-flow', 'shunt-closure', 'asd', 'vsd', 'avsd', 'tof', 'tga', 'cctga', 'dorv', 'fontan', 'coarctation', 'ebstein'];
 
 for (const width of [1280, 768]) {
   for (const id of [...PAGES, ...CARDIAC]) {

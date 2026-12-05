@@ -49,6 +49,8 @@ test.each([
   ['screening mammogram', 'breast-screening'],
   ['aortic root', 'thoracic-aortic-aneurysm'],
   ['bicuspid aortopathy', 'thoracic-aortic-aneurysm'],
+  ['ppvi', 'tpvr-ct'],
+  ['melody valve', 'tpvr-ct'],
 ])('%s finds %s first', (q, id) => expect(ids(q)[0]).toBe(id));
 
 test('qp qs finds the 4D flow page and the congenital flow protocol first', () =>

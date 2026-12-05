@@ -5,8 +5,8 @@ import { expect, test, type Page } from '@playwright/test';
 // with moderate PR for valve replacement at RF > 25%, valve replacement by recs 9-16 with no
 // RVEDVi or RF > 40% trigger, QRS >= 180 ms from Table 32 with no "< 160 ms" normal, SCMR 2025
 // normal limits by sex). No calculator and no Applies to. Management links to the normal values;
-// Technique links to the congenital CMR page and the overview; nothing links
-// to a TPVR CT page (none yet).
+// Technique links to the congenital CMR page and the overview; Management links
+// to the TPVR planning CT page (plan 3a).
 
 const URL = '/cardiac/tof/';
 
@@ -53,7 +53,8 @@ test('valve replacement follows ACC/AHA recs, with no RVEDVi or RF > 40% trigger
   await expect(m).toContainText('CCS 2022 differs: without symptoms, with severe PR, replacement is reasonable (weak)');
   await expect(m).not.toContainText('150–160');
   await expect(m.locator('a', { hasText: 'Cardiac MRI technique and normal values' })).toHaveAttribute('href', '/cardiac/cardiac-mri-sequences/#measurement');
-  await expect(page.locator('.topic a[href*="tpvr"]')).toHaveCount(0);
+  await expect(m.locator('a', { hasText: 'Transcatheter pulmonary valve planning CT' })).toHaveAttribute('href', /\/cardiac\/tpvr-ct\/#measurement$/);
+  await expect(m).toContainText('How to scan and measure before a transcatheter pulmonary valve:');
 });
 
 test('QRS 180 ms is a Table 32 risk factor, and CMR intervals follow ACC/AHA', async ({ page }) => {

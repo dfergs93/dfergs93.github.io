@@ -241,6 +241,16 @@ export const RESOURCE_DATA = [
     url: 'https://dfergs93.github.io/cardiac/ttvr-ct/', // the rebuilt topic page (stage 3)
   },
   {
+    id: 'tpvr-ct',
+    title: 'Transcatheter pulmonary valve planning CT', // new in stage 3 (plan 3a)
+    area: 'cardiac',
+    version: 'SCCT/CHSS/SCAI 2023',
+    calculator: false,
+    summary: 'CT before transcatheter pulmonary valve replacement: scan, RVOT landing zone, coronary compression, report.',
+    aliases: ['tpvr ct', 'tpvi', 'ppvi', 'transcatheter pulmonary valve', 'pulmonary valve replacement ct', 'rvot ct', 'rvot landing zone', 'coronary compression', 'melody valve', 'harmony valve', 'alterra', 'conduit ct'],
+    url: 'https://dfergs93.github.io/cardiac/tpvr-ct/', // the rebuilt topic page (stage 3)
+  },
+  {
     id: 'ct-after-transcatheter-valves',
     title: 'CT after transcatheter valve replacement', // new in stage 3 (plan 1e)
     area: 'cardiac',
