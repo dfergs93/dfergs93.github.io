@@ -14,7 +14,7 @@ test('the CT after LAAO page shows its head and its sections in order', async ({
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('CT after LAAO');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Cardiac');
   await expect(page.locator('.topic-meta')).toContainText('Korsholm CT position statement 2024');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-05');
   expect(await sectionIds(page)).toEqual(['categories', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Categories', 'Sources']);
   await expect(page.locator('#categories h3')).toHaveText([

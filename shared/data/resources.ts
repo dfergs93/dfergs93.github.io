@@ -156,7 +156,7 @@ export const RESOURCE_DATA = [
     area: 'cardiac',
     version: 'AHA 2024',
     calculator: false,
-    summary: 'CMR in cardiac sarcoidosis: LGE patterns, edema, likelihood categories and when FDG-PET follows (AHA 2024).',
+    summary: 'CMR in cardiac sarcoidosis: LGE patterns, edema, likelihood categories and when FDG-PET follows.',
     aliases: ['sarcoid', 'sarcoidosis', 'cardiac sarcoid', 'sarcoid heart', 'sarcoidosis cmr', 'sarcoidosis mri', 'sarcoid pet', 'fdg pet sarcoid', 'granulomatous myocarditis', 'sarcoidoisis'],
     url: 'https://dfergs93.github.io/cardiac/cardiac-sarcoidosis/', // the rebuilt topic page (stage 3)
   },
@@ -256,7 +256,7 @@ export const RESOURCE_DATA = [
     id: 'chd-overview',
     title: 'Adult congenital heart disease: overview', // retitled/pointed at the topic page (stage 3, plan 2c)
     area: 'congenital',
-    version: 'CAR/CSTR 2024 · ACC/AHA 2025',
+    version: 'ACC/AHA 2025 · CAR/CSTR 2024',
     calculator: false,
     summary: "Which test in adult congenital heart disease (echo, CMR or CT), with ACC/AHA 2025's imaging advice by lesion.",
     aliases: ['chd', 'congenital', 'achd', 'adult congenital heart disease', 'which test', 'congenital imaging', 'achd imaging', 'congenital ct', 'congenital mri'],

@@ -19,7 +19,7 @@ test('the page shows its head and its sections in order', async ({ page }) => {
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Anomalous pulmonary venous connections');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Congenital heart');
   await expect(page.locator('.topic-meta')).toContainText('ACC/AHA ACHD guideline 2025');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-05');
   expect(await sectionIds(page)).toEqual(['categories', 'technique', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Categories', 'Technique', 'Sources']);
   await expect(page.locator('.scope')).toHaveCount(0);
