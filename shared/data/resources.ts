@@ -151,6 +151,16 @@ export const RESOURCE_DATA = [
     url: 'https://dfergs93.github.io/cardiac/cardiac-iron-overload/',
   },
   {
+    id: 'cardiac-sarcoidosis',
+    title: 'Cardiac sarcoidosis', // new in stage 3 (plan 2c)
+    area: 'cardiac',
+    version: 'AHA 2024',
+    calculator: false,
+    summary: 'CMR in cardiac sarcoidosis: LGE patterns, edema, likelihood categories and when FDG-PET follows (AHA 2024).',
+    aliases: ['sarcoid', 'sarcoidosis', 'cardiac sarcoid', 'sarcoid heart', 'sarcoidosis cmr', 'sarcoidosis mri', 'sarcoid pet', 'fdg pet sarcoid', 'granulomatous myocarditis', 'sarcoidoisis'],
+    url: 'https://dfergs93.github.io/cardiac/cardiac-sarcoidosis/', // the rebuilt topic page (stage 3)
+  },
+  {
     id: 'cmr-congenital-4d-flow',
     title: 'Congenital heart disease CMR', // retitled for the topic (stage 3, plan 1h)
     area: 'congenital', // the layout's area (stage 3, plan 1h)
@@ -189,6 +199,16 @@ export const RESOURCE_DATA = [
     summary: 'Ostium and landing-zone measurements, delayed-phase thrombus check, protocol and report before LAA occlusion.',
     aliases: ['laa', 'left atrial appendage', 'appendage occlusion', 'watchman', 'device planning', 'laac', 'appendage closure', 'amulet', 'laa thrombus'],
     url: 'https://dfergs93.github.io/cardiac/laao-ct/', // the rebuilt topic page (stage 3)
+  },
+  {
+    id: 'laao-follow-up-ct',
+    title: 'CT after LAAO', // new in stage 3 (plan 2c)
+    area: 'cardiac',
+    version: 'Korsholm 2024',
+    calculator: false,
+    summary: 'CT after LAA occlusion: device position, peri-device leak, HAT grades for device-related thrombus.',
+    aliases: ['laao follow-up ct', 'post-laao ct', 'left atrial appendage occlusion follow-up', 'watchman ct', 'amulet ct', 'peri-device leak', 'pdl', 'device-related thrombus', 'drt', 'hypoattenuated thickening'],
+    url: 'https://dfergs93.github.io/cardiac/laao-follow-up-ct/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'tavr-ct',
@@ -234,13 +254,23 @@ export const RESOURCE_DATA = [
   // Congenital heart
   {
     id: 'chd-overview',
-    title: 'Congenital heart disease: overview and MRI tips',
+    title: 'Adult congenital heart disease: overview', // retitled/pointed at the topic page (stage 3, plan 2c)
     area: 'congenital',
-    version: 'none',
+    version: 'CAR/CSTR 2024 · ACC/AHA 2025',
     calculator: false,
-    summary: 'CMR reporting template and general imaging tips for congenital heart disease.',
-    aliases: ['chd', 'congenital', 'achd', 'adult congenital heart disease'],
-    url: `${C}congenital/`,
+    summary: "Which test in adult congenital heart disease (echo, CMR or CT), with ACC/AHA 2025's imaging advice by lesion.",
+    aliases: ['chd', 'congenital', 'achd', 'adult congenital heart disease', 'which test', 'congenital imaging', 'achd imaging', 'congenital ct', 'congenital mri'],
+    url: 'https://dfergs93.github.io/cardiac/chd-overview/', // the rebuilt topic page (stage 3)
+  },
+  {
+    id: 'anomalous-pulmonary-veins',
+    title: 'Anomalous pulmonary venous connections', // new in stage 3 (plan 2c)
+    area: 'congenital',
+    version: 'ACC/AHA 2025',
+    calculator: false,
+    summary: 'PAPVC and scimitar vein: connections, repair criteria, CMR as the test, follow-up and the CMR report.',
+    aliases: ['papvc', 'papvr', 'apvc', 'partial anomalous pulmonary venous return', 'partial anomalous pulmonary venous connection', 'anomalous pulmonary vein', 'scimitar', 'scimitar syndrome', 'warden procedure'],
+    url: 'https://dfergs93.github.io/cardiac/anomalous-pulmonary-veins/', // the rebuilt topic page (stage 3)
   },
   {
     id: 'asd',

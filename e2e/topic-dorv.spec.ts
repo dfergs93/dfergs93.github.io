@@ -89,7 +89,7 @@ test('links: TOF, TGA and Fontan management, reference ranges, congenital CMR an
   await expect(page.locator('#management a', { hasText: 'Cardiac MRI technique and normal values' })).toHaveAttribute('href', /cardiac-mri-sequences/);
   await expect(page.locator('#categories a', { hasText: 'Transposition of the great arteries' })).toHaveAttribute('href', /tga/);
   await expect(page.locator('#technique a', { hasText: 'Congenital heart disease CMR' })).toHaveAttribute('href', /congenital/);
-  await expect(page.locator('#technique a', { hasText: 'Congenital heart disease overview' })).toHaveAttribute('href', /congenital/);
+  await expect(page.locator('#technique a', { hasText: 'Adult congenital heart disease: overview' })).toHaveAttribute('href', /\/cardiac\/chd-overview\/#technique$/);
   await expect(page.locator('#technique')).toContainText('only as a minimum');
   await expect(page.locator('#technique')).toContainText('ventricular stroke volume minus the forward flow');
 });

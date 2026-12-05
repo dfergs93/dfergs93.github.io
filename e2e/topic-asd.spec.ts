@@ -4,7 +4,7 @@ import { expect, test, type Page } from '@playwright/test';
 // congenital/asd page, rewritten to the guidelines after the batch 5 audit (shares 80/15/5/<1/1,
 // no 1.5–2.0 "monitoring" band, no 2.0 closure line, TTE after device closure). No calculator
 // and no Applies to. Management links to Shunt closure for the PVR tiers; Technique links to
-// the congenital CMR page and the overview (still the old page); no link to anomalous veins.
+// the congenital CMR page and the overview; categories link to anomalous veins (plan 2c).
 
 const URL = '/cardiac/asd/';
 
@@ -74,13 +74,13 @@ test('rims at 5 mm, balloon sizing and the reporting list', async ({ page }) => 
   await expect(page.locator('#reporting')).toContainText('Whether the RV is dilated: RV dilation is one of the conditions for class 1 closure.');
 });
 
-test('technique links to the congenital CMR page and the overview, and nothing links to anomalous veins', async ({ page }) => {
+test('technique links to the congenital CMR page and the overview; categories link to anomalous veins', async ({ page }) => {
   await page.goto(URL);
   const t = page.locator('#technique');
   await expect(t.locator('a', { hasText: 'Congenital heart disease CMR' })).toHaveAttribute('href', /cmr-congenital-4d-flow|congenital_4dflow/);
-  await expect(t.locator('a', { hasText: 'Congenital heart disease overview' })).toHaveAttribute('href', 'https://dfergs93.github.io/cardiac-imaging-resources/congenital/');
+  await expect(t.locator('a', { hasText: 'Adult congenital heart disease: overview' })).toHaveAttribute('href', /\/cardiac\/chd-overview\/#technique$/);
   await expect(t).toContainText('Unrepaired ASD: CMR, TEE or cardiac CT is recommended');
-  await expect(page.locator('.topic a[href*="anomalous"]')).toHaveCount(0);
+  await expect(page.locator('#categories a', { hasText: 'Anomalous pulmonary venous connections' })).toHaveAttribute('href', /\/cardiac\/anomalous-pulmonary-veins\/#categories$/);
 });
 
 test('a marker opens its pop-up with the place in the source, and Escape closes it', async ({ page }) => {

@@ -5,7 +5,7 @@ import { expect, test, type Page } from '@playwright/test';
 // leaks shunt either way, the PAs lie in front of the aorta after the LeCompte manoeuvre, CMR
 // gradients only with caution, atrial switch, arterial switch and Rastelli by ACC/AHA 2025 with
 // CMR intervals). No calculator and no Applies to. Technique links to the congenital CMR page and
-// the overview (still the old page). The DORV page links to #categories and #management.
+// the overview (plan 2c). The DORV page links to #categories and #management.
 
 const URL = '/cardiac/tga/';
 
@@ -91,7 +91,7 @@ test('technique links to the congenital CMR page and the overview, and gradients
   await page.goto(URL);
   const t = page.locator('#technique');
   await expect(t.locator('a', { hasText: 'Congenital heart disease CMR' })).toHaveAttribute('href', /cmr-congenital-4d-flow|congenital_4dflow/);
-  await expect(t.locator('a', { hasText: 'Congenital heart disease overview' })).toHaveAttribute('href', 'https://dfergs93.github.io/cardiac-imaging-resources/congenital/');
+  await expect(t.locator('a', { hasText: 'Adult congenital heart disease: overview' })).toHaveAttribute('href', /\/cardiac\/chd-overview\/#technique$/);
   await expect(t).toContainText('errors are typically underestimates');
   await expect(t).toContainText('No symptoms: a baseline gated cardiac CT of coronary anatomy and patency is reasonable (class 2a).');
   await expect(page.locator('#background')).toContainText('bidirectional shunting with cyanosis and a risk of paradoxical emboli');

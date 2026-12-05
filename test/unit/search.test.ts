@@ -40,6 +40,11 @@ test.each([
   ['eisenmenger', 'shunt-closure'],
   ['pvr', 'shunt-closure'],
   ['ostium primum', 'avsd'],
+  ['scimitar', 'anomalous-pulmonary-veins'],
+  ['papvr', 'anomalous-pulmonary-veins'],
+  ['sarcoid', 'cardiac-sarcoidosis'],
+  ['peri-device leak', 'laao-follow-up-ct'],
+  ['watchman ct', 'laao-follow-up-ct'],
 ])('%s finds %s first', (q, id) => expect(ids(q)[0]).toBe(id));
 
 test('qp qs finds the 4D flow page and the congenital flow protocol first', () =>

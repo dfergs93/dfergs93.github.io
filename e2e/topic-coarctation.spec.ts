@@ -82,7 +82,7 @@ test('blood pressure and imaging keep their classes, and follow-up gives the 5-y
 test('links: the congenital CMR protocol and the overview', async ({ page }) => {
   await page.goto(URL);
   await expect(page.locator('#technique a', { hasText: 'Congenital heart disease CMR' })).toHaveAttribute('href', /congenital/);
-  await expect(page.locator('#technique a', { hasText: 'Congenital heart disease overview' })).toHaveAttribute('href', /congenital/);
+  await expect(page.locator('#technique a', { hasText: 'Adult congenital heart disease: overview' })).toHaveAttribute('href', /\/cardiac\/chd-overview\/#technique$/);
   await expect(page.locator('#technique')).toContainText('case by case, in the long-axis aortic arch plane');
   await expect(page.locator('#technique')).not.toContainText('Axial dark blood');
 });
