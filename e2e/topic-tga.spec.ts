@@ -21,7 +21,7 @@ test('the TGA page shows its head and its sections in order', async ({ page }) =
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Transposition of the great arteries');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Congenital heart');
   await expect(page.locator('.topic-meta')).toContainText('ACC/AHA ACHD guideline 2025');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-04');
   expect(await sectionIds(page)).toEqual(['categories', 'management', 'reporting', 'technique', 'background', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Categories', 'Management', 'Reporting', 'Technique', 'Background', 'Sources']);
   await expect(page.locator('.scope')).toHaveCount(0);

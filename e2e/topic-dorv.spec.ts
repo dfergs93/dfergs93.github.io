@@ -19,7 +19,7 @@ test('the DORV page shows its head and its sections in order', async ({ page }) 
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Double-outlet right ventricle');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Congenital heart');
   await expect(page.locator('.topic-meta')).toContainText('ACC/AHA ACHD guideline 2025');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-04');
   expect(await sectionIds(page)).toEqual(['categories', 'management', 'measurement', 'reporting', 'technique', 'background', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Categories', 'Management', 'Measurement', 'Reporting', 'Technique', 'Background', 'Sources']);
   await expect(page.locator('.scope')).toHaveCount(0);
@@ -86,7 +86,7 @@ test('links: TOF, TGA and Fontan management, reference ranges, congenital CMR an
   await expect(page.locator('#management a', { hasText: 'Tetralogy of Fallot' }).first()).toHaveAttribute('href', /tof/);
   await expect(page.locator('#management a', { hasText: 'Transposition of the great arteries' }).first()).toHaveAttribute('href', /tga/);
   await expect(page.locator('#management a', { hasText: 'Fontan circulation' }).first()).toHaveAttribute('href', /fontan/);
-  await expect(page.locator('#management a', { hasText: 'Cardiac MRI sequences' })).toHaveAttribute('href', /cardiac-mri-sequences/);
+  await expect(page.locator('#management a', { hasText: 'Cardiac MRI technique and normal values' })).toHaveAttribute('href', /cardiac-mri-sequences/);
   await expect(page.locator('#categories a', { hasText: 'Transposition of the great arteries' })).toHaveAttribute('href', /tga/);
   await expect(page.locator('#technique a', { hasText: 'Congenital heart disease CMR' })).toHaveAttribute('href', /congenital/);
   await expect(page.locator('#technique a', { hasText: 'Congenital heart disease overview' })).toHaveAttribute('href', /congenital/);

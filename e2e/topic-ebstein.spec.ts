@@ -20,7 +20,7 @@ test('the Ebstein page shows its head and its sections in order', async ({ page 
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Ebstein anomaly');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Congenital heart');
   await expect(page.locator('.topic-meta')).toContainText('ACC/AHA ACHD guideline 2025');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-04');
   expect(await sectionIds(page)).toEqual(['management', 'measurement', 'reporting', 'technique', 'differs', 'background', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Management', 'Measurement', 'Reporting', 'Technique', 'Other guidelines differ', 'Background', 'Sources']);
   await expect(page.locator('.scope')).toHaveCount(0);

@@ -3958,7 +3958,7 @@
     {
       "page": "tof",
       "section": "categories",
-      "text": "Severe: RF > 40%, regurgitant volume 60 mL",
+      "text": "Severe: RF > 40%, regurgitant volume 60 mL (printed without a sign)",
       "items": [
         "B5-tof-07"
       ],
@@ -12015,7 +12015,7 @@
     {
       "page": "fontan",
       "section": "measurement",
-      "text": "A fenestrated Fontan with collaterals is a combined shunt (SCMR 2024): Qp from the total pulmonary venous flow, Qs from SVC + IVC or SVC + descending aorta. Qp:Qs can still be 1 or more: the fenestration's right-to-left flow lowers it, and collateral flow raises it.",
+      "text": "Qp:Qs can still be 1 or more with a fenestration: its right-to-left flow lowers the ratio, and collateral flow raises it.",
       "items": [
         "B5-fontan-16"
       ],
@@ -12023,7 +12023,7 @@
       "was": "Expect Qp:Qs <1.0",
       "recheck": {
         "agrees": true,
-        "note": "First reading: Table 4 only defines how Qp, Qs and collateral flow are worked out; neither it nor Table 3 says that a fenestration lowers Qp:Qs, that collateral flow raises it, or that the ratio can be 1 or more. The line is a sound deduction from those definitions and follows the audit fix kept by the owner's ruling (B5-fontan-16), but the cited source does not say it, so it should not stand on this citation as if it did. Second reading, after the fix: Read Table 3 (shunt quantification) in the SCMR 2024 text: 'fenestrated Fontan with APCs' sits in the combined pre- and post-tricuspid shunt row, with Qp from total pulmonary venous flow and Qs from the sum of SVC and IVC flows or SVC and descending aorta flows; the first sentence matches and the citation is now attached to that sentence only. The second sentence (the fenestration's right-to-left flow lowers Qp:Qs, collateral flow raises it, so it can be 1 or more) is not in the table but says what the owner's kept fix on B5-fontan-16 says, and Table 3 is the nearest supporting passage, so the first reading's point is settled."
+        "note": "First reading: Table 4 only defines how Qp, Qs and collateral flow are worked out; neither it nor Table 3 says that a fenestration lowers Qp:Qs, that collateral flow raises it, or that the ratio can be 1 or more. The line is a sound deduction from those definitions and follows the audit fix kept by the owner's ruling (B5-fontan-16), but the cited source does not say it, so it should not stand on this citation as if it did. Second reading, after the fix: Read Table 3 (shunt quantification) in the SCMR 2024 text: 'fenestrated Fontan with APCs' sits in the combined pre- and post-tricuspid shunt row, with Qp from total pulmonary venous flow and Qs from the sum of SVC and IVC flows or SVC and descending aorta flows; the first sentence matches and the citation is now attached to that sentence only. The second sentence (the fenestration's right-to-left flow lowers Qp:Qs, collateral flow raises it, so it can be 1 or more) is not in the table but says what the owner's kept fix on B5-fontan-16 says, and Table 3 is the nearest supporting passage, so the first reading's point is settled. After the final review the line was cut to its second sentence, unchanged, because its first sentence repeated the line above."
       }
     },
     {
