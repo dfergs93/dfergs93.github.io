@@ -106,6 +106,11 @@ which audit findings and gaps each section is written from.
    the deploy) refuses a page still at `pending`.
 7. After the merge, redirect each replaced old page in its own repo (`guidelines_manager`
    uses `mkdocs-redirects`), on the owner's go.
+8. Anything that waits on the owner (a ruling, a PDF, a go-ahead) goes in
+   `docs/audit/owner-items.md` with a new id, the page it holds and a recommendation; an
+   answered item moves to its Answered list with where the ruling was recorded. Drafts of
+   held pages are kept on the local branch `held-drafts` (their plan workspaces are
+   git-ignored).
 
 Popular is `shared/data/popular.ts`, chosen and ordered by the owner. Within an area,
 entries with `areaRank` come first, then the rest alphabetically. Areas with no entries
@@ -142,6 +147,7 @@ with `npx astro preview stop`.
 - Stage 3: design `docs/superpowers/specs/2026-11-30-topic-pages-design.md`, plans in
   `docs/superpowers/plans/` (first: `2026-11-30-topic-pages-1a-i.md`), traces in
   `docs/audit/stage-3/`, pages in `src/content/topics/`.
+- Waiting on the owner: `docs/audit/owner-items.md` (questions, files, commands).
 - `shared/`: registry, areas, ordering, search (used by pages, browser and Worker).
 - `src/`: Astro pages, components, styles and the browser scripts (`src/scripts/front.ts`).
 - `worker/`: the `radref` Worker, its D1 migrations and `sql/counts.sql`.

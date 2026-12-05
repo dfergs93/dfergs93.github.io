@@ -20,6 +20,11 @@ The owner is the clinical authority on every content change.
 - `layout.json` (`content-plan.md`): the whole layout of the rebuilt site and stage 3's content
   plan: every page, its sections, and the findings and gaps each section is written from (step 7).
 - `review/`: the review page's source and the data it shows the owner.
+- `owner-items.md`: everything that waits on the owner (questions that hold a page, files to
+  supply, commands only the owner runs, optional points, and the calls made on the owner's
+  behalf), each with an id, and the answered items with where their rulings were recorded.
+- `stage-3/`: the traces of the rebuilt topic pages (every statement, its source and its
+  fresh reading).
 
 `batch-N.rulings.json` holds the owner's rulings: batch 1's as saved on the review page,
 batches 2 to 5 as given in chat (marked "(In chat.)", with `savedAt` times that only order them;
