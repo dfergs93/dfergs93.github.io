@@ -54,6 +54,7 @@ test('valve replacement follows ACC/AHA recs, with no RVEDVi or RF > 40% trigger
   await expect(m).not.toContainText('150–160');
   await expect(m.locator('a', { hasText: 'Cardiac MRI technique and normal values' })).toHaveAttribute('href', '/cardiac/cardiac-mri-sequences/#measurement');
   await expect(m.locator('a', { hasText: 'Transcatheter pulmonary valve planning CT' })).toHaveAttribute('href', /\/cardiac\/tpvr-ct\/#measurement$/);
+  await expect(m).toContainText('How to scan and measure before a transcatheter pulmonary valve:');
 });
 
 test('QRS 180 ms is a Table 32 risk factor, and CMR intervals follow ACC/AHA', async ({ page }) => {

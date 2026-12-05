@@ -1237,14 +1237,14 @@
     {
       "page": "tpvr-ct",
       "section": "measurement",
-      "text": "Vein size for sheath sizing: not standard in current protocols; can be done case by case, with a modified contrast injection and the range extended to the central veins",
+      "text": "Vein size for sheath sizing: not standard in protocols as of the 2023 white paper; can be done case by case, with a modified contrast injection and the range extended to the central veins",
       "items": [
         "ct-before-transcatheter-pvr-and-coronary-compression"
       ],
       "ref": "tp-range-veins",
       "recheck": {
         "agrees": true,
-        "note": "Read SCCT/CHSS/SCAI 2023 white paper §4.2.1 (p11): venous size for sheath sizing is not standard on current protocols but can be done on an individual basis; contrast injection would need to be modified and the range extended to the central veins. Matches."
+        "note": "First reading: Read SCCT/CHSS/SCAI 2023 white paper §4.2.1 (p11): venous size for sheath sizing is not standard on current protocols but can be done on an individual basis; contrast injection would need to be modified and the range extended to the central veins. Matches. Second reading, after the final review's dating: Read the SCCT/CHSS/SCAI 2023 white paper, section 4.2.1 (journal p11): venous vessel size for sheath sizing 'is not standard on current protocols but can be performed on an individual basis', and the contrast injection would need to be modified and the scan range extended to the central venous vessels. The page says the same, and dating it to the 2023 white paper is accurate (the paper says 'current protocols'; published 2023)."
       }
     },
     {
@@ -2225,14 +2225,14 @@
     {
       "page": "tpvr-ct",
       "section": "measurement",
-      "text": "Balloon-expandable valves may carry a higher risk than self-expanding devices, which have not been shown to cause compression to date.",
+      "text": "Balloon-expandable valves may carry a higher risk than self-expanding devices, which had not been shown to cause compression as of the 2023 white paper.",
       "items": [
         "ct-before-transcatheter-pvr-and-coronary-compression"
       ],
       "ref": "tp-cc-be",
       "recheck": {
         "agrees": true,
-        "note": "Read §5.5 on p15: balloon-expandable valves 'may have a higher risk profile' than self-expanding devices, which 'have not been shown to cause coronary compression to date'. Hedges kept."
+        "note": "First reading: Read §5.5 on p15: balloon-expandable valves 'may have a higher risk profile' than self-expanding devices, which 'have not been shown to cause coronary compression to date'. Hedges kept. Second reading, after the final review's dating: Read the SCCT/CHSS/SCAI 2023 white paper, section 5.5 (journal p15): balloon expandable valves 'may have a higher risk profile than self-expanding devices, which have not been shown to cause coronary compression to date'. The page keeps the 'may' and turns 'to date' into 'as of the 2023 white paper', which is what the source supports; 'compression' here is coronary compression, as in the source."
       }
     },
     {

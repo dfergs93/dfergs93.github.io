@@ -11,7 +11,7 @@ on around them.
 [Answered](#answered) with the date, the answer, and where it was recorded (a `*.rulings.json`
 file or a commit). Held drafts are kept on local branches, so they survive workspace clean-ups.
 
-Last updated 2026-12-05, during plan 2b (rounds 2 and 3).
+Last updated 2026-12-05, during plan 3a (rounds 2 and 3).
 
 ## At a glance
 
@@ -25,10 +25,10 @@ Last updated 2026-12-05, during plan 2b (rounds 2 and 3).
 | [F1–F7](#files-to-supply) | Several | PDFs | F1–F4: held pages; F5: one part of a live page; F6: Q3; F7: optional |
 | [F8–F15](#files-to-supply) | Round 2: liver, gallbladder, pancreatic cysts, spleen and nodes, lung cancer staging, incidental MSK, ARVC | PDFs, all free to read | those seven pages (not drafted) |
 | [F19–F21](#files-to-supply) | Round 3: incidental pituitary findings, rectal cancer MRI staging, thyroid nodules in children | PDFs (F21 is free to read) | those three pages (not drafted) |
-| [C1](#c1-deploy-the-worker) | Fifteen live pages | `npm run worker:deploy` | open counts for those pages |
+| [C1](#c1-deploy-the-worker) | Sixteen live pages | `npm run worker:deploy` | open counts for those pages |
 | [D1–D4](#optional) | Live pages | optional answers | nothing |
 | [F16–F18](#files-to-supply) | CT after LAAO, breast screening, thoracic aorta | optional PDFs | a few attributed lines |
-| [R1–R19](#calls-i-made-for-you) | Live and held pages | an answer only if you'd change one | nothing |
+| [R1–R20](#calls-i-made-for-you) | Live and held pages | an answer only if you'd change one | nothing |
 | [N1](#for-your-information) | | nothing | nothing |
 
 ## Rulings that hold a page
@@ -222,10 +222,10 @@ these live pages aren't counted until then (nothing else is affected): renal-mas
 breast-biopsy, o-rads, obstetric-ultrasound, ct-after-transcatheter-valves, myocarditis,
 hypertrophic-cardiomyopathy, cardiac-amyloidosis, cardiac-iron-overload, shunt-closure,
 anomalous-pulmonary-veins, cardiac-sarcoidosis, laao-follow-up-ct (plan 2c), breast-screening,
-thoracic-aortic-aneurysm (plan 2b).
+thoracic-aortic-aneurysm (plan 2b), tpvr-ct (plan 3a).
 
-Three held pages will add new ids when they go live (uterus, soft-tissue-us, venous-thrombosis),
-so a later deploy covers those too.
+Held pages with new ids (uterus, soft-tissue-us, venous-thrombosis, and the round 2 and 3 pages
+not yet in the registry) will need a later deploy too.
 **Answer:** (done, or not yet)
 
 ## Optional
@@ -282,6 +282,7 @@ the trace where it touches a line.
 | R17 | Cardiac sarcoidosis | AHA 2024's correction notice (Circulation 2024;150(8):e197) couldn't be read and its PubMed record has no text. Your copy was downloaded in November 2026, after the August 2024 correction, so it is taken to carry the corrected text (as for HCM in 1g). | a corrected line unchecked |
 | R18 | Thoracic aorta | EACVI 2023 gives the TTE growth that needs CT or MRI as "≥ 3 mm" (key point 6) and "> 3 mm" (its text). The page gives the key point's ≥ 3 mm. | one edge |
 | R19 | Valve disease, Thoracic aorta | Your layout has the thoracic aorta page take over the valve page's aortic thresholds. The valve page's ACC/AHA 2020 bicuspid rows became a link to the thoracic page, which gives ACC/AHA 2022's: ≥ 5.5 cm (not "over 55 mm"), growth ≥ 0.3 cm a year (not > 5 mm), the root phenotype added, and an area/height ≥ 10 cm²/m threshold. The valve page keeps ESC/EACTS 2025's aorta lines and the normal echo values; its checked date is now 2026-12-05. | one table restored |
+| R20 | TPVR planning CT | The white paper's report list for a conduit or bioprosthetic valve has no coronary item. The page keeps "Not listed" there (as the paper has it) and adds a line that the coronary compression check still applies before conduit stenting (ACC/AHA 2025, class 1). | one line |
 
 ## For your information
 

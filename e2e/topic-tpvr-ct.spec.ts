@@ -19,7 +19,7 @@ test('the TPVR planning page shows its head and its sections in order', async ({
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Transcatheter pulmonary valve planning CT');
   await expect(page.locator('.topic-head .crumb')).toHaveText('Cardiac');
   await expect(page.locator('.topic-meta')).toContainText('SCCT/CHSS/SCAI white paper 2023');
-  await expect(page.locator('.topic-meta')).toContainText('Checked: pending');
+  await expect(page.locator('.topic-meta')).toContainText('Checked 2026-12-05');
   expect(await sectionIds(page)).toEqual(['measurement', 'sources']);
   await expect(page.locator('.jumps a')).toHaveText(['Measurement', 'Sources']);
   await expect(page.locator('#measurement h3')).toHaveText([
@@ -124,3 +124,11 @@ for (const width of [320, 768, 1280]) {
     expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
   });
 }
+
+test("the white paper's time-bound claims are dated (plan 3a final review)", async ({ page }) => {
+  await page.goto(URL);
+  const m = page.locator('#measurement');
+  await expect(m).toContainText('had not been shown to cause compression as of the 2023 white paper');
+  await expect(m).toContainText('Not standard in protocols as of the 2023 white paper');
+  await expect(m.locator('th', { hasText: 'as of the 2023 white paper' })).toHaveCount(1);
+});
