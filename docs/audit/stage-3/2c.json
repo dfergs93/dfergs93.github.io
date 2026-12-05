@@ -183,8 +183,8 @@
     },
     "ov-acc-rad-alara": {
       "source": "acc-aha-achd-2025",
-      "label": "§3.9 supportive text 1 (e147)",
-      "pdfPage": 33,
+      "label": "§3.9 supportive text 1 (e146)",
+      "pdfPage": 32,
       "quote": "Radiation exposure should be as low as reasonably achievable without sacrificing quality of care."
     },
     "ov-acc-program": {
@@ -973,7 +973,7 @@
       "source": "jcs-sarcoidosis-2016",
       "label": "Table 10, minor criteria, p2360",
       "pdfPage": 32,
-      "quote": "(f) Abnormal ECG findings … (g) Perfusion defects on myocardial perfusion scintigraphy (SPECT) (h) Endomyocardial biopsy: Monocyte infiltration and moderate or severe myocardial interstitial fibrosis"
+      "quote": "(f) Abnormal ECG findings: Ventricular arrhythmias (nonsustained ventricular tachycardia, multifocal or frequent premature ventricular contractions), bundle branch block, axis deviation, or abnormal Q waves …"
     },
     "sa-jcs-t10-rule": {
       "source": "jcs-sarcoidosis-2016",
@@ -1688,7 +1688,11 @@
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct",
         "which-test-after-echo"
       ],
-      "ref": "ov-car-mri"
+      "ref": "ov-car-mri",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 part 2, Congenital Heart Disease paragraph (PDF page 8): says MRI is the primary modality for evaluation of adults with congenital heart disease; same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1698,7 +1702,11 @@
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct",
         "which-test-after-echo"
       ],
-      "ref": "ov-car-ref"
+      "ref": "ov-car-ref",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 part 2, Congenital Heart Disease paragraph (PDF page 8): calls MRI the reference standard for ventricular size and function, often providing important additional information to echocardiography; same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1707,7 +1715,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-car-ct-contra"
+      "ref": "ov-car-ct-contra",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 part 2, Congenital Heart Disease paragraph (PDF page 8): says cardiac CT is performed when MRI is contraindicated, such as with non-MRI conditional pacemakers, defibrillators and other implantable devices; same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1716,7 +1728,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-car-ct-metal"
+      "ref": "ov-car-ct-metal",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 part 2, Congenital Heart Disease paragraph (PDF page 8): gives extensive metallic coils, stents or other devices that preclude adequate visualization of key anatomic structures due to MRI susceptibility artifact as the second reason for CT; same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1725,7 +1741,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-car-claus"
+      "ref": "ov-car-claus",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 part 2, Congenital Heart Disease paragraph (PDF page 8): says patient factors such as severe claustrophobia may also limit MRI and that CT is an alternative for its generally shorter scan times and a wider bore often more tolerable with claustrophobia; same, hedges kept."
+      }
     },
     {
       "page": "chd-overview",
@@ -1734,7 +1754,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-car-coronary"
+      "ref": "ov-car-coronary",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 part 2, Congenital Heart Disease paragraph (PDF page 8): says that due to CT's superior spatial resolution it is often used for coronary anomalies, coronary proximity to the pulmonary arteries before endovascular pulmonary valve interventions, or to rule out obstructive coronary disease; same, 'often' kept."
+      }
     },
     {
       "page": "chd-overview",
@@ -1743,7 +1767,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-car-function"
+      "ref": "ov-car-function",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 part 2, Congenital Heart Disease paragraph (PDF page 8): says CT can also assess ventricular function as an alternative to MRI and transthoracic echocardiography; same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1752,7 +1780,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-car-lung"
+      "ref": "ov-car-lung",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 part 2, Congenital Heart Disease paragraph (PDF page 8): says cardiac CT is often used when the airways and lung parenchyma need imaging; same, 'often' kept."
+      }
     },
     {
       "page": "chd-overview",
@@ -1761,7 +1793,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-car-collat"
+      "ref": "ov-car-collat",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR/CSTR 2024 part 2, Congenital Heart Disease paragraph (PDF page 8): says CT is also an alternative to MRI for aorto-pulmonary collaterals, veno-venous collaterals, pulmonary arteries and veins; same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1771,7 +1807,11 @@
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct",
         "which-test-after-echo"
       ],
-      "ref": "ov-cv06c-tte"
+      "ref": "ov-cv06c-tte",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, CV06C rec 1 (PDF page 21): TTE as the initial imaging modality for suspected pulmonary valve disease, strong recommendation (double arrow); same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1781,7 +1821,11 @@
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct",
         "which-test-after-echo"
       ],
-      "ref": "ov-cv06c-mri"
+      "ref": "ov-cv06c-mri",
+      "recheck": {
+        "agrees": true,
+        "note": "CV06C rec 1.1 (PDF page 21): cardiac MRI as the next modality if further imaging is required for poor acoustic windows or for ventricular size and function (e.g. tetralogy of Fallot), strong; same conditions and strength."
+      }
     },
     {
       "page": "chd-overview",
@@ -1791,7 +1835,11 @@
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct",
         "which-test-after-echo"
       ],
-      "ref": "ov-cv06c-ct"
+      "ref": "ov-cv06c-ct",
+      "recheck": {
+        "agrees": true,
+        "note": "CV06C rec 1.2 (PDF page 22): cardiac CT as an alternative if cardiac MRI is not tolerated, unavailable or contraindicated, strong; same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1801,7 +1849,11 @@
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct",
         "which-test-after-echo"
       ],
-      "ref": "ov-cv06c-r3"
+      "ref": "ov-cv06c-r3",
+      "recheck": {
+        "agrees": true,
+        "note": "CV06C recs 3 and 3.1 (PDF page 22): where supra and sub-valvular pathologies are possible based on TTE findings, cardiac MRI next (strong), with cardiac CT as the alternative if MRI is not tolerated, unavailable or contraindicated (strong); same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1811,7 +1863,11 @@
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct",
         "which-test-after-echo"
       ],
-      "ref": "ov-car-scope"
+      "ref": "ov-car-scope",
+      "recheck": {
+        "agrees": true,
+        "note": "Footnote on PDF page 21 (repeated on page 22): 'we did not cover serial imaging, and time intervals for follow-up of known disease and/or treatment monitoring'; the statement says the same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1820,7 +1876,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-acc-asd"
+      "ref": "ov-acc-asd",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 4.1.1 rec 1 (PDF page 35): class 1, B-NR; CMR, transesophageal echocardiography or cardiac CT recommended in unrepaired ASD to define defect size, morphology, rim anatomy and pulmonary venous connections; same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1829,7 +1889,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-acc-apvc"
+      "ref": "ov-acc-apvc",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 4.1.4 rec 1 (PDF page 44): class 1, B-NR; CMR recommended in anomalous pulmonary venous connections for pulmonary venous anatomy, RV size and function, and shunt fraction (Qp:Qs); same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1838,7 +1902,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-acc-coa1"
+      "ref": "ov-acc-coa1",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 4.2.6 rec 1 (PDF page 57): class 1, B-NR; cross-sectional imaging recommended in unrepaired coarctation to determine severity and delineate thoracic aortic anatomy; same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1847,7 +1915,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-acc-coa2"
+      "ref": "ov-acc-coa2",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 4.2.6 rec 2 (PDF page 57): class 1, B-NR; periodic cross-sectional imaging in repaired coarctation to screen for recurrence, aortic root/ascending aorta aneurysms and repair complications (focal aneurysm/pseudoaneurysm/dissection, stent fracture); same list, 'periodic' kept."
+      }
     },
     {
       "page": "chd-overview",
@@ -1856,7 +1928,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-acc-eb"
+      "ref": "ov-acc-eb",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 4.3.1 rec 2 (PDF page 59): class 2a, B-NR; CMR 'can be useful' in Ebstein anomaly to determine anatomy, RV dimensions and systolic function to guide surgical planning and management; same class and hedge."
+      }
     },
     {
       "page": "chd-overview",
@@ -1866,7 +1942,11 @@
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct",
         "which-test-after-echo"
       ],
-      "ref": "ov-acc-tof1"
+      "ref": "ov-acc-tof1",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 4.3.5 rec 1 (PDF page 68): class 1, B-NR; echocardiography recommended in repaired tetralogy for pulmonary and tricuspid valve dysfunction, right atrial size, ventricular size and function, residual VSDs and estimation of RV systolic pressure; same list (the source's closing purpose clause, to characterize residual haemodynamic sequelae, is dropped without changing meaning)."
+      }
     },
     {
       "page": "chd-overview",
@@ -1876,7 +1956,11 @@
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct",
         "which-test-after-echo"
       ],
-      "ref": "ov-acc-tof2"
+      "ref": "ov-acc-tof2",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 4.3.5 rec 2 (PDF page 68): class 1, B-NR; in repaired tetralogy with residual haemodynamic sequelae CMR is recommended for the same four groups of items the statement lists (valve, ventricles and branch PAs; right and left outflow tract anatomy; residual shunts or aortopulmonary collateral flow; myocardial fibrosis); same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1886,7 +1970,11 @@
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct",
         "which-test-after-echo"
       ],
-      "ref": "ov-acc-tof4"
+      "ref": "ov-acc-tof4",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 4.3.5 rec 4 (PDF page 68): class 1, B-NR; cardiac CT recommended to determine anatomic suitability in repaired tetralogy with native RVOT anatomy being considered for transcatheter pulmonary valve replacement; same population and class."
+      }
     },
     {
       "page": "chd-overview",
@@ -1895,7 +1983,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-acc-as1"
+      "ref": "ov-acc-as1",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 4.4.1.1 rec 1 (PDF page 77): class 1, B-NR; adults with d-TGA and atrial switch who have progressive exercise intolerance or heart failure should undergo transthoracic echocardiogram and CMR to assess ventricular, valve, baffle and pathway function to detect and identify treatable haemodynamic lesions; same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1904,7 +1996,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-acc-asw1"
+      "ref": "ov-acc-asw1",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 4.4.1.2 rec 1 (PDF page 81): class 1, B-NR; baseline and serial imaging with both echocardiography and CMR should be performed periodically after arterial switch for neoaortic size, valve function, PA or branch PA morphology and ventricular function; same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1913,7 +2009,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-acc-asw3"
+      "ref": "ov-acc-asw3",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 4.4.1.2 rec 3 (PDF page 81): class 2a, B-NR; in asymptomatic adults after arterial switch, baseline assessment of coronary anatomy and patency with gated cardiac CT 'is reasonable' to evaluate for postoperative complications and/or high-risk features; same class, population and hedge."
+      }
     },
     {
       "page": "chd-overview",
@@ -1922,7 +2022,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-acc-cc1"
+      "ref": "ov-acc-cc1",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 4.4.2 rec 1 (PDF page 84): class 1, B-NR; periodic transthoracic echocardiography recommended in congenitally corrected TGA for chamber function, systemic tricuspid valve function and associated lesions such as septal defects and LVOT stenosis; same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1931,7 +2035,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-acc-cc2"
+      "ref": "ov-acc-cc2",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 4.4.2 rec 2 (PDF page 84): class 2a, B-NR; periodic cross-sectional imaging (preferably CMR) 'is reasonable' for systemic ventricular volumes and function, severity of systemic tricuspid regurgitation and severity of associated anatomic lesions; same class and hedges."
+      }
     },
     {
       "page": "chd-overview",
@@ -1940,7 +2048,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-acc-fn6"
+      "ref": "ov-acc-fn6",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 4.4.5 rec 6 (PDF page 87): class 1, C-EO; in Fontan circulation with newly progressive or severe hypoxaemia or hypotension, advanced cardiac imaging (MR, CT, transesophageal echocardiography) is recommended to rule out thrombus or emboli in the Fontan or pulmonary vasculature; same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1949,7 +2061,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-acc-rad"
+      "ref": "ov-acc-rad",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 3.9 rec 1 (PDF page 32): class 1, B-NR; processes to limit radiation exposure during imaging and cardiovascular procedures are recommended to reduce the lifetime risk for cancer, in adults with congenital heart disease; same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1958,7 +2074,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-acc-rad-syn"
+      "ref": "ov-acc-rad-syn",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 3.9 synopsis (PDF page 32): 'Whenever clinically appropriate, studies should be chosen that do not involve ionizing radiation'; same."
+      }
     },
     {
       "page": "chd-overview",
@@ -1967,7 +2087,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-acc-rad-alara"
+      "ref": "ov-acc-rad-alara",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 3.9 supportive text 1: the sentence is word for word as the statement gives it. Place to correct in the record: it sits at the top of the right column of PDF page 32 (journal page e146), not PDF page 33 (e147) as labelled; page 33 does not contain it."
+      }
     },
     {
       "page": "chd-overview",
@@ -1976,7 +2100,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-acc-program"
+      "ref": "ov-acc-program",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025, section 3.1.2 supportive text 1 (PDF page 19): among indications that 'may include' program referral is advanced imaging (cardiac CT/CMR) that is indicated and beyond local expertise; same, 'may' kept."
+      }
     },
     {
       "page": "chd-overview",
@@ -1986,7 +2114,11 @@
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct",
         "which-test-after-echo"
       ],
-      "ref": "ov-esc-echo"
+      "ref": "ov-esc-echo",
+      "recheck": {
+        "agrees": true,
+        "note": "ESC 2020, section 3.3.1 (PDF page 16): 'Echocardiography remains the first-line imaging modality'; same, correctly attributed."
+      }
     },
     {
       "page": "chd-overview",
@@ -1996,7 +2128,11 @@
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct",
         "which-test-after-echo"
       ],
-      "ref": "ov-esc-roles"
+      "ref": "ov-esc-roles",
+      "recheck": {
+        "agrees": true,
+        "note": "ESC 2020, section 3.3 (PDF page 16): echocardiography is superior to CMR in estimating pressure gradients and PA pressure and in detecting small, highly mobile structures such as vegetations; same."
+      }
     },
     {
       "page": "chd-overview",
@@ -2006,7 +2142,11 @@
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct",
         "which-test-after-echo"
       ],
-      "ref": "ov-esc-cmr-alt"
+      "ref": "ov-esc-cmr-alt",
+      "recheck": {
+        "agrees": true,
+        "note": "ESC 2020, section 3.3.2 (PDF page 17): CMR 'may be an alternative when echocardiography cannot be obtained with sufficient quality, or used as a second method when echocardiography measurements are borderline or ambiguous'; same, 'may' kept."
+      }
     },
     {
       "page": "chd-overview",
@@ -2015,7 +2155,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-esc-cmr-serial"
+      "ref": "ov-esc-cmr-serial",
+      "recheck": {
+        "agrees": true,
+        "note": "ESC 2020, section 3.3.2 (PDF page 17): the lack of radiation makes CMR a useful tool when serial evaluations are needed (e.g. for monitoring aortic dimensions); same."
+      }
     },
     {
       "page": "chd-overview",
@@ -2024,7 +2168,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-esc-pm"
+      "ref": "ov-esc-pm",
+      "recheck": {
+        "agrees": true,
+        "note": "ESC 2020, section 3.3.2 (PDF page 17): adults with CHD with conventional pacemakers and defibrillators can undergo CMR within guidelines where local support is available; same, both conditions kept."
+      }
     },
     {
       "page": "chd-overview",
@@ -2033,7 +2181,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-esc-ct-fn"
+      "ref": "ov-esc-ct-fn",
+      "recheck": {
+        "agrees": true,
+        "note": "ESC 2020, section 3.3.3 (PDF page 17): ventricular size and function can be assessed by CT, with inferior temporal resolution compared with CMR, typically with an increased radiation dose, and it is therefore not used serially for this indication; same, 'typically' kept."
+      }
     },
     {
       "page": "chd-overview",
@@ -2042,7 +2194,11 @@
       "items": [
         "which-test-in-adult-congenital-heart-disease-echo-cmr-ct"
       ],
-      "ref": "ov-esc-centre"
+      "ref": "ov-esc-centre",
+      "recheck": {
+        "agrees": true,
+        "note": "ESC 2020, section 3.3 (PDF page 16): 'Advanced imaging is usually best reserved for when patients are seen in the specialist centre rather than be repeated'; same, 'usually' kept."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2051,7 +2207,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-syn-rare"
+      "ref": "ap-syn-rare",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 synopsis, PDF page 45 (e159): isolated APVCs without an ASD are rare, carry a risk of RV volume overload similar to ASD physiology and confer risk for PAH. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2060,7 +2220,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-syn-common"
+      "ref": "ap-syn-common",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 synopsis, PDF page 45 (e159): right upper pulmonary vein to the SVC is named as one of the two most common isolated APVCs. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2069,7 +2233,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-syn-common"
+      "ref": "ap-syn-common",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 synopsis, PDF page 45 (e159): left upper pulmonary vein to the left innominate vein is named as the other most common isolated APVC. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2078,7 +2246,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-syn-scimitar"
+      "ref": "ap-syn-scimitar",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 synopsis, PDF page 45 (e159): the right-sided, typically right inferior, pulmonary vein connects to the IVC. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2087,7 +2259,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-syn-scimitar"
+      "ref": "ap-syn-scimitar",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 synopsis, PDF page 45 (e159): \"There may also be associated pulmonary sequestration, PA hypoplasia, and/or aortopulmonary collaterals\"; the \"may\" and \"and/or\" are kept."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2096,7 +2272,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-esc-isolated"
+      "ref": "ap-esc-isolated",
+      "recheck": {
+        "agrees": true,
+        "note": "ESC 2020 section 4.1.5, PDF page 31 (p592): APVCs occur not only with an ASD (typically sinus venosus defects) but can also be isolated. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2105,7 +2285,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-esc-common"
+      "ref": "ap-esc-common",
+      "recheck": {
+        "agrees": true,
+        "note": "ESC 2020 section 4.1.5, PDF page 31 (p592): \"Most common is the connection of the right upper pulmonary vein to the SVC\"; ESC names this one connection only, so the attributed difference is fair."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2114,7 +2298,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-esc-other"
+      "ref": "ap-esc-other",
+      "recheck": {
+        "agrees": true,
+        "note": "ESC 2020 section 4.1.5, PDF pages 31 to 32 (p592 to p593): the three other connections, and the scimitar vein's possible sequestration of the right lower lobe, are listed as stated, with the \"may\" kept."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2123,7 +2311,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-syn-size"
+      "ref": "ap-syn-size",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 synopsis, PDF page 45 (e159): shunt magnitude is not based on RV/LV diastolic compliance; vein size (typically representing the lung segment size) and the number of anomalous veins determine it. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2132,7 +2324,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-syn-multi"
+      "ref": "ap-syn-multi",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 synopsis, PDF page 45 (e159): having more than one APVC increases the risks for volume overload and PAH. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2141,7 +2337,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st5-single"
+      "ref": "ap-st5-single",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 5, PDF page 46 (e160): a single APVC is less likely than more than one to lead to cardiac symptoms and reduced functional capacity. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2150,7 +2350,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-t16"
+      "ref": "ap-t16",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 16 read from the page image, PDF page 45 (e159): shunt direction is left-to-right only for APVC and left-to-right, right-to-left or bidirectional for ASD. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2159,7 +2363,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-t16"
+      "ref": "ap-t16",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 16 read from the page image, PDF page 45 (e159): risk for paradoxical embolism is No for APVC and Yes for ASD. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2168,7 +2376,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-t16"
+      "ref": "ap-t16",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 16 read from the page image, PDF page 45 (e159): risk for hypoxemia is No for APVC and Yes for ASD. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2177,7 +2389,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-t16"
+      "ref": "ap-t16",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 16 read from the page image, PDF page 45 (e159): magnitude of shunt change over time is No for APVC and Yes for ASD. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2186,7 +2402,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-t16"
+      "ref": "ap-t16",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 16 read from the page image, PDF page 45 (e159): RV volume overload is Yes for both. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2195,7 +2415,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-t16"
+      "ref": "ap-t16",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 16 read from the page image, PDF page 45 (e159): risk for PAH is Yes for both. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2204,7 +2428,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-t16"
+      "ref": "ap-t16",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 16 read from the page image, PDF page 45 (e159): transcatheter option is No for APVC and Yes for ASD. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2213,7 +2441,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-syn-time"
+      "ref": "ap-syn-time",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 synopsis, PDF page 45 (e159): in theory, although not formally studied, the shunt magnitude should not increase over time as it is not directly influenced by RV/LV diastolic compliance. Both hedges are kept."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2222,7 +2454,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-syn-surgery"
+      "ref": "ap-syn-surgery",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 synopsis, PDF page 45 (e159): \"Cardiothoracic surgery is the only option for isolated APVCs.\" Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2231,7 +2467,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-r5"
+      "ref": "ap-r5",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 recommendation 5, PDF page 45 (e159), class 1 confirmed on the page image: symptoms and/or reduced functional capacity with RV volume overload and Qp:Qs ≥1.5, surgical repair recommended to improve symptoms and clinical outcomes. Matches, including the ≥ sign."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2240,7 +2480,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-r6"
+      "ref": "ap-r6",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 recommendation 6, PDF page 45 (e159), class 1 confirmed on the page image: at surgical ASD repair, APVC repair is recommended when technically feasible, to reduce left-to-right shunting and RV volume overload. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2249,7 +2493,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-r7"
+      "ref": "ap-r7",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 recommendation 7, PDF page 45 (e159), class 2a confirmed on the page image: asymptomatic, Qp:Qs ≥1.5, and one of the four listed findings; surgical repair is reasonable. All conditions, the \"or\" list and the purpose match."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2258,7 +2506,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-r8"
+      "ref": "ap-r8",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 recommendation 8, PDF page 45 (e159), class 3: No Benefit confirmed on the page image: normal to mildly enlarged RV and Qp:Qs <1.5, surgical repair not indicated given the absence of data to support benefit. Matches, including the < sign."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2267,7 +2519,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st5-fc"
+      "ref": "ap-st5-fc",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 5, PDF page 46 (e160): reduced functional capacity may be determined subjectively or objectively with formal CPET. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2276,7 +2532,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st6-cath"
+      "ref": "ap-st6-cath",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 6, PDF page 46 (e160): if a secundum defect can be closed in the catheterization laboratory and the APVC is isolated and small, shared decision-making may lead to a nonsurgical approach. Matches, \"may\" kept."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2285,7 +2545,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st6-leave"
+      "ref": "ap-st6-leave",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 6, PDF page 46 (e160): with surgical ASD repair and an APVC that is small, isolated and/or technically challenging (risk of postoperative pulmonary vein stenosis), the best approach may be to leave it unrepaired. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2294,7 +2558,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st7"
+      "ref": "ap-st7",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 7, PDF page 46 (e160): initial imaging cannot clarify how long the RV has been enlarged or whether changes have occurred over time. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2303,7 +2571,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st7-follow"
+      "ref": "ap-st7-follow",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 7, PDF page 46 (e160): it is reasonable to follow newly diagnosed patients; any evidence of progression or development of PAH may be an indication for repair. Matches, \"may\" kept."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2312,7 +2584,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st7-prog"
+      "ref": "ap-st7-prog",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 7, PDF page 46 (e160): whether RV changes meet the definition of \"progressive changes\" should be based on clinical observations over time. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2321,7 +2597,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st8"
+      "ref": "ap-st8",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 8, PDF page 46 (e160): the scenario (typically a single vein, normal to mildly enlarged RV, estimated low Qp:Qs) and the advice to direct workup elsewhere to avoid unnecessary surgery match."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2330,7 +2610,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-syn-scim-repair"
+      "ref": "ap-syn-scim-repair",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 synopsis, PDF page 45 (e159): scimitar vein has the same indications for repair as other isolated APVCs; the repair is more challenging (baffling to the left atrium behind the heart) with greater risks for thrombosis and postrepair pulmonary vein stenosis. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2339,7 +2623,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-esc-surgery"
+      "ref": "ap-esc-surgery",
+      "recheck": {
+        "agrees": true,
+        "note": "ESC 2020 section 4.1.5, PDF page 32 (p593): indications for surgery follow the principles for ASD closure, but technical suitability and operative risk must be weighed against the potential benefit. Matches and is attributed."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2348,7 +2636,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-esc-single"
+      "ref": "ap-esc-single",
+      "recheck": {
+        "agrees": true,
+        "note": "ESC 2020 section 4.1.5, PDF page 32 (p593): it is unusual for a single anomalous connection of only one pulmonary lobe to result in sufficient volume load to justify surgical repair. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2357,7 +2649,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-syn-tech"
+      "ref": "ap-syn-tech",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 synopsis, PDF page 45 (e159): direct anastomosis to the left atrium or left atrial appendage, for left-sided veins, is one of the two most common techniques. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2366,7 +2662,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-syn-tech"
+      "ref": "ap-syn-tech",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 synopsis, PDF page 45 (e159): baffling through a surgically created ASD, for right-sided veins, is the other most common technique. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2375,7 +2675,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-syn-warden"
+      "ref": "ap-syn-warden",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 synopsis, PDF page 45 (e159): the Warden procedure disconnects the proximal SVC, connects it to the right atrial appendage and uses the distal SVC to baffle the anomalous right-sided veins to the left atrium. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2384,7 +2688,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-syn-tech"
+      "ref": "ap-syn-tech",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 synopsis, PDF page 45 (e159): the source calls direct anastomosis and baffling through a created ASD \"the most common techniques\" and describes the Warden procedure separately. Matches, provided the page lists those two first, as the input order does."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2393,7 +2701,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-r1"
+      "ref": "ap-r1",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 recommendation 1, PDF page 44 (e158), class 1 confirmed on the page image: CMR recommended to assess pulmonary venous anatomy, RV size and function and Qp:Qs. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2402,7 +2714,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st1"
+      "ref": "ap-st1",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 1, PDF page 45 (e159): cross-sectional 3D CMR is superior to echocardiography and catheterization angiography for APVC anatomy, the connection to systemic veins/heart and the relation to the atrial septum. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2411,7 +2727,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st1-cta"
+      "ref": "ap-st1-cta",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 1, PDF page 45 (e159): \"CT angiography may also be utilized when CMR is not feasible.\" Matches, \"may\" kept."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2420,7 +2740,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st1-cmr"
+      "ref": "ap-st1-cmr",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 1, PDF page 45 (e159): CMR provides Qp:Qs and RV size and function and does not expose the patient to ionizing radiation. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2429,7 +2753,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-r4"
+      "ref": "ap-r4",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 recommendation 4, PDF page 44 (e158), class 2a confirmed on the page image: unrepaired APVCs with noninvasive evidence of, and/or risk factors for, PAH; catheterization can be useful to evaluate hemodynamics and aid in determining indication for repair. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2438,7 +2766,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st4-rf"
+      "ref": "ap-st4-rf",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 4, PDF page 46 (e160): risk factors may include older age, obstructive sleep apnea, additional intracardiac shunts and other known causes (eg connective tissue disease, portal hypertension). Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2447,7 +2779,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-r2"
+      "ref": "ap-r2",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 recommendation 2, PDF page 44 (e158), class 1 confirmed on the page image: without an indication for repair, routine cardiac imaging is recommended for serial evaluation of RV size and function and assessment of pulmonary hypertension. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2456,7 +2792,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st2"
+      "ref": "ap-st2",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 2, PDF page 46 (e160): regular echocardiography and/or CMR every 3 to 5 years allows detection of changes in RV size, RV function or development of PAH; stable findings provide reassurance. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2465,7 +2805,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-t17"
+      "ref": "ap-t17",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 17 read from the page image, PDF page 45 (e159): outpatient ACHD cardiologist 36–60, 24, 6–12 and 3–6 months for stages A to D. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2474,7 +2818,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-t17"
+      "ref": "ap-t17",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 17 read from the page image, PDF page 45 (e159): electrocardiogram 36–60, 24, 12 and 12 months for stages A to D. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2483,7 +2831,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-t17"
+      "ref": "ap-t17",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 17 read from the page image, PDF page 45 (e159): transthoracic echocardiogram 36–60, 24, 12 and 12 months for stages A to D. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2492,7 +2844,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-t17-note"
+      "ref": "ap-t17-note",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 17 footnote, PDF page 45 (e159): the columns are physiological stages A to D and the footnote points to Section 2.2 for the ACHD anatomic and physiological classification system. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2501,7 +2857,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-t17-note"
+      "ref": "ap-t17-note",
+      "recheck": {
+        "agrees": true,
+        "note": "Table 17 footnote, PDF page 45 (e159): \"For recommendations on CMR and CT angiography, see Section 4.1.4, supportive text for recommendations #1–3.\" Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2510,7 +2870,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-r3"
+      "ref": "ap-r3",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 recommendation 3, PDF page 44 (e158), class 1 confirmed on the page image: repaired APVCs with dyspnea on exertion and/or reduced functional capacity; CMR or CT angiography recommended to evaluate for venous obstruction or residual shunt. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2519,7 +2883,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st3-risk"
+      "ref": "ap-st3-risk",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 3, PDF page 46 (e160): after surgical repair there is risk for pulmonary vein/baffle stenosis and, if a Warden procedure is performed, SVC obstruction. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2528,7 +2896,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st3-factors"
+      "ref": "ap-st3-factors",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 3, PDF page 46 (e160): risk relates to age at repair (younger age confers greater risk), complexity of repair and length of the venous connection/baffle. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2537,7 +2909,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st3-scim"
+      "ref": "ap-st3-scim",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 3, PDF page 46 (e160): scimitar vein repair appears to confer higher risk because of the length and location of the surgical repair. Matches, \"appears\" kept."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2546,7 +2922,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st3-monitor"
+      "ref": "ap-st3-monitor",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 3, PDF page 46 (e160): routine imaging may be indicated to monitor the repair, and it is indicated for any heart failure symptoms. Matches, with \"may be\" and \"is\" kept apart."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2555,7 +2935,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st3-echo"
+      "ref": "ap-st3-echo",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 3, PDF page 46 (e160): echocardiography may image the APVC routed to the left atrium, detect abnormal Doppler pulmonary venous flow consistent with obstruction, and/or show signs of pulmonary hypertension. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2564,7 +2948,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st3-asx"
+      "ref": "ap-st3-asx",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 3, PDF page 46 (e160): in asymptomatic patients with no echocardiographic 2-dimensional Doppler abnormalities, cross-sectional imaging is not indicated. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2573,7 +2961,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st3-cross"
+      "ref": "ap-st3-cross",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 3, PDF page 46 (e160): any heart failure symptoms and/or echocardiographic abnormalities may raise concern for pulmonary venous obstruction and warrant cross-sectional imaging. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2582,7 +2974,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-st3-detail"
+      "ref": "ap-st3-detail",
+      "recheck": {
+        "agrees": true,
+        "note": "ACC/AHA 2025 supportive text 3, PDF page 46 (e160): CMR or CT angiography provides more detailed imaging of the APVC/baffle connection to the left atrium. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2591,7 +2987,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-gw-pv"
+      "ref": "ap-gw-pv",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2024 text, section 8 \"Pulmonary vein pathologies\", list for all pulmonary vein abnormalities: RV and LV volumes (indexed to BSA) and EFs, LV mass (indexed to BSA), RA and LA size (qualitative). Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2600,7 +3000,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-gw-optional"
+      "ref": "ap-gw-optional",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2024, section 8: \"and area ± volume (quantitative)\" is set in italics in the article XML, and the introduction to the disease-specific section says italic items are optional. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2609,7 +3013,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-gw-qp"
+      "ref": "ap-gw-qp",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2024 text, section 8: Qp and flow in individual pulmonary veins, with the subtraction estimate from pulmonary arterial flow when direct measurement is not possible (\"may be estimated\"). Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2618,7 +3026,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-gw-shunt"
+      "ref": "ap-gw-shunt",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2024 text, section 8 PAPVC entry says \"See section 7 for additional reporting elements\"; section 7 (shunt lesions) lists Qp, Qs and Qp:Qs ratio. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2627,7 +3039,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-gw-t3"
+      "ref": "ap-gw-t3",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2024 text, Table 3, pre-tricuspid shunts row: Qp from total pulmonary venous flow, RPA + LPA, main pulmonary artery flow or RV stroke volume; Qs from AAo, SVC + IVC, SVC + DA (descending aorta) or LV stroke volume. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2636,7 +3052,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-gw-papvc"
+      "ref": "ap-gw-papvc",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2024 text, section 8 PAPVC entry: connection of individual pulmonary veins with detailed description of anomalous connections, such as distance to cavo-atrial junction and above or below main bronchi and azygos vein. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2645,7 +3065,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-gw-papvc-assoc"
+      "ref": "ap-gw-papvc-assoc",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2024 text, section 8 PAPVC entry: associated lesions (e.g. sinus venosus or secundum atrial septal defect, VSD). Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2654,7 +3078,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-gw-scim"
+      "ref": "ap-gw-scim",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2024 text, section 8 scimitar syndrome entry: similar to PAPVCs, plus description of the scimitar vein including distance to cavo-atrial junction and relationship to diaphragm. Matches."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2663,7 +3091,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-gw-scim-sten"
+      "ref": "ap-gw-scim-sten",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2024 text, section 8 scimitar syndrome entry: \"Location and extent of stenosis (if present)\". Matches; \"any stenosis\" keeps the condition."
+      }
     },
     {
       "page": "anomalous-pulmonary-veins",
@@ -2672,7 +3104,11 @@
       "items": [
         "anomalous-pulmonary-venous-connections"
       ],
-      "ref": "ap-gw-scim-assoc"
+      "ref": "ap-gw-scim-assoc",
+      "recheck": {
+        "agrees": true,
+        "note": "SCMR 2024 text, section 8 scimitar syndrome entry: associated cardiac and pulmonary lesions (systemic arterial collateral from abdominal aorta, lung sequestration, ipsilateral RPA and lung hypoplasia). Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2681,7 +3117,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-t2-definite"
+      "ref": "sa-t2-definite",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 2 (p. e1205), definite row: noncaseating granuloma on histology of myocardial tissue (endomyocardial biopsy or other myocardial specimens), no alternative cause. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2690,7 +3130,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-t2-highly"
+      "ref": "sa-t2-highly",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 2 (p. e1205), highly probable row: all 4 of confirmed extracardiac sarcoidosis, consistent clinical findings, a CMR or FDG-PET finding, and other causes excluded. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2699,7 +3143,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-t2-probable-hist"
+      "ref": "sa-t2-probable-hist",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 2 (p. e1205), probable row with histological extracardiac diagnosis: both one type of cardiac finding (clinical, or CMR or FDG-PET) and other causes excluded. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2708,7 +3156,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-t2-probable-nohist"
+      "ref": "sa-t2-probable-nohist",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 2 (p. e1205), probable row without histological or clinical extracardiac diagnosis: all 3 of both CMR and FDG-PET findings, 1 or more clinical findings, other causes excluded. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2717,7 +3169,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-t2-possible"
+      "ref": "sa-t2-possible",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 2 (p. e1205), last row: with or without a histological or clinical extracardiac diagnosis, not meeting definite, highly probable or probable. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2726,7 +3182,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-t2-clinical"
+      "ref": "sa-t2-clinical",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Table 2 footnote (p. e1205): unexplained left or right ventricular dysfunction, ventricular arrhythmias, or high-grade heart block, with 'may include'. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2735,7 +3195,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-insufficient"
+      "ref": "sa-insufficient",
+      "recheck": {
+        "agrees": true,
+        "note": "Read 'Current diagnostic algorithms' (p. e1201): multimodality imaging by itself is insufficient for confirming the diagnosis. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2744,7 +3208,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-hrs-probable"
+      "ref": "sa-hrs-probable",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the HRS 2014 criteria box (p. 1306): probable if histological extracardiac sarcoidosis, one or more of the listed findings, and other causes for the cardiac manifestations reasonably excluded. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2753,7 +3221,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-hrs-list"
+      "ref": "sa-hrs-list",
+      "recheck": {
+        "agrees": true,
+        "note": "Read item b of the HRS 2014 criteria box (p. 1306): the list includes patchy uptake on dedicated cardiac PET and LGE on CMR, each 'in a pattern consistent with CS'. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2762,7 +3234,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-hrs-adequate"
+      "ref": "sa-hrs-adequate",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the footnote of the HRS 2014 criteria box (p. 1306): in general, 'probable involvement' is considered adequate to establish a clinical diagnosis. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2771,7 +3247,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t10-major"
+      "ref": "sa-jcs-t10-major",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 10 (p. 2360), major criterion (a): high-grade AV block (including complete AV block) or fatal ventricular arrhythmia (e.g. sustained VT, VF). Matches; the supplied quote shows (d) and (e), but the table itself supports the line."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2780,7 +3260,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t10-major"
+      "ref": "sa-jcs-t10-major",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 10 (p. 2360), major criterion (b): basal thinning of the ventricular septum or abnormal ventricular wall anatomy (aneurysm, thinning of the middle or upper septum, regional wall thickening). Matches; the supplied quote shows (d) and (e) only."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2789,7 +3273,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t10-major"
+      "ref": "sa-jcs-t10-major",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 10 (p. 2360), major criterion (c): LV contractile dysfunction (LVEF less than 50%) or focal ventricular wall asynergy. Matches; the supplied quote shows (d) and (e) only."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2798,7 +3286,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t10-major"
+      "ref": "sa-jcs-t10-major",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 10 (p. 2360), major criterion (d): gallium-67 citrate scintigraphy or FDG-PET shows abnormally high tracer accumulation in the heart. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2807,7 +3299,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t10-major"
+      "ref": "sa-jcs-t10-major",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 10 (p. 2360), major criterion (e): gadolinium-enhanced MRI shows delayed contrast enhancement of the myocardium. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2816,16 +3312,24 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-aha-jcs"
+      "ref": "sa-aha-jcs",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 'Current diagnostic algorithms' (p. e1201): the most recent Japanese guideline does not require biopsy evidence of noncaseating granulomas and is the only one with an imaging algorithm for isolated disease. Matches; that paragraph dates the Japanese guideline's publication 2019, while its Figure 2 calls it JCS 2016."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
       "section": "categories",
-      "text": "Minor criteria: abnormal ECG (ventricular arrhythmias, bundle branch block, axis deviation or abnormal Q waves); perfusion defects on SPECT; monocyte infiltration with moderate or severe interstitial fibrosis on endomyocardial biopsy.",
+      "text": "Minor criteria: abnormal ECG (nonsustained VT or multifocal or frequent PVCs, bundle branch block, axis deviation or abnormal Q waves); perfusion defects on SPECT; monocyte infiltration with moderate or severe interstitial fibrosis on endomyocardial biopsy.",
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t10-minor"
+      "ref": "sa-jcs-t10-minor",
+      "recheck": {
+        "agrees": true,
+        "note": "First reading: Read Table 10 (p. 2360), minor criteria (f) to (h). The ECG criterion limits ventricular arrhythmias to nonsustained VT and multifocal or frequent premature ventricular contractions; the line drops that limit, so it reads as any ventricular arrhythmia, including the sustained VT that is major criterion (a). The SPECT and biopsy parts match. Second reading, after the fix: Read JCS 2016 Table 10 (p. 2360, PDF page 32), minor criteria (f) to (h). The ECG criterion now carries the source's limit on ventricular arrhythmias (nonsustained VT, multifocal or frequent premature ventricular contractions), with bundle branch block, axis deviation or abnormal Q waves; SPECT perfusion defects and the biopsy criterion (monocyte infiltration and moderate or severe interstitial fibrosis) match. The first reading's point is answered."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2834,7 +3338,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t10-rule"
+      "ref": "sa-jcs-t10-rule",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 10 (p. 2360): cardiac involvement is strongly suggested by two or more of the five major criteria, or one major and two or more of the three minor criteria. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2843,7 +3351,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t10-clinical"
+      "ref": "sa-jcs-t10-clinical",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 10 (p. 2360), clinical diagnosis group: granulomas in organs other than the heart with cardiac involvement strongly suggested, or findings strongly suggestive of pulmonary or ophthalmic sarcoidosis, at least 2 of the five laboratory findings, and cardiac involvement strongly suggested. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2852,7 +3364,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t11-clinical"
+      "ref": "sa-jcs-t11-clinical",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 11 (p. 2361), clinical diagnosis group: criterion (d) and at least three other major criteria (a) to (e). Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2861,7 +3377,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t11-prereq"
+      "ref": "sa-jcs-t11-prereq",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 11 (p. 2361), prerequisites 1 to 3: no clinical findings of sarcoidosis outside the heart, no abnormal gallium or FDG accumulation outside the heart, and chest CT with no shadow along the lung lymphatic tracts 'or no' hilar and mediastinal lymphadenopathy (minor axis > 10 mm). Matches, reading the source's 'or no' as neither finding present."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2870,7 +3390,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t11-rule-out"
+      "ref": "sa-jcs-t11-rule-out",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 11 note 3 (p. 2361): coronary artery disease and other inflammatory myocardial diseases should be ruled out. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2879,7 +3403,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-fig2-normal"
+      "ref": "sa-fig2-normal",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Figure 2 from the page image (p. e1204): normal CMR (normal EF, no WMA, no LGE) with low clinical suspicion leads to 'cardiac sarcoidosis is unlikely', evaluate for other causes, monitor for worsening symptoms with interval retesting particularly in those with systemic sarcoidosis. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2888,7 +3416,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-fig2-normal"
+      "ref": "sa-fig2-normal",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Figure 2 from the page image (p. e1204): normal CMR with high clinical suspicion leads to cardiac PET FDG. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2897,7 +3429,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-fig2-inconclusive"
+      "ref": "sa-fig2-inconclusive",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Figure 2 from the page image (p. e1204): inconclusive CMR (nonspecific LGE) leads to cardiac PET FDG. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2906,7 +3442,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-fig2-consistent"
+      "ref": "sa-fig2-consistent",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Figure 2 from the page image (p. e1204): CMR consistent with CS (LGE in a typical pattern) leads to evaluating for extracardiac sarcoidosis; if present, probable or highly probable depending on clinical and imaging findings; if no evidence, consider endomyocardial biopsy. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2915,7 +3455,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-fig2-cmr-alone"
+      "ref": "sa-fig2-cmr-alone",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Figure 2 box and caption (p. e1204): if the diagnosis is by CMR alone, consider cardiac PET FDG to guide decision-making for treatment. Matches, hedge kept."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2924,7 +3468,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-fig2-start"
+      "ref": "sa-fig2-start",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Figure 2 and its caption (p. e1204): a proposed algorithm, 'not all scenarios can be fully accounted for', starting from clinical suspicion with cardiac MRI with gadolinium. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2933,7 +3481,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-redflags"
+      "ref": "sa-redflags",
+      "recheck": {
+        "agrees": true,
+        "note": "Read 'Classic manifestations' (p. e1198): unexplained high-grade AV block under 60 years, unexplained ventricular arrhythmia, or echo findings (reduced LVEF, regional wall aneurysm, basal septal thinning) without coronary artery disease or another explanation. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2942,7 +3494,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-normal-echo"
+      "ref": "sa-normal-echo",
+      "recheck": {
+        "agrees": true,
+        "note": "Read 'Electrocardiography and echocardiography' (p. e1198): both ECG and echo may be normal, so CMR and FDG-PET are the fundamental imaging modalities for accurately diagnosing it. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2951,7 +3507,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-initial"
+      "ref": "sa-initial",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the CMR section (p. e1200): center-specific variations; in general CMR is frequently the initial test at low clinical suspicion, and both may be pursued simultaneously when pretest probability is higher. Matches, hedges kept."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2960,7 +3520,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-pet-should"
+      "ref": "sa-pet-should",
+      "recheck": {
+        "agrees": true,
+        "note": "Read 'Cardiac PET' (p. e1200): FDG-PET should also be performed if a high pretest probability remains despite negative, nondiagnostic or equivocal CMR, or when CMR is contraindicated. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2969,7 +3533,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-pet-with-cmr"
+      "ref": "sa-pet-with-cmr",
+      "recheck": {
+        "agrees": true,
+        "note": "Read 'Cardiac PET' (p. e1200): FDG-PET is generally performed in conjunction with CMR to assess disease activity and monitor treatment response. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2978,7 +3546,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-fig2-normal-pet"
+      "ref": "sa-fig2-normal-pet",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Figure 2 from the page image (p. e1204): normal cardiac PET (no FDG uptake, no perfusion defects) with low clinical suspicion leads to evaluating for alternative explanations for the LGE pattern vs burnt out sarcoidosis (scar with no further inflammation). Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2987,7 +3559,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-fig2-cad"
+      "ref": "sa-fig2-cad",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the 'Helpful tests to consider' box of Figure 2 from the page image (p. e1204): evaluation for coronary artery disease (CCTA or invasive angiography) if areas of scar or perfusion/metabolism mismatch on nuclear imaging. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -2996,7 +3572,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-fig2-ecs"
+      "ref": "sa-fig2-ecs",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the extracardiac box of Figure 2 from the page image (p. e1204): if not already known, high-resolution chest CT; if pulmonary findings, consider bronchoscopy with bronchoalveolar lavage and endobronchial biopsy; evaluate other organ systems and potential biopsy sites. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3005,7 +3585,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-car-cv07c"
+      "ref": "sa-car-cv07c",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CV07C recommendations 1 and 1.1 (p. 22): TTE as the initial modality and cardiac MRI next if further imaging is required, both marked with two up arrows, which the guideline's key defines as strong. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3014,7 +3598,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-car-pet"
+      "ref": "sa-car-pet",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CV07C recommendation 1.3 (p. 22): in suspected cardiac sarcoidosis FDG-PET-CT is recommended, two up arrows (strong). Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3023,7 +3611,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-hrs-screen"
+      "ref": "sa-hrs-screen",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the HRS 2014 screening box (p. 1307), class IIa item 2: CMR or FDG-PET at a center with experience in the imaging protocols can be useful with one or more abnormalities on initial screening by symptoms, ECG or echo, in biopsy-proven extracardiac sarcoidosis. Matches, class matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3032,7 +3624,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-hrs-screen-no"
+      "ref": "sa-hrs-screen-no",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the HRS 2014 screening box (p. 1307), class III: CMR or FDG-PET is not recommended for patients without abnormalities on initial screening by symptoms, ECG or echo. Matches, class matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3041,7 +3637,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-hrs-avb-tests"
+      "ref": "sa-hrs-avb-tests",
+      "recheck": {
+        "agrees": true,
+        "note": "Read HRS 2014 section 4.2 and Figure 4 (p. 1310): for unexplained Mobitz II or third-degree AV block under 60 years, initial testing should include chest CT for pulmonary sarcoid and CMR or FDG-PET. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3050,7 +3650,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-hallmark"
+      "ref": "sa-hallmark",
+      "recheck": {
+        "agrees": true,
+        "note": "Read 'Cardiac PET' (p. e1200): the hallmark is multifocal FDG uptake, particularly with resting perfusion defects (e.g. perfusion-metabolism mismatch) or with extracardiac inflammation. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3059,7 +3663,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-complementary"
+      "ref": "sa-complementary",
+      "recheck": {
+        "agrees": true,
+        "note": "Read 'Cardiac PET' (p. e1200): when PET (or CMR) findings are inconclusive, abnormal findings on both are complementary and may increase the likelihood of diagnosis. Matches, hedge kept."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3068,7 +3676,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-septal"
+      "ref": "sa-septal",
+      "recheck": {
+        "agrees": true,
+        "note": "Read 'Cardiac PET' (p. e1200): occasionally focal FDG uptake in the septum, with or without corresponding LGE, can be the only imaging evidence, particularly in patients presenting with heart block. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3077,16 +3689,24 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-burnt"
+      "ref": "sa-burnt",
+      "recheck": {
+        "agrees": true,
+        "note": "Read 'Cardiac PET' (p. e1200): disease can be present without myocardial FDG uptake when 'burned out', with metabolically active granulomas replaced by inactive fibrotic tissue. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
       "section": "categories",
-      "text": "With explanted hearts as the reference: any FDG uptake, sensitivity 100% and specificity 33%; more specific patterns (multiple noncontiguous perfusion defects with FDG uptake, or multifocal cardiac with extracardiac FDG uptake), 83% and 100%.",
+      "text": "With explanted hearts as the reference: any FDG uptake, sensitivity 100% and specificity 33%; more specific patterns (e.g. multiple noncontiguous perfusion defects with FDG uptake, or multifocal cardiac with extracardiac FDG uptake), 83% and 100%.",
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-pattern-pet"
+      "ref": "sa-pattern-pet",
+      "recheck": {
+        "agrees": true,
+        "note": "First reading: Read 'Cardiac PET' (p. e1200): with explanted-heart histology as the reference, any uptake pattern 100% and 33%; more specific patterns 83% and 100%. Numbers match; the source gives the two patterns as examples ('eg'), which the line lists without that word. Second reading, after the fix: Read AHA 2024 'Cardiac PET' (p. e1200, PDF page 4): with histology from explanted hearts as the reference, any FDG uptake pattern 100% sensitivity and 33% specificity; more specific patterns 83% and 100%. The numbers match and the two patterns are now given as examples ('e.g.'), as in the source, which answers the first reading."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3095,7 +3715,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-falsepos"
+      "ref": "sa-falsepos",
+      "recheck": {
+        "agrees": true,
+        "note": "Read 'Cardiac PET' (p. e1200): false positives may come from incomplete physiological suppression or glucose upregulation in ischemic (hibernating) myocardium, other dilated, inflammatory or genetic cardiomyopathy, or recent myocardial infarction. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3104,7 +3728,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-falsepos-procedure"
+      "ref": "sa-falsepos-procedure",
+      "recheck": {
+        "agrees": true,
+        "note": "Read 'Cardiac PET' (p. e1200): recent cardiac procedures such as ablation for ventricular arrhythmias may cause acute inflammation and a false-positive study. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3113,7 +3741,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-surveillance"
+      "ref": "sa-surveillance",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the text under Table 3 (p. e1207): optimal timing and frequency of surveillance FDG-PET during active treatment while immunosuppression is adjusted are not well established; 3- to 6-month intervals are typically used. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3122,7 +3754,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-path-frequent"
+      "ref": "sa-path-frequent",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the CMR section (p. e1199): in gross pathology of histologically diagnosed cases, LV subepicardial, septal, LV multifocal or RV free wall involvement was seen in > 90% (pathology-frequent features). Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3131,7 +3767,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-path-rare"
+      "ref": "sa-path-rare",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1199: the four pathology-rare features (no gross myocardial involvement, isolated LV mid-myocardial, isolated LV subendocardial, no septal involvement) are listed as rare or absent in histologically diagnosed disease. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3140,7 +3780,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-path-504"
+      "ref": "sa-path-504",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1199: 504 people with biopsy-proven extracardiac sarcoidosis, pathology-frequent LGE 20.4%, pathology-rare LGE 11.5%, the remaining had no myocardial LGE. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3149,7 +3793,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-path-risk"
+      "ref": "sa-path-risk",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1199: pathology-frequent LGE was associated with a high risk of arrhythmic events independently of LVEF and extent of LGE. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3158,7 +3806,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-path-lowrisk"
+      "ref": "sa-path-lowrisk",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1200: absence of pathology-frequent LGE was associated with a low risk of arrhythmic events, even in the presence of LGE or abnormal LVEF. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3167,7 +3819,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-pattern-likelihood"
+      "ref": "sa-pattern-likelihood",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1200: the pattern of LGE can be used to better understand the likelihood of the disease, and certain patterns are more likely to be associated with adverse prognosis. Matches, hedges kept."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3176,7 +3832,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-lge-cause"
+      "ref": "sa-lge-cause",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1199: myocardial LGE can occur because of sarcoidosis-related inflammation or fibrosis/scar. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3185,7 +3845,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-lge-meta"
+      "ref": "sa-lge-meta",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1199: meta-analysis of 17 studies and 1031 individuals, clinical criteria as reference, non-ischemic LGE patterns as a positive case, sensitivity 95% and specificity 85%. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3194,7 +3858,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-lge-prog"
+      "ref": "sa-lge-prog",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1199: LGE is described as the strongest predictor for all-cause mortality and sustained ventricular arrhythmia among people with known or suspected disease. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3203,7 +3871,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-no-pattern"
+      "ref": "sa-no-pattern",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1200: no LGE patterns are sufficient for the diagnosis, and even with pathology-frequent LGE, cardiac or extracardiac tissue confirmation may still be helpful. Matches, 'may' kept."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3212,7 +3884,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-gcm"
+      "ref": "sa-gcm",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1200: other processes (eg, giant-cell myocarditis) may have CMR findings indistinguishable from cardiac sarcoidosis. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3221,7 +3897,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-interreader"
+      "ref": "sa-interreader",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1200: CMR interpretation may be subject to interreader interpretation because the findings are nonspecific. Matches, 'may' kept."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3230,7 +3910,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-no-lge"
+      "ref": "sa-no-lge",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1200: absence of LGE does not fully exclude the disease because early cardiac involvement may exist before LGE appears. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3239,7 +3923,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-npv"
+      "ref": "sa-npv",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1200: CMR offers a high negative predictive value, both to rule out disease and to identify patients with a low event rate. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3248,7 +3936,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-competing"
+      "ref": "sa-competing",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1200: CMR can be useful in evaluating for competing causes (arrhythmogenic RV cardiomyopathy, myocarditis, prior myocardial infarction). Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3257,7 +3949,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-fig4"
+      "ref": "sa-fig4",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 Figure 4 (e1211) from the page image: after 'No' to all three ICD boxes, the next step is 'CMR may be considered'; the caption says the figure is adapted from the HRS 2014 statement (reference 48). Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3266,7 +3962,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-fig4-lge"
+      "ref": "sa-fig4-lge",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 Figure 4 (e1211) from the page image: no LGE leads to the red (Class III) box 'ICD is not recommended; patient should be followed for deterioration in ventricular function'; LGE leads to 'an electrophysiologic study may be considered', positive to 'ICD can be useful' (Class IIa colour), negative to the same red box. Matches, classes match the legend."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3275,7 +3975,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-fig4-2017"
+      "ref": "sa-fig4-2017",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 4 caption (e1211): the 2017 AHA/ACC/HRS guideline used a slightly different algorithm, with LVEF >35% plus syncope, or scar on CMR or FDG-PET, or an indication for permanent pacing, making an ICD a Class IIa recommendation. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3284,7 +3988,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-hrs-lge"
+      "ref": "sa-hrs-lge",
+      "recheck": {
+        "agrees": true,
+        "note": "Read HRS 2014 p1307: no specific LGE pattern is pathognomonic, so images must be interpreted in the context of the history and by a cardiologist or radiologist with specific expertise. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3293,7 +4001,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-hrs-patchy"
+      "ref": "sa-hrs-patchy",
+      "recheck": {
+        "agrees": true,
+        "note": "Read HRS 2014 p1307: the most commonly described pattern is one or more patchy regions of LGE atypical for infarction (sparing the endocardial border, not in a prior-infarct distribution). Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3302,7 +4014,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-hrs-mi"
+      "ref": "sa-hrs-mi",
+      "recheck": {
+        "agrees": true,
+        "note": "Read HRS 2014 p1307: many other LGE patterns, and even one typical for prior myocardial infarction, can also represent cardiac sarcoidosis. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3311,7 +4027,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-lge-site"
+      "ref": "sa-jcs-lge-site",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 p2350, section c (recommendation grade A): LGE reported relatively frequently in the septum near the base and in the lateral wall, at lower frequencies elsewhere, and in epicardial myocardium and in all layers. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3320,7 +4040,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-lge-modest"
+      "ref": "sa-jcs-lge-modest",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 pp2350-2351: the disease is characterized by clear late enhancement, but some cases showed only modest late enhancement in the middle layer of the myocardium. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3329,7 +4053,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-lge-area"
+      "ref": "sa-jcs-lge-area",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 p2351: reports describe that the area of late enhancement relates to the severity of LV enlargement and LV dysfunction (dilated cardiomyopathy-like pattern). Matches, 'reported' kept."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3338,7 +4066,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-t1-wasog"
+      "ref": "sa-t1-wasog",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 Table 1 continued (e1203): the WASOG 2014 row requires granulomatous inflammation in another organ and 1 of a list that includes 'T2 prolongation on CMR', and alternative causes reasonably excluded. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3347,7 +4079,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-t1-others"
+      "ref": "sa-t1-others",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 Table 1 (e1202): the HRS 2014 and JCS 2016 rows list LGE on CMR but no T2 finding anywhere in their criteria. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3356,7 +4092,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-fdg-active"
+      "ref": "sa-fdg-active",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1205: there is no perfect method to assess the degree of inflammation, and cardiac FDG uptake correlates well with clinical evidence of active disease. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3365,7 +4105,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-stir"
+      "ref": "sa-jcs-stir",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 p2350, section b (recommendation grade B): T2-weighted STIR with black-blood pulses delineates edema (water retention) as a hyper-intense signal area. Matches, grade matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3374,7 +4118,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-stir-views"
+      "ref": "sa-jcs-stir-views",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 p2350: the short axis view is commonly used, but the two-chamber or four-chamber view should also be used to assess for apical myocardial edema. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3383,7 +4131,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-stir-read"
+      "ref": "sa-jcs-stir-read",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 p2350: STIR images are assessed by visual inspection or comparison with late-enhanced images, and further studies should look at the relation to disease activity. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3392,7 +4144,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t9-pale"
+      "ref": "sa-jcs-t9-pale",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 Table 9 (p2350): 'Late enhancement of left ventricular myocardium: Edema (pale) and fibrosis (clear)'. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3401,7 +4157,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-with-pet"
+      "ref": "sa-jcs-with-pet",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 section d (pp2351-2352, isolated cardiac sarcoidosis): findings of cardiac MRI should be evaluated together with FDG-PET to assess disease activity. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3410,7 +4170,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-treat"
+      "ref": "sa-jcs-treat",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 section e (pp2352-2353, recommendation grade C1): the four reported changes after corticosteroids and immunosuppressive drugs are as stated, and no consensus was reached on cardiac MRI as a measure of treatment appropriateness or efficacy. Matches, grade matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3419,7 +4183,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t2map"
+      "ref": "sa-jcs-t2map",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 section f (p2353): disease activity assessment using T2 mapping is expected to be useful, and future studies are needed. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3428,7 +4196,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-scmr-steps"
+      "ref": "sa-scmr-steps",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR 2020 p13, cardiac sarcoidosis: 1. LV structure and function, 2. Advanced tissue characterization, 3. LGE. Matches (no item is marked optional in the source either)."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3437,7 +4209,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-scmr-goals"
+      "ref": "sa-scmr-goals",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCMR 2020 p13: goals are LV mass, volumes and global function by cine, scar (LGE and T1 mapping), and inflammation/edema (T2-weighted imaging or T2 mapping). Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3446,7 +4222,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-hrs-protocols"
+      "ref": "sa-hrs-protocols",
+      "recheck": {
+        "agrees": true,
+        "note": "Read HRS 2014 p1316: use of the standardized CMR protocols published by SCMR is advised. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3455,7 +4235,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-hrs-centers"
+      "ref": "sa-hrs-centers",
+      "recheck": {
+        "agrees": true,
+        "note": "Read HRS 2014 p1316: the writing group suggests CMR be performed and interpreted at centers with experience in CMR imaging and LGE interpretation in cardiac sarcoidosis. Matches, 'suggests' kept."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3464,7 +4248,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-no-prep"
+      "ref": "sa-no-prep",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1200: a practical advantage of CMR compared with cardiac FDG-PET is that patient preparation before the test is not needed. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3473,7 +4261,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-fusion"
+      "ref": "sa-fusion",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1198: fusion of cardiac FDG-PET and CMR images may be helpful when both the software and clinical expertise are available. Matches, 'may' and the condition kept."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3482,7 +4274,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t8-stir"
+      "ref": "sa-jcs-t8-stir",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 Table 8 (p2350) from the page image: myocardial edema row is T2W BB with STIR; SA, VLA, HLA; ≥10 mm (sign confirmed on the image); obtain images before contrast injection. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3491,7 +4287,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t8-survey"
+      "ref": "sa-jcs-t8-survey",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 Table 8 (p2350): anatomical row is T1W BB, axial, 8 to 10 mm, examine from the aortic arch to the infradiaphragmatic region. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3500,7 +4300,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t9-cine"
+      "ref": "sa-jcs-t9-cine",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 Table 9 (p2350), item 1: evaluate for basal thinning of the ventricular septum, regional ventricular aneurysm, myocardial thinning inconsistent with coronary blood flow, and presence or absence of hypertrophy, mainly on cine. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3509,7 +4313,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t9-rv"
+      "ref": "sa-jcs-t9-rv",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 Table 9 (p2350): for late enhancement of right ventricular myocardium, preferably a 3.0T instrument should be used. Matches, 'preferably' kept."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3518,7 +4326,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-ege"
+      "ref": "sa-jcs-ege",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 p2351: early enhancement is assessed within 1 to 3 minutes after contrast with an inversion time of around 400 msec; no findings possibly related to cardiac sarcoidosis have been obtained; further studies should be conducted. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3527,7 +4339,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-t9-extra"
+      "ref": "sa-jcs-t9-extra",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 Table 9 (p2350), item 3, extracardiac findings: hilar lymphadenopathy, lung lesions, hepatic lesions, etc. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3536,7 +4352,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-prep"
+      "ref": "sa-prep",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1200: the metabolic switch suppresses normal FDG uptake in the heart and, 'in theory', can be induced by prolonged fasting and a lipid-rich/carbohydrate-deprived (ketogenic) diet for a minimum of 24 hours before the examination. Matches, 'in theory' kept."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3545,7 +4365,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-suppress"
+      "ref": "sa-suppress",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1200: suppression is achieved in about 80% of subjects following the ketogenic diet for at least 24 hours, and up to 95% within 72 hours of ketosis. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3554,7 +4378,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-wholebody"
+      "ref": "sa-wholebody",
+      "recheck": {
+        "agrees": true,
+        "note": "Read AHA 2024 e1200: with clinical suspicion for extracardiac sarcoidosis, or no recent study evaluating for it, a limited whole-body PET study should be performed with the same FDG injection. Matches."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3563,7 +4391,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-prep"
+      "ref": "sa-jcs-prep",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 p2353, section 2.7a (recommendation grade A): it is recommended that patients fast for 12 hours, eat a low-carbohydrate meal with less than 5 g carbohydrate, and receive heparin immediately before the examination. Matches, attributed, threshold and grade match."
+      }
     },
     {
       "page": "cardiac-sarcoidosis",
@@ -3572,7 +4404,11 @@
       "items": [
         "cardiac-sarcoidosis-by-cmr-lge-patterns-oedema-when-fdg-pet"
       ],
-      "ref": "sa-jcs-fast"
+      "ref": "sa-jcs-fast",
+      "recheck": {
+        "agrees": true,
+        "note": "Read JCS 2016 p2353: a recent report has described that longer fasting (18 hours) is more effective. Matches, attributed as a report."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3581,7 +4417,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-t1-position"
+      "ref": "lf-t1-position",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 1 on journal p1750 (PDF p4): the device position row lists embolization/migration, implantation depth or protrusion, and malalignment. Same three items."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3590,7 +4430,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-t1-leak"
+      "ref": "lf-t1-leak",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 1 (PDF p4): the residual leak row lists LAA contrast patency in the distal LAA, visible PDL at sealing device components, PDL dimensions and plausible PDL mechanisms. Same four items."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3599,7 +4443,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-t1-drt"
+      "ref": "lf-t1-drt",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 1 (PDF p4): any HAT across the atrial device surface, characterised by device-specific algorithms. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3608,7 +4456,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-t1-around"
+      "ref": "lf-t1-around",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 1 (PDF p4): impingement or interference with the LUPV, mitral valve, pulmonary artery or circumflex coronary artery. Same four structures."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3617,7 +4469,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-t1-peri"
+      "ref": "lf-t1-peri",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 1 (PDF p4): the pericardium row says pericardial effusion. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3626,7 +4482,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-landing"
+      "ref": "lf-landing",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the device position section (PDF p6): position is evaluated relative to the intended landing zone, which is device design specific. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3635,7 +4495,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-disc"
+      "ref": "lf-disc",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p6 running onto p7: the disc is intended to cover the imaginary line from the tip of the LUPV ridge to the circumflex artery, and the anchoring lobe to sit two-thirds distal to the level of the circumflex artery. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3644,7 +4508,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-plug"
+      "ref": "lf-plug",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p7: plug devices are intended to cover the anatomical ostium, a line from the circumflex artery to a point about 10 to 20 mm inside the LAA measured from the tip of the LUPV ridge, in coaxial alignment perpendicular to the main lobe's axis. Same numbers and conditions."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3653,7 +4521,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-protrusion"
+      "ref": "lf-protrusion",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p7: protrusion into the left atrium should be assessed because it is part of the stability criteria. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3662,7 +4534,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-watchman-30"
+      "ref": "lf-watchman-30",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p7: for Watchman a maximum of 30% protrusion proximal to the landing zone is considered acceptable for stability. Same number, device and hedge."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3671,7 +4547,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-amulet"
+      "ref": "lf-amulet",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p7: for the Amulet, two-thirds of the device lobe should be positioned distal to the circumflex coronary artery. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3680,7 +4560,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-depth-def"
+      "ref": "lf-depth-def",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p7 text and the Figure 2 caption: depth is the distance from the LUPV ridge to the atrial device surface. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3689,7 +4573,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-depth-10"
+      "ref": "lf-depth-10",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 2 caption and the text on PDF p7: depth >10 mm 'may be associated' with a higher DRT risk, and a 10-mm threshold was identified as a risk-factor cutoff for both 2-component and plug-based devices. Same edge and hedge."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3698,7 +4586,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-depth-design"
+      "ref": "lf-depth-design",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p7: a recent multicentre study suggested a stepwise increase in DRT risk with greater depth, the impact varying with device design, with a higher threshold for Watchman devices. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3707,7 +4599,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-align"
+      "ref": "lf-align",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the device alignment paragraph (PDF p7): a malaligned device not coaxial to the main lobe of the LAA wall is a common cause of residual PDL. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3716,7 +4612,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-align-visual"
+      "ref": "lf-align-visual",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p7: objective angulation measures have been pursued but their clinical interpretation and value remain uncertain; evaluation is currently mainly visual and qualitative. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3725,7 +4625,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-embol"
+      "ref": "lf-embol",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p6: in the rare case of embolization the most common locations are the descending aorta (about 30%), left atrium (about 24%) or left ventricle (about 20%). Same numbers."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3734,7 +4638,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-no-flow"
+      "ref": "lf-no-flow",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p12: current CT cannot directly detect flow around the device; it shows residual leak as increased contrast density distal to the device, resulting in residual LAA patency. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3743,7 +4651,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-fig7-patency"
+      "ref": "lf-fig7-patency",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 7 image (PDF p13): 'LAA patency present when distal LAA > 100 HU and/or LAA to LA HU ratio > 0.25'. Same thresholds and edges."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3752,7 +4664,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-patency-text"
+      "ref": "lf-patency-text",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the page image of PDF p12: the text says >100 and/or 'more than one-fourth' of the left atrium, with the ratio in brackets printed as ≥0.25; the Figure 7 image (p13) prints > 0.25. The statement reports both correctly."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3761,7 +4677,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-fig7-visible"
+      "ref": "lf-fig7-visible",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 7 caption (PDF p13): visible PDL is based on contrast gaps adjacent to the device, generating a communication between the left atrium and the distal LAA. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3770,7 +4690,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-no-visible"
+      "ref": "lf-no-visible",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p13 running onto p14: when a PDL is not visible, patency may be secondary to contrast through the microscopic pores of the membrane, tiny PDL channels not visible by CT, or mixed mechanisms. Same hedge."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3779,7 +4703,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-fig8-where"
+      "ref": "lf-fig8-where",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 8 footnote (PDF p14): in 2-component devices PDL at both the disc and the lobe should be assessed; for plug-based devices, the PDL along the device. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3788,7 +4716,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-measure"
+      "ref": "lf-measure",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p14: when reporting PDL the cross-sectional area and the radial and tangential diameters of the contrast gap should be measured. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3797,7 +4729,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-mechanism"
+      "ref": "lf-mechanism",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p14: the potential mechanism should be assessed, which 'may be particularly helpful if considering interventions'. Same hedge."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3806,7 +4742,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-fig3"
+      "ref": "lf-fig3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 3 image and caption (PDF p8): column 'Uncovered LAA lobe', a passage into a completely uncovered lobe (images 1A to 3A). Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3815,7 +4755,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-fig3"
+      "ref": "lf-fig3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 3 image and caption (PDF p8): column 'Uncovered proximal LAA tissue', a passage into uncovered proximal tissue (images 1B to 3B). Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3824,7 +4768,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-fig3-proximal"
+      "ref": "lf-fig3-proximal",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 3 image and caption (PDF p8): with a proximally positioned device the ostium may be occluded but the sealing membrane is outside the ostium, giving a passage underneath; image 3C shows a proximally implanted Amulet with a passage behind the disc. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3833,7 +4781,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-fig3-malalign"
+      "ref": "lf-fig3-malalign",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 3 image and caption (PDF p8): column 'Malaligned device', the device is not positioned coaxially with the LAA wall, creating a PDL. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3842,7 +4794,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-fig8"
+      "ref": "lf-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 8 image (PDF p14), captioned a proposed algorithm: classify by LAA patency and visible PDL along the device, then for patency with visible PDL 'consider PDL size and mechanism'. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3851,7 +4807,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-fig8"
+      "ref": "lf-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 8 image (PDF p14): complete occlusion leads to 'No further measures needed'. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3860,7 +4820,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-fig8"
+      "ref": "lf-fig8",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 8 image (PDF p14): LAA patency without visible PDL leads to 'Conservative approach as clinical significance uncertain'. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3869,7 +4833,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-fig8-pdl"
+      "ref": "lf-fig8-pdl",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 8 image (PDF p14): 'Clinically uncertain PDL' lists isolated PDL at device disc, small PDL size and small proximal LAA tissue, then 'Conservative approach'. Same three items; the figure lists them on separate lines with no joining word, and the statement's 'or' is the plain reading."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3878,7 +4846,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-fig8-sig"
+      "ref": "lf-fig8-sig",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 8 image (PDF p14): 'Clinically significant PDL' lists large PDL size and uncovered lobes, then 'Consider intervention, i.e percutaneous closure or OAC according to bleeding risk'. Same items and the same 'consider'."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3887,7 +4859,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-fig8-large"
+      "ref": "lf-fig8-large",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 8 footnote (PDF p14): the CT definition of 'large PDL size' is not clear in the published literature; a width of >3/5 mm measured on transoesophageal echo is considered large. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3896,7 +4872,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-no-cutoff"
+      "ref": "lf-no-cutoff",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p14: it is unclear whether the TEE sizing thresholds (3 or 5 mm) can be readily extrapolated to CT, hence evidence of a CT-based cutoff for PDL size with prognostic significance is lacking. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3905,7 +4885,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-larger"
+      "ref": "lf-larger",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p14: CT 'appears to report larger PDL sizes compared to TEE without a clear correlation between TEE and CCT'. Same hedge."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3914,7 +4898,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-fig8-area"
+      "ref": "lf-fig8-area",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 8 footnote (PDF p14): 'On CCT, the PDL area may be a more accurate measure but demands further investigation'. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3923,7 +4911,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-scai-pdl5"
+      "ref": "lf-scai-pdl5",
+      "recheck": {
+        "agrees": true,
+        "note": "Searched the SCAI/HRS 2023 text under statement 10, peridevice leak: 'PDLs of >5 mm are believed to be significant, and current practice is generally to continue OAC'. Same threshold, edge and hedge; the source sets it beside limited data and no consensus on management."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3932,7 +4924,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-25-meta"
+      "ref": "lf-25-meta",
+      "recheck": {
+        "agrees": true,
+        "note": "Searched the SCAI/HRS 2025 text under recommendation 6.1, other considerations: in a meta-analysis of 37 TEE and 5 CT studies, PDL >0 mm on TEE was associated with thromboembolism, whereas CT-identified PDL was not. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3941,7 +4937,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-25-small"
+      "ref": "lf-25-small",
+      "recheck": {
+        "agrees": true,
+        "note": "Searched the SCAI/HRS 2025 text under recommendation 6.1: CT 'likely has greater sensitivity' for very small leaks, and their prognostic relevance on both CT and TEE is still under investigation. Same hedge."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3950,7 +4950,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-hat-def"
+      "ref": "lf-hat-def",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p9: identification and characterisation of DRT on CT is based on hypoattenuated thickening (HAT) on the atrial device surface. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3959,7 +4963,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-hat-look"
+      "ref": "lf-hat-look",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p9: potential HAT appears as a homogeneous hypoattenuated mass in relation to the atrial device surface. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3968,7 +4976,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-hat-classify"
+      "ref": "lf-hat-classify",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p9: any HAT on the atrial surface at follow-up CT should be classified by localization, extent, morphology and device-specific design. Same four items."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3977,7 +4989,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-g0"
+      "ref": "lf-g0",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p9 and the Figure 4 image (p10): grade 0 applies only to the Watchman series and is an isolated subfabric hypoattenuation (figure: 'Grade 0: Subfabric'). Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3986,7 +5002,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-g1"
+      "ref": "lf-g1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p9 and the Figure 4 image (p10): grade 1 is thickness ≤3 mm, or above 3 mm with a smooth surface and continuity of the left atrial wall; the ≤ sign was read from the figure. Same edges and conditions."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -3995,7 +5015,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-g2"
+      "ref": "lf-g2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p9 and the Figure 4 image (p10): grade 2 is thickness above 3 mm with an irregular surface and/or without LA wall continuity. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4004,7 +5028,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-g3"
+      "ref": "lf-g3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read PDF p9 and the Figure 4 image (p10): a pedunculated HAT of any size is grade 3. Matches."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4013,7 +5041,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-simplify"
+      "ref": "lf-simplify",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 journal pp1755-1757 (PDF 9 and 11) and Figure 4 as an image: grade 0-1 is low-grade HAT not considered DRT, grade 2-3 is high-grade HAT considered DRT."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4022,7 +5054,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-precursor"
+      "ref": "lf-precursor",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1755: low grades of HAT are currently considered a precursor to device endothelialisation; same hedge."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4031,7 +5067,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-validate"
+      "ref": "lf-validate",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1757: the algorithms warrant further validation in larger studies of the association between HAT and clinical outcomes."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4040,7 +5080,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-thick"
+      "ref": "lf-thick",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1755: HAT thickness is measured from the atrial device surface."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4049,7 +5093,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-cove"
+      "ref": "lf-cove",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1755: for Watchman devices the subfabric cove should not be included in the thickness, as that would overestimate HAT on the atrial surface."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4058,7 +5106,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-loc"
+      "ref": "lf-loc",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1755: localisation is by relation to nearby structures (triangle under the LUPV ridge) and position on the atrial device surface (centre, at the screw hub)."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4067,7 +5119,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-extent"
+      "ref": "lf-extent",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1755: extent is by continuation onto the left atrial wall, thickness, and area relative to the device surface."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4076,7 +5132,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-morph"
+      "ref": "lf-morph",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1755: laminar/sessile (base length > height) or pedunculated (base length < height); signs read from the page."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4085,7 +5145,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-hu"
+      "ref": "lf-hu",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1755: the Hounsfield value may be recorded, but its value in distinguishing healing from DRT remains undetermined."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4094,7 +5158,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-invag"
+      "ref": "lf-invag",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1755: invaginated LAA and LUPV tissue over the atrial device surface may be indistinguishable from thrombus on CT; hedge kept."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4103,7 +5171,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-invag-review"
+      "ref": "lf-invag-review",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1755: review of intraprocedural post-deployment images or even preprocedural CT may be required to minimise false-positive DRT."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4112,7 +5184,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-subfabric"
+      "ref": "lf-subfabric",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1755: for Watchman, subfabric HAT (intradevice thrombosis under the fabric membrane) may be mistaken for HAT on the atrial device surface."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4121,7 +5197,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-deform"
+      "ref": "lf-deform",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1755: frame deformation may alter the subfabric space and may result in over- or underestimation of DRT; correlating with intraprocedural images may be particularly useful."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4130,7 +5210,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-fig6-low"
+      "ref": "lf-fig6-low",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 Figure 6 (p1758) as an image: grade 0 and grade 1 HAT lead to 'No therapeutical measures needed. No additional imaging required'; the caption calls it a proposed algorithm."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4139,7 +5223,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-low-threshold"
+      "ref": "lf-low-threshold",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1757: the threshold for initiating or intensifying anticoagulation with low-grade HAT may differ across countries and centres."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4148,7 +5236,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-anticoag"
+      "ref": "lf-anticoag",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1757: grade 2 to 3 HAT should warrant initiation of anticoagulation because it is considered definite DRT."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4157,7 +5249,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-repeat"
+      "ref": "lf-repeat",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1757 and Figure 6: repeated imaging should be performed in high-grade HAT after 1 to 3 months to monitor the response to anticoagulation."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4166,7 +5262,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-tee-alt"
+      "ref": "lf-tee-alt",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1757: with radiation concerns TEE may be used as an alternative, but the images may not be completely comparable when monitoring change over time."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4175,7 +5275,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-scai-r8"
+      "ref": "lf-scai-r8",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCAI/HRS 2023 recommendation 8 in the text file: DRT should be treated with anticoagulation; repeat imaging at 45- to 90-day intervals can be performed to assess for resolution. Same 'should' and 'can'."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4184,7 +5288,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-interfere"
+      "ref": "lf-interfere",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 pp1753-1754: interference with the mitral valve, LUPV, pulmonary artery or circumflex artery is described as rare and mainly with disc-lobe devices (the source adds that the overall incidence is unknown)."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4193,7 +5301,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-distance"
+      "ref": "lf-distance",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1754: multiplanar images should be used to determine the distance between the device and adjacent structures to evaluate the risk of interference."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4202,7 +5314,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-hooks"
+      "ref": "lf-hooks",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1754: retention hooks have anecdotally been described to damage the pulmonary artery wall, so device-specific evaluation of the hooks may be important."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4211,7 +5327,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-scen-interfere"
+      "ref": "lf-scen-interfere",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1761: with suspected interference (mitral leaflet causing regurgitation, pulmonary vein obstruction, circumflex compression) additional imaging may be considered, echocardiography or coronary angiogram."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4220,7 +5340,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-peri-screen"
+      "ref": "lf-peri-screen",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1760: postprocedural CT is not recommended as an initial screening modality for pericardial effusion; most centres do a surface echocardiogram before discharge."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4229,7 +5353,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-peri-late"
+      "ref": "lf-peri-late",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1760: delayed effusions might occur after LAAO, and CT surveillance is an opportunity to exclude late effusions."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4238,7 +5366,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-peri-grade"
+      "ref": "lf-peri-grade",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1760: for CT at 45 days it may be difficult to determine and grade effusion volume because there are no established standards."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4247,7 +5379,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-peri-grade"
+      "ref": "lf-peri-grade",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1760: estimation of volume may only apply to circumscriptive effusion."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4256,7 +5392,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-peri-hu"
+      "ref": "lf-peri-hu",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1760: HU values may help differentiate exudative from transudative effusions."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4265,7 +5405,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-peri-tte"
+      "ref": "lf-peri-tte",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 pp1760-1761: if an effusion is seen on follow-up CT it is essential to perform further clinical evaluation and a transthoracic echocardiogram to exclude tamponade physiology."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4274,7 +5418,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-timing"
+      "ref": "lf-timing",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1751: optimal timing is not fully established; short-term follow-up mainly to assess DRT and residual leak is the current consensus."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4283,7 +5431,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-longterm"
+      "ref": "lf-longterm",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1751: long-term imaging in selected cases may be considered; evidence for routine long-term imaging is weak."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4292,7 +5444,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-scai-r12"
+      "ref": "lf-scai-r12",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCAI/HRS 2023 recommendation 12 in the text file: TEE or cardiac CT is recommended at 45 to 90 days after closure for device surveillance, to assess for peridevice leak and device-related thrombus."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4301,7 +5457,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-scai-1y"
+      "ref": "lf-scai-1y",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCAI/HRS 2023, text under recommendation 12: a second imaging at 1 year should be considered if a peridevice leak was present at prior imaging or if there are concerns for DRT risk."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4310,7 +5470,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-scai-t5"
+      "ref": "lf-scai-t5",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCAI/HRS 2023 Table 5 in the text file: at 45-day follow-up and at 1-year follow-up (optional), CCTA is +++ (strongly recommended) and TEE is ++ (less strongly recommended)."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4319,7 +5483,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-scai-sens"
+      "ref": "lf-scai-sens",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCAI/HRS 2023, text under recommendation 12: there appears to be greater sensitivity and reproducibility of cardiac CT for peridevice leak and a similar rate of DRT detection compared with TEE."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4328,7 +5496,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-25-r61"
+      "ref": "lf-25-r61",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCAI/HRS 2025 recommendation 6.1 in the text file: the panel suggests postprocedural TEE or CT over none (conditional recommendation, very low certainty evidence); strength and certainty match."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4337,7 +5509,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-25-timing"
+      "ref": "lf-25-timing",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCAI/HRS 2025, other considerations under recommendation 6.1: because of CT's increased sensitivity the optimal timing remains uncertain; CT at 45 days may show small, clinically insignificant leaks, and delayed CT may allow for their closure."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4346,16 +5522,24 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-25-r82"
+      "ref": "lf-25-r82",
+      "recheck": {
+        "agrees": true,
+        "note": "Read SCAI/HRS 2025 recommendation 8.2 in the text file: no recommendation about the optimal duration of anticoagulation and the timing of repeat imaging for PDL and DRT (knowledge gap)."
+      }
     },
     {
       "page": "laao-follow-up-ct",
       "section": "categories",
-      "text": "Stroke or TIA after LAAO: device imaging is needed to exclude actionable DRT or PDL.",
+      "text": "Ischemic stroke or TIA after LAAO: device imaging is needed to exclude actionable DRT or PDL.",
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-scen-stroke"
+      "ref": "lf-scen-stroke",
+      "recheck": {
+        "agrees": true,
+        "note": "First reading: Read Korsholm 2024 p1761 (PDF 15). The source says 'ischemic stroke or transient ischemic stroke'; the statement says only 'Stroke', which drops the condition 'ischaemic' and so would also cover a haemorrhagic stroke. The rest (device imaging is needed to exclude actionable DRT or PDL) matches. Second reading, after the fix: Read Korsholm 2024 p. 1761 (PDF page 15), 'Clinical scenarios requiring imaging evaluation': after ischemic stroke or 'transient ischemic stroke' following LAAO, device imaging is needed to exclude actionable DRT or PDL. The line now says 'ischemic stroke or TIA', which restores the condition the first reading found missing; 'TIA' is a fair reading of the source's 'transient ischemic stroke'."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4364,7 +5548,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-scen-dccv"
+      "ref": "lf-scen-dccv",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1761: before cardioversion CT is a feasible alternative to TEE, although radiation should be accounted for when choosing the modality."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4373,7 +5561,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-scen-ie"
+      "ref": "lf-scen-ie",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1761: device-associated endocarditis is extremely rare; positive blood cultures should warrant consideration of endocarditis, with imaging according to current endocarditis guidelines."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4382,7 +5574,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-resemble"
+      "ref": "lf-resemble",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 pp1749-1750: acquisition protocols vary with scanner but resemble those used for preprocedural imaging."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4391,7 +5587,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-no-delay"
+      "ref": "lf-no-delay",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1750: in deviation from preprocedural protocols, delayed scans are not routinely performed after LAAO because the clinical consequence is uncertain."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4400,7 +5600,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-ecg"
+      "ref": "lf-ecg",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1750: ECG-synchronised acquisition is mandatory."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4409,7 +5613,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-prosp"
+      "ref": "lf-prosp",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1750: prospective ECG triggering is generally recommended to minimise radiation; retrospective gating with low kilovolts and ECG-triggered tube current modulation can be an alternative."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4418,7 +5626,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-consistent"
+      "ref": "lf-consistent",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1750: LAA contrast patency might be affected by the timing of contrast and acquisition, which emphasises a consistent acquisition protocol."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4427,7 +5639,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-mpr"
+      "ref": "lf-mpr",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Korsholm 2024 p1750: double-oblique MPR with crosshairs in the centre of the device in sagittal and coronal views, axial crosshairs at the level of the sealing component; for Watchman FLX and Amulet, centred at the pin."
+      }
     },
     {
       "page": "laao-follow-up-ct",
@@ -4436,7 +5652,11 @@
       "items": [
         "post-laao-ct-peri-device-leak-device-rel"
       ],
-      "ref": "lf-car1"
+      "ref": "lf-car1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR 2024 part 1 Table 1 (journal p490, PDF 3) as text and as an image: the row for left atrial appendage closure devices (planning and post insertion) is marked under retrospective ECG-gating only, with the comment 'Delayed imaging may be required'."
+      }
     }
   ],
   "dropped": []
