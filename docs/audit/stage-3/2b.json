@@ -245,7 +245,7 @@
       "source": "car-breast-referral-2024",
       "label": "B01A, recommendations 2 and 3, p9",
       "pdfPage": 12,
-      "quote": "jointly assessed by the patient and healthcare provider … a discussion which considers the benefits, risks, and patient preference. If the patient requests screening after this discussion, screening should be offered."
+      "quote": "jointly assessed by the patient and healthcare provider … a discussion which considers the benefits, risks, and patient preference … (rec 3) … a discussion which considers the benefits, risks, patient preference, and life expectancy. If the patient requests screening after this discussion, screening should be offered."
     },
     "bs-car-d": {
       "source": "car-breast-referral-2024",
@@ -997,7 +997,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-intro"
+      "ref": "bs-intro",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the opening paragraph on p6 of the BC Cancer guidelines: same group, age 40 and older, no symptoms, 'can have'."
+      }
     },
     {
       "page": "breast-screening",
@@ -1006,7 +1010,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-earlier"
+      "ref": "bs-earlier",
+      "recheck": {
+        "agrees": true,
+        "note": "p6 opening paragraph: 'screening may be recommended to start earlier' for higher risk; hedge kept."
+      }
     },
     {
       "page": "breast-screening",
@@ -1015,7 +1023,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-avg-39"
+      "ref": "bs-avg-39",
+      "recheck": {
+        "agrees": true,
+        "note": "p6 table image, Average Risk, age 39 and younger: routine screening mammogram not recommended, with the pointer to the High Risk section."
+      }
     },
     {
       "page": "breast-screening",
@@ -1024,7 +1036,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-avg-40"
+      "ref": "bs-avg-40",
+      "recheck": {
+        "agrees": true,
+        "note": "p6 table image, age 40 to 49: 'available every 2 years', discuss benefits and limitations, share the named resource to help the patient decide whether to start. 'Decision aid' is the page's word for that resource; meaning kept."
+      }
     },
     {
       "page": "breast-screening",
@@ -1033,7 +1049,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-avg-50"
+      "ref": "bs-avg-50",
+      "recheck": {
+        "agrees": true,
+        "note": "p6 table image, age 50 to 74: routine screening mammogram every 2 years."
+      }
     },
     {
       "page": "breast-screening",
@@ -1042,7 +1062,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-avg-75"
+      "ref": "bs-avg-75",
+      "recheck": {
+        "agrees": true,
+        "note": "p6 table image, age 75 and older: available every 2 years if in good general health, discuss benefits and limitations, resource to decide whether screening is still right."
+      }
     },
     {
       "page": "breast-screening",
@@ -1051,7 +1075,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-self-book"
+      "ref": "bs-self-book",
+      "recheck": {
+        "agrees": true,
+        "note": "p6 table image: the Referral cell ('No referral required', patient can call a screening centre) is one merged cell spanning the 40 to 49, 50 to 74 and 75 and older rows."
+      }
     },
     {
       "page": "breast-screening",
@@ -1060,7 +1088,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-provider"
+      "ref": "bs-provider",
+      "recheck": {
+        "agrees": true,
+        "note": "p6 table image, Referral cell: the patient needs to identify a health care provider (physician, nurse practitioner, naturopath or walk-in clinic) who can follow up if needed; list matches."
+      }
     },
     {
       "page": "breast-screening",
@@ -1069,7 +1101,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-higher-fdr"
+      "ref": "bs-higher-fdr",
+      "recheck": {
+        "agrees": true,
+        "note": "p7 table image, Higher than Average Risk, age 40 to 74, first-degree relative row: routine mammogram every year; no referral required, patient can book directly."
+      }
     },
     {
       "page": "breast-screening",
@@ -1078,7 +1114,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-fdr"
+      "ref": "bs-fdr",
+      "recheck": {
+        "agrees": true,
+        "note": "p7 footnote 2: 'Parent, child, full sibling'."
+      }
     },
     {
       "page": "breast-screening",
@@ -1087,7 +1127,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-higher-lesion"
+      "ref": "bs-higher-lesion",
+      "recheck": {
+        "agrees": true,
+        "note": "p7 table image, age 40 to 74: ADH, ALH and classical LCIS share one cell, routine screening mammogram every year, referral 'Refer patient for diagnostic imaging'."
+      }
     },
     {
       "page": "breast-screening",
@@ -1096,7 +1140,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-higher-75"
+      "ref": "bs-higher-75",
+      "recheck": {
+        "agrees": true,
+        "note": "p7 table image, Higher than Average Risk, age 75 and older: all four rows share 'available every year if in good general health' with the discussion and resource, and 'No referral required'."
+      }
     },
     {
       "page": "breast-screening",
@@ -1105,7 +1153,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-high-rad"
+      "ref": "bs-high-rad",
+      "recheck": {
+        "agrees": true,
+        "note": "p7 table image, High Risk, age 25 to 74, thoracic radiation between age 10 to 30: every year; initial referral from the LEAF Clinic is required."
+      }
     },
     {
       "page": "breast-screening",
@@ -1114,7 +1166,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-high-30"
+      "ref": "bs-high-30",
+      "recheck": {
+        "agrees": true,
+        "note": "p8 table image, age 30 to 74: the three rows (very strong family history; known BRCA1/BRCA2 or other pathogenic variant carrier; untested first-degree relative of such a carrier) share 'every year', 'initial referral required if patient is <40' and the Hereditary Cancer Program line."
+      }
     },
     {
       "page": "breast-screening",
@@ -1123,7 +1179,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-high-75"
+      "ref": "bs-high-75",
+      "recheck": {
+        "agrees": true,
+        "note": "p8 table image, High Risk, age 75 and older: thoracic radiation, very strong family history, carrier and untested-relative rows share 'available every year if in good general health' and 'No referral required'."
+      }
     },
     {
       "page": "breast-screening",
@@ -1132,7 +1192,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-rad"
+      "ref": "bs-rad",
+      "recheck": {
+        "agrees": true,
+        "note": "p7 footnote 3: 'Typically refers to chest wall radiation therapy for pediatric and adolescent cancers'; 'typically' kept."
+      }
     },
     {
       "page": "breast-screening",
@@ -1141,7 +1205,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-family"
+      "ref": "bs-family",
+      "recheck": {
+        "agrees": true,
+        "note": "p8 table image: two biological relatives on the same side diagnosed before age 50; or three or more on the same side with at least one before age 50. Matches."
+      }
     },
     {
       "page": "breast-screening",
@@ -1150,7 +1218,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-relatives"
+      "ref": "bs-relatives",
+      "recheck": {
+        "agrees": true,
+        "note": "p8 footnote 4: same eight relatives."
+      }
     },
     {
       "page": "breast-screening",
@@ -1159,7 +1231,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-variants"
+      "ref": "bs-variants",
+      "recheck": {
+        "agrees": true,
+        "note": "p8 footnote 5: CDH1, NF1, PALB2, STK11 or others identified by the Hereditary Cancer Program."
+      }
     },
     {
       "page": "breast-screening",
@@ -1168,7 +1244,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-symptoms"
+      "ref": "bs-symptoms",
+      "recheck": {
+        "agrees": true,
+        "note": "p9 table image, Symptomatic: 'Do not screen. Refer for diagnostic imaging.'"
+      }
     },
     {
       "page": "breast-screening",
@@ -1177,7 +1257,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-symptom-list"
+      "ref": "bs-symptom-list",
+      "recheck": {
+        "agrees": true,
+        "note": "p9 table image: all seven listed symptoms are present and none is added or changed."
+      }
     },
     {
       "page": "breast-screening",
@@ -1186,7 +1270,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-anat-none"
+      "ref": "bs-anat-none",
+      "recheck": {
+        "agrees": true,
+        "note": "p10 table image: no history of chest reduction/chest construction surgery (bilateral subcutaneous mastectomy): screen as per sex assigned at birth."
+      }
     },
     {
       "page": "breast-screening",
@@ -1195,7 +1283,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-anat-reduction"
+      "ref": "bs-anat-reduction",
+      "recheck": {
+        "agrees": true,
+        "note": "p10 table image: history of chest reduction surgery (simple reduction mammoplasty) shares the cell 'Screen as per sex assigned at birth'."
+      }
     },
     {
       "page": "breast-screening",
@@ -1204,7 +1296,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-anat-construction"
+      "ref": "bs-anat-construction",
+      "recheck": {
+        "agrees": true,
+        "note": "p10 table image: removal of most, but not all, breast tissue: ineligible for the program; 'if at high-risk or other concern, diagnostic imaging may be appropriate'. Hedge kept."
+      }
     },
     {
       "page": "breast-screening",
@@ -1213,7 +1309,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-anat-implants"
+      "ref": "bs-anat-implants",
+      "recheck": {
+        "agrees": true,
+        "note": "p10 table image: the breast implants row shares the same cell: ineligible for the program; diagnostic imaging may be appropriate if high risk or other concern."
+      }
     },
     {
       "page": "breast-screening",
@@ -1222,7 +1322,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-anat-estrogen"
+      "ref": "bs-anat-estrogen",
+      "recheck": {
+        "agrees": true,
+        "note": "p10 table image: taking estrogen for at least 5 years: screen as per Breast Screening Guidelines (previous table)."
+      }
     },
     {
       "page": "breast-screening",
@@ -1231,7 +1335,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-abnormal"
+      "ref": "bs-abnormal",
+      "recheck": {
+        "agrees": true,
+        "note": "p11 table image, Abnormal (Positive): more tests needed; the program sends results to the provider and facilitates a referral for the first round of diagnostic testing."
+      }
     },
     {
       "page": "breast-screening",
@@ -1240,7 +1348,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-abnormal-book"
+      "ref": "bs-abnormal-book",
+      "recheck": {
+        "agrees": true,
+        "note": "p11: 'A diagnostic facility will call the patient to book the additional recommended testing.'"
+      }
     },
     {
       "page": "breast-screening",
@@ -1249,7 +1361,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-abnormal-tests"
+      "ref": "bs-abnormal-tests",
+      "recheck": {
+        "agrees": true,
+        "note": "p11: additional tests can include one or more of diagnostic mammogram, ultrasound, needle biopsy."
+      }
     },
     {
       "page": "breast-screening",
@@ -1258,7 +1374,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-density"
+      "ref": "bs-density",
+      "recheck": {
+        "agrees": true,
+        "note": "p12 first paragraph: density assessment included with screening results; both provider and patient receive a copy."
+      }
     },
     {
       "page": "breast-screening",
@@ -1267,7 +1387,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-density-scale"
+      "ref": "bs-density-scale",
+      "recheck": {
+        "agrees": true,
+        "note": "p12 table image: BI-RADS A, almost entirely fatty."
+      }
     },
     {
       "page": "breast-screening",
@@ -1276,7 +1400,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-density-scale"
+      "ref": "bs-density-scale",
+      "recheck": {
+        "agrees": true,
+        "note": "p12 table image: BI-RADS B, scattered areas of fibroglandular density."
+      }
     },
     {
       "page": "breast-screening",
@@ -1285,7 +1413,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-density-scale"
+      "ref": "bs-density-scale",
+      "recheck": {
+        "agrees": true,
+        "note": "p12 table image: BI-RADS C, heterogeneously dense, which may obscure small masses; 'may' kept."
+      }
     },
     {
       "page": "breast-screening",
@@ -1294,7 +1426,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-density-scale"
+      "ref": "bs-density-scale",
+      "recheck": {
+        "agrees": true,
+        "note": "p12 table image: BI-RADS D, extremely dense, which lowers the sensitivity of mammography."
+      }
     },
     {
       "page": "breast-screening",
@@ -1303,7 +1439,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-density-continue"
+      "ref": "bs-density-continue",
+      "recheck": {
+        "agrees": true,
+        "note": "p12 reminders, first bullet: regardless of density, important to continue regular screening mammograms."
+      }
     },
     {
       "page": "breast-screening",
@@ -1312,7 +1452,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-density-proven"
+      "ref": "bs-density-proven",
+      "recheck": {
+        "agrees": true,
+        "note": "p12 reminders, second bullet: only screening modality proven effective in decreasing a woman's risk of dying from breast cancer; detection remains high for all density categories."
+      }
     },
     {
       "page": "breast-screening",
@@ -1321,7 +1465,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-density-investigate"
+      "ref": "bs-density-investigate",
+      "recheck": {
+        "agrees": true,
+        "note": "p12 reminders, third bullet: dense tissue can make cancer harder to find; investigate all breast changes even if a recent mammogram was normal."
+      }
     },
     {
       "page": "breast-screening",
@@ -1330,7 +1478,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-strength"
+      "ref": "bs-car-strength",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p7: strong recommendation ('recommend') and conditional recommendation ('suggest'), each for or against."
+      }
     },
     {
       "page": "breast-screening",
@@ -1339,7 +1491,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-consensus"
+      "ref": "bs-car-consensus",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p8: where no guidelines supported a recommendation, the expert panel used clinical expertise while considering values and preferences, resources, cost, equity and accessibility."
+      }
     },
     {
       "page": "breast-screening",
@@ -1348,7 +1504,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-female"
+      "ref": "bs-car-female",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p12 introduction: female and male apply to those who would have been assigned that sex at birth."
+      }
     },
     {
       "page": "breast-screening",
@@ -1357,7 +1517,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-avg-40"
+      "ref": "bs-car-avg-40",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p12, B01A rec 2: 40 to 49, average risk, 'we suggest' annual mammography/DBT (conditional); age to begin is a shared decision."
+      }
     },
     {
       "page": "breast-screening",
@@ -1366,7 +1530,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-avg-50"
+      "ref": "bs-car-avg-50",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p12, B01A rec 3: 50 and older, 'we recommend' every one to two years (strong); frequency and stopping are shared decisions."
+      }
     },
     {
       "page": "breast-screening",
@@ -1375,7 +1543,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-d"
+      "ref": "bs-car-d",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p12, B01A rec 4: mammographically confirmed extremely dense tissue (ACR category D), 'we suggest' supplementary imaging (conditional)."
+      }
     },
     {
       "page": "breast-screening",
@@ -1384,7 +1556,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-c"
+      "ref": "bs-car-c",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p13, rec 4.1: ACR category C, 'we suggest' supplementary imaging, depending on capacity constraints (conditional)."
+      }
     },
     {
       "page": "breast-screening",
@@ -1393,16 +1569,24 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-avg-scope"
+      "ref": "bs-car-avg-scope",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p12, B01A box: apply to females at average risk with or without breast implants."
+      }
     },
     {
       "page": "breast-screening",
       "section": "management",
-      "text": "CAR 2024: a shared decision: the patient and the provider weigh the benefits, risks and the patient's preference together; if the patient asks for screening after that discussion, it should be offered",
+      "text": "CAR 2024: a shared decision: the patient and the provider weigh the benefits, risks and the patient's preference together, and for how often and when to stop (50 and older), life expectancy too; if the patient asks for screening after that discussion, it should be offered.",
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-sdm"
+      "ref": "bs-car-sdm",
+      "recheck": {
+        "agrees": true,
+        "note": "First reading: CAR 2024 referral guideline, PDF p12, B01A recs 2 and 3: the joint assessment and the 'screening should be offered' line match, but for rec 3 (how often and when to stop, 50 and older) the source's discussion 'considers the benefits, risks, patient preference, and life expectancy'. The statement is cited to both recs and leaves out life expectancy. Second reading, after the fix: Read CAR 2024 referral guideline, PDF p12 (printed p9), B01A recommendations 2 and 3: both describe a joint, shared decision that considers benefits, risks and patient preference, recommendation 3 (50 and older, frequency and stopping) adds life expectancy, and both end with screening offered if the patient requests it after the discussion. The rewrite now carries life expectancy for recommendation 3, which answers the first reading."
+      }
     },
     {
       "page": "breast-screening",
@@ -1411,7 +1595,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-modality"
+      "ref": "bs-car-modality",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p12, note under rec 4: wording matches, 'may vary' kept."
+      }
     },
     {
       "page": "breast-screening",
@@ -1420,7 +1608,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-capacity"
+      "ref": "bs-car-capacity",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p13, note under rec 4.1: capacity may vary between provinces and between regions within a province."
+      }
     },
     {
       "page": "breast-screening",
@@ -1429,7 +1621,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-rad"
+      "ref": "bs-car-rad",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p14, B02A rec 1: chest wall irradiation between ages 10 to 30, 'we recommend' annual mammography/DBT and MRI from 8 years after irradiation but not before 25 (strong); stopping is a shared decision."
+      }
     },
     {
       "page": "breast-screening",
@@ -1438,7 +1634,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-brca"
+      "ref": "bs-car-brca",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p14, B02A rec 2: BRCA mutations, 'we recommend' annual mammography/DBT and MRI starting between 25 and 30 (strong); starting and stopping are shared decisions."
+      }
     },
     {
       "page": "breast-screening",
@@ -1447,7 +1647,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-alt-us"
+      "ref": "bs-car-alt-us",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p14, recs 1.1 and 2.1: MRI not tolerated, contraindicated or unavailable, 'we suggest' US as an alternative (conditional)."
+      }
     },
     {
       "page": "breast-screening",
@@ -1456,7 +1660,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-other-genes"
+      "ref": "bs-car-other-genes",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p15, B02A rec 3: evolving science, further research required, any screening decision by shared decision making (EP consensus)."
+      }
     },
     {
       "page": "breast-screening",
@@ -1465,7 +1673,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-20"
+      "ref": "bs-car-20",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p15, B02A rec 4: lifetime risk ≥20% by risk assessment tool, 'we suggest' annual mammography/DBT and supplementary screening, preferably MRI, starting between 25 and 30 (conditional); starting and stopping shared decisions. Sign is ≥ in the source."
+      }
     },
     {
       "page": "breast-screening",
@@ -1474,7 +1686,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-high-scope"
+      "ref": "bs-car-high-scope",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p14, B02A box: apply to females at increased risk with or without breast implants."
+      }
     },
     {
       "page": "breast-screening",
@@ -1483,7 +1699,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-20-modality"
+      "ref": "bs-car-20-modality",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p15, note under rec 4: supplemental modality may vary with regional practice preferences and resource availability."
+      }
     },
     {
       "page": "breast-screening",
@@ -1492,7 +1712,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-lesion"
+      "ref": "bs-car-lesion",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p19, B04 rec 1: 'we recommend' annual mammography/DBT from diagnosis, not earlier than 30 (strong); footnote gives ADH, ALH, LCIS as examples."
+      }
     },
     {
       "page": "breast-screening",
@@ -1501,7 +1725,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-lesion-d"
+      "ref": "bs-car-lesion-d",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p19, B04 rec 1.1: extremely dense tissue (ACR category D), 'we suggest' annual MRI as an adjunct (conditional)."
+      }
     },
     {
       "page": "breast-screening",
@@ -1510,7 +1738,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-lesion-us"
+      "ref": "bs-car-lesion-us",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p19, B04 rec 1.2 (nested under 1.1): MRI not tolerated, contraindicated or unavailable, 'we suggest' screening US as a substitute (conditional)."
+      }
     },
     {
       "page": "breast-screening",
@@ -1519,7 +1751,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-trans-against"
+      "ref": "bs-car-trans-against",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p13, B01B rec 1: transmasculine under 40 (with or without bilateral mastectomies) and transfeminine with no or < 5 years of hormone use, average risk: 'we recommend against' routine mammography/DBT (strong, against)."
+      }
     },
     {
       "page": "breast-screening",
@@ -1528,7 +1764,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-tm-40"
+      "ref": "bs-car-tm-40",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p13, B01B rec 2: transmasculine, 40 to 49, no bilateral mastectomies, 'we suggest' annual mammography/DBT (conditional)."
+      }
     },
     {
       "page": "breast-screening",
@@ -1537,7 +1777,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-tm-50"
+      "ref": "bs-car-tm-50",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p13, B01B rec 3: transmasculine, 50 and older, no bilateral mastectomies, 'we recommend' every one to two years (strong)."
+      }
     },
     {
       "page": "breast-screening",
@@ -1546,7 +1790,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-tf-40"
+      "ref": "bs-car-tf-40",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p13, B01B rec 4: transfeminine, with or without implants, 40 to 49, past or current hormone use ≥ 5 years, 'we suggest' annual mammography/DBT (conditional)."
+      }
     },
     {
       "page": "breast-screening",
@@ -1555,7 +1803,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-tf-50"
+      "ref": "bs-car-tf-50",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p14, B01B rec 5: transfeminine, with or without implants, 50 and older, past or current hormone use ≥ 5 years, 'we suggest' every one to two years (conditional)."
+      }
     },
     {
       "page": "breast-screening",
@@ -1564,7 +1816,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-trans-high"
+      "ref": "bs-car-trans-high",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p15, B02B recs 1 and 2: both groups aged 30 and older at high risk; recommendations identical to B02A."
+      }
     },
     {
       "page": "breast-screening",
@@ -1573,7 +1829,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-trans-sdm"
+      "ref": "bs-car-trans-sdm",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p13 to p14, notes under B01B recs 2 to 5: age to begin (40 to 49) and frequency and stopping (50 and older) are shared decisions, the same wording as B01A."
+      }
     },
     {
       "page": "breast-screening",
@@ -1582,7 +1842,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-preg"
+      "ref": "bs-car-preg",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p15, B02C rec 1: pregnant, high risk, choosing to continue: 'we suggest' mammography/DBT and supplemental US (conditional)."
+      }
     },
     {
       "page": "breast-screening",
@@ -1591,7 +1855,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-lact"
+      "ref": "bs-car-lact",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p16, B02C rec 2: lactating, high risk, choosing to continue: 'we suggest' annual mammography/DBT and MRI resume after one year (conditional)."
+      }
     },
     {
       "page": "breast-screening",
@@ -1600,7 +1868,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-preg-sdm"
+      "ref": "bs-car-preg-sdm",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p16, note under rec 2: shared decision considering benefits, risks, patient preference, expected duration of lactation and time since last screened."
+      }
     },
     {
       "page": "breast-screening",
@@ -1609,7 +1881,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-preg-sens"
+      "ref": "bs-car-preg-sens",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p16, B02C note: reduced sensitivity due to increased breast density during pregnancy and lactation."
+      }
     },
     {
       "page": "breast-screening",
@@ -1618,7 +1894,11 @@
       "items": [
         "breast-screening-risk-density"
       ],
-      "ref": "bs-car-preg-us"
+      "ref": "bs-car-preg-us",
+      "recheck": {
+        "agrees": true,
+        "note": "CAR 2024 referral guideline, PDF p16, B02C note: screening US may increase the false positive rate and prompt additional biopsies; 'may' kept."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1627,7 +1907,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-def"
+      "ref": "ta-aha-def",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §2.3: 4.0 to 4.4 cm is called dilated, and the text restates a dilated ascending aorta as ≥4.0 cm. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1636,7 +1920,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-def"
+      "ref": "ta-aha-def",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §2.3: a diameter of ≥4.5 cm is called an aneurysm for the root and ascending aorta. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1645,7 +1933,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-body"
+      "ref": "ta-aha-body",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §2.3.1: the 4.0 and 4.5 cm thresholds, like the surgical ones, are for height, BSA or both within 1 to 2 SD of the mean, adjusted downward or upward for significantly shorter or taller patients. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1654,7 +1946,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-conventional"
+      "ref": "ta-aha-conventional",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §2.3: the conventional aneurysm definition (at least 1.5 times the expected normal diameter) is said to apply well to the abdominal and descending thoracic aorta. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1663,7 +1959,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-ectasia"
+      "ref": "ta-aha-ectasia",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §2.3: 'dilation' is preferred to 'ectasia' for mild aortic enlargement. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1672,7 +1972,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-indices"
+      "ref": "ta-aha-indices",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §2.3.1: ASI is aortic diameter (cm)/BSA (m2) and AHI is aortic diameter (cm)/patient height (m). Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1681,7 +1985,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-m1"
+      "ref": "ta-aha-m1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1 recommendation 1 (class 1, B-NR): reproducible landmarks, perpendicular to the axis of blood flow, methods reported clearly and consistently. Matches, class included."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1690,7 +1998,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-m1-oval"
+      "ref": "ta-aha-m1-oval",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1 recommendation 1 (class 1): for an asymmetric or oval contour the longest diameter and its perpendicular are reported. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1699,7 +2011,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-m3"
+      "ref": "ta-aha-m3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1 recommendation 3 (class 1, C-EO): on CT or MR the root and ascending diameters are measured inner edge to inner edge with an ECG-synchronized technique. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1708,7 +2024,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-m3-wall"
+      "ref": "ta-aha-m3-wall",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1 recommendation 3 (class 1): with wall abnormalities such as atherosclerosis or discrete wall thickening (more common in the distal aorta) the outer-edge to outer-edge diameter is reported. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1717,7 +2037,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-m4"
+      "ref": "ta-aha-m4",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1 recommendation 4 (class 1, C-EO): the root diameter is recorded as the maximum sinus to sinus measurement. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1726,7 +2050,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-m4-asym"
+      "ref": "ta-aha-m4-asym",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1 recommendation 4 (class 1): with known asymmetry, multiple measurements are reported and both short- and long-axis root images obtained to avoid underestimation. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1735,7 +2063,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-m5"
+      "ref": "ta-aha-m5",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1 recommendation 5 (class 2a, C-LD): indexing a dilated root or ascending aorta to height or BSA in the report is reasonable. Matches; only the stated purpose (to aid risk assessment) is left out."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1744,7 +2076,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-m6"
+      "ref": "ta-aha-m6",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1 recommendation 6, first sentence (class 2a, C-EO): echo measurement leading edge to leading edge, perpendicular to the axis of blood flow, is reasonable. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1753,7 +2089,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-m6-inner"
+      "ref": "ta-aha-m6-inner",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1 recommendation 6, second sentence, and checked the table in the XML: the recommendation cell spans two rows, the second row giving class 2b, C-EO. Inner edge to inner edge 'may also be considered, particularly on short-axis imaging'. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1762,7 +2102,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-mt-levels"
+      "ref": "ta-aha-mt-levels",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1 supportive text 1: measurements at specified segmental locations, and also at the locations of any abnormalities. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1771,7 +2115,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-mt-mpr"
+      "ref": "ta-aha-mt-mpr",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1 supportive text 1: with a 3D data set, reformats orthogonal to the flow axis at each level of measurement; this avoids oblique imaging that may overestimate the diameter at levels of greater curvature and tortuosity. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1780,7 +2128,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-mt-sinus"
+      "ref": "ta-aha-mt-sinus",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1 supportive text 3: on CT and MRI the root can be measured commissure to opposite sinus or sinus to sinus, the latter giving larger dimensions. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1789,7 +2141,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-fig12"
+      "ref": "ta-aha-fig12",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the Figure 12 legend (B): a consistent approach to all 3 sinuses on MRI and CT is necessary; sinus-to-commissure and sinus-to-sinus can both be used, but consistency is necessary for interval surveillance. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1798,7 +2154,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-mt-gating"
+      "ref": "ta-aha-mt-gating",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1 supportive text 3: ECG-gated images decrease motion artifact and improve edge depiction in root imaging, with diminished measurement variability. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1807,7 +2167,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-mt-outer"
+      "ref": "ta-aha-mt-outer",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.1 supportive text 3: with wall changes (eg atherosclerosis, mural thrombus) or discrete wall thickening (eg aortitis or IMH) the outer margins of the abnormal segments are measured. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1816,7 +2180,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-noncon"
+      "ref": "ta-aha-noncon",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §3.2.1: when necessary CT can be done without contrast and still accurately assess aneurysm diameter, which can suffice for surveillance of patients who cannot tolerate or cooperate with MRI, although wall delineation may be challenging in some instances (eg at the root). Matches, hedges kept."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1825,7 +2193,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t4-diam"
+      "ref": "ta-aha-t4-diam",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 4 item 1: maximum diameter at each level of dilation, perpendicular to the axis of blood flow; standard levels may be included, even when normal. Matches (the item's oval-contour sentence is not repeated here)."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1834,7 +2206,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t4-wall"
+      "ref": "ta-aha-t4-wall",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 4 item 2: wall changes suggestive of atherosclerosis, diffuse thickening (eg aortitis) or mural thrombus. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1843,7 +2219,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t4-compare"
+      "ref": "ta-aha-t4-compare",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 4 item 6: direct comparison with previous examinations, detailed to identify pertinent changes. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1852,7 +2232,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t4-repair"
+      "ref": "ta-aha-t4-repair",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 4 item 7: presence and extent of repair (eg interposition graft, endovascular stent graft) and any evidence of complication. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1861,7 +2245,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t4-method"
+      "ref": "ta-aha-t4-method",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 4 item 9: details of image acquisition (eg ECG gating and phase) and measurement (eg axial versus double oblique, inner edge versus outer edge). Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1870,7 +2258,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t4-rest"
+      "ref": "ta-aha-t4-rest",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 4 items 3, 4, 5 and 8: luminal stenosis/occlusion, findings of acute aortic syndrome, extension into branch vessels with end-organ injury and malperfusion, and the impression. The summary names these items correctly."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1879,7 +2271,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-s1"
+      "ref": "ta-aha-s1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.1 recommendation 1 (class 1, C-LD): with symptoms attributable to an aneurysm of the root and ascending aorta, surgery is indicated. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1888,7 +2284,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-s2"
+      "ref": "ta-aha-s2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.1 recommendation 2 (class 1, B-NR): asymptomatic, root or ascending aneurysm, maximum diameter ≥5.5 cm, surgery is indicated. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1897,7 +2297,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-s3"
+      "ref": "ta-aha-s3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.1 recommendation 3 (class 1, C-LD): aneurysm <5.5 cm with growth confirmed by tomographic imaging of ≥0.3 cm/y in 2 consecutive years or ≥0.5 cm in 1 year, surgery is indicated. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1906,7 +2310,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-s4"
+      "ref": "ta-aha-s4",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.1 recommendation 4 (class 2a, B-NR): asymptomatic, maximum diameter ≥5.0 cm, surgery is reasonable when performed by experienced surgeons in a Multidisciplinary Aortic Team. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1915,7 +2323,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-s6"
+      "ref": "ta-aha-s6",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.1 recommendation 6 (class 2a, C-LD): height >1 SD above or below the mean, asymptomatic aneurysm, maximal cross-sectional aortic area/height ≥10 cm2/m, surgery reasonable with the aortic team condition. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1924,7 +2336,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-s7"
+      "ref": "ta-aha-s7",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.1 recommendation 7 (class 2b, C-LD): asymptomatic, ASI ≥3.08 cm/m2 or AHI ≥3.21 cm/m, surgery may be reasonable with the aortic team condition. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1933,7 +2349,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-s4"
+      "ref": "ta-aha-s4",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.1 recommendation 4: the condition is worded 'when performed by experienced surgeons in a Multidisciplinary Aortic Team'. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1942,7 +2362,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-s-same"
+      "ref": "ta-aha-s-same",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.1 supportive text 2: the same 5.5-cm threshold applies regardless of tricuspid or bicuspid valve. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1951,7 +2375,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-s5a"
+      "ref": "ta-aha-s5a",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.1 recommendation 5, first sentence (class 2a, B-NR): tricuspid valve repair or replacement with a concomitant ascending aneurysm ≥4.5 cm, ascending aortic replacement is reasonable with the aortic team condition. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1960,7 +2388,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-s5b"
+      "ref": "ta-aha-s5b",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.1 recommendation 5, second sentence, and checked the XML: the cell spans three rows, the second row giving class 2a, B-NR. At ≥5.0 cm ascending aortic replacement is reasonable, with no team condition. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1969,7 +2401,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-s5c"
+      "ref": "ta-aha-s5c",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.1 recommendation 5, third sentence, and checked the XML: the third row gives class 2b, C-LD. Cardiac surgery for indications other than aortic valve repair or replacement, ascending aneurysm ≥5.0 cm, replacement may be reasonable. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1978,7 +2414,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-bav4"
+      "ref": "ta-aha-bav4",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.3.2 recommendation 4 (class 2a, B-NR): bicuspid valve, surgical valve repair or replacement, root or ascending ≥4.5 cm, concomitant replacement is reasonable with the aortic team condition. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1987,7 +2427,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-bav1"
+      "ref": "ta-aha-bav1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.3.2 recommendation 1 (class 1, B-NR): bicuspid valve, root, ascending aorta or both ≥5.5 cm, surgery to replace is recommended. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -1996,7 +2440,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-bav2"
+      "ref": "ta-aha-bav2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.3.2 recommendation 2 (class 2a, B-NR): bicuspid valve, cross-sectional root or ascending area to height ratio ≥10 cm2/m, surgery reasonable with the aortic team condition. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2005,7 +2453,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-bav3"
+      "ref": "ta-aha-bav3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.3.2 recommendation 3 (class 2a, B-NR): bicuspid valve, 5.0 to 5.4 cm with an additional risk factor for dissection (Table 14), surgery reasonable with the aortic team condition. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2014,7 +2466,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-bav5"
+      "ref": "ta-aha-bav5",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.3.2 recommendation 5 (class 2b, B-NR): bicuspid valve, 5.0 to 5.4 cm, no other risk factors for dissection and low surgical risk, surgery may be reasonable with the aortic team condition. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2023,7 +2479,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t14"
+      "ref": "ta-aha-t14",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 14: family history of aortic dissection, aortic growth rate ≥0.3 cm/y, aortic coarctation, 'root phenotype' aortopathy. All four listed, same threshold."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2032,7 +2492,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-bav-technique"
+      "ref": "ta-aha-bav-technique",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.3.2 supportive text 3: rapid growth of ≥0.3 cm/y '(when measured similarly with same technique)' is a risk factor. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2041,7 +2505,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-bav-root"
+      "ref": "ta-aha-bav-root",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.3.2 supportive text 3: root phenotype is 10% to 20% of patients with a bicuspid valve and aortopathy and 'may have' more rapid growth and an increased risk of aortic complications. Matches, hedge kept."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2050,7 +2518,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-mfs1"
+      "ref": "ta-aha-mfs1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.2.2.3 recommendation 1 (class 1, B-NR): Marfan syndrome, root ≥5.0 cm, surgery to replace the root and ascending aorta is recommended. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2059,7 +2531,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-mfs2"
+      "ref": "ta-aha-mfs2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.2.2.3 recommendation 2 (class 2a, B-NR): Marfan syndrome, root ≥4.5 cm with features of increased dissection risk (Table 10), surgery reasonable with the aortic team condition. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2068,7 +2544,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-mfs3"
+      "ref": "ta-aha-mfs3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.2.2.3 recommendation 3 (class 2a, C-LD): maximal cross-sectional root area (cm2) to height (m) ratio ≥10, surgery reasonable with the aortic team condition; the supportive text gives the unit as cm2/m. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2077,7 +2557,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-fam1"
+      "ref": "ta-aha-fam1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.2.1.1 recommendation 1 (class 1, C-LD): asymptomatic, nonsyndromic heritable disease with no identified genetic cause; timing needs shared decision-making, informed by known diameters at dissection or repair in affected family members. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2086,7 +2570,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-fam2"
+      "ref": "ta-aha-fam2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.2.1.1 recommendation 2 (class 1, C-LD): asymptomatic, no information on relatives' diameters, no high-risk features (Table 9), repair recommended when the maximal diameter reaches ≥5.0 cm. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2095,7 +2583,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-fam3"
+      "ref": "ta-aha-fam3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.2.1.1 recommendation 3 (class 2a, C-LD): maximal diameter ≥4.5 cm with high-risk features (Table 9) or undergoing cardiac surgery for other indications, repair reasonable with the aortic team condition. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2104,7 +2596,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-ts6"
+      "ref": "ta-aha-ts6",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.2.5 recommendation 6, first sentence (class 2a, C-LD): Turner syndrome, ≥15 years, ASI ≥2.5 cm/m2 plus risk factors for dissection (Table 12), surgical replacement is reasonable. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2113,7 +2609,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-ts6b"
+      "ref": "ta-aha-ts6b",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.2.5 recommendation 6, second sentence, and checked the XML: the cell spans two rows, the second giving class 2b, C-EO. In those without risk factors, replacement 'may be considered'. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2122,7 +2622,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t10"
+      "ref": "ta-aha-t10",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 10: family history of aortic dissection, rapid growth (≥0.3 cm/y), diffuse root and ascending dilation, marked vertebral arterial tortuosity. All four listed, same threshold."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2131,7 +2635,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t9"
+      "ref": "ta-aha-t9",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 9: family history of dissection at a diameter <5.0 cm, family history of unexplained sudden death at age <50 y, rapid growth (≥0.5 cm in 1 y or ≥0.3 cm/y in 2 consecutive y). Matches, same edges."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2140,7 +2648,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t12"
+      "ref": "ta-aha-t12",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 12: aortic coarctation, aortic dilation, bicuspid aortic valve, hypertension. All four listed."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2149,7 +2661,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-ts2"
+      "ref": "ta-aha-ts2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.2.5 recommendation 2 (class 1, B-NR): in Turner syndrome at ≥15 years the ASI is recommended to define the degree of dilation and assess the risk of dissection. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2158,7 +2674,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-ts-z"
+      "ref": "ta-aha-ts-z",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.2.5 supportive text 2: a Turner syndrome-specific z-score is preferred to assess for dilation in children <15 years old. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2167,7 +2687,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-ts-abs"
+      "ref": "ta-aha-ts-abs",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.2.5 supportive text 6: in short-statured but obese patients or those with low body weight relative to height, at ≥15 years, an absolute diameter >4.0 cm 'may be more accurate than ASI' for dissection risk. Matches, hedge and edge kept."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2176,7 +2700,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-veds"
+      "ref": "ta-aha-veds",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.2.4: the aorta and arterial branches may rupture or dissect even without significant dilation, and no data are available to guide diameter thresholds for prophylactic surgery. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2185,7 +2713,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t11"
+      "ref": "ta-aha-t11",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 11 in the ACC/AHA 2022 XML: TGFBR1, no high-risk features, ≥4.5 cm, class 1. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2194,7 +2726,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t11"
+      "ref": "ta-aha-t11",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 11 in the ACC/AHA 2022 XML: TGFBR1, high-risk features, ≥4.0 cm, class 2b. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2203,7 +2739,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t11"
+      "ref": "ta-aha-t11",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 11 in the ACC/AHA 2022 XML: TGFBR2, no high-risk features, ≥4.5 cm, class 1. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2212,7 +2752,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t11"
+      "ref": "ta-aha-t11",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 11 in the ACC/AHA 2022 XML: TGFBR2, high-risk features, ≥4.0 cm, class 2a. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2221,7 +2765,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t11"
+      "ref": "ta-aha-t11",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 11 in the ACC/AHA 2022 XML: SMAD3, ≥4.5 cm, class 2a. Matches; the table's dagger (family history, age and growth also inform the threshold) is carried by the separate footnote line."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2230,7 +2778,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t11"
+      "ref": "ta-aha-t11",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 11 in the ACC/AHA 2022 XML: TGFB2, ≥4.5 cm, class 2b. Matches; the dagger footnote is carried by a separate line."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2239,7 +2791,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t11"
+      "ref": "ta-aha-t11",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 11 in the ACC/AHA 2022 XML: TGFB3, ≥5.0 cm, class 2b. Matches; the dagger footnote is carried by a separate line."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2248,7 +2804,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-lds1"
+      "ref": "ta-aha-lds1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.2.3.3 recommendation 1 (class 1, C-LD): every listed factor (variant, diameter, growth rate, extra-aortic features, family history, age and sex, physician and patient preferences) is in the source. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2257,7 +2817,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t11-features"
+      "ref": "ta-aha-t11-features",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 11 footnote *: the same list of features for TGFBR1 and TGFBR2, including growth >0.3 cm/y and the 'especially at young age or relatively small diameter' qualifier. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2266,7 +2830,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t11-other"
+      "ref": "ta-aha-t11-other",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 11 footnote †, which sits on the SMAD3, TGFB2 and TGFB3 thresholds: family history, age and growth rate also inform the thresholds. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2275,7 +2843,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t11-tgfb2"
+      "ref": "ta-aha-t11-tgfb2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 11 footnote ‡: variants in TGFB2 are different from variants in TGFBR2. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2284,7 +2856,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t13"
+      "ref": "ta-aha-t13",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 13 in the ACC/AHA 2022 XML: ACTA2, no risk factors, ≥4.5 cm, class 2a. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2293,7 +2869,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t13"
+      "ref": "ta-aha-t13",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 13 in the ACC/AHA 2022 XML: ACTA2, with risk factors, ≥4.2 cm, class 2b. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2302,7 +2882,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t13"
+      "ref": "ta-aha-t13",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 13 in the ACC/AHA 2022 XML: PRKG1, no risk factors, ≥4.2 cm, class 2b. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2311,7 +2895,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t13"
+      "ref": "ta-aha-t13",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 13 in the ACC/AHA 2022 XML: PRKG1, with risk factors, ≥4.0 cm, class 2b. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2320,7 +2908,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t13-rf"
+      "ref": "ta-aha-t13-rf",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 13 footnote *: family history of type A dissection with minimal enlargement, growth ≥0.3 cm/y, or significant valve disease requiring surgery. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2329,7 +2921,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t13-earlier"
+      "ref": "ta-aha-t13-earlier",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 13 footnote †: earlier surgery 'may be considered' with a family history of type A dissection with no or minimal dilation, growth ≥0.3 cm/y, or at the patient's request. Matches, hedge kept."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2338,7 +2934,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-arch1"
+      "ref": "ta-aha-arch1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.2 recommendation 1 (class 1, C-EO): symptoms attributable to the arch aneurysm, low or intermediate operative risk, open replacement recommended. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2347,7 +2947,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-arch2"
+      "ref": "ta-aha-arch2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.2 recommendation 2 (class 2a, B-NR): isolated arch aneurysm, asymptomatic, low operative risk, open replacement at ≥5.5 cm is reasonable. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2356,7 +2960,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-desc1"
+      "ref": "ta-aha-desc1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.3.1 recommendation 1 (class 1, B-NR): intact descending aneurysm, repair recommended at ≥5.5 cm. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2365,7 +2973,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-desc2"
+      "ref": "ta-aha-desc2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.3.1 recommendation 2 (class 2b, B-NR): intact descending aneurysm with risk factors for rupture (Table 17), repair may be considered at <5.5 cm. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2374,7 +2986,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-desc3"
+      "ref": "ta-aha-desc3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.3.1 recommendation 3 (class 2b, B-NR): at increased perioperative risk it 'may be reasonable' to increase the size threshold accordingly. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2383,16 +2999,24 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-taaa1"
+      "ref": "ta-aha-taaa1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.4.1 recommendation 1 (class 1, B-NR): intact degenerative thoracoabdominal aneurysm, repair recommended at ≥6.0 cm. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
       "section": "management",
-      "text": "Thoracoabdominal, intact, degenerative, ≥ 5.5 cm: repair reasonable, aortic team (class 2a)",
+      "text": "Thoracoabdominal, intact, degenerative, ≥ 5.5 cm: repair reasonable, by experienced surgeons in a Multidisciplinary Aortic Team (class 2a)",
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-taaa2"
+      "ref": "ta-aha-taaa2",
+      "recheck": {
+        "agrees": true,
+        "note": "First reading: Read §6.5.4.1 recommendation 2 (class 2a, B-NR): repair reasonable at ≥5.5 cm when performed by experienced surgeons in a Multidisciplinary Aortic Team. Matches; the condition is kept only as the short 'aortic team'. Second reading, after the fix: Read ACC/AHA 2022 section 6.5.4.1, recommendation 2 (class 2a, B-NR): in intact degenerative TAAA, repair is reasonable when the diameter is ≥5.5 cm and it is performed by experienced surgeons in a Multidisciplinary Aortic Team. The rewrite now states the full condition (experienced surgeons in a Multidisciplinary Aortic Team), with the same threshold and class."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2401,7 +3025,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-taaa3"
+      "ref": "ta-aha-taaa3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.4.1 recommendation 3 (class 2a, B-NR): intact degenerative, features raising rupture risk (Table 19), repair reasonable at <5.5 cm. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2410,7 +3038,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-mfs-distal"
+      "ref": "ta-aha-mfs-distal",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.2.2.4 recommendation 1 (class 2a, C-EO): Marfan, nondissected aneurysm of the arch, descending thoracic or abdominal aorta of ≥5.0 cm, replacing the segment is reasonable. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2419,7 +3051,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-lds2"
+      "ref": "ta-aha-lds2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.2.3.3 recommendation 2 (class 2b, C-EO): TGFBR1, TGFBR2 or SMAD3, intact arch, descending or abdominal aorta, ≥4.5 cm, 'may be considered', with the same six informing factors. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2428,7 +3064,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t17"
+      "ref": "ta-aha-t17",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 17 in the XML: all six risk factors (growth ≥0.5 cm/y, symptoms, the named syndromes or HTAD, saccular, female sex, infectious) are listed. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2437,7 +3077,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-t19"
+      "ref": "ta-aha-t19",
+      "recheck": {
+        "agrees": true,
+        "note": "Read Table 19 in the XML: confirmed growth ≥0.5 cm/y, symptoms, significant change in appearance, saccular aneurysm or penetrating atherosclerotic ulcers. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2446,7 +3090,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-surv1"
+      "ref": "ta-aha-surv1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.4.3.1 recommendation 1 (class 1, C-LD): TTE at diagnosis for valve anatomy, valve function and thoracic aortic diameters. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2455,7 +3103,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-surv2"
+      "ref": "ta-aha-surv2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.4.3.1 recommendation 2 (class 2a, C-LD): CT or MRI at diagnosis is reasonable for thoracic aortic anatomy and diameters. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2464,7 +3116,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-surv3"
+      "ref": "ta-aha-surv3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.4.3.1 recommendation 3 (class 2a, C-LD): TTE, CT or MRI as appropriate at 6 to 12 months for the rate of enlargement; if stable, every 6 to 24 months depending on diameter; both 'reasonable'. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2473,7 +3129,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-bav-fu"
+      "ref": "ta-aha-bav-fu",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.1.3.1 recommendations 1 (after valve repair or replacement) and 2 (without), both class 1: ≥4.0 cm, lifelong TTE, CT or MRI of the root and ascending aorta at an interval set by diameter and growth rate. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2482,7 +3142,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-post1"
+      "ref": "ta-aha-post1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.6.1 recommendation 1 (class 1, B-NR): CT after 1 month and 12 months and, if stable, annually. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2491,7 +3155,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-post2"
+      "ref": "ta-aha-post2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.6.1 recommendation 2 (class 2a, B-NR): MRI is a reasonable alternative to CT to reduce long-term radiation or avoid an iodinated contrast allergy. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2500,7 +3168,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-post3"
+      "ref": "ta-aha-post3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.6.1 recommendation 3 (class 2a, B-NR): open repair without residual aortopathy, CT or MRI within 1 year postoperatively then every 5 years is reasonable. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2509,7 +3181,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-post4"
+      "ref": "ta-aha-post4",
+      "recheck": {
+        "agrees": true,
+        "note": "Read §6.5.6.1 recommendation 4 (class 2a, C-EO): residual aortopathy or abnormal surveillance findings, annual imaging is reasonable. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2518,7 +3194,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-surv-ind"
+      "ref": "ta-aha-surv-ind",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the third supportive paragraph of §6.4.3.1: frequency individualized by cause, diameter, historical growth rate, closeness to the surgical threshold and age. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2527,7 +3207,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-growth-gated"
+      "ref": "ta-aha-growth-gated",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the supportive text of §6.5.1: 'Ideally, growth rates are most accurate when assessed using cardiac-gated CT or MRI with centerline measurement techniques.' Matches, 'ideally' kept."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2536,7 +3220,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-growth-12"
+      "ref": "ta-aha-growth-12",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the supportive text of §6.5.1: 1 mm to 2 mm growth per year would be difficult to document consistently because of measurement error and interobserver variability. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2545,7 +3233,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-growth-modality"
+      "ref": "ta-aha-growth-modality",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the supportive text of §6.5.1: discrepancies between modalities, or on the same modality with and without contrast. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2554,7 +3246,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-aha-heritable-fu"
+      "ref": "ta-aha-heritable-fu",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the recommendation tables of §6.1.2.2.1 (Marfan), §6.1.2.3.1 (Loeys-Dietz) and §6.1.2.5 (Turner): each has its own surveillance imaging recommendations. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2563,7 +3259,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-ea23-diastole"
+      "ref": "ta-ea23-diastole",
+      "recheck": {
+        "agrees": true,
+        "note": "Read EACVI 2023 p. e67 (PDF p. 4): all diameters in diastole; systole expands the aorta by about 2 mm. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2572,7 +3272,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-ea23-kp2"
+      "ref": "ta-ea23-kp2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read key point 2, p. e70 (PDF p. 7): end-diastole, leading-to-leading edge on echo, inner-to-inner edge on CT/CMR on transverse planes with double obliquity. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2581,7 +3285,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-ea23-wall"
+      "ref": "ta-ea23-wall",
+      "recheck": {
+        "agrees": true,
+        "note": "Read p. e67 (PDF p. 4), item (b): wall thickened by atheroma, intramural hematoma or aortitis, outer-to-outer diameter 'should be also reported'. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2590,7 +3298,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-ea23-thrombus"
+      "ref": "ta-ea23-thrombus",
+      "recheck": {
+        "agrees": true,
+        "note": "Read p. e67 (PDF p. 4), item (c): inner-to-inner excludes intraluminal thrombus; if circumferential, outer-to-outer must be used instead. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2599,7 +3311,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-ea23-bav2"
+      "ref": "ta-ea23-bav2",
+      "recheck": {
+        "agrees": true,
+        "note": "Read p. e69 (PDF p. 6): in a bicuspid valve with two sinuses, two orthogonal diameters, longitudinal and transverse, should be measured. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2608,7 +3324,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-ea23-kp4"
+      "ref": "ta-ea23-kp4",
+      "recheck": {
+        "agrees": true,
+        "note": "Read key point 4, p. e71 (PDF p. 8): >40 mm in men, >34 mm in women or indexed >22 mm/m² 'usually' indicate dilation in routine practice. Matches, hedge kept."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2617,7 +3337,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-ea23-aneurysm"
+      "ref": "ta-ea23-aneurysm",
+      "recheck": {
+        "agrees": true,
+        "note": "Read p. e71 (PDF p. 8): 'significant aorta dilation' with the diameter value, and 'aneurysm' when the ascending aorta is >45 mm, a cut-off the paper calls arbitrary. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2626,7 +3350,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-ea23-kp3"
+      "ref": "ta-ea23-kp3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read key point 3, p. e70 (PDF p. 7): assessment of the diameter by CT/CMR 'is always mandatory before taking any decision for intervention'. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2635,7 +3363,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-ea23-same"
+      "ref": "ta-ea23-same",
+      "recheck": {
+        "agrees": true,
+        "note": "Read p. e72 (PDF p. 9): 'the same imaging modality should always be used over time'. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2644,7 +3376,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-ea23-kp5"
+      "ref": "ta-ea23-kp5",
+      "recheck": {
+        "agrees": true,
+        "note": "Read key point 5, p. e72 (PDF p. 9): multiplanar CT/CMR recommended to confirm TTE measurements, rule out asymmetry and give a baseline reference. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2653,7 +3389,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-ea23-tte-ct"
+      "ref": "ta-ea23-tte-ct",
+      "recheck": {
+        "agrees": true,
+        "note": "Read p. e72 (PDF p. 9): if TTE and CT/CMR diameters differ by more than 3 mm, follow-up should be based on CT/CMR. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2662,7 +3402,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-ea23-distal"
+      "ref": "ta-ea23-distal",
+      "recheck": {
+        "agrees": true,
+        "note": "Read p. e72 (PDF p. 9): for the distal (upper) ascending aorta, arch or descending thoracic aorta, CT and CMR are the recommended follow-up modalities. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2671,7 +3415,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-ea23-kp5-45"
+      "ref": "ta-ea23-kp5-45",
+      "recheck": {
+        "agrees": true,
+        "note": "Read key point 5, p. e72 (PDF p. 9): baseline >45 mm, second exam at 6 months, then yearly. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2680,7 +3428,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-ea23-kp6"
+      "ref": "ta-ea23-kp6",
+      "recheck": {
+        "agrees": true,
+        "note": "Read key point 6, pp. e72–e73 (PDF pp. 9–10): a genuine change only when larger than 2 mm; any increase ≥3 mm by TTE always validated by CT/CMR and compared with baseline. Matches the key point (the body text on e72 prints '>3 mm')."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2689,7 +3441,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-ea23-bav-fu"
+      "ref": "ta-ea23-bav-fu",
+      "recheck": {
+        "agrees": true,
+        "note": "Read p. e72 (PDF p. 9): bicuspid valve with no overt aortopathy, TTE every 3 years and additionally CT or CMR every 5 years. Matches."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2698,7 +3454,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-cv08-1"
+      "ref": "ta-cv08-1",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR 2024 CV08A recommendation 1 (printed p. 23, PDF p. 25): chest CTA, preferably cardiac-gated, for baseline measurement and surveillance, a strong recommendation. Matches and is attributed to CAR."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2707,7 +3467,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-cv08-mra"
+      "ref": "ta-cv08-mra",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the note under CV08A recommendation 1 (printed p. 23, PDF p. 25): in younger patients, MRA 'may be performed' for baseline measurement and surveillance. Matches, hedge kept."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2716,7 +3480,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-cv08-surg"
+      "ref": "ta-cv08-surg",
+      "recheck": {
+        "agrees": true,
+        "note": "Read the note under CV08A recommendation 1 (printed p. 23, PDF p. 25): 'Surgical consultation could be considered for aortas >4.5 cm in size.' Matches, hedge kept."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2725,7 +3493,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-cv08-3"
+      "ref": "ta-cv08-3",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CV08A recommendation 3 (printed p. 23, PDF p. 25): symptoms suspected to be related to thoraco-abdominal aneurysm, CT with contrast recommended. Matches and is attributed to CAR."
+      }
     },
     {
       "page": "thoracic-aortic-aneurysm",
@@ -2734,7 +3506,11 @@
       "items": [
         "thoracic-aortic-aneurysm"
       ],
-      "ref": "ta-cstr2-root"
+      "ref": "ta-cstr2-root",
+      "recheck": {
+        "agrees": true,
+        "note": "Read CAR/CSTR 2024 p. 509 (PDF p. 8): cardiac CT is valuable for baseline and surveillance dimensions from root to bifurcation in bicuspid or genetic aortopathy; gating is required for accurate root measurements. Matches."
+      }
     }
   ],
   "dropped": []
