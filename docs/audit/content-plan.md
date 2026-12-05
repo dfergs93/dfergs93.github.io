@@ -879,7 +879,7 @@ Findings recorded as not carried into any page: B1-lung-rads-39, B1-guidelines-s
 | rectal-cancer-staging | Rectal cancer MRI staging | /guidelines/rectal-cancer-staging/ | new |
 | thyroid-nodules-children | Thyroid nodules in children | /guidelines/thyroid-nodules-children/ | new |
 | ct-after-transcatheter-valves | CT after transcatheter valve replacement | /cardiac/ct-after-transcatheter-valves/ | current |
-| tpvr-ct | Transcatheter pulmonary valve planning CT | /cardiac/tpvr-ct/ | new |
+| tpvr-ct | Transcatheter pulmonary valve planning CT | /cardiac/tpvr-ct/ | current |
 
 ## Redirect map
 
