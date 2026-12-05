@@ -1084,6 +1084,7 @@
   {
     "id": "scai-hrs-laao-2025",
     "title": "2025 SCAI/HRS Clinical Practice Guidelines on Transcatheter Left Atrial Appendage Occlusion",
+    "short": "SCAI/HRS 2025",
     "citation": "Goldsweig AM, Glikson M, Joza J, et al. 2025 SCAI/HRS clinical practice guidelines on transcatheter left atrial appendage occlusion. J Soc Cardiovasc Angiogr Interv. 2025;4(9):103783. doi:10.1016/j.jscai.2025.103783 (also Heart Rhythm 2025)",
     "version": "2025 (corrigenda 2026)",
     "year": 2025,
@@ -1402,13 +1403,14 @@
   {
     "id": "jcs-sarcoidosis-2016",
     "title": "JCS 2016 Guideline on Diagnosis and Treatment of Cardiac Sarcoidosis - Digest Version",
+    "short": "JCS sarcoidosis 2016",
     "citation": "Terasaki F, Azuma A, Anzai T, et al. JCS 2016 guideline on diagnosis and treatment of cardiac sarcoidosis - digest version. Circ J. 2019;83(11):2329-2388. doi:10.1253/circj.CJ-19-0508",
     "version": "JCS 2016 guideline, English digest version published 2019 (the newest JCS sarcoidosis guideline found 2026-11-29)",
     "year": 2019,
     "url": "https://doi.org/10.1253/circj.CJ-19-0508",
     "access": "open",
     "reuse": "restate-and-link",
-    "note": "One of the current cardiac sarcoidosis statements (with the 2024 AHA scientific statement and the 2014 HRS consensus, neither readable); for any sarcoid LGE pattern on the cardiomyopathy page (the page names \"infiltrative\" disease but has no sarcoid row). Publisher's PDF from J-STAGE (jstage.jst.go.jp/article/circj/83/11/83_CJ-19-0508/_pdf), downloaded 2026-11-29 with a .txt copy (two attempts were cut off mid-transfer; the third completed); 60 pages = pp. 2329-2388, so printed page = PDF page + 2328. \"All rights are reserved to the Japanese Circulation Society\" (p. 2329): restate and link."
+    "note": "One of the current cardiac sarcoidosis statements (with the 2024 AHA scientific statement and the 2014 HRS consensus, both read from the owner's copies); for any sarcoid LGE pattern on the cardiomyopathy page (the page names \"infiltrative\" disease but has no sarcoid row). Publisher's PDF from J-STAGE (jstage.jst.go.jp/article/circj/83/11/83_CJ-19-0508/_pdf), downloaded 2026-11-29 with a .txt copy (two attempts were cut off mid-transfer; the third completed); 60 pages = pp. 2329-2388, so printed page = PDF page + 2328. \"All rights are reserved to the Japanese Circulation Society\" (p. 2329): restate and link."
   },
   {
     "id": "kirk-t2star-2009",
@@ -1568,7 +1570,8 @@
   {
     "id": "hrs-sarcoidosis-2014",
     "title": "HRS Expert Consensus Statement on the Diagnosis and Management of Arrhythmias Associated With Cardiac Sarcoidosis",
-    "citation": "Birnie DH, Sauer WH, Bogun F, et al. HRS expert consensus statement on the diagnosis and management of arrhythmias associated with cardiac sarcoidosis. Heart Rhythm. 2014;11(7):1305-1323. doi:10.1016/j.hrthm.2014.03.043",
+    "short": "HRS sarcoidosis 2014",
+    "citation": "Birnie DH, Sauer WH, Bogun F, et al. HRS expert consensus statement on the diagnosis and management of arrhythmias associated with cardiac sarcoidosis. Heart Rhythm. 2014;11(7):1304-1323. doi:10.1016/j.hrthm.2014.03.043",
     "version": "2014 (not superseded by a newer HRS document; the 2024 AHA statement is newer)",
     "year": 2014,
     "url": "https://doi.org/10.1016/j.hrthm.2014.03.043",

@@ -7,7 +7,7 @@ import { expect, test, type Page } from '@playwright/test';
 // "EF > 40%"; coverage mid-liver to arch, not inguinal). Its calculator section shows the flow-4d
 // quick view (the module is unchanged in plan 1i), so the calculator selectors are quick-calc's,
 // as in topic-flow-4d.spec. No Applies to. Technique links to the congenital CMR page and the
-// overview (still the old page).
+// overview (plan 2c).
 
 const URL = '/cardiac/fontan/';
 
@@ -135,7 +135,7 @@ test('technique links to the congenital CMR page and the overview, covers mid-li
   await page.goto(URL);
   const t = page.locator('#technique');
   await expect(t.locator('a', { hasText: 'Congenital heart disease CMR' })).toHaveAttribute('href', /cmr-congenital-4d-flow|congenital_4dflow/);
-  await expect(t.locator('a', { hasText: 'Congenital heart disease overview' })).toHaveAttribute('href', 'https://dfergs93.github.io/cardiac-imaging-resources/congenital/');
+  await expect(t.locator('a', { hasText: 'Adult congenital heart disease: overview' })).toHaveAttribute('href', /\/cardiac\/chd-overview\/#technique$/);
   await expect(t).toContainText('from the mid-liver to the top of the aortic arch');
   await expect(t).not.toContainText(/inguinal/i);
   await expect(t).toContainText('should use protocols that avoid false-negative or false-positive results (class 1)');

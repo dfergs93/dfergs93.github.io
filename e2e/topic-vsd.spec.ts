@@ -70,7 +70,7 @@ test('links: Shunt closure for the PVR tiers, the congenital CMR protocol and th
   await page.goto(URL);
   await expect(page.locator('#management a', { hasText: 'Shunt closure and pulmonary hypertension' })).toHaveAttribute('href', /shunt-closure/);
   await expect(page.locator('#technique a', { hasText: 'Congenital heart disease CMR' })).toHaveAttribute('href', /congenital/);
-  await expect(page.locator('#technique a', { hasText: 'Congenital heart disease overview' })).toHaveAttribute('href', /congenital/);
+  await expect(page.locator('#technique a', { hasText: 'Adult congenital heart disease: overview' })).toHaveAttribute('href', /\/cardiac\/chd-overview\/#technique$/);
   await expect(page.locator('#technique')).toContainText('Qp from RPA + LPA');
   await expect(page.locator('#technique')).not.toContainText('Dark blood');
 });

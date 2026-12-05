@@ -61,8 +61,8 @@ test('the segmental report gives each item with its normal wording, without the 
   await expect(page.locator('#reporting')).not.toContainText('normal spleen in the left upper quadrant');
   await expect(page.locator('#reporting')).toContainText('avoid one situs label when the viscera and atria are not concordant');
   await expect(page.locator('#reporting a[href="/cardiac/flow-4d/#reporting"]')).toHaveCount(1);
-  // anomalous-pulmonary-veins has no page or registry id yet (plan 1h): no link to it.
-  await expect(page.locator('a[href*="anomalous-pulmonary-veins"]')).toHaveCount(0);
+  // anomalous-pulmonary-veins became a page in plan 2c: Reporting links to it.
+  await expect(page.locator('#reporting a', { hasText: 'Anomalous pulmonary venous connections' })).toHaveAttribute('href', /\/cardiac\/anomalous-pulmonary-veins\/#categories$/);
 });
 
 test('the protocol makes the RV 3-chamber standard, gives flow planes by lesion and drops the liver mapping', async ({ page }) => {

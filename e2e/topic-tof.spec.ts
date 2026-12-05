@@ -5,7 +5,7 @@ import { expect, test, type Page } from '@playwright/test';
 // with moderate PR for valve replacement at RF > 25%, valve replacement by recs 9-16 with no
 // RVEDVi or RF > 40% trigger, QRS >= 180 ms from Table 32 with no "< 160 ms" normal, SCMR 2025
 // normal limits by sex). No calculator and no Applies to. Management links to the normal values;
-// Technique links to the congenital CMR page and the overview (still the old page); nothing links
+// Technique links to the congenital CMR page and the overview; nothing links
 // to a TPVR CT page (none yet).
 
 const URL = '/cardiac/tof/';
@@ -90,7 +90,7 @@ test('technique links to the congenital CMR page and the overview, and warns on 
   await page.goto(URL);
   const t = page.locator('#technique');
   await expect(t.locator('a', { hasText: 'Congenital heart disease CMR' })).toHaveAttribute('href', /cmr-congenital-4d-flow|congenital_4dflow/);
-  await expect(t.locator('a', { hasText: 'Congenital heart disease overview' })).toHaveAttribute('href', 'https://dfergs93.github.io/cardiac-imaging-resources/congenital/');
+  await expect(t.locator('a', { hasText: 'Adult congenital heart disease: overview' })).toHaveAttribute('href', /\/cardiac\/chd-overview\/#technique$/);
   await expect(t).toContainText('perpendicular to the long axis of the proximal main PA');
   await expect(t).toContainText('errors are typically underestimates');
 });

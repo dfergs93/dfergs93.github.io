@@ -97,10 +97,13 @@ const TABLE: [id: string, area: string, url: string][] = [
   ['cmr-stress-perfusion', 'cardiac', 'cardiac/cmr-stress-perfusion/'],
   ['cardiac-ct-ccta', 'cardiac', 'cardiac/cardiac-ct-ccta/'],
   ['laao-ct', 'cardiac', 'cardiac/laao-ct/'],
+  ['laao-follow-up-ct', 'cardiac', 'cardiac/laao-follow-up-ct/'],
+  ['cardiac-sarcoidosis', 'cardiac', 'cardiac/cardiac-sarcoidosis/'],
+  ['anomalous-pulmonary-veins', 'congenital', 'cardiac/anomalous-pulmonary-veins/'],
   ['tavr-ct', 'cardiac', 'cardiac/tavr-ct/'],
   ['tmvr-ct', 'cardiac', 'cardiac/tmvr-ct/'],
   ['ttvr-ct', 'cardiac', 'cardiac/ttvr-ct/'],
-  ['chd-overview', 'congenital', 'cardiac-imaging-resources/congenital/'],
+  ['chd-overview', 'congenital', 'cardiac/chd-overview/'],
   ['asd', 'congenital', 'cardiac/asd/'],
   ['avsd', 'congenital', 'cardiac/avsd/'],
   ['cctga', 'congenital', 'cardiac/cctga/'],
@@ -159,14 +162,15 @@ describe('the real registry', () => {
   // obstetric-ultrasound (and the Obstetrics and Vascular areas); 1e added ct-after-transcatheter-valves;
   // 1f rebuilt the flow calculator to the batch 4 rulings; 1g added myocarditis,
   // hypertrophic-cardiomyopathy, cardiac-amyloidosis and cardiac-iron-overload; 1h added
-  // shunt-closure and moved cmr-congenital-4d-flow to the congenital area (the layout's).
-  test('has 44 entries, 9 calculators and these area counts', () => {
-    expect(RESOURCES).toHaveLength(44);
+  // shunt-closure and moved cmr-congenital-4d-flow to the congenital area (the layout's); 2c added
+  // anomalous-pulmonary-veins, cardiac-sarcoidosis and laao-follow-up-ct.
+  test('has 47 entries, 9 calculators and these area counts', () => {
+    expect(RESOURCES).toHaveLength(47);
     expect(RESOURCES.filter((r) => r.calculator).map((r) => r.id).sort()).toEqual(
       ['adrenal', 'bernoulli', 'bosniak', 'ecv', 'fleischner', 'flow-4d', 'li-rads', 'pi-rads', 'ti-rads'],
     );
     expect(areaCounts(RESOURCES)).toEqual({
-      chest: 2, cardiac: 18, congenital: 13, abdomen: 2, 'gu-pelvis': 4, obstetrics: 1,
+      chest: 2, cardiac: 20, congenital: 14, abdomen: 2, 'gu-pelvis': 4, obstetrics: 1,
       'head-neck-neuro': 1, msk: 0, breast: 2, vascular: 0, oncology: 0, contrast: 1,
     });
   });

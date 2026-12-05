@@ -8521,7 +8521,7 @@
     {
       "page": "cctga",
       "section": "technique",
-      "text": "Protocol and flow technique: Congenital heart disease CMR (link, Technique). General congenital MRI tips: Congenital heart disease overview (link, Technique).",
+      "text": "Protocol and flow technique: Congenital heart disease CMR (link, Technique). Which test (echo, CMR or CT): Adult congenital heart disease: overview (link, Technique).",
       "items": [
         "B5-cctga-21"
       ],
@@ -10732,7 +10732,7 @@
     {
       "page": "dorv",
       "section": "technique",
-      "text": "Protocol and flow technique: link to Congenital heart disease CMR, Technique. General congenital MRI tips: link to Congenital heart disease overview.",
+      "text": "Protocol and flow technique: link to Congenital heart disease CMR, Technique. Which test (echo, CMR or CT): link to Adult congenital heart disease: overview.",
       "items": [
         "B5-dorv-06"
       ],

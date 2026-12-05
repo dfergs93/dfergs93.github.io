@@ -11,7 +11,7 @@ on around them.
 [Answered](#answered) with the date, the answer, and where it was recorded (a `*.rulings.json`
 file or a commit). Held drafts are kept on local branches, so they survive workspace clean-ups.
 
-Last updated 2026-12-04, after plan 1i (end of round 1).
+Last updated 2026-12-05, during plan 2c (round 2).
 
 ## At a glance
 
@@ -23,9 +23,11 @@ Last updated 2026-12-04, after plan 1i (end of round 1).
 | [Q4](#q4-uterus-scope-and-a-second-source) | Uterus, endometrium and cervix | 2 rulings, F3, F4 | the page (not drafted) |
 | [Q5](#q5-venous-thrombosis-the-source-for-superficial-vein-thrombosis) | Venous thrombosis | 1 ruling, F2 | the page (not drafted) |
 | [F1–F7](#files-to-supply) | Several | PDFs | F1–F4: held pages; F5: one part of a live page; F6: Q3; F7: optional |
-| [C1](#c1-deploy-the-worker) | Ten live pages | `npm run worker:deploy` | open counts for those pages |
+| [F8–F15](#files-to-supply) | Round 2: liver, gallbladder, pancreatic cysts, spleen and nodes, lung cancer staging, incidental MSK, ARVC | PDFs, all free to read | those seven pages (not drafted) |
+| [C1](#c1-deploy-the-worker) | Thirteen live pages | `npm run worker:deploy` | open counts for those pages |
 | [D1–D4](#optional) | Live pages | optional answers | nothing |
-| [R1–R15](#calls-i-made-for-you) | Live and held pages | an answer only if you'd change one | nothing |
+| [F16–F18](#files-to-supply) | CT after LAAO, breast screening, thoracic aorta | optional PDFs | a few attributed lines |
+| [R1–R17](#calls-i-made-for-you) | Live and held pages | an answer only if you'd change one | nothing |
 | [N1](#for-your-information) | | nothing | nothing |
 
 ## Rulings that hold a page
@@ -182,6 +184,10 @@ saphenofemoral junction, or extent), name the source and supply it.
 Save each one into `audit-sources/` under the name given; that folder is never committed. Pages
 are written only from your copy, never from memory or an abstract.
 
+F8 to F15 are all free to read: open the DOI in your browser and save the PDF. Their publishers
+refuse automated downloads (SAGE, Elsevier and ScienceDirect answer 403 or a bot check), and none
+is in PMC, so I can't fetch them myself. (Checked 2026-12-05.)
+
 | Id | Save as | The paper | What it unblocks |
 |---|---|---|---|
 | F1 | `sru-soft-tissue-2022.pdf` | Jacobson JA, Middleton WD, et al. Ultrasonography of superficial soft-tissue masses: SRU consensus conference statement. Radiology 2022;304(1):18-30. doi 10.1148/radiol.211101 | the soft-tissue page |
@@ -191,15 +197,27 @@ are written only from your copy, never from memory or an abstract.
 | F5 | `acr-adnexal-ct-mri-2020.pdf` | Patel MD, Ascher SM, Horrow MM, et al. Management of incidental adnexal findings on CT and MRI: a white paper of the ACR Incidental Findings Committee. J Am Coll Radiol 2020;17(2):248-254 | an "Incidental on CT" part on the live Ovaries and adnexa page |
 | F6 | `car-csaci-unknown-2025.pdf` | Byrne A, Macdonald DB, Kirkpatrick IDC, et al. CAR/CSACI practice guidance for contrast media hypersensitivity: update for unknown contrast agents. Can Assoc Radiol J 2026;77(3):429-431. doi 10.1177/08465371251401551 | Q3, option (a) |
 | F7 | `ferreira-lake-louise-2018-published.pdf` | Ferreira VM, Schulz-Menger J, Holmvang G, et al. JACC 2018;72(24):3158-3176, the published version | optional: checks the Central Illustration's wording on a single marker (see R13) |
+| F8 | `car-hepatobiliary-2020.pdf` | Bird JR, Brahm GL, Fung C, et al. Recommendations for the management of incidental hepatobiliary findings in adults: endorsement and adaptation of the 2017 and 2013 ACR white papers by the CAR Incidental Findings Working Group. Can Assoc Radiol J 2020;71(4):437-447. doi 10.1177/0846537120928349 | Incidental liver lesions (round 2) |
+| F9 | `car-gallbladder-2025.pdf` | Fung CI, Kamaya A, Brahm GL, et al. Recommendations for the management of incidentally detected gallbladder polyps: update of the 2020 CAR recommendations. Can Assoc Radiol J 2026;77(1):30-32. doi 10.1177/08465371251346728 | Gallbladder and bile ducts (round 2; also needs F8) |
+| F10 | `car-spleen-nodes-2025.pdf` | Bird JR, Brahm GL, Fung CI, et al. CAR recommendations for the management of incidental findings of the spleen and nodes in adults. Can Assoc Radiol J 2026;77(1):40-49. doi 10.1177/08465371251346732 | Incidental splenic and nodal findings (round 2) |
+| F11 | `car-pancreatic-2021.pdf` | Fung CI, Bigam DL, Wong CKW, et al. Recommendations for the management of incidental pancreatic findings in adults by the CAR Incidental Findings Working Group. Can Assoc Radiol J 2022;73(2):312-319. doi 10.1177/08465371211021079 | Pancreatic cysts (round 2; with F12) |
+| F12 | `kyoto-ipmn-2024.pdf` | Ohtsuka T, Fernandez-del Castillo C, Furukawa T, et al. International evidence-based Kyoto guidelines for the management of intraductal papillary mucinous neoplasm of the pancreas. Pancreatology 2024;24(2):255-270. doi 10.1016/j.pan.2023.12.009 | Pancreatic cysts (round 2; with F11) |
+| F13 | `iaslc-tnm9-stage-groups-2024.pdf` | Rami-Porta R, Nishimura KK, Giroux DJ, et al. The IASLC Lung Cancer Staging Project: proposals for revision of the TNM stage groups in the forthcoming (ninth) edition. J Thorac Oncol 2024;19(7):1007-1027. doi 10.1016/j.jtho.2024.02.011 | Lung cancer staging (round 2) |
+| F14 | `car-msk-incidental-2023.pdf` | Di Primio G, Boyd GJ, Fung CI, et al. Recommendations for the management of incidental musculoskeletal findings on MRI and CT. Can Assoc Radiol J 2023;74(3):514-525. doi 10.1177/08465371231152151 | Incidental MSK findings (round 2) |
+| F15 | `hrs-arvc-2019.pdf` | Towbin JA, McKenna WJ, Abrams DJ, et al. 2019 HRS expert consensus statement on evaluation, risk stratification, and management of arrhythmogenic cardiomyopathy. Heart Rhythm 2019;16(11):e301-e372. doi 10.1016/j.hrthm.2019.05.007 | Arrhythmogenic cardiomyopathy (round 2) |
+| F16 | `scai-hrs-laao-2025-corrigendum.pdf` | Goldsweig AM, Glikson M, Joza J, et al. Corrigendum to "2025 SCAI/HRS clinical practice guidelines on transcatheter left atrial appendage occlusion". J Soc Cardiovasc Angiogr Interv 2026;5(2):104164. doi 10.1016/j.jscai.2025.104164 | optional: confirms the corrigendum doesn't touch the two SCAI/HRS 2025 recommendations CT after LAAO cites (6.1, 8.2) |
+| F17 | `csbi-density-2026.pdf` | Kellow Z, Kulkarni S, Gordon PB, et al. Canadian Society of Breast Imaging position statement on mammographic breast density and supplemental screening. J Breast Imaging 2026;8(1):1-7. doi 10.1093/jbi/wbaf064 | optional: CSBI's lines beside BC Cancer's on breast screening |
+| F18 | `esc-aortic-2024.pdf` | Mazzolai L, Teixido-Tura G, Lanzi S, et al. 2024 ESC guidelines for the management of peripheral arterial and aortic diseases. Eur Heart J 2024;45(36):3538-3700. doi 10.1093/eurheartj/ehae179 | optional: "ESC 2024 differs" lines on the thoracic aorta page |
 
 ## Commands only you can run
 
 ### C1. Deploy the Worker
 
 Run `npm run worker:deploy`. The Worker accepts only the ids it was deployed with, so opens of
-these ten live pages aren't counted until then (nothing else is affected): renal-mass,
+these live pages aren't counted until then (nothing else is affected): renal-mass,
 breast-biopsy, o-rads, obstetric-ultrasound, ct-after-transcatheter-valves, myocarditis,
-hypertrophic-cardiomyopathy, cardiac-amyloidosis, cardiac-iron-overload, shunt-closure.
+hypertrophic-cardiomyopathy, cardiac-amyloidosis, cardiac-iron-overload, shunt-closure,
+anomalous-pulmonary-veins, cardiac-sarcoidosis, laao-follow-up-ct (plan 2c).
 
 Three held pages will add new ids when they go live (uterus, soft-tissue-us, venous-thrombosis),
 so a later deploy covers those too.
@@ -255,6 +273,8 @@ the trace where it touches a line.
 | R13 | Myocarditis | The Lake Louise lines come from the accepted manuscript only, because the published paper refused automated download. The single-marker wording uses ESC 2025's line. | a possible single-marker line (F7) |
 | R14 | Cardiomyopathy protocol | Labelled Local practice, from your old protocol (SCMR doesn't name them): T2 slices at base, mid and apex; the RV 3-chamber cine; the 3-chamber stack for obstructive HCM. | labels |
 | R15 | CT after transcatheter valves | TAVR only this round; TMVR and TTVR join when their gaps come due. | a head label |
+| R16 | CT after LAAO | Korsholm 2024 gives the LAA patency ratio as "> 0.25" (Figure 7 and its text) and "≥ 0.25" (the text's brackets). The page gives > 0.25, with a line saying the brackets give ≥. | one note line |
+| R17 | Cardiac sarcoidosis | AHA 2024's correction notice (Circulation 2024;150(8):e197) couldn't be read and its PubMed record has no text. Your copy was downloaded in November 2026, after the August 2024 correction, so it is taken to carry the corrected text (as for HCM in 1g). | a corrected line unchecked |
 
 ## For your information
 

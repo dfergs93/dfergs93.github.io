@@ -850,7 +850,7 @@ Findings recorded as not carried into any page: B1-lung-rads-39, B1-guidelines-s
 | hypertrophic-cardiomyopathy | Hypertrophic cardiomyopathy | /cardiac/hypertrophic-cardiomyopathy/ | current |
 | cardiac-amyloidosis | Cardiac amyloidosis | /cardiac/cardiac-amyloidosis/ | current |
 | cardiac-iron-overload | Cardiac iron overload | /cardiac/cardiac-iron-overload/ | current |
-| chd-overview | Adult congenital heart disease: overview | /cardiac/chd-overview/ | current, retitled from "Congenital heart disease: overview and MRI tips" |
+| chd-overview | Adult congenital heart disease: overview | /cardiac/chd-overview/ | current |
 | cmr-congenital-4d-flow | Congenital heart disease CMR | /cardiac/cmr-congenital-4d-flow/ | current |
 | shunt-closure | Shunt closure and pulmonary hypertension | /cardiac/shunt-closure/ | current |
 | asd | Atrial septal defect | /cardiac/asd/ | current |
@@ -872,9 +872,9 @@ Findings recorded as not carried into any page: B1-lung-rads-39, B1-guidelines-s
 | thoracic-aortic-aneurysm | Thoracic aorta | /guidelines/thoracic-aortic-aneurysm/ | new |
 | msk-incidental | Incidental MSK findings on CT and MRI | /guidelines/msk-incidental/ | new |
 | arvc | Arrhythmogenic cardiomyopathy (ARVC) | /cardiac/arvc/ | new |
-| cardiac-sarcoidosis | Cardiac sarcoidosis | /cardiac/cardiac-sarcoidosis/ | new |
-| laao-follow-up-ct | CT after LAAO | /cardiac/laao-follow-up-ct/ | new |
-| anomalous-pulmonary-veins | Anomalous pulmonary venous connections | /cardiac/anomalous-pulmonary-veins/ | new |
+| cardiac-sarcoidosis | Cardiac sarcoidosis | /cardiac/cardiac-sarcoidosis/ | current |
+| laao-follow-up-ct | CT after LAAO | /cardiac/laao-follow-up-ct/ | current |
+| anomalous-pulmonary-veins | Anomalous pulmonary venous connections | /cardiac/anomalous-pulmonary-veins/ | current |
 | pituitary | Incidental pituitary findings | /guidelines/pituitary/ | new |
 | rectal-cancer-staging | Rectal cancer MRI staging | /guidelines/rectal-cancer-staging/ | new |
 | thyroid-nodules-children | Thyroid nodules in children | /guidelines/thyroid-nodules-children/ | new |

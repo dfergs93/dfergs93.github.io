@@ -81,7 +81,7 @@ test('other guidelines differ: ESC and CCS, with the < 90% saturation lines', as
 test('links: the congenital CMR protocol and the overview', async ({ page }) => {
   await page.goto(URL);
   await expect(page.locator('#technique a', { hasText: 'Congenital heart disease CMR' })).toHaveAttribute('href', /congenital/);
-  await expect(page.locator('#technique a', { hasText: 'Congenital heart disease overview' })).toHaveAttribute('href', /congenital/);
+  await expect(page.locator('#technique a', { hasText: 'Adult congenital heart disease: overview' })).toHaveAttribute('href', /\/cardiac\/chd-overview\/#technique$/);
   await expect(page.locator('#technique')).toContainText('Cardiac CT may be used if CMR is not feasible');
 });
 

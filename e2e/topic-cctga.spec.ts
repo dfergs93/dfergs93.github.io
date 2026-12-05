@@ -84,7 +84,7 @@ test('the audited errors are gone: tricuspid systemic valve, subpulmonary LVOT, 
 test('links: the congenital CMR protocol and reporting, and the overview', async ({ page }) => {
   await page.goto(URL);
   await expect(page.locator('#technique a', { hasText: 'Congenital heart disease CMR' }).first()).toHaveAttribute('href', /congenital/);
-  await expect(page.locator('#technique a', { hasText: 'Congenital heart disease overview' })).toHaveAttribute('href', /congenital/);
+  await expect(page.locator('#technique a', { hasText: 'Adult congenital heart disease: overview' })).toHaveAttribute('href', /\/cardiac\/chd-overview\/#technique$/);
   await expect(page.locator('#reporting a', { hasText: 'Congenital heart disease CMR' })).toHaveAttribute('href', /congenital/);
   await expect(page.locator('#technique')).toContainText('Qp from RPA + LPA or total pulmonary venous flow');
 });
